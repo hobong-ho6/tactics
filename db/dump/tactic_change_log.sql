@@ -362,3 +362,6 @@ INSERT INTO tactic_change_log VALUES(361,1,'starter','GK','스즈키 지온: gk_
 INSERT INTO tactic_change_log VALUES(362,1,'starter','CAM','부엔디아: cam_playmaker/Roaming','맥긴: cam_playmaker/Roaming','2026-11-25','자동 산출 core.opt_starters — 최근 클럽 공식전 5경기 슬롯 선발 최다(장기 부상 제외)','core.opt_starters');
 INSERT INTO tactic_change_log VALUES(363,1,'starter','LDM','고레츠카: dm_dlp/Roaming','카마라: dm_dlp/Roaming','2026-11-25','자동 산출 core.opt_starters — 최근 클럽 공식전 5경기 슬롯 선발 최다(장기 부상 제외)','core.opt_starters');
 INSERT INTO tactic_change_log VALUES(364,1,'starter','RB','캐시: fb_wingback/Balanced','하우드-벨리스: fb_wingback/Balanced','2026-11-25','자동 산출 core.opt_starters — 최근 클럽 공식전 5경기 슬롯 선발 최다(장기 부상 제외)','core.opt_starters');
+INSERT INTO tactic_change_log VALUES(365,1,'starter','LDM','카마라: dm_dlp/Roaming','주앙 고메스: dm_dlp/Roaming','2026-11-29','자동 산출 core.opt_starters — 최근 클럽 공식전 5경기 슬롯 선발 최다(장기 부상 제외)','core.opt_starters');
+INSERT INTO tactic_change_log VALUES(366,2,'starter','LB','요렐 하토: fb_wingback/Support','팔레스트라: fb_wingback/Support','2026-11-29','자동 산출 core.opt_starters — 최근 클럽 공식전 5경기 슬롯 선발 최다(장기 부상 제외)','core.opt_starters');
+INSERT INTO tactic_change_log VALUES(367,2,'starter','ST','주앙 페드루: st_false9/Build-Up','페드루 네투: st_false9/Build-Up','2026-11-29','자동 산출 core.opt_starters — 최근 클럽 공식전 5경기 슬롯 선발 최다(장기 부상 제외)','core.opt_starters');

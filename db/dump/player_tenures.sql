@@ -1754,3 +1754,8 @@ INSERT INTO player_tenures VALUES(247,'2021-22',NULL,'Benfica (46경기, 평점 
 INSERT INTO player_tenures VALUES(247,'2020-21',NULL,'Benfica (12경기, 평점 6.48) / Benfica B (11경기)','ST',NULL,NULL);
 INSERT INTO player_tenures VALUES(247,'2019-20',NULL,'Benfica B (20경기) / Benfica (1경기)','ST',NULL,NULL);
 INSERT INTO player_tenures VALUES(247,'2018-19',NULL,'Benfica B (5경기)','ST',NULL,NULL);
+INSERT INTO player_tenures VALUES(97,'2025',NULL,'Borussia Dortmund (1경기, 평점 6.02)','LW',NULL,NULL);
+INSERT INTO player_tenures VALUES(98,'2026-27',NULL,'Chelsea (7경기, 평점 6.81)','GK',NULL,NULL);
+INSERT INTO player_tenures VALUES(81,'2025',NULL,'Paris Saint-Germain (7경기, 평점 7.05)','LW',NULL,NULL);
+INSERT INTO player_tenures VALUES(162,'2025',NULL,'Paris Saint-Germain (5경기, 평점 6.57)','RW',NULL,NULL);
+INSERT INTO player_tenures VALUES(176,'2026-27',NULL,'Atlético Madrid (1경기, 평점 6.10)','DM',NULL,NULL);
