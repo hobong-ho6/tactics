@@ -32,7 +32,8 @@
 <!-- evo-ledger:start -->
 **진화 원장 (자동 · 최근 14일 + 진행 중 · 정본 DB `fut_evolution_log` · `ship.py`가 갱신)**
 
-- 2026-11-29 · Alysson ← Initial Spark 1단계 · OVR 80→82 · 진행 중
+- 2026-11-29 · Alysson ← Rolling Thunder 1단계 · OVR 82→83 · 진행 중
+- 2026-11-29 · Alysson ← Initial Spark 4단계 · OVR 80→82 · 완료 2026-11-29
 - 2026-11-29 · 린델뢰프 ← Semiconductor 1단계 · OVR 83→86 · 진행 중
 - 2026-11-29 · 루제리 ← Galvanic Wing 5단계 · OVR 81→87 · 완료 2026-11-29
 - 2026-11-28 · Derry John Murkin ← Switchback Dynamo 5단계 · OVR 70→81 · 완료 2026-11-29
