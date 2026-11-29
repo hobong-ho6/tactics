@@ -2416,16 +2416,6 @@
    "verdict": "keep"
   },
   {
-   "alt_style": null,
-   "club_player_id": 49,
-   "reason_kr": "역할 1위(속도·크로스)",
-   "report": "reports/research/2026-11-05-xi-chem-review.md",
-   "reviewed": "2026-11-05",
-   "role_id": "fb_att_wb",
-   "style": "Catalyst",
-   "verdict": "keep"
-  },
-  {
    "alt_style": "Powerhouse",
    "club_player_id": 14,
    "reason_kr": "공 몰고 가기(드리블·민첩 +6)와 수비(+24)를 함께 올리는 유일한 스타일. 홀딩↔딥라잉을 자주 오가면 Powerhouse",
@@ -2643,6 +2633,16 @@
    "reviewed": "2026-11-27",
    "role_id": "fb_wingback",
    "style": "Shadow",
+   "verdict": "keep"
+  },
+  {
+   "alt_style": "Shadow",
+   "club_player_id": 49,
+   "reason_kr": "Galvanic Wing 완주(OVR 87 · LB 운용) 후 재검토 — 공격형 윙백 가중 Catalyst 54 > Engine 48 > Shadow 42 · 가속·질주 91→97 · 시야 85→94 · 크로스 87→93 · 긴 패스 87→93. 수비를 보강하려면(윙백·풀백으로 운용) Shadow(윙백 51·풀백 69) — 스탠딩 81→84·슬라이딩 81→90·헤딩 74→80",
+   "report": null,
+   "reviewed": "2026-11-29",
+   "role_id": "fb_att_wb",
+   "style": "Catalyst",
    "verdict": "keep"
   }
  ],
