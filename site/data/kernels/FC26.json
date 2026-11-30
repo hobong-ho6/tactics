@@ -5996,6 +5996,17 @@
    "recorded": "2026-11-24",
    "source": "https://www.ea.com/games/ea-sports-fc/fc-26/news/pitch-notes-fc26-gameplay-deep-dive (2026-11-24 본문 직접 대조)",
    "title": "박스 크래셔(CDM) = 늦은 박스 침투 · 느린 수비 복귀 · 수비 동작 비우선"
+  },
+  {
+   "area": "playstyles",
+   "change": "FC26 The World's Game 업데이트(「월드 게임」 업데이트): Bruiser/Bruiser+의 어깨 경합 보너스를 **소폭 줄이고**, 어깨 경합을 **당하는 쪽**이 Enforcer/Enforcer+를 가졌으면 **같은 크기의 보너스**를 받게 했다. 경합 결과(비틀거림 방향·세기)는 **양쪽 힘과 PlayStyle 보너스의 차이**로 정해진다 — 드리블러 쪽이 우세하면 쉽게 밀려나지 않고 볼을 되찾을 기회가 있다.",
+   "confidence": "A — EA 1차 원문 직접 확인(2026-11-30) · FC27 이월은 D.",
+   "evidence": "EA 원문: 「Added a slight boost to the receiver of the shoulder challenge if they have Enforcer or Enforcer+」(어깨 경합을 당하는 선수가 Enforcer 또는 Enforcer+를 가졌으면 약간의 보너스를 추가했다) · 「This boost matches the one made to Bruiser/Bruiser+」(이 보너스는 Bruiser/Bruiser+에 적용된 것과 같은 크기다) · 「This effect scales with the difference in Strength and PS boost between the players」(이 효과는 두 선수 사이의 힘과 PlayStyle 보너스 차이에 비례한다).",
+   "id": 125,
+   "impact": "⚠️ FC26 사실이다 — FC27이 이 구조를 이어받았는지 EA가 다시 밝히지 않았다(FC27 적용은 추정 D). 이어받았다면 Enforcer+는 수비수의 Bruiser+를 상쇄하는 축이고, 결과는 여전히 **힘 차이**가 함께 정한다. FC27 TU 1.3.0(#119·#122)은 키 큰 선수의 몸싸움을 올리고 뒤에서 거는 어깨 경합을 약화했다.",
+   "recorded": "2026-11-30",
+   "source": "https://www.ea.com/games/ea-sports-fc/fc-26/news/pitch-notes-fc26-the-worlds-game-update (2026-05-27)",
+   "title": "FC26 Enforcer — 어깨 경합을 당할 때 Bruiser와 같은 크기의 보너스"
   }
  ],
  "tactic_params": [

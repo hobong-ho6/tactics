@@ -6812,6 +6812,17 @@
    "recorded": "2026-11-26",
    "source": "https://www.ea.com/games/ea-sports-fc/fc-27/news/update-v1-3-pitch-notes (「EA SPORTS FC 27 | Title Update v1.3.0 Pitch Notes」 · 2026-11-25 게시)",
    "title": "풀백 위치 추가 조정 예고 — 1.2.0 이후에도 개선 여지 인정"
+  },
+  {
+   "area": "playstyles",
+   "change": "Enforcer(인포서) 정의 — 볼을 가진 드리블러가 **어깨 경합을 걸고 받는 상황**과 **쉴딩**에서 효과가 커진다. 버튼 입력 없이 해당 동작을 하면 자동 발동하고, + 등급은 같은 효과를 「크게」 키운다. EA는 수치를 공개하지 않았다. FC27 PlayStyle 리밸런스 10종(#13)에 Enforcer는 **들어 있지 않다**.",
+   "confidence": "A — EA 1차 원문 직접 확인(2026-11-30). 효과 수치는 미공개(부재).",
+   "evidence": "EA 원문: 「A physical attacker who is known for controlling the ball through shielding and initiating contact while dribbling.」(쉴딩으로 볼을 지키고 드리블 중 몸싸움을 먼저 거는 것으로 알려진 피지컬형 공격수.) · 「Performs dribble shoulder challenges and shielding with greatly increased effectiveness.」(드리블 중 어깨 경합과 쉴딩을 크게 향상된 효과로 수행한다 — Enforcer+) · 「a PlayStyle slightly improves a certain area of play, and a PlayStyle+ furthers that improvement」(PlayStyle은 특정 플레이 영역을 조금 개선하고 PlayStyle+는 그 개선을 더 키운다).",
+   "id": 124,
+   "impact": "피지컬형 ST(타깃·포처)의 「등지고 버티기」 축. 효과 크기는 미공개라 **PlayStyle 효과 설계 목표 5~10%(#50)** 안쪽으로 읽는다 — 힘 원값(#53·#56)이 주축이고 Enforcer는 보정이다. 2026-11-30 마조 Shock & Awe(Enforcer+ 보상) 비교 중 조사.",
+   "recorded": "2026-11-30",
+   "source": "https://www.ea.com/games/ea-sports-fc/fc-27/news/what-are-playstyles (「PlayStyles: Everything You Need to Know」 · 2026-09-25)",
+   "title": "Enforcer 정의 — 드리블 중 어깨 경합·쉴딩 강화 · FC27 리밸런스 대상 아님"
   }
  ],
  "tactic_params": [
