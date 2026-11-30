@@ -1929,7 +1929,7 @@ def run(db_path=None, verbose=True):
     #   ⇒ 초안 리포트마다 **오늘 이후 남은 D+N**은 ⑴ 리포트에 「## D+N 추적」 절이 이미 있거나
     #      ⑵ 예약 작업(SKILL.md)이 리포트 파일명과 「D+N」을 함께 담고 있어야 한다.
     #   ⚠️ 예약 폴더는 이 PC에만 있다 — 폴더가 없으면(다른 PC) 경고만 하고 건너뛴다.
-    import datetime as _dt34
+    import datetime as _dt34, re as _re34
     _tasks34 = Path.home() / ".claude" / "scheduled-tasks"
     g34 = []
     if _tasks34.is_dir():
@@ -1945,6 +1945,9 @@ def run(db_path=None, verbose=True):
                 if _dt34.date.fromisoformat(_date) + _dt34.timedelta(days=_n) < _today34:
                     continue                                   # 지난 날은 되돌릴 수 없다 — 남은 날만 본다
                 if f"## D+{_n} 추적" in _md:
+                    continue
+                # 다른 PC 예약: 리포트가 예약 id(`mw-…-d{N}`)를 명시하면 인정한다 — 예약 폴더는 PC마다 따로다(2026-11-30)
+                if _re34.search(rf"`mw-[a-z0-9-]+-d{_n}`", _md):
                     continue
                 if not any(_name in s and f"D+{_n}" in s for s in _skills34):
                     g34.append(f"#{_rid} {_name} D+{_n}")
