@@ -246,3 +246,117 @@ SS 평균 위치(앞뒤, 좌우 · 0~100 · 좌우 0 = 빌라 오른쪽) · 역�
 ## D+2·D+3 추적
 
 - 예약 `mw-avl-ipswich-d2`(11-30 20:00) · `mw-avl-ipswich-d3`(12-01 20:00)이 이 리포트에 「## D+2 추적」·「## D+3 종결」 절을 덧붙인다. 남은 일: Tanswell X·The Athletic 재시도 · EADT 본문 · 지연 게시 전술 분석(유튜브·블로그) · 상대 관점 채널 · complete 판정.
+
+## D+2 추적 (2026-11-30)
+
+**결론: 당일 판정을 뒤집는 자료는 없다(정정 0 · 정본 변경 0). 대신 두 가지가 1차 근거로 굳었다. ⑴ 56′ 크로스 허용은 에메리가 경기 후 알리송을 직접 지목했다. ⑵ 「후반 하강」은 이 경기만의 일이 아니다 — 빌라는 이번 시즌 리그에서 이긴 후반이 하나도 없다(0승 8무 4패 · DB 집계로 Tanswell 기사 검증).**
+
+### 이번 회차에 새로 확보한 자료
+
+| 축 | 자료 | 결과 |
+|---|---|---|
+| 필수 3채널(UTV·The Villans·1874) | 동영상·라이브 탭 재스윕(20:00) | D+1 이후 **경기 관련 새 업로드 0**. 1874 「John Gregory: His Life in Football」(11-29)은 구단 OB 인터뷰라 제외 |
+| Jacob Tanswell | X 프로필 직접 열람(이번엔 열림) | 11-29 게시 3건 — 에메리 회견 기록 2건 · The Athletic 기사 1건(아래) |
+| 상대 감독 회견 | 입스위치 구단 공식 영상(pK1hUPPRapc · 4분) | 전사 확보(yt-dlp 429 → 브라우저 자막 포착 · 뮤트) |
+| 입스위치 관점 유튜브 | 검색(이번 주) — Talking Town 2편 · Blue Monday 1편 | 13분 1편 전사. 59분 디브리프(11-30)·Blue Monday(60분)는 **자막 아직 없음** → D+3 |
+| 데이터 해설 유튜브 | The Saturday Football X-Ray · Second Look FC | 2편 전사. 둘 다 AI 내레이션으로 보이고, Second Look은 인명 오류 2건 |
+| 영어 블로그·현지 매체 | Aston Villa News(Jacob Raw 11-30) · Hayters · EADT(403) · Squawka(403) | 하우드-벨리스 RB 비판 1건 · 에메리 BBC 발언 추가분 |
+| 다국어 | 일본어(스즈키) · 포르투갈어(알리송·고메스) · 프랑스어(만잠비) | 일본어 평점 기사 3건 추가. 포·프는 새 전술 서술 0 |
+
+### 재판정 ① 56′ 실점 — 크로스 허용은 알리송(감독 1차 귀속) · 판정 유지·보강
+
+- 에메리(Tanswell X 11-29 회견 기록):
+  - 「Alysson had the chance to score the third goal for us. The next step for him is to be consistent, and not to concede the crosses we conceded.」(알리송은 세 번째 골 기회가 있었다. 그의 다음 단계는 꾸준해지는 것, 그리고 우리가 내준 크로스를 내주지 않는 것이다)
+  - 「Manzambi is getting better, he played 90 minutes. Defensively, we need to work with him.」(만잠비는 나아지고 있고 90분을 뛰었다. 수비적으로는 그와 함께 더 다듬어야 한다)
+- WS 재확인: 55′38″ 클라크 수신 → 55′47″ 엔시소 크로스(빌라 오른쪽) 사이 **빌라 수비 이벤트 0**. 「엔시소가 알리송을 제쳤다」는 매체 서술은 이벤트(돌파)로 남지 않았다.
+- 입스위치 쪽 서술(Talking Town · auto-caption): 2-2 직전 팔라시오스가 데이비스를 가리키며 전진을 지시 — D+1 오닐 발언 「Sasa's dropped a bit to try and get Leif going」(루키치가 조금 내려와 데이비스를 올려 보내려 했다)과 같은 방향(사람만 다르다).
+
+| 질문 | 당일(D+1) 판정 | D+2 자료 | 판정 |
+|---|---|---|---|
+| 크로스를 누가 허용했나 | 오른쪽 측면 하우드-벨리스·알리송 | 에메리가 알리송 지목 | **유지 · 근거 상향(감독 1차)** |
+| 데이비스 침투를 누가 놓쳤나 | 이벤트로 판정 불가 | UTV 맥긴 · 1874 박스 전체 · 입스위치 쪽은 전진 지시만 | **미확정 유지**(쟁점 #53) |
+| 왜 데이비스가 박스에 있었나 | 오닐 「루키치가 내려와 데이비스를 올렸다」 | 오닐 공식 인터뷰 「move a couple of bits around second half」(후반에 몇 가지를 옮겼다) · 팬 채널 팔라시오스 지시 | **유지** — 하프타임 조정의 일부 |
+
+### 재판정 ② 리드를 못 지킨 원인 — 시즌 패턴으로 확인
+
+- Tanswell(The Athletic 11-29 「If only Aston Villa matches were 45 minutes long」 · 본문 접근 불가, 트윗만):
+  「If Aston Villa just played the first half, they would be third. If only results after the break counted, they would be 16th. They are yet to win any second half in the league this season.」(빌라가 전반만 뛰었다면 3위, 후반 결과만 세면 16위다. 이번 시즌 리그에서 이긴 후반이 하나도 없다)
+- DB 집계로 검증 — **일치**:
+
+| 26/27 PL 12경기 | 승 | 무 | 패 | xG(빌라-상대) | 슈팅 |
+|---|---|---|---|---|---|
+| 전반 | 5 | 6 | 1 | 9.52-8.55(+0.97) | 82-76 |
+| 후반 | **0** | 8 | 4 | 6.79-11.55(**−4.76**) | 77-111 |
+
+  (경기 이벤트의 득점 분을 하프로 나눔 · 하프별 xG는 FotMob 11경기 + SofaScore 1경기 — 제공사 혼합 주의)
+- 입스위치전 후반 xG 0.42-0.41은 시즌 후반 평균보다 **덜 나빴다**. 이 경기의 후반 문제는 실점 위협보다 **공격 하강**(전반 1.80 → 후반 0.42)이다.
+- 오닐(공식 인터뷰 · auto-caption): 「we managed to tweak a few things in running straight after the first goal」(첫 실점 직후 경기 중에 몇 가지를 손봤다) · 「Second half I really liked us. I thought we were probably just edged the second half.」(후반은 아주 마음에 들었다. 후반은 우리가 근소하게 앞섰다고 본다) — 당일 판정 「리드 직후 상대 압박 상승 → 후반 초반 빌라 압박 중단」과 같은 방향.
+- 경고 누적(X-Ray): 「By 55 minutes, four Villa players had been booked, including both central midfielders.」(55분까지 빌라 4명이 경고를 받았고 중앙 미드필더 둘 다 포함됐다) — DB 확인(카마라 1′ · 알리송 9′ · 고메스 38′ · 맥긴 55′). 후반 압박 강도를 낮춘 요인 후보(해석은 등급 D) · 78′ 고메스 교체의 사유 후보(Squawka도 2번째 경고 보호로 해석).
+
+### 재판정 ③ 하우드-벨리스 RB 선발 · 68′/78′ 교체 — 재료 부족, 판정 유지
+
+- 에메리 본인의 선발·교체 이유 발언은 **D+2까지 0건**(Hayters BBC 전문 13문장 · Tanswell 기록 2건 모두 언급 없음).
+- Aston Villa News(Jacob Raw 11-30): 「Harwood-Bellis proved once again that he isn't a full-back in the draw against Ipswich」(하우드-벨리스는 입스위치전에서 다시 한번 풀백이 아님을 증명했다) — 패스 85% · 라인 브레이킹 패스 18 · 스프린트 5 · FotMob 6.0. **센터백 기용 주장**이고, 실점 귀속은 하지 않는다. 당일 판정 「보유 시 3백 오른쪽 잔류」와 충돌하지 않는다(쟁점 #13·#57).
+- 68′·78′ 교체 뒤 형태: 새 서술은 X-Ray의 80′ 장면 하나다 — 만잠비 크로스에 잭슨이 「still on his heels」(아직 멈춰 서 있었다). 당일 §4 ⑤⑥ 단계 판정 유지.
+
+### 새 영상 4편(리포트 #73 귀속 · 전부 auto-caption · 구현 주장 5행 전부 HELD)
+
+| 채널 · 영상 · 게시 | 길이 | 요점 | 주장 |
+|---|---|---|---|
+| Ipswich Town FC 「GARY O'NEIL ON DRAW WITH VILLA」 · 11-28 · https://www.youtube.com/watch?v=pK1hUPPRapc | 4분 | 하프타임 조정 · 후반 근소 우세 자평 | 1행 — #59 |
+| Talking Town 「A Step Forward But What Still Needs Fixing?」 · 11-28 · https://www.youtube.com/watch?v=m3wbWipW2qg | 13분 | 입스위치 관점. 후반 「a very different team」(완전히 다른 팀) · 팔라시오스의 데이비스 전진 지시 | 1행 — #53 |
+| The Saturday Football 「The X-Ray」 · 11-28 · https://www.youtube.com/watch?v=lSckpoE8-eg | 10분 | 전반 공격 45% 왼쪽 · 맥긴 키패스 6 · 인터셉트 14 vs 2 · 경고 4 | 2행 — #59 · #52 |
+| Second Look FC 「Villa led twice. Ipswich came back twice」 · 11-28 · https://www.youtube.com/watch?v=F66XpsCNPCU | 10분 | 리드에서 놓친 승점 8 · 스프린트 119 vs 103(대조 불가) | 1행 — #59 |
+
+- ⚠️ 매체 충돌: X-Ray는 18′ 세컨드볼이 「hits Gomes, then Allison」(고메스, 알리송을 맞고) 떨어졌다고 서술 — WS는 카마라 헤더 클리어 → 알리송. **WS 채택**(obs#1184).
+- ⚠️ 수치: 영상들의 xG 2.24-0.93은 FotMob 사후 개정값이다. 리포트·DB의 2.21-0.83(같은 스냅샷 4종)은 덮지 않는다.
+- ⚠️ Second Look FC는 선제골 도움을 「바카요코」, 2-1 득점을 「제이컵 램지」로 적었다(실제는 만잠비·고메스). 서술은 쓰지 않고 수치만 참고(등급 D).
+
+### 감독 발언 추가분(원문 + 번역)
+
+- 에메리(BBC · Hayters 11-28 전문):
+  - 「We are trying to build our tactical quality」(우리는 전술적 완성도를 쌓으려 하고 있다)
+  - 「This is the way because sometimes we're not winning but building for the future.」(이게 길이다. 때로는 이기지 못해도 미래를 쌓고 있기 때문이다)
+  - 「Frustrated but it's football」(답답하지만 그게 축구다) · 「We can correct it in analysis.」(분석으로 고칠 수 있다)
+- 에메리(Tanswell X 11-29): 「We are in the right way. We are being demanding of ourselves to correct things. We deserved to win today, but I can accept this.」(우리는 옳은 길에 있다. 고치기 위해 스스로에게 엄격하다. 오늘은 이길 만했지만 받아들일 수 있다)
+- 에버턴전(12-02) 사전 회견: **아직 게시 전**(검색 0건 · avfc.co.uk 미게시) → D+3.
+
+### 다국어(불변규칙 10)
+
+| 언어 | 건수 | 핵심 |
+|---|---|---|
+| 일본어 | 3(신규) | 東スポ 「同じミスを繰り返した」(같은 실수를 반복했다)는 현지 평점 인용 · FOOTBALL ZONE 「ボールを失った」(볼을 잃었다) — Birmingham Live 5점 · Aston Villa Review 4점 · Dave Sports 7점. 실측(26–45′ 스즈키 자기 진영 볼 손실 3)과 같은 방향 · 쟁점 #52 |
+| 포르투갈어 | 0(신규) | VAVEL Brasil · netfla — 결과 기사(netfla는 알리송을 입스위치 득점자로 오기) |
+| 프랑스어 | 0 | 만잠비 분석은 영어권(Schwarzer · Murphy)만 |
+| 스페인어(엔시소) · 독일어 · 스웨덴어 | 0 | D+1과 같은 검색에서 새 결과 없음 |
+
+- 영어 TV 해설: 대니 머피(MOTD · Aston Villa News 11-29) 「This side has transitioned but are still playing like an Emery team」(이 팀은 바뀌었지만 여전히 에메리의 팀처럼 뛴다) · 「They play through the lines, enticing teams on.」(라인 사이로 풀어 가며 상대를 끌어낸다).
+
+### DB 반영
+
+- 영상 4편(`match_videos` #567~#570 · 리포트 #73) · 요약 4 · 구현 주장 5행(전부 HELD · 쟁점 #59 ×3 · #53 · #52).
+- observations #1182(56′ 크로스 귀속 · 에메리 알리송 지목) · #1183(시즌 전·후반 분리 — 후반 0승) · #1184(18′ 첫 접촉 매체 충돌 · WS 채택).
+- player_duties 추가(덮어쓰기 아님): 알리송 #31 · 만잠비 #20 — 에메리 11-29 발언.
+- 당일 판정 정정 0 → `load_match_extras.py` corrections 없음.
+
+### 사용자 판단 대기(정본 변경 후보 아님 · 기록만)
+
+1. **후반 하강의 게임 설정 축** — 시즌 후반 xG −4.76·0승이 이제 감독·기자·DB 세 갈래로 확인됐다. 「후반 전용 프리셋(라인·압박 강도 낮춤 또는 유지)」을 만들지는 쟁점 #59 재판정(11-30 이후 리그 5경기) 때 함께 판단.
+2. **알리송 RM의 수비 복귀 요구** — 감독이 크로스 허용을 직접 지목했다. 쟁점 #14(수비 복귀형 vs 윙어)의 역할·포커스 후보가 바뀔지는 표본 누적 뒤.
+
+### 미수행·다음(D+3)
+
+- Talking Town 59분 디브리프(dXEbJXKXQUE · 11-30)·Blue Monday(SQD8nfj4Rcc · 11-29) — 자막 생성 전. D+3에 재시도.
+- The Athletic Tanswell 기사 본문 — 사이트 접근 차단(제목·트윗만 인용). EADT 본문 3건(오닐 판정·팬 평가·PK 항의) — 403.
+- 빌라 공식 에메리 경기 후 영상(Hy_Zc4jWTLM · 2분) — 자막 없음.
+- 에버턴전 사전 회견 — 12-01 게시 예상. D+3 회차에서 입스위치전 관련 발언만 본다.
+- 검색어(0건 포함): 「Aston Villa Ipswich tactical analysis」 · 「Ipswich Villa O'Neil half-time changes Davis」 · 「鈴木彩艶 イプスウィッチ 評価」 · 「Alysson Aston Villa Ipswich Emery cruzamentos」 · 「Manzambi Aston Villa Ipswich analyse défensivement」 · 유튜브 「Ipswich Aston Villa」 · 「Ipswich Villa analysis」 · 「Ipswich Town Villa reaction」 · 「Aston Villa Ipswich tactical」(업로드=이번 주).
+
+### 출처
+
+- Tanswell X: https://x.com/J_Tanswell (11-29 게시 3건) · The Athletic: https://www.nytimes.com/athletic/7819401/2026/11/29/aston-villa-premier-league-45-minutes/
+- Hayters(에메리 BBC): https://hayters.com/building-for-the-future-emery-remains-positive-after-draw-with-ipswich
+- Aston Villa News(하우드-벨리스): https://www.astonvillanews.co.uk/match/unai-emerys-stubbornness-could-cost-aston-villa-and-taylor-harwood-bellis-after-draw-vs-ipswich
+- Aston Villa News(머피 MOTD): https://www.astonvillanews.co.uk/match/danny-murphy-amazed-by-aston-villa-footage-vs-ipswich-its-down-to-unai-emery
+- 東スポ: https://www.tokyo-sports.co.jp/articles/-/411520 · FOOTBALL ZONE: https://www.football-zone.net/archives/687757
+- EADT(403 · 검색 발췌만): https://www.eadt.co.uk/sport/26772012.gary-oneils-verdict-ipswich-towns-2-2-home-draw-aston-villa/

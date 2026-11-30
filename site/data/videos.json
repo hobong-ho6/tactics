@@ -452,6 +452,247 @@
    "video_id": "yqNSDVEdctI"
   },
   {
+   "channel": "Ipswich Town FC",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-11-30] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 570,
+   "impl_claims": [
+    {
+     "axis": "limit",
+     "field": "opponent half-time adjustment",
+     "field_kr": "상대 하프타임 조정",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 59,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "수비 블록 높이·후반 붕괴",
+      "trigger": "2026-11-30 이후 리그 5경기 (0/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "「managed to move a couple of bits around second half, which helped」(후반에 몇 가지를 옮긴 게 도움이 됐다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "Ipswich moved pieces at HT and edged the second half",
+     "value_kr": "입스위치가 하프타임에 배치를 옮겨 후반을 근소 우세로",
+     "verdict": "HELD",
+     "verdict_note": "상대 감독 1차 발언(auto-caption). 실측: 후반 xG 0.42-0.41 대등 · 45–56′ 빌라 PPDA 50.0 — 입스위치 조정과 빌라 압박 중단이 같은 구간. 무엇을 옮겼는지는 미특정 → 쟁점 #59 재판정 때 함께."
+    }
+   ],
+   "key_points": [
+    "「we managed to tweak a few things in running straight after the first goal」(첫 실점 직후 경기 중에 몇 가지를 손봤다)",
+    "「half time was a big help to us … managed to move a couple of bits around second half, which helped」(하프타임이 큰 도움이었고 후반에 몇 가지를 옮긴 게 도움이 됐다)",
+    "「Second half I really liked us. I thought we were probably just edged the second half.」(후반은 아주 마음에 들었다. 후반은 우리가 근소하게 앞섰다고 본다)",
+    "「Julio excellent」(엔시소 훌륭했다) · 「Waltz pulled out a couple of big saves」(월턴이 큰 선방을 몇 번 했다 · 자막 오인식 Waltz=월턴)"
+   ],
+   "kind": "감독회견",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-11-28",
+   "published_approx": 0,
+   "report_id": 73,
+   "summary": "입스위치 감독 게리 오닐의 경기 후 구단 인터뷰(4분). 첫 실점 직후 경기 중에 몇 가지를 손봤고, 하프타임에 「a couple of bits」(몇 가지)를 옮긴 것이 후반 반등에 도움이 됐다고 말한다. 전반은 빌라가 낫고 후반은 입스위치가 「probably just edged」(근소하게 앞섰다)는 자체 진단. 엔시소·월턴 칭찬. 구체적 배치(데이비스 위치 등)는 말하지 않는다 — 그 대목은 D+1의 TWTD 회견(「Sasa's dropped a bit to try and get Leif going」(루키치가 조금 내려와 데이비스를 올려 보내려 했다))이 더 구체적이다.",
+   "team_code": "AVL",
+   "title": "GARY O'NEIL ON DRAW WITH VILLA",
+   "transcript_path": "reports/transcripts/pK1hUPPRapc.en.md",
+   "url": "https://www.youtube.com/watch?v=pK1hUPPRapc",
+   "video_id": "pK1hUPPRapc"
+  },
+  {
+   "channel": "Second Look FC",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-11-30] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 567,
+   "impl_claims": [
+    {
+     "axis": "limit",
+     "field": "physical output after midweek UCL",
+     "field_kr": "주중 UCL 뒤 활동량",
+     "focus": null,
+     "headline_kr": "스프린트 119 vs 103 — 입스위치 우위",
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 59,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "수비 블록 높이·후반 붕괴",
+      "trigger": "2026-11-30 이후 리그 5경기 (0/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": "[\"스프린트 입스위치 119 vs 빌라 103\", \"총거리 116.4 vs 114.1km\", \"빌라는 주중 UCL 원정 뒤\"]",
+     "quote": "「On the physical numbers, there's a gap but not a collapse.」(피지컬 수치에는 격차가 있지만 붕괴는 아니다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "Ipswich 119 sprints vs Villa 103 after Villa's Tuesday UCL game",
+     "value_kr": "스프린트 입스위치 119 vs 빌라 103 · 총거리 116.4 vs 114.1km",
+     "verdict": "HELD",
+     "verdict_note": "신뢰 낮은 출처(인명 오류 2건 · 등급 D) — 피지컬 수치는 DB에 원천이 없어 대조 불가. 쟁점 #59 재판정 때 독립 출처가 생기면 다시 본다."
+    }
+   ],
+   "key_points": [
+    "리드 상황에서 놓친 승점 8 — 리그 4번째로 많음(영상 수치)",
+    "총 활동량 116.4 vs 114.1km · 스프린트 119 vs 103(입스위치 우위 · 영상 수치)",
+    "빌라 코너 7 → 슈팅 6 · 공중볼 경합 69%",
+    "⚠️ 인명 오류: 바카요코(도움)·램지(득점) — 실제는 만잠비·고메스"
+   ],
+   "kind": "전술분석",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-11-28",
+   "published_approx": 0,
+   "report_id": 73,
+   "summary": "데이터 해설 채널 Second Look FC(10분 · AI 내레이션으로 보임). ⚠️ 선제골 도움을 바카요코, 2-1 득점을 제이컵 램지로 적는 등 인명 사실 오류가 2건 있어 서술은 쓰지 않고 수치만 참고한다. 리드에서 놓친 승점 8(브렌트퍼드·풀럼·맨유·입스위치), 활동량 입스위치 116.4km vs 빌라 114.1km · 스프린트 119 vs 103, 빌라 코너 7개에서 슈팅 6, 공중볼 경합 69% 승.",
+   "team_code": "AVL",
+   "title": "Villa led twice. Ipswich came back twice (게시 2026-11-28 · 약 10분 · auto-caption · 데이터 해설 채널(AI 내레이션 의심 · 인명 사실 오류 2건: 바카요코·램지) · 입스위치전 D+2)",
+   "transcript_path": "reports/transcripts/F66XpsCNPCU.en.md",
+   "url": "https://www.youtube.com/watch?v=F66XpsCNPCU",
+   "video_id": "F66XpsCNPCU"
+  },
+  {
+   "channel": "Talking Town #ITFC",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-11-30] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 569,
+   "impl_claims": [
+    {
+     "axis": "limit",
+     "field": "opponent LB released forward in second half",
+     "field_kr": "상대 왼쪽 풀백 전진",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 53,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "실점 장면 수비 귀속: 침투 추적·박스 앞",
+      "trigger": "2026-11-30 이후 리그 3경기 (0/3)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "「he points at Davies and tells him to go ahead」(그가 데이비스를 가리키며 앞으로 가라고 한다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "Palacios pushed Davis forward before the equaliser",
+     "value_kr": "팔라시오스가 데이비스를 앞으로 보냄 — 2-2 직전",
+     "verdict": "HELD",
+     "verdict_note": "상대 팬 채널(등급 D · auto-caption · 자동 번역 의심). 오닐 회견 「Sasa's dropped a bit to try and get Leif going」(루키치가 조금 내려와 데이비스를 올려 보내려 했다)와 같은 방향 — 다만 루키치 vs 팔라시오스로 사람이 다르다. 빌라 쪽 마킹 귀속(누가 데이비스를 놓쳤나)은 여전히 이벤트로 확정 불가."
+    }
+   ],
+   "key_points": [
+    "후반 입스위치 「hungry, focused, eager to turn the game around」(배고프고 집중했고 뒤집으려 했다)",
+    "팔라시오스가 데이비스를 가리키며 전진을 지시 — 2-2 직전",
+    "「every time Villa pressed … we responded every time」(빌라가 압박할 때마다 우리는 응답했다) — 토트넘전과 대비",
+    "바클리 핸드볼 PK 항의 · VAR 기각"
+   ],
+   "kind": "상대팀",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-11-28",
+   "published_approx": 0,
+   "report_id": 73,
+   "summary": "입스위치 팬 채널 Talking Town 진행자의 경기 직후 반응(13분 · 자동 번역 더빙으로 보이는 어색한 문장 다수). 전반은 빌라가 언제든 넣을 것 같았고, 후반엔 입스위치가 「a very different team」(완전히 다른 팀)으로 나왔다고 본다. 2-2 장면에서 팔라시오스가 데이비스에게 앞으로 가라고 손짓했다는 관찰이 있다(오닐의 「데이비스를 올려 보내려 했다」와 같은 방향). 입스위치 중원 2명(루키치·팔라시오스)의 전진 기여 0을 비판. 바클리 핸드볼 PK 항의(VAR 기각) 언급.",
+   "team_code": "AVL",
+   "title": "Ipswich 2-2 Aston Villa: A Step Forward But What Still Needs Fixing? | Guv Reaction (게시 2026-11-28 · 약 13분 · auto-caption(자동 번역 더빙 의심 — 어색한 문장 다수) · 입스위치전 D+2 · 상대팀 관점)",
+   "transcript_path": "reports/transcripts/m3wbWipW2qg.en.md",
+   "url": "https://www.youtube.com/watch?v=m3wbWipW2qg",
+   "video_id": "m3wbWipW2qg"
+  },
+  {
+   "channel": "The Saturday Football",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-11-30] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 568,
+   "impl_claims": [
+    {
+     "axis": "limit",
+     "field": "bookings constrain pivots",
+     "field_kr": "경고 누적과 피벗 수비",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 59,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "수비 블록 높이·후반 붕괴",
+      "trigger": "2026-11-30 이후 리그 5경기 (0/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "「By 55 minutes, four Villa players had been booked, including both central midfielders.」(55분까지 빌라 선수 4명이 경고를 받았고 중앙 미드필더 둘 다 포함됐다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "4 bookings by 55' incl. both CMs limited tackling",
+     "value_kr": "55′까지 경고 4(피벗 둘 포함) — 남은 30분 태클 제약",
+     "verdict": "HELD",
+     "verdict_note": "사실 부분은 DB로 확인 — 경고 카마라 1′ · 알리송 9′ · 고메스 38′ · 맥긴 55′(맥긴은 CAM — '중앙 미드필더 둘'은 카마라·고메스로 맞음). '태클을 골라야 했다'는 해석(등급 D). 78′ 고메스 교체 사유와 연결 가능(Squawka도 2번째 경고 보호로 해석)."
+    },
+    {
+     "axis": "limit",
+     "field": "low interceptions vs opponent",
+     "field_kr": "인터셉트 격차",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 52,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "중앙 트랩·짧은 골킥 빌드업 턴오버",
+      "trigger": "2026-11-30 이후 리그 5경기 (0/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "「Ipswich had 34% of the ball, but they intercepted it 14 times. Villa managed two.」(입스위치는 점유 34%였지만 14번 가로챘다. 빌라는 2번)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "Ipswich 14 interceptions, Villa 2",
+     "value_kr": "인터셉트 입스위치 14 vs 빌라 2",
+     "verdict": "HELD",
+     "verdict_note": "영상 수치(FotMob 기준 추정) · DB 대조 전. 점유 66%에서 빌라 인터셉트가 적은 건 구조적으로 자연스럽다 — 26–45′ 자기 진영 볼 손실 17과 묶어 쟁점 #52로만 둔다."
+    }
+   ],
+   "key_points": [
+    "전반 빌라 공격 45%가 왼쪽 · 맥긴 키패스 6(PL 개인 최다)",
+    "인터셉트 입스위치 14 vs 빌라 2",
+    "55′까지 빌라 경고 4(중앙 미드필더 둘 포함) — 남은 30분 태클 선택 제약",
+    "18′ 세컨드볼 첫 접촉을 고메스로 서술(WS는 카마라)",
+    "xG 2.24-0.93(FotMob 개정값 — 리포트 스냅샷 2.21-0.83과 다름)"
+   ],
+   "kind": "전술분석",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-11-28",
+   "published_approx": 0,
+   "report_id": 73,
+   "summary": "데이터 해설 채널 The Saturday Football의 X-Ray(10분 · AI 내레이션으로 보임). 빌라 공격 45%가 왼쪽(만잠비 쪽)이고 맥긴이 키패스 6으로 PL 개인 최다라는 수치, 입스위치 인터셉트 14 vs 빌라 2, 55분까지 빌라 4명 경고(두 중앙 미드필더 포함)로 남은 30분 태클을 골라야 했다는 해석을 낸다. 18′ 실점은 「It hits Gomes, then Allison」(고메스, 알리송 맞고) 떨어졌다고 서술 — WS 이벤트(카마라 헤더 클리어 → 알리송 터치)와 첫 접촉자가 다르다. 80′ 만잠비 크로스에 잭슨이 「still on his heels」(멈춰 서 있었다), 86′ 바클리 무릎→손 핸드볼 VAR 기각.",
+   "team_code": "AVL",
+   "title": "Ipswich 2–2 Aston Villa: Manzambi, Enciso and Two Keepers | The X-Ray (게시 2026-11-28 · 약 10분 · auto-caption · 데이터 해설 채널(AI 내레이션 의심) · 입스위치전 D+2)",
+   "transcript_path": "reports/transcripts/lSckpoE8-eg.en.md",
+   "url": "https://www.youtube.com/watch?v=lSckpoE8-eg",
+   "video_id": "lSckpoE8-eg"
+  },
+  {
    "channel": "UTV | Aston Villa Fan Channel",
    "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 563,
@@ -706,7 +947,7 @@
   },
   {
    "channel": "The Villans",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-11-30] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 565,
    "impl_claims": [
     {
@@ -1675,7 +1916,7 @@
   },
   {
    "channel": "1874 : The Aston Villa Channel",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-11-30] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 566,
    "impl_claims": [
     {
@@ -40847,6 +41088,10 @@
    562,
    561,
    564,
+   570,
+   567,
+   569,
+   568,
    563
   ]
  },
