@@ -35,15 +35,15 @@
 - 2026-11-29 · Alysson ← Final Bolt 4단계 · OVR 83→85 · 완료 2026-11-29
 - 2026-11-29 · Alysson ← Rolling Thunder 3단계 · OVR 82→83 · 완료 2026-11-29
 - 2026-11-29 · Alysson ← Initial Spark 4단계 · OVR 80→82 · 완료 2026-11-29
-- 2026-11-29 · 린델뢰프 ← Semiconductor 1단계 · OVR 83→86 · 진행 중
+- 2026-11-29 · 린델뢰프 ← Semiconductor 5단계 · OVR 83→86 · 완료 2026-11-30
 - 2026-11-29 · 루제리 ← Galvanic Wing 5단계 · OVR 81→87 · 완료 2026-11-29
 - 2026-11-28 · Derry John Murkin ← Switchback Dynamo 5단계 · OVR 70→81 · 완료 2026-11-29
 - 2026-11-27 · Cash ← Tempest Strike 5단계 · OVR 82→85 · 완료 2026-11-27
 - 2026-11-27 · Cash ← Static Surge 5단계 · OVR 81→82 · 완료 2026-11-27
-- 2026-11-25 · 가르나초 ← Slick Operator 3단계 · OVR 81→83 · 진행 중
+- 2026-11-25 · 가르나초 ← Slick Operator 3단계 · OVR 81→83 · 완료 2026-11-30
 - 2026-11-24 · 가르나초 ← Forked Lightning 4단계 · OVR 77→81 · 완료 2026-11-25
 - 2026-11-24 · 맥긴 ← Cutting Edge 5단계 · OVR 83→87 · 완료 2026-11-24
-- 2026-11-23 · 오나나 ← Lightning Rod 4단계 · OVR 81→84 · 진행 중
+- 2026-11-23 · 오나나 ← Lightning Rod 4단계 · OVR 81→84 · 완료 2026-11-30
 - 2026-11-22 · Cissé ← CB Roles++ 1단계 · OVR 86→86 · 완료 2026-11-22
 - 2026-11-22 · Cissé ← Storm Wall 4단계 · OVR 80→86 · 완료 2026-11-22
 - 2026-11-22 · Madjo ← ST Roles++ 1단계 · OVR 84→84 · 완료 2026-11-22
