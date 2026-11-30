@@ -2,8 +2,8 @@
 
 <!-- 구조 규칙(2026-10-14 v2): 헤더 15줄 안에 착수 조건 · 현재 상태 표 10행 이내 · 다음 할 일은 열린 항목만(항목당 2줄) · 세션 기록 최대 5개 · 목표 10~15KB · 상한 20KB(`wc -c`). 넘치면 지우지 말고 docs/handoff-context.md · docs/decisions.md로 포인터 압축. 절차 정본: .claude/skills/handoff/SKILL.md -->
 
-- **담당자** 김호근 · **갱신** 2026-11-30 · **세션** 스케줄 match-watch-weekly · **작업 PC** `AL02359162.local` · **브랜치** main · **WIP** 없음
-- **마지막 커밋** = `git log -1`(이 문서를 갱신한 커밋) · 직전 `66d8c5d` · **문서 버전** v2 · **분량** 아래 「분량」 줄
+- **담당자** 김호근 · **갱신** 2026-11-30 · **세션** 부모 세션(대화 · 클럽 싱크·진화 비교) · **작업 PC** `AL02359162.local` · **브랜치** main · **WIP** 없음
+- **마지막 커밋** = `git log -1`(이 문서를 갱신한 커밋) · 직전 `609ffc2` · **문서 버전** v2 · **분량** 아래 「분량」 줄
 - 실축 감독 전술(**AVL/에메리(주) · CHE/알론소 · LIV/이라올라 · ATM/시메오네**)을 실측으로 분해해 FC26·FC27 전술로 재현. 규약 정본 `CLAUDE.md`(불변규칙 1~14) · `docs/00-overview.md`.
 
 > ⛔ **먼저 알 것**
@@ -25,7 +25,7 @@
 | 게임 시스템 | `game_system_changes` 91행(전 행 `title`) · 11-04 코너·세트피스 #79~84 · 진화 포지션 조건은 보조 포지션 인정·제거 직후 재접속 #91(C) · **예약 `fc27-patch-watch` 매일 10:30 재생성(iMac) · 월요일 3선 역할 커뮤니티 체감** · TU v1.2.0(11월 중순) 대기 | `game.html` 시스템 분석 · `reports/patch-watch/` |
 | 연구 | 11-04: [세트피스](reports/research/2026-11-04-avl-set-pieces.md)(맥피→팔 피엘데 · §9 반영) · [탄스웰 정리](reports/research/2026-11-04-tanswell-roundup.md) · 스타 퍼포머 기준 조사(대화만) | `reports/research/` |
 | 이적 감시 | 11-26 AVL만 · 기준 창 2027년 1월 · **가르나초 1월 이탈 MEDIUM-HIGH**(`transfer_outgoing` #81 · 첫 `2027-winter` 행 · Romano 사우디 문의 + Tanswell 「bleak」 · 리콜·일방 해지 조항 없음 → 합의 해지만) · ⚠️ `core/export.py`가 `2026-summer`만 내보내 **이적 화면 미노출** · 디알로·포르브스·바에나·에이브러햄 3티어 · 에메리 재계약 미서명(맨유 건은 11-18 소멸) | `reports/transfer-watch/2026-11-26.md` |
-| FUT 구단 | 11-25 전체 싱크(`4217a5e` · 보유 208장) · FC Pro Live 공개 8장 DB 반영(11-24 · 리포트 이번 커밋) · **11-26 migration 140** — 진화 보상 `alternative_positions`(포지션 추가 · Switchback Dynamo 2692 훈련 캠프형) 수용: `current_positions`·`positions_after` · 싱크가 EA 포지션 저장 — **11-26 저녁 싱크(`66d8c5d`)에서 보유 213/215장 채워짐 → 키 가정 확정** · 진화 내역은 아래 원장 블록 | `fut_*` · migration 140 · [FC Pro Live](reports/research/2026-11-24-fc-pro-live-cards.md) |
+| FUT 구단 | **11-30 싱크 [선수+진화+sbc]**(`1bebfcf` · 보유 212장 · 새 진화 Shock & Awe·Eye of the Storm·Lightning Reflexes·Claim and Contain) · SBC Daily Thunderstruck 8 제출 반영(`609ffc2`) · **11-26 migration 140** — 진화 보상 `alternative_positions`(포지션 추가 · Switchback Dynamo 2692 훈련 캠프형) 수용: `current_positions`·`positions_after` · 싱크가 EA 포지션 저장 — **11-26 저녁 싱크(`66d8c5d`)에서 보유 213/215장 채워짐 → 키 가정 확정** · 진화 내역은 아래 원장 블록 | `fut_*` · migration 140 · [FC Pro Live](reports/research/2026-11-24-fc-pro-live-cards.md) |
 | 선수 상태 | 지모알로바 **훈련 중 어깨 부상(9월 초 · 복귀 미상)** — FotMob은 유스 부상 미추적(부재 증거로 쓰지 말 것) | `player_status` #1434 |
 | 열린 결손 | 페네르바흐체 WS JSON 미보존 · offside(SS 미제공) · `matches.event_id` FotMob id 3경기 · FC25 커널 파일 404(game.html 무해) · 시세 fut.gg Cloudflare 차단 · 첼시 유튜브 자막 429 | `gaps.py links` |
 
@@ -63,7 +63,7 @@
 - 2026-11-17 · Madjo ← Striker School 5단계 · OVR 65→81 · 완료 2026-11-17
 <!-- evo-ledger:end -->
 
-**분량**: 이 문서 약 17.7KB(목표 10~15 · 상한 20) — 11-26 밤 갱신(완료 1건 제거 · 세션 기록 5개 유지 · 초과분은 자동 진화 원장 블록).
+**분량**: 이 문서 약 18.3KB(목표 10~15 · 상한 20) — 11-30 갱신(세션 기록 5개 유지 · 초과분은 자동 진화 원장 블록).
 
 ## 진행 중 작업 (WIP)
 
@@ -74,9 +74,10 @@
 번호는 v1 체계(경위 원문 [handoff-context 「다음 할 일」](docs/handoff-context.md#다음-할-일)).
 
 **P1**
-- [x] **갈라타사라이전 D+3 → complete**(`d904279`) — 구현 함의 2건(강팀 원정 라인 하강 프리셋 · RB 로테이션 하우드-벨리스 잔류형) **둘 다 미채택**(사용자 결정 11-28 · obs #1178)
 - [ ] **스위치백 다이너모(2692 · 12-05 마감)** — 보유 EFL 중 조건 충족 0(카보레 OVR 75). 시장 후보 1순위 뭄바(LB · WF5 · 민첩 90·균형 91) · 2순위 케인 윌슨(RB · 가속 86 · Block 획득) — 구매·적용은 사용자 판단 · 시세 미확인
-- [ ] **진화 완주 처리 2건** — 오나나 Lightning Rod · 가르나초 Slick Operator(11-26 싱크가 완주 추정 · `fut_club.py complete` 미처리)
+- [ ] **진화 완주 처리 3건** — 오나나 Lightning Rod · 가르나초 Slick Operator · 린델뢰프 Semiconductor(11-30 싱크 완주 추정 · `fut_club.py complete` 미처리) · **오베드 바르가스 EA 목록 이탈**(진화 로그 있어 처분 보류 · 사용자 확인)
+- [ ] **비조 GK 진화** — Eye of the Storm(2706)을 인게임에서 실수로 취소 → 소진(사용자 보고 11-30) · 남은 Lightning Reflexes(2705 · **12-02 마감** · 77→83 · Far Reach) 권장(Line of Sight 2609와 택일) · 비조 카드가 원장에 없어 **다음 싱크 뒤 2706 소진·2705 기록**
+- [ ] **벼락의 일격(2696 · 12-07 마감)** — 보유 조건 충족 12명 · 추천 1 Bouhamdi(WF5·SM4·Trickster) 2 Voloshyn(WF4·Quick Step) · 적용은 사용자 판단 · 마조는 진화 유지 결정(Shock & Awe 비교: 헤딩 −31·민첩 −16 · 대화만)
 - [ ] **가르나초 감시** — 1월 합의 해지·사우디 구단명 보도 시 HIGH 판정 · 10-31 풀럼전 출전 분 DB 9 ↔ Goal 3 SofaScore 재확인
 - [ ] **FC27 슬롯 정본 보류 5건 + 3선 조합** — RDM(obs#1080 딥라잉 빌드업 인게임 테스트 대기 · 볼 지표: 키패스·역습 허용)·ST 포커스·LM·LB·lead · 바르사전 포함 표로 재판정(정본은 사용자 판단)
 - [ ] **헤밍스 Zoomaestro(2602) 단계 완료** — 사용자 보고 시 `fut_club.py evolve/complete`(갈림길은 `--pick`) · 다음 싱크에서 지모알로바 약발 4→3·체력, **시세 빛나는 가드(로그만 기록 · 약발 3)·알리송 Marksman(Game Changer·개인기 +1★)** 실측 대조
@@ -111,12 +112,12 @@
 
 ## 최근 세션 기록
 
+- **11-30 · 부모 세션(대화 · `AL02359162`)**(`1bebfcf`~`609ffc2`) — 클럽 싱크 선수+진화+sbc · **G34 수정**(리포트에 적힌 다른 PC 예약 id `mw-…-dN` 인정 — iMac 예약 때문에 싱크가 막힘) · 마조 Shock & Awe 29속성 비교(유지) · Enforcer 근거 `game_system_changes` #124(A)·#125(FC26 A/FC27 D) · SBC 제출 1 · 비조·벼락의 일격 추천
 - **11-30 · 스케줄 match-watch-weekly(`AL02359162`)** — 새 경기 없음 · FotMob 선수 상태 AVL 갱신 · 채널 스윕 신규 분석 2편(The Villans `mi8CZJpPelU`·1874 `xt5hgeO5Zxk` · 주장 6) · **판정 쟁점 19건 전부 HELD 재무장**(서브에이전트 3 실측) — **정본 변경 후보 4건 사용자 판단 대기**: #29 세트피스 실점 누적(PL 10-21 이후 4) · #51 카마라 RDM(합산 홀딩 ↔ 인게임 딥라잉) · #53 오른쪽 크로스 실점 2경기째(RM 추적) · #20 고메스 LDM 최근 3경기 홀딩/로밍 Δ.169
 - **11-26 밤 · 부모 세션(대화 · `AL02359162`)** — 스위치백 다이너모 EFL 후보 검토(fut.gg EFL 1,955장 → 조건 충족 235 → 완주 투영 상위 4 · DB 변경 0 · 대화만) · iMac 저녁 싱크로 migration 140 포지션 키 확정
 - **11-26 · 부모 세션(대화 · `AL02359162`)**(`2682e06`) — 갈라타사라이전 리포트 브리핑 · D+2 수동 보강(영상 3편 · 주장 12 · 밍스 1차) · 이적 감시(가르나초 MEDIUM-HIGH · 서브에이전트 스캔) · **G29 해소 B안**(migration 140 · evolve/complete/remove·싱크·export·라벨 · 임시 DB 검증) · FC Pro Live WIP 마무리
 - **11-24 · Codex · FC Pro Live 카드 수집** — FC Pro Open 연계 공개 카드 8장 EA item ID·세부값 반영 · 유출 후보 16명은 미공개/C로만 보고 · Alysson이 AVL 선수임을 기본 카드 82968과 현행 스쿼드에서 확인 · 비공식 콘셉트는 86 RM, 발매 11-30~12-11 추정(정확한 날짜·이벤트 ID 미확인) · [리포트](reports/research/2026-11-24-fc-pro-live-cards.md)
-- **11-17 · 스케줄 match-watch-weekly** — 새 경기 없음 · FotMob 선수 상태 AVL 갱신 · 채널 스윕 10편 전사(브라우저 json3 · 뮤트 · 클립보드는 `execCommand('copy')` 버튼 실제 클릭 → `pbpaste` — 비ASCII 바이트 손상 주의) · 요약·주장 44행(서브에이전트 3) · T1·duty 변경 0
-- 아카이브: 11-04~05 iMac 부모 세션 UI 전면 개편·CHE 1회성 수집(`16b86d3`~`eff029c`) · 11-05 AL02359162 시세 빛나는 가드 검토(→`eff029c`) · 11-02 SBC GK 규칙·진화 예약 화면(migration 128)·dump 형식 고정(`671ed8c`~) · 10-29 본머스전 수집·Jauregizar 빈 카드 상세 API 보충 · 10-28 AVL 시즌 검토·선발 자동 산출·G42 번역 2,900건(`a2b2664`~) · 10-22 FC27 구현 검토·optimal #46·migration 116~121 · 10-20 진화 수집 병렬·하위 세션 커밋 규칙 · 10-19 주간 match-watch(#57~#61) · 10-17 이적 감시·페네르바흐체 D+3 · 10-14 이전 → [handoff-context](docs/handoff-context.md#최근-작업) · `git log`
+- 아카이브: 11-17 주간 match-watch(새 경기 없음 · 채널 스윕 10편 전사) · 11-04~05 iMac 부모 세션 UI 전면 개편·CHE 1회성 수집(`16b86d3`~`eff029c`) · 11-05 AL02359162 시세 빛나는 가드 검토(→`eff029c`) · 11-02 SBC GK 규칙·진화 예약 화면(migration 128)·dump 형식 고정(`671ed8c`~) · 10-29 본머스전 수집·Jauregizar 빈 카드 상세 API 보충 · 10-28 AVL 시즌 검토·선발 자동 산출·G42 번역 2,900건(`a2b2664`~) · 10-22 FC27 구현 검토·optimal #46·migration 116~121 · 10-20 진화 수집 병렬·하위 세션 커밋 규칙 · 10-19 주간 match-watch(#57~#61) · 10-17 이적 감시·페네르바흐체 D+3 · 10-14 이전 → [handoff-context](docs/handoff-context.md#최근-작업) · `git log`
 
 ## 문서 맵
 
