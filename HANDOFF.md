@@ -33,8 +33,6 @@
 **진화 원장 (자동 · 최근 14일 + 진행 중 · 정본 DB `fut_evolution_log` · `ship.py`가 갱신)**
 
 - 2026-12-01 · 비조 ← Lightning Reflexes 1단계 · OVR 77→83 · 진행 중
-- 2026-12-01 · 오나나 ← CDM Roles++ 1단계 · OVR 84→84 · 완료 2026-12-01
-- 2026-12-01 · Cash ← RB Roles++ 1단계 · OVR 85→85 · 완료 2026-12-01
 - 2026-11-30 · Amir Bouhamdi ← Struck by Lightning 5단계 · OVR 64→81 · 완료 2026-12-01
 - 2026-11-29 · Alysson ← Final Bolt 4단계 · OVR 83→85 · 완료 2026-11-29
 - 2026-11-29 · Alysson ← Rolling Thunder 3단계 · OVR 82→83 · 완료 2026-11-29
@@ -42,8 +40,10 @@
 - 2026-11-29 · 린델뢰프 ← Semiconductor 5단계 · OVR 83→86 · 완료 2026-11-30
 - 2026-11-29 · 루제리 ← Galvanic Wing 5단계 · OVR 81→87 · 완료 2026-11-29
 - 2026-11-28 · Derry John Murkin ← Switchback Dynamo 5단계 · OVR 70→81 · 완료 2026-11-29
+- 2026-11-27 · Cash ← RB Roles++ 1단계 · OVR 85→85 · 완료 2026-11-27
 - 2026-11-27 · Cash ← Tempest Strike 5단계 · OVR 82→85 · 완료 2026-11-27
 - 2026-11-27 · Cash ← Static Surge 5단계 · OVR 81→82 · 완료 2026-11-27
+- 2026-11-25 · 오나나 ← CDM Roles++ 1단계 · OVR 84→84 · 완료 2026-11-25
 - 2026-11-25 · 가르나초 ← Slick Operator 3단계 · OVR 81→83 · 완료 2026-11-25
 - 2026-11-24 · 가르나초 ← Forked Lightning 4단계 · OVR 77→81 · 완료 2026-11-25
 - 2026-11-24 · 맥긴 ← Cutting Edge 5단계 · OVR 83→87 · 완료 2026-11-24
