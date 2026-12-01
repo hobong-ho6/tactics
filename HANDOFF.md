@@ -32,7 +32,9 @@
 <!-- evo-ledger:start -->
 **진화 원장 (자동 · 최근 14일 + 진행 중 · 정본 DB `fut_evolution_log` · `ship.py`가 갱신)**
 
-- 2026-11-30 · Amir Bouhamdi ← Struck by Lightning 1단계 · OVR 64→81 · 진행 중
+- 2026-12-01 · 오나나 ← CDM Roles++ 1단계 · OVR 84→84 · 완료 2026-12-01
+- 2026-12-01 · Cash ← RB Roles++ 1단계 · OVR 85→85 · 완료 2026-12-01
+- 2026-11-30 · Amir Bouhamdi ← Struck by Lightning 5단계 · OVR 64→81 · 완료 2026-12-01
 - 2026-11-29 · Alysson ← Final Bolt 4단계 · OVR 83→85 · 완료 2026-11-29
 - 2026-11-29 · Alysson ← Rolling Thunder 3단계 · OVR 82→83 · 완료 2026-11-29
 - 2026-11-29 · Alysson ← Initial Spark 4단계 · OVR 80→82 · 완료 2026-11-29
