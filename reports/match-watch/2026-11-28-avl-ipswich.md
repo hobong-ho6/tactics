@@ -360,3 +360,91 @@ SS 평균 위치(앞뒤, 좌우 · 0~100 · 좌우 0 = 빌라 오른쪽) · 역�
 - Aston Villa News(머피 MOTD): https://www.astonvillanews.co.uk/match/danny-murphy-amazed-by-aston-villa-footage-vs-ipswich-its-down-to-unai-emery
 - 東スポ: https://www.tokyo-sports.co.jp/articles/-/411520 · FOOTBALL ZONE: https://www.football-zone.net/archives/687757
 - EADT(403 · 검색 발췌만): https://www.eadt.co.uk/sport/26772012.gary-oneils-verdict-ipswich-towns-2-2-home-draw-aston-villa/
+
+## D+3 종결 (2026-12-01)
+
+**결론: 3일 추적을 닫는다. 당일 판정 정정 0 · 판정 불가로 종결 3건(다음 재판정 조건 명기) · `status` = complete · 게임 구현 「추가 관찰」 유지 · 정본 변경 0.**
+- D+2 이후 새 자료는 6건이다. 모두 당일·D+2 판정과 같은 방향이다(18′ 세컨드볼 반응 지연 · 56′ 크로스 허용 알리송 · 후반 하강).
+- 새로 확인된 엇갈림은 하나다. **후반 하강이 빌라 스스로인지, 입스위치 하프타임 조정이 만든 것인지**를 두고 입스위치 팬 패널 안에서도 의견이 갈렸다. 판정은 쟁점 #59로 넘긴다.
+- 에메리의 선발·교체 이유는 **3일 내내 1차 발언 0건**이었다. 에버턴전 사전 회견은 이 회차 시점(12-01 20:00 KST)에 아직 나오지 않았다.
+
+### 새 자료(D+2 이후)
+
+| 자료 | 게시 · 작성 | 종류 · 등급 | 쓴 것 |
+|---|---|---|---|
+| The Athletic 「Emery's Villa plan to be passive in some areas – but is it now hurting them?」(일부 구역에서 수동적으로 하려는 에메리의 계획 — 이제 발목을 잡는가?) | 12-01 · (본문 미확보 — All Football · News Minimalist 요약 2건) | 전술 분석(2차 요약) | 18′ 실점 서술 · 시즌 압박 지표(아래) |
+| Express & Star — 맥긴 경기 후 인터뷰 | 11-29 · (본문 403 — 검색 발췌) | 선수 1차 발언 운반 | 「bite in both boxes」(아래) |
+| Goal — 에메리 Sky·중계사 인터뷰 | 11-29 | 감독 1차 발언 운반 | D+2에 없던 문장 4개(아래) |
+| El Nacional(파라과이 · 스페인어) — 엔시소 | 11-28 | 상대 선수 모국어 매체(2차) | 56′ 크로스 장면(아래) |
+| EADT — 레이프 데이비스 반응 | 11-28 · (본문 403 — 검색 발췌) | 상대 선수 1차 발언 운반 | 데이비스 자기 역할 발언(아래) |
+| Talking Town 「Are Town Becoming Too Predictable? \| The Debrief」 · https://www.youtube.com/watch?v=dXEbJXKXQUE | 11-30 · 59분 | 상대 팬 패널 · **auto-caption** · 전사 직접 읽음(뮤트 포착) | 하프타임 조정 · 후반 하강 논쟁(아래) · 구현 주장 2행 HELD |
+
+**빌라 쪽(영어)**
+- The Athletic(요약 경유): 「Villa had all 11 players in the box but reacted too slowly to a ricochet that fell for Emersonn to score」(빌라는 11명 전원이 박스에 있었지만, 에메르손에게 떨어진 튀어나온 공에 너무 늦게 반응했다). 당일 판정 「코너 세컨드볼 · 두 번째 동작」과 같다.
+  - 같은 기사의 시즌 지표(대조 전 · 2차 요약): PPDA 리그 하위 5위 · 상대 진영 3분의 1 지역 볼 탈취 리그 최소 · 태클 90분당 18.1(3위) · 최근 6경기 코너 실점 4 · 활동 거리 15위. 쟁점 #59·#29 감시 근거로만 둔다.
+- 맥긴(E&S): 「We all need to be a bit more aggressive, on and off the ball. I think maybe we have lost a bit of bite in both boxes and that is something we need to fix.」(우리 모두 볼이 있을 때나 없을 때나 좀 더 공격적이어야 한다. 양쪽 박스에서 날카로움을 조금 잃은 것 같고, 고쳐야 할 부분이다)
+- 에메리(Goal · Sky 인터뷰 · D+2 Hayters 전문과 다른 문장):
+  - 「We produced offensively a lot more than we planned.」(공격적으로는 계획보다 훨씬 많이 만들어 냈다)
+  - 「We conceded a few chances for them and they scored it.」(상대에게 기회를 몇 번 내줬고, 그걸 넣었다)
+  - 「How we can improve it, I don't know now. We are going to analyse the game and avoid mistakes like that.」(어떻게 고칠지는 지금은 모르겠다. 경기를 분석해서 그런 실수를 피하겠다)
+  - 「Overall, away we are competing well and achieving points, but at home we have to improve」(전체적으로 원정에선 잘 싸우며 승점을 얻고 있지만, 홈에선 나아져야 한다)
+
+**입스위치 쪽(상대 관점)**
+- El Nacional(스페인어): 「Con una sucesión de amagues, cambios de ritmo y movimientos que descolocaron a Alysson, ganó la línea de fondo y encontró el espacio para enviar el centro.」(연속된 페인트·속도 변화·움직임으로 알리송을 흔들고, 골라인까지 가서 크로스할 공간을 찾았다). D+2 에메리의 알리송 지목과 같다. WS에는 돌파 이벤트가 없으니 **서술 근거로만** 쓴다.
+- 데이비스(EADT 발췌): 「I've been playing left centre-back of a three, not being able to go forward as much as I could, since about Everton away.」(에버턴 원정 무렵부터 3백의 왼쪽 센터백으로 뛰어서 마음껏 전진하지 못했다). 이 경기에서는 전진했다. 오닐의 「Sasa's dropped a bit to try and get Leif going」(루키치가 조금 내려와 데이비스를 올려 보내려 했다)과 이어진다. D+2 판정 「하프타임 조정의 일부」는 유지한다.
+- Talking Town 디브리프(auto-caption):
+  - 진행자: 「successful tactical tweaks at half time」(하프타임 전술 조정이 성공했다)
+  - 패널: 「there was a bit of a drop off from Villa as well I think」(빌라 쪽도 좀 내려앉았다고 본다)
+  - 진행자 반박: 「We made them drop off.」(우리가 내려앉게 만들었다)
+  - 실측: 45–56′ 빌라 PPDA 50.0 · 수비 액션 평균 높이 34.7. 하강 자체는 실측과 같고, 원인은 이 경기만으로 가를 수 없다.
+- 같은 영상의 후반 만잠비 크로스 장면: 잭슨이 「didn't gamble」(발을 뻗지 않았다). X-Ray·Talking Town 13분 영상에 이어 3번째 매체가 같은 장면을 짚었지만 장면은 1개다.
+
+**다국어(불변규칙 10) — 이번 회차 검색 기록**
+
+| 언어 | 대상 | 검색어 | 결과 |
+|---|---|---|---|
+| 영어 | 에버턴 사전 회견 | 「Emery press conference Everton Ipswich December 2026」 · avfc.co.uk 뉴스 목록(11-29~12-01) | **미게시** — FPL 프리뷰뿐 |
+| 영어 | 지연 전술 분석 | 「Aston Villa Ipswich 2-2 tactical analysis Emery second half」 · 「"Emery's Villa plan to be passive in some areas"」 · 「McGinn "bite in both boxes" Ipswich」 | The Athletic 요약 · 맥긴(위). 전술 블로그 장문은 0 |
+| 영어(상대) | EADT·데이비스 | 「Ipswich Town Aston Villa O'Neil Davis equaliser analysis EADT」 | EADT 3건(본문 403 · 발췌만) · The False9 평점 |
+| 일본어 | 스즈키 | 「鈴木彩艶 イプスウィッチ アストン・ヴィラ 2-2 エメリ」 | 결과·평점 기사(日刊 코너 수비 실랑이 · Samurai GOAL 현지지 「ひどいパス」(형편없는 패스) 혹평) — D+2와 같은 방향 · 새 전술 서술 0 |
+| 포르투갈어 | 고메스·알리송 | 「João Gomes Alysson Aston Villa Ipswich empate Emery análise」 | VAVEL·Brasil247·Goal BR — 결과 기사. 2-1 도움을 토레스로 적은 매체 있음(WS 판정은 obs#1181) · 새 전술 서술 0 |
+| 스페인어 | 엔시소(상대) | 「Julio Enciso Ipswich Aston Villa asistencia Davis análisis」 | El Nacional · La Nación(파라과이) — 56′ 장면(위) |
+
+- 프랑스어(만잠비)·독일어·스웨덴어(린델뢰프)는 D+1·D+2에서 결과뿐이었다. 이번 회차는 다시 검색하지 않았다(반복 검색 회피).
+- Blue Monday(SQD8nfj4Rcc · 60분 라이브)는 수집하지 않는다. 같은 채널 계열의 59분 디브리프로 상대 팬 관점을 이미 채웠다. 빌라 공식 경기 후 영상(Hy_Zc4jWTLM)의 자막 재시도는 하지 않았다(Goal·Hayters 전문으로 대체).
+
+### 남은 판정 — 최종
+
+관전 메모가 없어 관전 가설 행이 없다. 영상 주장 24행(D+3 2행 포함)은 전부 HELD(쟁점 연결)라서 PENDING이 0이다. 남은 판정은 리포트 본문에 열어 둔 3건뿐이다.
+
+| 대상 | 이전 | D+3 판정 | 다음 재판정 조건 |
+|---|---|---|---|
+| 56′ 데이비스 침투 — 누가 놓쳤나(쟁점 #53) | 미확정(D+2) | **판정 불가로 종결.** 3일간 귀속이 맥긴(UTV) · 박스 전체(1874) · 상대 쪽 전진 지시로 갈렸고, 이벤트로 남지 않았다. 크로스 허용은 알리송으로 확정 방향(감독 1차 + 상대 모국어 매체) | 쟁점 #53(11-30 이후 리그 3경기 · **에버턴 12-02부터**) — 크로스 실점 장면을 영상으로 대조 |
+| 하우드-벨리스 RB 선발 · 68′/78′ 교체 사유 | 재료 부족(D+2) | **판정 불가로 종결.** 에메리 1차 발언 0건. 경고 누적(고메스 2번째 경고 회피) 해석은 2차 · 등급 D | 에버턴전(12-02) 사전·사후 회견에서 입스위치전 선발·교체를 언급하면 재판정. 언급이 없으면 닫힌 채로 둔다 |
+| 후반 하강 원인 — 빌라 자체 vs 입스위치 조정(D+3 새로 발견) | — | **미확정.** 상대 팬 패널 안에서도 갈림 | 쟁점 #59(11-30 이후 리그 5경기) — 경기마다 45–60′ PPDA와 상대 하프타임 변화 유무를 함께 본다 |
+
+- 당일 판정이 뒤집힌 것은 없다. 그래서 정정(corrections) 행은 만들지 않았다.
+
+### 구현 함의 — 사용자 판단 대기(정본·인게임 코드 변경 없음)
+
+| # | 후보 | 이 경기 근거 | 반대·한계 | 다음 확인 |
+|---|---|---|---|---|
+| 1 | **리드 관리 — 리드 직후 빌드업 안전화**(짧은 골킥·중앙 트랩 회피 · 라인 유지) | 26′ 리드 뒤 자기 진영 볼 손실 7→17 · 상대 압박 높이 47~49 | 1경기 · 게임 설정 축에 「리드 시」 분기가 없다(수동 전환뿐) | 쟁점 #52(리그 5경기) |
+| 2 | **후반 전용 프리셋**(라인·압박 강도 유지 또는 낮춤) | 시즌 후반 0승 8무 4패 · xG −4.76 · 45–56′ PPDA 50.0 · 맥긴 「bite in both boxes」 · The Athletic PPDA 하위 5위 | 하강 원인이 자체인지 상대 조정인지 미확정 · 경고 누적 4명이라는 교란 | 쟁점 #59(리그 5경기) |
+| 3 | **하우드-벨리스 선발 배치 — RB 잔류형(비대칭 3백 오른쪽)** | 볼 소유 위치 (42.6, 12.8) · 팬 매체 「풀백이 아니다」 · 경기 프리셋 1위 윙백/균형 Δ.072 | 단일 경기 · 갈라타사라이전에 이어 2경기째 같은 그림이지만 캐시 복귀 비교 없음 | 쟁점 #57·#13 |
+| 4 | **교체 후 형태 — 78′ 카마라 단독 앵커 + 바클리·고레츠카 2선** | 교체 뒤 박스 안 큰 기회 0 · 최대 xG 0.10 | 이미 동점 뒤 · 12분 표본 | 쟁점 #20(피벗 분업) |
+| 5 | **실점 대응 — 크로스 수비(오른쪽 측면 알리송 복귀)** | 에메리 알리송 지목 · 상대 모국어 매체도 알리송 돌파 서술 | 역할 태그 대응은 등급 D · 1경기 | 쟁점 #14(알리송 수비 복귀형 vs 윙어) |
+| 6 | **세트피스 수비 — 코너 세컨드볼** | 18′ · 최근 6경기 코너 실점 4(The Athletic 요약) | 게임 설정은 마킹 지정뿐 | 쟁점 #29(리그 3경기) |
+
+### 상태 판단 — **`match_reports.status` = complete**
+
+- 필수 섹션 8개 · 출전 선수 16명 전원 리포트 · 경기 전용 설정 1행 · 선발 11명 역할·포커스·단일 경기 적합도가 모두 있다 → 조건 충족, draft → **complete**.
+- 판정 불가 3건은 위 조건으로 넘겼다. complete를 막는 조건은 아니다(갈라타사라이·선덜랜드전 선례와 같다).
+
+### DB 반영
+
+- 영상 1편(`match_videos` #571 · 리포트 #73 · 상대팀) · 요약 1 · 구현 주장 2행(HELD · 쟁점 #59 · #5) · 전사 `reports/transcripts/dXEbJXKXQUE.en.md`.
+- observations #1185(The Athletic 18′ 서술·시즌 압박 지표 · 맥긴 · 18′ 첫 접촉 3갈래) · #1186(D+3 종결).
+- `match_reports` #73 status draft → complete. 정정 0 · 정본 변경 0.
+
+출처: [The Athletic 요약(All Football)](https://m.dongqiudi.com/en/news/301918) · [News Minimalist](https://www.newsminimalist.com/articles/aston-villas-passive-approach-is-hurting-them-in-both-penalty-boxes-cc0bee02) · [Express & Star(맥긴)](https://www.expressandstar.com/sport/football/aston-villa/john-mcginn-demands-more-bite-from-aston-villa-as-winless-run-continues-9380783) · [Goal(에메리)](https://www.goal.com/en-ca/news/unai-emery-defends-aston-villa-signings-alysson-joao-gomes-ipswich-draw/blt42aae45e67811d33) · [El Nacional](https://elnacional.com.py/deportes/julio-enciso-deslumbro-una-genialidad-salvo-ipswich-n116010) · [EADT(데이비스)](https://www.eadt.co.uk/sport/26772040.ipswich-town-2-2-aston-villa---leif-davis-reaction/) · [Talking Town 디브리프](https://www.youtube.com/watch?v=dXEbJXKXQUE) · [Samurai GOAL](https://samuraigoal.doorblog.jp/archives/63637686.html) · obs #1185·#1186
