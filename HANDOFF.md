@@ -32,11 +32,13 @@
 <!-- evo-ledger:start -->
 **진화 원장 (자동 · 최근 14일 + 진행 중 · 정본 DB `fut_evolution_log` · `ship.py`가 갱신)**
 
-- 2026-12-01 · 비조 ← Lightning Reflexes 1단계 · OVR 77→83 · 진행 중
+- 2026-12-02 · Marcus Bettinelli ← Line of Sight [SP 7] 1단계 · OVR 72→83 · 진행 중
+- 2026-12-01 · 비조 ← Lightning Reflexes 2단계 · OVR 77→83 · 완료 2026-12-02
 - 2026-11-30 · Amir Bouhamdi ← Struck by Lightning 5단계 · OVR 64→81 · 완료 2026-12-01
 - 2026-11-29 · Alysson ← Final Bolt 4단계 · OVR 83→85 · 완료 2026-11-29
 - 2026-11-29 · Alysson ← Rolling Thunder 3단계 · OVR 82→83 · 완료 2026-11-29
 - 2026-11-29 · Alysson ← Initial Spark 4단계 · OVR 80→82 · 완료 2026-11-29
+- 2026-11-29 · Alysson ← RM Roles++ 1단계 · OVR 80→80 · 완료 2026-11-29
 - 2026-11-29 · 린델뢰프 ← Semiconductor 5단계 · OVR 83→86 · 완료 2026-11-30
 - 2026-11-29 · 루제리 ← Galvanic Wing 5단계 · OVR 81→87 · 완료 2026-11-29
 - 2026-11-28 · Derry John Murkin ← Switchback Dynamo 5단계 · OVR 70→81 · 완료 2026-11-29
@@ -59,12 +61,6 @@
 - 2026-11-20 · John McGinn ← Glue or Genius [SP 28] 1단계 · OVR 84→84 · 완료 2026-11-20
 - 2026-11-20 · Madjo ← Top Tier Striker 5단계 · OVR 81→84 · 완료 2026-11-20
 - 2026-11-18 · Suzuki ← Feline Flex 2단계 · OVR 80→83 · 완료 2026-11-18
-- 2026-11-17 · Alysson ← RM Roles++ 1단계 · OVR 80→83 · 제거 2026-11-29
-- 2026-11-17 · Maatsen ← LB Roles++ 1단계 · OVR 83→83 · 완료 2026-11-17
-- 2026-11-17 · 린델뢰프 ← Backline Bastion 4단계 · OVR 82→83 · 완료 2026-11-17
-- 2026-11-17 · Alysson ← Right-Hand Drive 4단계 · OVR 80→83 · 제거 2026-11-29
-- 2026-11-17 · Maatsen ← Streets Won't Forget 3단계 · OVR 79→83 · 완료 2026-11-17
-- 2026-11-17 · Madjo ← Striker School 5단계 · OVR 65→81 · 완료 2026-11-17
 <!-- evo-ledger:end -->
 
 **분량**: 이 문서 약 18.3KB(목표 10~15 · 상한 20) — 11-30 갱신(세션 기록 5개 유지 · 초과분은 자동 진화 원장 블록).
