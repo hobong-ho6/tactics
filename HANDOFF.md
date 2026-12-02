@@ -34,7 +34,7 @@
 
 - 2026-12-02 · 잭슨 ← Shock & Awe 1단계 · OVR 81→86 · 진행 중
 - 2026-12-02 · Marcus Bettinelli ← Line of Sight [SP 7] 1단계 · OVR 72→83 · 진행 중
-- 2026-12-01 · 비조 ← Lightning Reflexes 2단계 · OVR 77→83 · 완료 2026-12-02
+- 2026-12-01 · 비조 ← Lightning Reflexes 2단계 · OVR 77→83 · 완료 2026-12-01
 - 2026-11-30 · Amir Bouhamdi ← Struck by Lightning 5단계 · OVR 64→81 · 완료 2026-12-01
 - 2026-11-29 · Alysson ← Final Bolt 4단계 · OVR 83→85 · 완료 2026-11-29
 - 2026-11-29 · Alysson ← Rolling Thunder 3단계 · OVR 82→83 · 완료 2026-11-29
