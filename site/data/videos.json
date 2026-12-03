@@ -1,8 +1,122 @@
 {
  "all": [
   {
-   "channel": "UTV | Aston Villa Fan Channel",
+   "channel": "1874 : The Aston Villa Channel",
    "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 573,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "second_half_fullback_width",
+     "field_kr": "후반 풀백 폭",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 94,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "2선 재배치(맥긴 RM·만잠비 CAM·부엔디아 LM) 효과",
+      "trigger": "2026-12-03 이후 리그 4경기 (0/4)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "「It freed Cash up to come forward. It allowed Villa to play with width which they were seriously lacking in that first half」(캐시가 전진할 수 있게 됐고, 전반에 크게 부족했던 폭을 쓸 수 있게 됐다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "Cash freed to come forward, width on both sides",
+     "value_kr": "캐시 전진 허용 · 양쪽 폭 확보",
+     "verdict": "HELD",
+     "verdict_note": "WS 캐시 볼 터치 평균 위치 전반 (52, 29) → 46–60′ (50, 12): 폭은 맞고(좌우 29→12) 높이는 그대로(앞뒤 52→50) — 「전진」이 아니라 「넓게 벌림」. 2선 재배치(맥긴 RM) 효과의 일부라 쟁점 #94에서 함께 재판정"
+    },
+    {
+     "axis": "limit",
+     "field": "corner_defence_gk",
+     "field_kr": "코너 수비 골키퍼",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 29,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "세트피스 허용 억제와 득점 경로",
+      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "「Suzuki doesn't need to come into that congested area … it's a flimsy punch」(스즈키는 그 혼잡한 곳에 나올 필요가 없었다 … 힘없는 펀칭이었다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "Suzuki comes into congested area, weak punch",
+     "value_kr": "스즈키가 혼잡 지역으로 나와 짧게 펀칭 — 반복 코너 실점",
+     "verdict": "HELD",
+     "verdict_note": "WS 6:25 스즈키 공중 경합 → 6:26 펀칭이 (4.3, 49.3)로 떨어짐 — 장면 서술은 일치. 최근 실점 3경기 모두 코너. 게임 구현(골키퍼 출전 성향·코너 수비 설정)은 쟁점 #29(세트피스 허용 억제)에서 재판정"
+    },
+    {
+     "axis": "role",
+     "field": null,
+     "field_kr": null,
+     "focus": "Defend",
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 86,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "카마라 결장 시 RDM 대체 서열",
+      "trigger": "2026-11-30 이후 공식전 5경기 (1/5)"
+     },
+     "player": "하우드-벨리스",
+     "player_id": 178,
+     "points_kr": null,
+     "quote": "「he just dropped into that back three with Lindelof and Pau Torres … sitting and dropping into that back three at times, maybe pushing forward and being a bit more of a stereotypical number six」(린델뢰프·파우 토레스와 3백으로 내려섰다 … 때로는 앉아서 3백으로 내려서고, 때로는 전진해 전형적인 6번에 가까웠다)",
+     "role_id": "dm_centrehalf",
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "HELD",
+     "verdict_note": "WS 볼 터치: 46–60′ 센터백 높이(앞뒤 35 미만) 0/14 · 60′ 이후 7/24(앞뒤 26–34 · 좌우 18–71 — 린델뢰프 쪽뿐 아니라 왼쪽 중앙까지) ⇒ 간헐적 하강. 실측 역할은 dm_dlp/Roaming 0.655 vs dm_holding/Roaming 0.642(Δ0.013 무결정)이고 센터하프는 1·2위 밖. 45분 단일 표본이라 쟁점 #86(카마라 결장 시 RDM 대체 서열)에서 하강 빈도와 함께 재판정"
+    }
+   ],
+   "key_points": [
+    "교체 전부 적중: 「Every sub he made tonight worked and impacted the game」(오늘 그가 한 교체는 전부 통했고 경기에 영향을 줬다) — H1과 같은 방향",
+    "하우드-벨리스 3선: 「on the ball he just dropped into that back three with Lindelof and Pau Torres」(볼을 가질 때 린델뢰프·파우 토레스와 함께 3백으로 내려섰다) — WS 46–60′ 센터백 높이 터치 0/14 · 60′ 이후 7/24(앞뒤 26–34 · 좌우 18–71) ⇒ 간헐적 하강",
+    "캐시 전진·폭: 「It freed Cash up to come forward. It allowed Villa to play with width」(캐시가 전진할 수 있게 됐고 빌라가 폭을 쓰게 됐다) — WS 캐시 좌우 28.5→12.1로 넓어졌지만 앞뒤 51.9→49.9로 높아지지는 않았다",
+    "2선 복귀: 부엔디아 투입이 「getting Manzambi McGinn back into their favored position」(만잠비·맥긴을 선호 위치로 돌려놨다) · 캐시-맥긴 오른쪽 관계가 핵심",
+    "고메스: 「Gomez seemed to come alive when Kamara went off」(카마라가 빠지자 고메스가 살아났다) — 전반 고메스-카마라 간격이 「frightening」(끔찍했다)",
+    "전반 진단: 브랜스웨이트·오브라이언(6'4·6'6)에게 박스 앞 로빙을 반복 — 「passive」(수동적)·「slow」(느렸다)",
+    "실점: 스즈키가 혼잡 지역에 나올 필요가 없었고 「flimsy punch」(힘없는 펀칭) — 최근 코너·세컨드볼 실점 반복",
+    "모예스: 1-1에서 오브라이언을 빼고 킨을 넣어 「almost as if he was settled for a point」(승점 1에 만족한 듯) 물러섰다는 해석",
+    "마조: 「His first touch of the ball」(그의 첫 터치) 결승골 · 「Unusual technique」(특이한 기술) — 마무리 동작(왼발/힐)은 특정하지 않음"
+   ],
+   "kind": "경기반응",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-03",
+   "published_approx": 0,
+   "report_id": 74,
+   "summary": "1874 진행자 댄 바델의 경기 후 라이브(빌라 파크 직관 뒤 자정). 결론은 「Every sub he made tonight worked and impacted the game」(에메리의 교체가 전부 통했고 경기를 바꿨다). 하우드-벨리스 3선 기용이 「calmed everything down」(모든 걸 진정시켰다)고 보고, 볼을 가질 때 린델뢰프·파우 토레스 사이로 내려가 3백을 만들면서 캐시를 전진시켜 양쪽 폭을 살렸다고 해석한다. 부엔디아 투입으로 맥긴·만잠비가 선호 위치로 돌아갔고, 카마라가 빠진 뒤 고메스가 살아났다고 평가한다. 실점은 스즈키의 불필요한 출전과 약한 펀칭에서 나온 반복 코너 실점으로 본다. 실측 대조: WS 볼 터치 평균 위치(앞뒤, 좌우 · 0~100 · 좌우 0 = 빌라 오른쪽)로 하우드-벨리스는 46–60′ (54, 32)·센터백 높이 터치 0/14였고 60′ 이후 24 중 7번만 센터백 높이(앞뒤 26–34)로 내려갔다 — 「at times」(때때로)라는 표현과 맞고 상시 3백은 아니다.",
+   "team_code": "AVL",
+   "title": "Villa Subs Turn The Game, As Aston Villa STUN Everton in COMEBACK WIN!",
+   "transcript_path": "reports/transcripts/FUBi0fY_IjQ.en.md",
+   "url": "https://www.youtube.com/watch?v=FUBi0fY_IjQ",
+   "video_id": "FUBi0fY_IjQ"
+  },
+  {
+   "channel": "UTV | Aston Villa Fan Channel",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 572,
    "impl_claims": [
     {
@@ -41278,6 +41392,7 @@
    563
   ],
   "74": [
+   573,
    572
   ]
  },

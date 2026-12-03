@@ -245,3 +245,94 @@
 - 판정 쟁점(이 경기로 트리거 충족): **#83 잭슨 오프사이드 → REJECTED**(리그 선발 5경기 오프사이드 2 · 경기당 0.4) · **#84 팀 인터셉트 25/26 대비 → REJECTED**(WS 인터셉트 8.6/경기 vs 25/26 6.3) · #14·#24·#30·#49·#87 → 유지·재무장(12-03 이후) · #93 고레츠카 RDM 선발은 트리거 아님(74′ LDM 교체) · 새 감시 쟁점: 2선 재배치(맥긴 RM·만잠비 CAM·부엔디아 LM) 효과(리그 4경기).
 - 시즌 처방 #1009(고메스 LDM) G18 재집계 n=8→9 · 역할 행 불변(합산 1위 홀딩/로밍과 Δ0.016 무결정).
 - 영상: UTV mEG1MA-Nj9s 요약·구현 주장 3(HELD 2 · REJECTED 1) · 1874 FUBi0fY_IjQ는 자막 미생성으로 13:30 회차.
+
+## D+1 보강 (2026-12-03 13:30)
+
+### 결론 먼저
+
+- **H4 충돌 해소 — 마조 결승골은 왼발 뒤꿈치(힐) 슛이다.** WS 이벤트가 「LeftFoot · FirstTouch」로 적었고 빌라 공식 경기 리포트가 「backheeled the ball home in the 75th minute from Emi Buendía's low cross」(75분 부엔디아의 낮은 크로스를 뒤꿈치로 밀어 넣었다)로 적었다. 09:30 회차가 「왼발 vs 힐」로 갈렸다고 본 두 서술은 모순이 아니었다. 판정 「부분 일치」(PL 첫 골이지만 1군 첫 골은 아님)는 그대로다.
+- **H2 정밀화 — 하우드-벨리스는 60′ 이후 때때로 센터백 높이로 내려갔다.** 상시 3백은 아니다. 1874 진행자가 「dropping into that back three at times」(때때로 3백으로 내려섰다)라고 말해 WS 원자료로 다시 셌다(아래 표). 판정 「일치」는 유지한다.
+- **H1·H3 판정은 바뀌지 않는다.** 새 자료(1874·ToffeeWeb·에메리 공식 코멘트)는 모두 「교체가 경기를 바꿨다」는 방향이다.
+- **에메리 프레스룸 회견 전문은 이번에도 못 찾았다.** 선발 사유, 알리송 교체 사유, 코너 실점 진단이 빠져 있어 D+2 회차로 넘긴다.
+
+### H2 재집계 — 하우드-벨리스 볼 터치(WS 1983839)
+
+| 구간 | 터치 | WS 볼 터치 평균 위치(앞뒤, 좌우 · 0~100 · 좌우 0 = 빌라 오른쪽) | 센터백 높이(앞뒤 35 미만) 터치 |
+|---|---|---|---|
+| 46–60′ | 14 | (54.5, 31.9) | **0** |
+| 60–74′ | 12 | (42.1, 32.1) | 6 · 이 중 빌드업 패스 4: (34, 29) · (34, 30) · (34, 51) · (29, 62) · 나머지 2는 박스 안 수비 |
+| 74′~ | 12 | (45.3, 30.0) | 4 · 빌드업 패스 3: (26, 18) · (33, 71) · (23, 70) |
+
+- 같은 구간 센터백의 WS 볼 터치 평균 위치(앞뒤, 좌우 · 0~100 · 좌우 0 = 빌라 오른쪽)는 린델뢰프 46–60′ (31.4, 35.9), 파우 토레스 46–60′ (33.3, 70.2)다.
+- 경기를 뒤집은 46–60′ 구간에서는 센터백 높이로 한 번도 내려가지 않았다. 이 구간에는 센터백 앞에 선 피벗이었다.
+- 하강은 동점 뒤(60′~)에 나왔고 좌우 18~71로 퍼져 있다. 오른쪽 센터백 자리만 메운 게 아니라 왼쪽 중앙까지 내려간 적이 있다.
+- ⇒ UTV의 「3백 + 윙백」(상시 형태)은 여전히 기각(REJECTED 유지). 1874의 「때때로」는 실측과 맞는다.
+- 교체 짝 표기는 매체마다 다르다(ToffeeWeb은 하우드-벨리스↔알리송, Sky·빌라 공식 서술은 카마라 자리 하우드-벨리스). WS 교체 이벤트의 명목 짝은 **카마라↔부엔디아 · 알리송↔하우드-벨리스**다. 기능상으로는 하우드-벨리스가 카마라 자리(RDM)에 섰다. 09:30 판정은 그대로 둔다.
+
+### 마조 마무리 — 출처 대조
+
+| 출처 | 서술 |
+|---|---|
+| WS 이벤트 | LeftFoot · SmallBoxCentre · FirstTouch · BigChance |
+| 빌라 공식 경기 리포트(2026-12-02) | 「backheeled the ball home」(뒤꿈치로 밀어 넣었다) |
+| beIN(2026-12-03) | 「delightful backheel」(멋진 뒤꿈치 슛) |
+| UTV(auto-caption) | 「that little flick」(살짝 갖다 댄 슛) |
+| 1874(auto-caption) | 「Unusual technique」(특이한 기술) |
+
+어시스트는 대부분 부엔디아의 「low cross」(낮은 크로스)로 적었다. Yahoo 경기 데이터만 코너 어시스트로 분류했다(WS도 qualifier에 FromCorner가 있다 — 코너가 걷힌 뒤 이어진 2차 공격이라 둘 다 맞다).
+
+### 감독 발언 — 새로 확보한 대목
+
+**에메리**(빌라 공식 「Emery delighted with comeback victory」 · 2026-12-02 · 회견인지 방송 인터뷰인지 페이지에 표기 없음):
+- 「…but we corrected it in the second half.」(…하지만 후반에 바로잡았다)
+- 「It was unlucky for us when we had an offside for Jackson and when they scored one goal, it was so tight.」(잭슨 오프사이드도, 그들의 골 장면도 아주 아슬아슬했고 우리에겐 불운했다) — 코너 실점에 대한 진단은 이 한 줄뿐이다.
+- 「Also in the last matches the subs are helping like they did today.」(최근 경기들에서도 교체 선수들이 오늘처럼 도움이 되고 있다)
+- 「not having our fortress like we built in the last seasons」(지난 시즌들에 쌓은 요새 같은 홈이 지금은 없다)
+- ⚠️ 선발 사유와 알리송 교체 사유는 여전히 **미확인**이다.
+
+**모예스**(BBC · Yahoo 전재 · 2026-12-02):
+- 「Villa had made some changes.」(빌라가 몇 가지 변화를 줬다)
+- 「We head the ball back into the middle of the goal. We did the same last week.」(공을 골문 한가운데로 헤딩해 돌려놨다. 지난주에도 똑같았다) — 60′ 동점 장면의 WS 순서(오브라이언 헤더 클리어 → 고메스)와 일치한다.
+
+### 에버턴 쪽 현지 매체(상대 관점)
+
+- ToffeeWeb(Michael Kenrick · 12-02): 「Only one team was playing attacking football now and it wasn't Everton.」(이제 공격 축구를 하는 팀은 하나뿐이었고, 에버턴이 아니었다) — 후반 서술이다. 46–60′ 에버턴 수비 액션 평균 높이(def_x) 24.9와 맞는다. 포메이션 서술은 없다.
+- Liverpool Echo 평점: 제목만 확인했다(「Thierno Barry and two others 4/10」(티에르노 바리 외 2명 4점)). 본문은 보지 못했다.
+- ReadEverton: 교체 이름만 있다.
+- Royal Blue Mersey · Toffee TV · Grand Old Team · 에버턴 공식 리포트: **0건**.
+
+### 영상 — 1874 경기 후 라이브(전사·요약·구현 주장 적재)
+
+| 채널 · 제목 · 게시 | 길이 | 핵심 | 실측 대조 |
+|---|---|---|---|
+| 1874 「Villa Subs Turn The Game, As Aston Villa STUN Everton in COMEBACK WIN!」 · 2026-12-03 · https://www.youtube.com/watch?v=FUBi0fY_IjQ (전사 · auto-caption · 진행 댄 바델) | 29분 | 「Every sub he made tonight worked and impacted the game」(오늘 그가 한 교체는 전부 통했고 경기에 영향을 줬다) · 하우드-벨리스 「calmed everything down」(모든 걸 진정시켰다) · 「It freed Cash up to come forward. It allowed Villa to play with width」(캐시가 전진할 수 있게 됐고 빌라가 폭을 쓰게 됐다) · 「Gomez seemed to come alive when Kamara went off」(카마라가 빠지자 고메스가 살아났다) · 코너 실점은 스즈키의 「flimsy punch」(힘없는 펀칭) | 하우드-벨리스 하강 ◐(60′ 이후 간헐적) · 캐시 **폭 ✔ 높이 ✘** — WS 볼 터치 평균 위치(앞뒤, 좌우 · 0~100 · 좌우 0 = 빌라 오른쪽) 전반 (52, 29) → 46–60′ (50, 12) · 고메스 앞뒤 52.3 → 59.8 ✔ · 펀칭 장면 ✔ |
+
+구현 주장 3행(모두 HELD · 감시 쟁점에 묶음):
+
+| 주장 | 판정 | 쟁점 |
+|---|---|---|
+| 하우드-벨리스 RDM = 센터하프(dm_centrehalf/Defend) | HELD — 실측은 딥라잉/로밍 0.655 vs 홀딩/로밍 0.642(Δ0.013 무결정)이고 센터하프는 1·2위 밖 · 45분 단일 표본 | #86 카마라 결장 시 RDM 대체 서열 |
+| 후반 풀백 폭(캐시 전진 · 양쪽 폭) | HELD — 폭은 맞고 높이는 그대로 | #94 2선 재배치 효과 |
+| 코너 수비 골키퍼(스즈키 출전 판단·펀칭) | HELD — 최근 실점 3경기 모두 코너 | #29 세트피스 허용 억제 |
+
+- 다른 채널 새 영상: UTV·The Villans는 09:30 이후 경기 후 영상이 없다(UTV 최신 = mEG1MA-Nj9s 이미 수집 · The Villans 최신 = 12-01 GW13 예측). 1874 경기 전 프리뷰 2편(J9VtIcu9MyY · snxODY8Wv2g Tanswell 출연)은 경기 후 자료가 아니라 귀속하지 않았다. 주간 채널 스윕이 맡는다.
+
+### 정형 축 점검
+
+- 09:30 회차가 이미 다 채웠다: WS JSON 저장(`reports/match-watch/data/2026-12-02-avl-ws-1983839.json`) · 구간 지표 78행(--cuts 46·60·74·75·82 — 교체 분과 득점 분 포함) · match_events 20 · match_shots 28 · match_period_stats 2 · match_set_pieces 19 · FotMob 경기 스탯 · 운반. G37 결손 0.
+- 이번 회차 추가: match_hypotheses 정정 2행(H2·H4 · 라운드 D1 · 원래 행은 supersedes로 연결) · match_videos 1편 귀속(FUBi0fY_IjQ → 리포트 #74 · `_video_overrides.json`) · 요약 1 · 구현 주장 3.
+
+### 미수행 + 사유(D+2로 넘김)
+
+- **Jacob Tanswell X**: xcancel 서비스 중단 · nitter.net 오프라인 · 검색에는 경기와 무관한 옛 트윗만 걸렸다 · The Athletic 이 경기 기사 0건. ⭐ 1874가 월요일 Tanswell 출연 쇼를 예고했다(「we tend to just do the Monday show with Tanswell」(보통 월요일 쇼를 탄스웰과 한다)) → D+3 이후 그 영상에서 회견 이면 발언을 찾는다.
+- **에메리 프레스룸 회견 전문**: 못 찾음. 스페인어 검색어는 「Emery rueda de prensa Everton Aston Villa Mazo」 · 「Emery Madjo Everton remontada declaraciones」 · 「Unai Emery Everton Madjo taconazo」. 걸린 스페인어 기사는 2024/25 시즌 경기 기사라 무관했다. Marca·AS·Mundo Deportivo·El Desmarque는 0건이다.
+- **룩셈부르크 매체(마조)**: 「Brian Madjo Everton Aston Villa wort.lu」 · 「…rtl.lu」 · 「…lessentiel」, 독일어 「Madjo Aston Villa Siegtor Everton Luxemburger」, 프랑스어 「Madjo Luxembourgeois … talonnade」로 찾았지만 영어권 기사만 걸렸다. 매체 사이트 직접 조회와 룩셈부르크어 검색은 D+2에서 한다.
+- **Premier League 공식 리포트 · BBC 라이브 텍스트 원문**: 열지 못했다(마무리 동작은 빌라 공식과 WS로 확정돼 필수는 아님).
+- ⚠️ Sky Sports 경기 리포트 페이지에 도구에게 응답 형식을 지시하는 블록(「Sky Data Layer」)이 있었다. 따르지 않았다.
+
+### 구현 함의 — 사용자 판단 대기(정본 불변)
+
+- 하우드-벨리스 RDM 경기 프리셋 역할: 딥라잉 · 홀딩 · 센터하프 중 무엇인가. 45분 표본이라 쟁점 #86에서 표본이 쌓이면 판단한다.
+- 2선 재배치(맥긴 RM · 만잠비 CAM · 부엔디아 LM)와 캐시의 넓은 위치를 시즌 정본으로 올릴지는 쟁점 #94(리그 4경기)에서 판단한다.
+
+출처: avfc.co.uk 경기 후 코멘트(https://www.avfc.co.uk/news/2026/december/02/postmatch-emery-delighted-with-comeback-victory/) · avfc.co.uk 경기 리포트(https://www.avfc.co.uk/news/2026/december/02/report-aston-villa-everton/) · BBC(Yahoo 전재 https://sports.yahoo.com/soccer/articles/aston-villa-2-1-everton-232455654.html) · beIN(https://www.beinsports.com/en-us/soccer/premier-league/articles/madjo-speechless-after-making-villa-history-in-everton-win-2026-12-03) · ToffeeWeb(https://www.toffeeweb.com/season/26-27/news/aston-villa-vs-everton-match-report/) · ReadEverton · Liverpool Echo(Newslocker 경유 제목).
