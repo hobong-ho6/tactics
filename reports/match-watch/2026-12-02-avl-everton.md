@@ -336,3 +336,16 @@
 - 2선 재배치(맥긴 RM · 만잠비 CAM · 부엔디아 LM)와 캐시의 넓은 위치를 시즌 정본으로 올릴지는 쟁점 #94(리그 4경기)에서 판단한다.
 
 출처: avfc.co.uk 경기 후 코멘트(https://www.avfc.co.uk/news/2026/december/02/postmatch-emery-delighted-with-comeback-victory/) · avfc.co.uk 경기 리포트(https://www.avfc.co.uk/news/2026/december/02/report-aston-villa-everton/) · BBC(Yahoo 전재 https://sports.yahoo.com/soccer/articles/aston-villa-2-1-everton-232455654.html) · beIN(https://www.beinsports.com/en-us/soccer/premier-league/articles/madjo-speechless-after-making-villa-history-in-everton-win-2026-12-03) · ToffeeWeb(https://www.toffeeweb.com/season/26-27/news/aston-villa-vs-everton-match-report/) · ReadEverton · Liverpool Echo(Newslocker 경유 제목).
+
+## D+1 추가 — UTV 전술 디브리프 (2026-12-03 · 사용자 요청)
+
+| 채널 · 제목 · 게시 | 길이 | 핵심 | 실측 대조 |
+|---|---|---|---|
+| UTV 「HOW HYBRID HARWOOD-BELLIS TRANSFORMED ASTON VILLA」 · 2026-12-03 · https://www.youtube.com/watch?v=bUreRswVGyQ (전사 · auto-caption) | 28분 | 후반 전진 국면 「We are a hybrid back three with Torres, Lindelof, and Harwood Bellis.」(토레스·린델뢰프·하우드-벨리스로 하이브리드 3백) · 「It enabled Matty Cash to be Aston Villa's width on the right hand side.」(캐시가 오른쪽 폭이 될 수 있었다) · 하우드-벨리스 패스 「punchy」(찌르는) · 전반 카마라 전환 복귀 지연 · 스즈키 앞 블로커 | 3백 ◐(센터백 높이 터치 46–60′ 0/14 · 60′ 이후 10/24) · 캐시 폭 ✔ · 오른쪽 패스 ✔ · 후반 크로스 증가 ◐ |
+
+- 하우드-벨리스 패스(WS 1983839): 31개(성공 26). 자기 진영에서는 옆으로 돌렸다(받은 사람 토레스 5 · 린델뢰프 3). 상대 진영 패스 15개 중 9개가 오른쪽 끝(좌우 33 미만)으로 갔고, 맥긴 4 · 캐시 4가 받았다 → 영상의 「punchy」 서술과 일치.
+- 위치: WS 볼 터치 평균 위치(앞뒤, 좌우 · 0~100 · 좌우 0 = 빌라 오른쪽) 하우드-벨리스 46–60′ (54, 34) · 린델뢰프 (31, 36). 좌우는 오른쪽 센터백 줄과 같지만 앞뒤로 20 넘게 앞이다. 「하이브리드 3백」은 동점 뒤 간헐적 하강으로만 맞는다(D+1 H2 재집계와 같은 결론).
+- 크로스: 오픈플레이(코너 제외) 전반 6 · 후반 7로 거의 같다(후반 성공 0). 다만 캐시 크로스가 0에서 4로 늘었고 60′ 동점골이 캐시 크로스의 세컨드볼이다 → 「후반에 크로스를 시작했다」는 ◐.
+- 파이널서드 진입 패스(성공) 좌우 분포: 전반 왼쪽 9 · 중앙 4 · 오른쪽 8 → 후반 8 · 2 · 8. 중앙 비중은 19%에서 11%로 줄었다(「전반 중앙 고집」 방향은 맞지만 차이는 작다).
+- 영상이 인용한 팀 데이터(공격 루트 왼쪽 43% 등 · 수비 라인 평균 44m)는 원천이 표기돼 있지 않아 실측으로 쓰지 않았다.
+- 구현 주장 3행 모두 HELD: 하우드-벨리스 센터하프/수비(#86) · 후반 오른쪽 폭(#94) · 코너 때 골키퍼 앞 블로커(#29). H1~H4 판정은 바뀌지 않는다.

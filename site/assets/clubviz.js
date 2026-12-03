@@ -915,6 +915,7 @@ export function evoOvr(ovr, upgrades) {
 export const FACE_UPGRADE = {
   face_pace:'PAC', face_shooting:'SHO', face_passing:'PAS',
   face_dribbling:'DRI', face_defending:'DEF',
+  face_physicality:'PHY',
   gk_face_positioning:'POS',
 };
 export function applyEvoLevel(at, lv, faceRows = null, isGk = false) {

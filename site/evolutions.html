@@ -1794,6 +1794,12 @@ const TREQ = {
   'Defending': (v, s) => { const m = /Max\.\s*(\d+)/.exec(v); return !m || s.def == null || s.def <= +m[1] || `DEF ${s.def} > 최대 ${m[1]}`; },
   /* ⭐ 2026-11-01 Two Faces of Fear(2643) — Pace와 나란히 오는 6대 스탯 DRI 상한. */
   'Dribbling': (v, s) => { const m = /Max\.\s*(\d+)/.exec(v); return !m || s.dri == null || s.dri <= +m[1] || `DRI ${s.dri} > 최대 ${m[1]}`; },
+  /* 2026-12-03 G35 — 카탈로그에 새로 나온 6대 스탯 상한(SHO · PHY). */
+  /* Shooting은 하한(Min.)으로 나온다(Get It in the Mixer 2726 · 「Min. 65」) — 상한·하한 둘 다 잰다. */
+  'Shooting': (v, s) => { if (s.sho == null) return `❔ 판정 불가: SHO 값 없음`;
+                          let m = /Max\.\s*(\d+)/.exec(v); if (m) return s.sho <= +m[1] || `SHO ${s.sho} > 최대 ${m[1]}`;
+                          m = /Min\.\s*(\d+)/.exec(v); if (m) return s.sho >= +m[1] || `SHO ${s.sho} < 최소 ${m[1]}`; return true; },
+  'Physicality': (v, s) => { const m = /Max\.\s*(\d+)/.exec(v); return !m || s.phy == null || s.phy <= +m[1] || `PHY ${s.phy} > 최대 ${m[1]}`; },
   'Skill Moves': (v, s) => { const m = /Max\.\s*(\d+)/.exec(v); return !m || s.sm == null || s.sm <= +m[1] || `개인기 ${s.sm}★ > 최대 ${m[1]}★`; },
   /* ⭐ 2026-10-24 세부 속성 상한(Center Spectre · Wicked Winger) — 카드 상태의 29속성(s.at)으로 잰다. 값이 없으면 ❔ */
   'Long Shots': (v, s) => attrMax('long_shots', v, s),
@@ -1829,7 +1835,7 @@ function curStateOf(pid){
   const at = J(st.attrs, null); if (!at) return null;
   const isGk = /GK/.test(String(st.positions || ''));
   const six0 = faceFromAttrs(at, EVO.face_stats || [], isGk);
-  return { ovr: st.ovr, pac: six0.PAC, dri: six0.DRI, def: six0.DEF, sm: st.skill_moves ?? null, at,
+  return { ovr: st.ovr, pac: six0.PAC, sho: six0.SHO, dri: six0.DRI, def: six0.DEF, phy: six0.PHY, sm: st.skill_moves ?? null, at,
            icon: st.is_icon ?? null, hero: st.is_hero ?? null, base: st.is_base ?? null, pos: String(st.positions || '').split('/').filter(Boolean),
            ps: String(st.playstyles || '').split(',').filter(x => x.trim() && !x.includes('+')).length,
            psp: String(st.playstyles || '').split(',').filter(x => x.includes('+')).length };

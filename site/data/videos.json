@@ -2,7 +2,7 @@
  "all": [
   {
    "channel": "1874 : The Aston Villa Channel",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 573,
    "impl_claims": [
     {
@@ -113,6 +113,119 @@
    "transcript_path": "reports/transcripts/FUBi0fY_IjQ.en.md",
    "url": "https://www.youtube.com/watch?v=FUBi0fY_IjQ",
    "video_id": "FUBi0fY_IjQ"
+  },
+  {
+   "channel": "UTV | Aston Villa Fan Channel",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 574,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "second_half_width",
+     "field_kr": "후반 오른쪽 폭",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 94,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "2선 재배치(맥긴 RM·만잠비 CAM·부엔디아 LM) 효과",
+      "trigger": "2026-12-03 이후 리그 4경기 (0/4)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "RB Cash holds width once RDM drops; McGinn inverts from right",
+     "value_kr": "RDM이 내려서면 캐시가 오른쪽 폭, 맥긴은 오른쪽에서 안쪽으로",
+     "verdict": "HELD",
+     "verdict_note": "캐시 폭은 실측 일치(좌우 29 → 12)이나 높이는 그대로(앞뒤 53 → 50). 재판정 조건: 2선 재배치 리그 4경기(쟁점 #94)에서 같은 폭·배치가 반복되면 경기 프리셋 후보"
+    },
+    {
+     "axis": "limit",
+     "field": "corner_gk_screen",
+     "field_kr": "코너 수비 · 골키퍼",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 29,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "세트피스 허용 억제와 득점 경로",
+      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "Opponent screens Suzuki on corners; move the blocker",
+     "value_kr": "상대가 코너 때 스즈키 앞을 막는다 — 블로커를 떼어낼 선수 배치 필요",
+     "verdict": "HELD",
+     "verdict_note": "실점한 최근 3경기 모두 코너 실점 · 게임에 골키퍼 앞 블로커 대응 지시는 없음(코너 수비 대인/지역만). 재판정 조건: 쟁점 #29 표본 누적 뒤 코너 수비 설정 판단"
+    },
+    {
+     "axis": "role",
+     "field": null,
+     "field_kr": null,
+     "focus": "Defend",
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 86,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "카마라 결장 시 RDM 대체 서열",
+      "trigger": "2026-11-30 이후 공식전 5경기 (1/5)"
+     },
+     "player": "하우드-벨리스",
+     "player_id": 178,
+     "points_kr": null,
+     "quote": "「We are a hybrid back three with Torres, Lindelof, and Harwood Bellis.」(토레스·린델뢰프·하우드-벨리스로 하이브리드 3백을 만들었다 · auto-caption)",
+     "role_id": "dm_centrehalf",
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "HELD",
+     "verdict_note": "센터하프(볼 소유 시 수비 라인으로 하강)는 실측 1·2위 밖 — 딥라잉/로밍 0.655 vs 홀딩/로밍 0.642(Δ0.013). 하강은 46–60′ 0/14 · 60′ 이후 10/24로 간헐적. 재판정 조건: 하우드-벨리스 RDM 출전 2경기 더(쟁점 #86) — 센터백 높이 터치 비율이 40%를 넘으면 센터하프 재검토"
+    }
+   ],
+   "key_points": [
+    "후반 전진 국면 = 토레스·린델뢰프·하우드-벨리스 「hybrid back three」(하이브리드 3백) 주장 → ◐ 부분 일치: 센터백 높이 터치 46–60′ 0/14 · 60′ 이후 10/24 — 상시 3백 아님(UTV 하프타임 리액션의 「3백+윙백」 REJECTED 유지)",
+    "하우드-벨리스 위치: WS 볼 터치 평균 위치(앞뒤, 좌우 · 0~100 · 좌우 0 = 빌라 오른쪽) 46–60′ (54, 34) — 오른쪽 센터백 린델뢰프 (31, 36)보다 20 넘게 앞 · 영상의 「right back 자리를 좋아한다」는 좌우만 맞음",
+    "「punchy」(찌르는) 패스 → ✔ 패스 31(성공 26) · 자기 진영은 옆으로(받은 사람 토레스 5·린델뢰프 3) · 상대 진영 15개 중 오른쪽 끝 9 · 맥긴 4·캐시 4 수신",
+    "캐시 오른쪽 폭 → ✔ 전반 (53, 29) → 46–60′ (50, 12) · 맥긴 오른쪽 약간 안쪽(46–60′ (68, 17) → 60–74′ (57, 42)) · 만잠비 중앙 ✔",
+    "「후반에 크로스를 시작했다」 → ◐ 오픈플레이 크로스 전반 6 · 후반 7(성공 0)로 거의 같다 — 다만 캐시 크로스가 0 → 4로 생겼고 60′ 동점골이 캐시 크로스 세컨드볼",
+    "전반 진단: 카마라가 볼을 잃은 뒤 「on his haunches」(주저앉은 듯) 늦게 복귀해 듀스버리-홀에게 전환을 허용 · 중앙만 고집했고 공간은 측면에 있었다 — 카마라는 무릎 통증(에메리 발언)",
+    "코너 실점: 「an Everton player in front of Suzuki」(스즈키 앞의 에버턴 선수)를 치워야 한다 · 스즈키 판단 실수(펀칭 vs 캐치)",
+    "영상이 인용한 팀 데이터(출처 미표기): 공격 루트 왼쪽 43%·중앙 22%·오른쪽 35% · 수비 라인 평균 44m · 볼 회수 19회 중 10회 오른쪽 — 원천 미확인이라 DB 실측으로 쓰지 않는다"
+   ],
+   "kind": "전술분석",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-03",
+   "published_approx": 0,
+   "report_id": 74,
+   "summary": "UTV 전술 디브리프(28분) — 에버턴전 전반·후반 차이를 패스 네트워크·국면별 형태·하우드-벨리스 패스맵으로 설명한다. 핵심 주장은 후반 전진 국면에서 하우드-벨리스가 토레스·린델뢰프와 「hybrid back three」(하이브리드 3백)를 만들고, 그 덕에 캐시가 오른쪽 폭이 됐다는 것이다. 실측(WS 1983839)은 반만 맞는다 — 하우드-벨리스가 센터백 높이(앞뒤 35 미만)로 내려선 터치는 46–60′ 0/14 · 60–74′ 6/12 · 74′~ 4/12로 동점 뒤에만 나왔고, 캐시 폭은 WS 볼 터치 평균 위치(앞뒤, 좌우 · 0~100 · 좌우 0 = 빌라 오른쪽) 전반 (53, 29) → 46–60′ (50, 12)로 맞다. 「punchy」(찌르는) 오른쪽 패스는 실측과 일치 — 상대 진영 패스 15개 중 9개가 오른쪽 끝(좌우 33 미만), 성공 패스 받은 사람 맥긴 4·캐시 4. 전반 진단(카마라 전환 수비 지연 · 중앙 고집 · 스즈키 앞 블로커)과 마조 결승골(오브라이언 견제 뒤 니어포스트 침투 · 뒤꿈치)도 다룬다.",
+   "team_code": "AVL",
+   "title": "HOW HYBRID HARWOOD-BELLIS TRANSFORMED ASTON VILLA",
+   "transcript_path": "reports/transcripts/bUreRswVGyQ.en.md",
+   "url": "https://www.youtube.com/watch?v=bUreRswVGyQ",
+   "video_id": "bUreRswVGyQ"
   },
   {
    "channel": "UTV | Aston Villa Fan Channel",
@@ -41393,6 +41506,7 @@
   ],
   "74": [
    573,
+   574,
    572
   ]
  },

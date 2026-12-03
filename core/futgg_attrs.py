@@ -114,6 +114,7 @@ COSMETIC_UPGRADES = frozenset({"rarity_id", "cosmetic"})
 FACE_UPGRADE = {
     "face_pace": "PAC", "face_shooting": "SHO", "face_passing": "PAS",
     "face_dribbling": "DRI", "face_defending": "DEF",
+    "face_physicality": "PHY",   # 2026-12-03 G29 — 2026-12-03 저녁 카탈로그에 새로 나온 키(PHY 직접 보상)
     "gk_face_positioning": "POS",
 }
 
