@@ -6,3 +6,7 @@ INSERT INTO card_position_changes VALUES(5,'FC27',50602321,'RB/CDM/RM/CM','RB/LB
 INSERT INTO card_position_changes VALUES(6,'FC27',50559444,'ST/RM/CAM/RW','ST/RM/LM/CAM/RW/LW','2026-11-30','fut.gg /api/fut/players/v2/all-versions/227796/ (2026-11-30 수집, collect_futgg_cards.py)');
 INSERT INTO card_position_changes VALUES(7,'FC27',50586901,'CM/CDM','CM/CDM/RM/CAM','2026-12-02','fut.gg /api/fut/players/v2/all-versions/255253/ (2026-12-02 수집, collect_futgg_cards.py)');
 INSERT INTO card_position_changes VALUES(8,'FC27',50408335,'RM/CAM/RW','RM/CAM/RW/ST/LW','2026-12-02','fut.gg /api/fut/players/v2/all-versions/76687/ (2026-12-02 수집, collect_futgg_cards.py)');
+INSERT INTO card_position_changes VALUES(9,'FC27',67355954,'CM/CDM/CAM','CM/CDM/RM/CAM/RW','2026-12-03','fut.gg /api/fut/players/v2/all-versions/247090/ (2026-12-03 수집, collect_futgg_cards.py)');
+INSERT INTO card_position_changes VALUES(10,'FC27',50577839,'ST/CAM','ST/CAM/RW/LW','2026-12-03','fut.gg /api/fut/players/v2/all-versions/246191/ (2026-12-03 수집, collect_futgg_cards.py)');
+INSERT INTO card_position_changes VALUES(11,'FC27',50583218,'CAM/RM/CM/RW','CAM/RM/CM/LM/RW/LW','2026-12-03','fut.gg /api/fut/players/v2/all-versions/251570/ (2026-12-03 수집, collect_futgg_cards.py)');
+INSERT INTO card_position_changes VALUES(12,'FC27',50569722,'RB/CDM/CM','RB/CB/CDM/RM/CM','2026-12-03','fut.gg /api/fut/players/v2/all-versions/238074/ (2026-12-03 수집, collect_futgg_cards.py)');
