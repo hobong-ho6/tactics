@@ -128,3 +128,4 @@ INSERT INTO matches VALUES(134,16363918,'AVL','2026-27','2026-11-08','Manchester
 INSERT INTO matches VALUES(135,16363654,'AVL','2026-27','2026-11-21','Sunderland','Premier League','H','0-0',1,'Premier League R11 — 빌라 파크 (result는 홈-원정 순서: 빌라 0 · 선덜랜드 0)',73.0);
 INSERT INTO matches VALUES(136,16938980,'AVL','2026-27','2026-11-24','Galatasaray','UEFA Champions League','A','1-0',1,'League Phase MD5 — RAMS Park(이스탄불) (result는 홈-원정 순서: 갈라타사라이 1 · 빌라 0)',55.0);
 INSERT INTO matches VALUES(137,16363670,'AVL','2026-27','2026-11-28','Ipswich Town','Premier League','A','2-2',1,'Premier League R12 — 포트먼 로드 (result는 홈-원정 순서: 입스위치 2 · 빌라 2)',66.0);
+INSERT INTO matches VALUES(138,16363676,'AVL','2026-27','2026-12-02','Everton','Premier League','H','2-1',1,'Premier League R13 — 빌라 파크 (result는 홈-원정 순서: 빌라 2 · 에버턴 1)',56.0);

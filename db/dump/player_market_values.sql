@@ -9708,3 +9708,4 @@ INSERT INTO player_market_values VALUES(9707,185,'2026-09-01',394958,315966,4739
 INSERT INTO player_market_values VALUES(9708,185,'2026-10-01',394958,315966,473949,'Real Madrid C','fotmob.com/api/data (scisports, player 1825670)');
 INSERT INTO player_market_values VALUES(9709,185,'2026-11-01',371464,297171,445757,'Real Madrid C','fotmob.com/api/data (scisports, player 1825670)');
 INSERT INTO player_market_values VALUES(9710,198,'2026-11-01',33057630,29751867,36363393,'Atlético Madrid','fotmob.com/api/data (scisports, player 939569)');
+INSERT INTO player_market_values VALUES(9711,61,'2026-12-01',30076829,27069146,33084511,'Aston Villa','fotmob.com/api/data (scisports, player 1729841)');

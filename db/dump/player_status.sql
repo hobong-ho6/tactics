@@ -2016,3 +2016,5 @@ INSERT INTO player_status VALUES(2015,178,'2026-11-30','injury_none',NULL,NULL,N
 INSERT INTO player_status VALUES(2016,178,'2026-11-30','contract_end','2031-06-30',NULL,NULL,'fotmob.com/api/data (player 966021, scripts/collect_fotmob_players.py, 2026-11-30 수집)',NULL);
 INSERT INTO player_status VALUES(2017,190,'2026-11-30','injury_none',NULL,NULL,NULL,'fotmob.com/api/data (player 343748, scripts/collect_fotmob_players.py, 2026-11-30 수집)','FotMob injuryInformation = null(부재 확인). 「부상 없음」의 실측이지 결손이 아니다.');
 INSERT INTO player_status VALUES(2018,190,'2026-11-30','contract_end','2028-06-30',NULL,NULL,'fotmob.com/api/data (player 343748, scripts/collect_fotmob_players.py, 2026-11-30 수집)',NULL);
+INSERT INTO player_status VALUES(2019,61,'2026-12-03','injury_none',NULL,NULL,NULL,'fotmob.com/api/data (player 1729841, scripts/collect_fotmob_players.py, 2026-12-03 수집)','FotMob injuryInformation = null(부재 확인). 「부상 없음」의 실측이지 결손이 아니다.');
+INSERT INTO player_status VALUES(2020,61,'2026-12-03','contract_end','2032-06-30',NULL,NULL,'fotmob.com/api/data (player 1729841, scripts/collect_fotmob_players.py, 2026-12-03 수집)',NULL);
