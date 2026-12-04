@@ -32,7 +32,7 @@
 <!-- evo-ledger:start -->
 **진화 원장 (자동 · 최근 14일 + 진행 중 · 정본 DB `fut_evolution_log` · `ship.py`가 갱신)**
 
-- 2026-12-02 · Hemmings ← Ground Wire 1단계 · OVR 82→86 · 진행 중
+- 2026-12-02 · Hemmings ← Ground Wire 5단계 · OVR 82→86 · 완료 2026-12-05
 - 2026-12-02 · 잭슨 ← Shock & Awe 5단계 · OVR 81→86 · 완료 2026-12-02
 - 2026-12-02 · Marcus Bettinelli ← Line of Sight [SP 7] 2단계 · OVR 72→83 · 완료 2026-12-02
 - 2026-12-01 · 비조 ← Lightning Reflexes 2단계 · OVR 77→83 · 완료 2026-12-01
@@ -60,8 +60,6 @@
 - 2026-11-22 · 바클리 ← High Voltage 3단계 · OVR 82→83 · 완료 2026-11-22
 - 2026-11-21 · Alysson ← Circuit Breaker 4단계 · OVR 83→86 · 제거 2026-11-29
 - 2026-11-21 · 바클리 ← Static Charge 4단계 · OVR 77→82 · 완료 2026-11-21
-- 2026-11-20 · John McGinn ← Glue or Genius [SP 28] 1단계 · OVR 84→84 · 완료 2026-11-20
-- 2026-11-20 · Madjo ← Top Tier Striker 5단계 · OVR 81→84 · 완료 2026-11-20
 <!-- evo-ledger:end -->
 
 **분량**: 이 문서 약 18.3KB(목표 10~15 · 상한 20) — 11-30 갱신(세션 기록 5개 유지 · 초과분은 자동 진화 원장 블록).
