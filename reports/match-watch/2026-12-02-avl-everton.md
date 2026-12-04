@@ -349,3 +349,108 @@
 - 파이널서드 진입 패스(성공) 좌우 분포: 전반 왼쪽 9 · 중앙 4 · 오른쪽 8 → 후반 8 · 2 · 8. 중앙 비중은 19%에서 11%로 줄었다(「전반 중앙 고집」 방향은 맞지만 차이는 작다).
 - 영상이 인용한 팀 데이터(공격 루트 왼쪽 43% 등 · 수비 라인 평균 44m)는 원천이 표기돼 있지 않아 실측으로 쓰지 않았다.
 - 구현 주장 3행 모두 HELD: 하우드-벨리스 센터하프/수비(#86) · 후반 오른쪽 폭(#94) · 코너 때 골키퍼 앞 블로커(#29). H1~H4 판정은 바뀌지 않는다.
+
+## D+2 추적 (2026-12-04)
+
+### 결론 먼저
+
+- **당일 판정 H1~H4는 바뀌지 않는다.** 이번 회차의 새 자료(영상 6편 · 에메리 회견 대목 · 에버턴 쪽 반응 · 일본어·프랑스어·포르투갈어 기사)는 모두 「하프타임 교체가 경기를 바꿨다」(H1)와 「하우드-벨리스 3선은 준비된 대체」(H2)를 받친다.
+- **새 주장 「하우드-벨리스 = 듀스버리-홀 맨마킹」은 기각한다.** The Villans · talkSPORT(아그본라허) · Royal Blue(에버턴 팬) 세 곳이 같은 말을 했지만 WS 실측이 받쳐주지 않는다(아래 표). 하우드-벨리스는 듀스버리-홀이 뛴 쪽(빌라 오른쪽) **구역**을 맡았고, 터치 감소는 동점(60′) 뒤에만 나왔다. → obs #1190 · 구현 주장 2행 REJECTED.
+- **에메리 회견 이면 발언을 처음 확보했다(Tanswell 전재).** 하우드-벨리스 3선은 「Bogarde is less with us」(보가르드가 자주 빠져서) 훈련으로 준비한 대체였다 — 대인 지시가 아니라 RDM 대체 서열 문제(쟁점 #86)다.
+- **크리스털 팰리스전(12-05) 사전 회견은 아직 게시되지 않았다**(빌라 공식 뉴스 12-04 목록 · 검색 0건). D+3에서 다시 본다.
+
+### 하우드-벨리스 「맨마킹」 주장 대조 — WS 1983839
+
+| 구간 | 듀스버리-홀 터치(분당) | 볼 터치 평균 위치(앞뒤, 좌우 · 에버턴 공격 방향 0~100) | 패스 성공 | 파이널 서드 터치 |
+|---|---|---|---|---|
+| 전반(카마라) | 37 (0.82) | (60.6, 64.5) | 20/27 | 12 |
+| 46–60′(하우드-벨리스) | 12 (**0.86**) | (61.1, 63.1) | 6/8 | 5 |
+| 60–74′ | 6 (**0.43**) | (55.5, 52.3) | 1/4 | 1 |
+| 74′~ | 14 (0.67) | (72.0, 72.5) | 6/12 | 9 |
+
+- 직접 경합(듀스버리-홀 이벤트 직후 3건 안의 태클·경합·인터셉트·볼 회수·파울·공중볼): 카마라 1 · 하우드-벨리스 1. 전담 마크라면 이 수가 훨씬 많아야 한다.
+- 하우드-벨리스 46–60′ 볼 터치 평균 위치(앞뒤, 좌우 · 0~100 · 좌우 0 = 빌라 오른쪽) (54, 34) — 듀스버리-홀이 뛴 에버턴 왼쪽 = 빌라 오른쪽이다. 「같은 쪽에 섰다」는 맞고 「붙어 다녔다」는 근거가 없다.
+- ⇒ 교체 직후 15분의 역전 흐름(PPDA 13.1→8.0 · 에버턴 수비 액션 평균 높이(def_x) 40.1→24.9)은 듀스버리-홀을 지워서가 아니라 빌라가 볼을 쥐고 밀어붙여서 나온 것이다. 듀스버리-홀이 실제로 조용해진 건 60–74′이다.
+
+### 감독 발언 — 새로 확보한 대목
+
+**에메리 — 경기 후 회견**(Jacob Tanswell X 전재 · 2026-12-02 · ⚠️ x.com 402로 원문 미열람, 검색 스니펫 인용):
+- 「Taylor (Harwood-Bellis) is a player who normally plays as a defender and is important in the build-up. Tactically, he is very good and he has a strong mentality.」(테일러는 보통 수비수로 뛰고 빌드업에서 중요하다. 전술적으로 아주 좋고 멘털이 강하다.)
+- 「We did one step forward practising as a midfielder because Bogarde is less with us and we have to substitute Kamara when issues like that come.」(보가르드가 자주 빠져서, 그런 일이 생길 때 카마라를 대신할 수 있게 미드필더로 한 단계 더 연습시켰다.)
+- 「Without Bogarde, Taylor is a player who can help us do it. We did this in the training session. He did fantastic.」(보가르드가 없을 때 테일러가 그 일을 도울 수 있다. 훈련에서 해 왔다. 환상적으로 해냈다.)
+
+**에메리 — 그 밖의 경기 후 발언**(My Old Man Said 12-03 · BBC Sport는 Yahoo 전재):
+- 「We spoke in the dressing room that we needed to play with heart and mind.」(라커룸에서 마음과 머리로 뛰어야 한다고 말했다.) — 하프타임 지시의 유일한 직접 서술이다.
+- 「This is very important because the players have to be ready, they have to be focused on the game plan we were setting.」(선수들이 준비돼 있고 우리가 세운 게임 플랜에 집중해야 하기 때문에 이게 아주 중요하다.) — 교체 선수에 대한 말.
+- 「How we were managing emotionally the match is very important.」(경기를 감정적으로 어떻게 다뤘는지가 아주 중요하다.) — BBC Sport.
+- ⚠️ 여전히 **미확인**: 선발 유지 사유 · 알리송을 뺀 이유 · 코너 실점 진단(「so tight」(아슬아슬했다) 한 줄 외).
+
+**에메리 — 경기 전 회견**(12-01 보디무어 히스 · 영상 d883nWpG6no 전사 · auto-caption):
+- 「The structure is everything.」(구조가 전부다) — 구조 안에 멘털·감정 통제·전술·개인 자신감이 다 들어 있다고 설명.
+- 박스에 들어가고도 「how we are producing offensively the last action」(마지막 공격 동작을 어떻게 만드는지)가 부족하다는 진단. 선발·역할 예고는 없다.
+
+**하우드-벨리스**(Birmingham Mail → avillafan 전재 · 12-04):
+- 「I enjoyed it. It was the first time (in midfield), but I always thought I could do it.」(즐거웠다. 미드필더는 처음이었지만 늘 할 수 있다고 생각했다.)
+- 「I'm a student of it, so I know most positions in terms of what is needed on a basic level.」(나는 공부하는 편이라 대부분 포지션에서 기본적으로 뭐가 필요한지 안다.) — 받은 지시·마크 대상 언급은 없다.
+
+**모예스 · 에버턴 쪽**(RTÉ · Grand Old Team · Balls.ie · 12-03):
+- 모예스: 「he's going to have to step up a lot if he wants to be a centre-back, that's for sure」(센터백이 되고 싶다면 한참 더 올라서야 한다) — D+1의 BBC 인용과 같은 맥락의 RTÉ 버전.
+- 오브라이언: 「They obviously made a few changes and changed their game plan. It just took us too long to change ours.」(그들은 몇 가지를 바꾸고 게임 플랜을 바꿨다. 우리는 바꾸는 데 너무 오래 걸렸다.) — 상대 선수가 본 하프타임 효과.
+- Royal Blue 전언: 모예스가 회견에서 교체는 「tactical reasons to combat how Villa play」(빌라 플레이에 대응한 전술적 이유)였다고 했다(2차 전언 · 회견 원문 미확보).
+
+### 영상(새로 귀속 6편 · 전 편 요약·구현 주장 적재)
+
+| 채널 · 제목 · 게시 | 길이 | 핵심 | 실측 대조 |
+|---|---|---|---|
+| The Villans 「What Has Happend To Kamara, Coming Of Age Gomes & Suzuki Accountability」 · 2026-12-03 · https://www.youtube.com/watch?v=IKnsjembwes (전사 · auto-caption) | 38분 | 하우드-벨리스 듀스버리-홀 전담 마크 · 카마라 전반 고전(위치가 높아져 노출) · 카마라가 빠지자 고메스 활성 · 코너 때 스즈키 앞 블로커 방치 · 맥긴 오른쪽 = 캐시 조합 | 맨마킹 ✘ · 고메스 ✔ · 블로커 ✔ · 맥긴·캐시 ✔ |
+| The Toffee Blues(에버턴) 「WHAT WAS MOYES DOING?」 · 2026-12-02 · https://www.youtube.com/watch?v=bS7GsxpjyJw (전사 · auto-caption) | 13분 | 두 감독의 경기 관리 차이 · 모예스 67′ 수비적 교체 직후 실점 · 전반 듀스버리-홀 = 「the motor」(엔진) | 교체 시각 ✔ · 「Harvey Barnes for Alisson」은 착오 |
+| Royal Blue(에버턴) 「David Moyes CALLS OUT Everton Stars After Aston Villa defeat!」 · 2026-12-03 · https://www.youtube.com/watch?v=PcWsGchVSBM (전사 · auto-caption) | 28분 | 53′ 바리 실축 = 전환점 · 25분간 오른쪽 풀백 4명 · 하우드-벨리스 맨마킹 | 53′ ✔ · 맨마킹 ✘ |
+| Live xG 「Villa Lost the xG. So How Did They Win?」 · 2026-12-03 · https://www.youtube.com/watch?v=9g_CEmi_Apg (전사 · 자막 종류 미확인 — auto-caption으로 취급) | 6분 | 7′ 한 코너 헤더 3번 = xG 0.8 · 후반 xGOT 1.48 vs 0.1 · 부엔디아 45분 기대 도움 0.46 | 코너 ✔ · 고메스 「outside the box」(박스 밖) ✘(WS (85.7, 45.5) BoxCentre) |
+| talkSPORT 「"GOT EVERY ATTRIBUTE!" Gabby Agbonlahor REACTS to Brian Madjo's CLASSY FINISH」 · 2026-12-03 · https://www.youtube.com/watch?v=3EgGVEY3TUM (전사 · auto-caption) | 18분 | 하우드-벨리스 「man marking」(맨마킹) · 카마라 부상 뒤 하락 · 그릴리시가 캐시 괴롭힘 | 맨마킹 ✘ |
+| Footy Post-Game Hub 「WE ONLY WON ONE MATCH AT HOME…」 · 2026-12-01 · https://www.youtube.com/watch?v=d883nWpG6no (전사 · auto-caption) | 12분 | 에메리 경기 **전** 회견 — 「The structure is everything」(구조가 전부다) | 맥락 자료(판정 근거 아님) |
+
+구현 주장 7행: **REJECTED 2**(3선 대인 마크 — IKnsjembwes · 3EgGVEY3TUM) · **HELD 1**(코너 때 골키퍼 앞 블로커 — #29) · 주장 없음 4.
+
+- 1874: 경기 후 새 분석 없음 — 「Relive Aston Villa's HUGE WIN against Everton」(36y9hg58Tcs)은 제목상 경기 다시 보기(전사 안 함), 「Can Aston Villa Make It Back To Back Wins, As Crystal Palace Come To Villa Park?」(O67O3tAS6IY · 2시간 전 게시)은 팰리스 프리뷰라 귀속하지 않았다(자막 미생성 가능 · 에버턴전 대목은 D+3에서 확인).
+- UTV: D+1 두 편 뒤 새 경기 분석 없음. 
+
+### 기사 · 블로그
+
+- Sonny Kelland(Substack 「A Masterclass in Substitutions」 · 12-03): 전반 캐시가 「tucking into a back three when his team had the ball」(볼을 가질 때 3백으로 좁혀 들어갔다) → 후반 「much higher and much wider」(훨씬 높고 넓게). D+1 실측은 **폭 ✔ 높이 ✘**(좌우 29 → 12 · 앞뒤 53 → 50)이라 「높이」 부분은 이번에도 맞지 않는다. 스즈키 주변에 「swarm」(몰려든다)는 상대 코너 전략도 같은 서술.
+- 에버턴 블로그 Rodger Armstrong(Substack 「Roll the Dice」 · 12-03): 빌라 전술 서술 없음.
+
+### 다국어(불변규칙 10)
+
+- 일본어(フットボールチャンネル 12-03 · The Guardian 인용 일본어 번역): 「ここ数週間、対戦相手は日本人GKの明確な弱点を突いてきた。それはクロスへの対応であり、CKが彼のアキレス腱となっている」(최근 몇 주 상대는 일본인 골키퍼의 뚜렷한 약점을 노려 왔다. 크로스 대응이며 코너가 그의 아킬레스건이 됐다) — 공식전 3경기 연속 코너 실점(쟁점 #29와 같은 축). ⚠️ 영어 원문의 일본어 번역 복제라 교차검증이 아니다.
+- 일본어(ゲキサカ · Yahoo 전재): 바리가 스즈키 앞에 서서 움직임을 막았다는 서술 — UTV·The Villans 「블로커」 주장과 같은 장면.
+- 프랑스어(L'essentiel 룩셈부르크 · RTBF 벨기에): 마조 결승골 = 「une Madjer」(마제르식 뒤꿈치 골) · 룩셈부르크 A대표 3경기 뒤 잉글랜드 선택 · CAS 승소(8-04) 뒤 등록. D+1의 룩셈부르크 매체 결손을 메웠다(신원·기록 서술 · 전술 서술 없음).
+- 포르투갈어(Placar · VAVEL Brasil · Flashscore): 고메스 동점골 「14미터 슈팅」(Flashscore) · 2경기 연속 골. Placar는 마조 교체 시각을 19′로 오기.
+- 스페인어(Soccerway ES 「Emery, encantado con el aplomo…」): 제목만 확인 · 본문은 이전 시즌 기사와 섞여 있어 쓰지 않았다.
+- 프랑스어(카마라 · 「Boubacar Kamara genou Aston Villa Everton Emery douleur」): 진단·복귀 일정 기사 0건. 2024년 2월 오른쪽 십자인대 수술 이력만 확인(같은 무릎인지는 미확인).
+
+### 가설 · 당일 판정 재판정
+
+| # | 당일 판정 | D+2 | 근거 |
+|---|---|---|---|
+| H1 | 일치 | **유지** | 오브라이언 「It just took us too long to change ours」(우리는 바꾸는 데 너무 오래 걸렸다) · 에버턴 팬 채널 2곳도 같은 결론 |
+| H2 | 일치(D+1 정밀화) | **유지** | 에메리 「practising as a midfielder because Bogarde is less with us」(보가르드 공백 대비 미드필더 연습) · 맨마킹 주장은 기각(위 표) |
+| H3 | 부분 일치 | **유지** | The Villans·Kelland 모두 맥긴 RM 복귀를 핵심으로 꼽음 |
+| H4 | 부분 일치(D+1 마무리 해소) | **유지** | Live xG 「flicks it with his heel」(뒤꿈치로 갖다 댔다) · RTBF 「une Madjer」 |
+
+- 「당일 판정 정정」 없음 → `match_hypotheses` corrections 행 추가 안 함.
+- 리포트 수치 정정 없음 — Live xG의 「고메스 박스 밖 슛」은 WS 좌표로 기각했다(리포트의 「박스 안 오른발」이 맞다).
+
+### 미수행 + 사유(D+3로 넘김)
+
+- **크리스털 팰리스전 사전 회견**: 미게시(빌라 공식 뉴스 12-04 목록 · 검색 「Emery press conference Crystal Palace Kamara」 0건).
+- **Tanswell X 원문**: x.com 402. 회견 인용은 검색 스니펫으로만 확보 → confidence MEDIUM. 1874 월요일 Tanswell 쇼는 D+3 이후.
+- **모예스 회견 전문**: RTÉ·Grand Old Team 발췌만. 「tactical reasons」(전술적 이유) 원문은 미확보.
+- **에버턴 팬 채널 긴 영상**: Toffee TV 회견 리액션(1시간 · 49KNCvxSsxs) · Royal Blue 워치얼롱(2시간) · TOFFEE BLUECAST(1시간 19분)은 전사하지 않았다 — 짧은 두 편이 같은 결론이라 우선순위를 낮췄다.
+- `player_duties` 서사 추가는 하지 않았다(하우드-벨리스 RDM 서사는 쟁점 #86이 표본을 모은 뒤).
+
+### 구현 함의 — 사용자 판단 대기(정본 불변)
+
+- 하우드-벨리스 RDM은 **대인 마크 지시로 재현하지 않는다**(기각). 경기 프리셋 역할(딥라잉 · 홀딩 · 센터하프)은 여전히 쟁점 #86 표본 대기 — 팰리스전에 선발 RDM이면 2번째 표본이 된다.
+- 코너 수비 골키퍼 앞 블로커(쟁점 #29): 영상 4곳(UTV·1874·The Villans·Kelland)과 일본어 매체가 같은 장면을 지목했다. 게임 쪽 대응(코너 수비 대인/지역 · 니어포스트 배치)은 사용자 판단.
+
+출처: Tanswell X(https://x.com/J_Tanswell/status/2128262783196364952 · 스니펫) · My Old Man Said(https://myoldmansaid.com/unai-emery-boubacar-kamara-knee-everton/) · BBC Sport(Yahoo 전재 https://sports.yahoo.com/soccer/articles/aston-villa-2-1-everton-232743862.html) · avillafan(https://www.avillafan.com/41491/im-a-student-aston-villa-new-star-on-the-shocking-decision-on-him-in-everton-win/) · RTÉ(https://www.rte.ie/sport/soccer/2026/1203/1601573-he-has-to-step-up-moyes-takes-aim-at-obrien/) · Grand Old Team(https://www.grandoldteam.com/2026/12/03/david-moyes-everton-aston-villa-defeatdavid-moyes-everton-aston-villa-defeat/) · Balls.ie(https://balls.ie/football/jake-obrien-everton-aston-villa-david-moyes-668798) · Sonny Kelland(https://sonnyav.substack.com/p/a-masterclass-in-substitutions) · Rodger Armstrong(https://rodgerarmstrong677173.substack.com/p/roll-the-dice-just-once) · フットボールチャンネル(https://www.footballchannel.jp/2026/12/03/post1060609/) · ゲキサカ(Yahoo 전재 https://news.yahoo.co.jp/articles/7c4f1c7363cdf98b5dc3b88d3a1d75d8623c82f4) · L'essentiel(https://www.lessentiel.lu/fr/story/premier-league-brian-madjo-a-marque-un-but-decisif-avec-aston-villa-103678211) · RTBF(https://www.rtbf.be/article/un-premier-but-en-premier-league-memorable-une-madjer-de-brian-madjo-offre-la-victoire-a-aston-villa-contre-everton-11824749) · Flashscore PT/ES · Placar · 빌라 공식 뉴스 목록(https://www.avfc.co.uk/news).

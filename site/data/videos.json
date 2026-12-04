@@ -115,8 +115,165 @@
    "video_id": "FUBi0fY_IjQ"
   },
   {
+   "channel": "Live xG",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-04] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 576,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "7′ 한 코너에서 헤더 3번 = xG 0.8(같은 장면) → ✔ 리포트 에버턴 세트피스 xG 1.29와 같은 방향",
+    "후반 xGOT 빌라 1.48 vs 에버턴 0.1 → ◐ FotMob 경기 전체 xGOT 1.48 · 1.10(후반 분리값은 미보유)",
+    "부엔디아 45분 기대 도움 0.46 · 팀 최고 → 출처 미표기(실측 대조 미수행)",
+    "고메스 「from outside the box」(박스 밖에서) → ✘ WS (85.7, 45.5) BoxCentre · 발리"
+   ],
+   "kind": "전술분석",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-03",
+   "published_approx": 0,
+   "report_id": 74,
+   "summary": "Live xG의 xG 해설(6분). 결론은 「xG에서 졌지만 이긴 이유」다 — 에버턴 2.18 vs 빌라 1.77이지만 에버턴 0.8은 7′ 한 코너의 연속 헤더 세 번(같은 장면이라 독립 기회가 아님)이고, 후반 유효 슈팅 xGOT는 빌라 1.48 vs 에버턴 0.1이었다. 하프타임 교체 중 하나는 강제(카마라 무릎 통증 → 부엔디아), 하나는 하우드-벨리스↔알리송이며 하우드-벨리스는 「stepped into midfield for long spells」(오랫동안 중원으로 올라섰다), 부엔디아는 45분 만에 기대 도움 0.46으로 빌라 최고였다고 짚는다. ⚠️ 고메스 동점골을 「from outside the box」(박스 밖에서)라고 했지만 WS 슈팅 좌표는 (85.7, 45.5) · BoxCentre로 박스 안이다.",
+   "team_code": "AVL",
+   "title": "Villa Lost the xG. So How Did They Win? | Aston Villa 2-1 Everton",
+   "transcript_path": "reports/transcripts/9g_CEmi_Apg.en.md",
+   "url": "https://www.youtube.com/watch?v=9g_CEmi_Apg",
+   "video_id": "9g_CEmi_Apg"
+  },
+  {
+   "channel": "Royal Blue: Everton FC",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-04] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 578,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "53′ 바리 헤더 실축 = 전환점 → ✔ xG 0.49 · 교체 뒤 에버턴 유일한 큰 기회",
+    "모예스 교체 「tactical reasons」(전술적 이유) · 25분간 오른쪽 풀백 4명 → 모예스 회견 원문은 미확보(2차 전언)",
+    "하우드-벨리스 = 듀스버리-홀 맨마킹 → ✘ 실측 불일치(46–60′ 터치 줄지 않음)"
+   ],
+   "kind": "상대팀",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-03",
+   "published_approx": 0,
+   "report_id": 74,
+   "summary": "에버턴 팬 채널 Royal Blue의 경기 다음날 토크(28분 · Ian Croll · Connor O'Neill · 상대 관점). 모예스가 회견에서 오브라이언을 공개 비판한 것을 놓고 토론한다. 전반 에버턴이 앞섰지만 53′ 바리 헤더 실축이 전환점이었고, 동점골 전부터 빌라 압박이 쌓였다는 데 동의한다. 모예스는 회견에서 교체가 「tactical reasons to combat how Villa play」(빌라 플레이에 대응한 전술적 이유)였다고 했다고 전하지만, 25분 사이 오른쪽 풀백이 네 번 바뀐 것이 형태를 무너뜨렸다고 비판한다. 듀스버리-홀은 전반 「absolutely outstanding」(완전히 압도적)이었고 하우드-벨리스가 그를 「basically man mark」(사실상 맨마킹)하러 들어왔다고 말한다 — 이 맨마킹 서술은 실측과 맞지 않는다(46–60′ 듀스버리-홀 터치 분당 0.86 · 전반 0.82).",
+   "team_code": "AVL",
+   "title": "David Moyes CALLS OUT Everton Stars After Aston Villa defeat!",
+   "transcript_path": "reports/transcripts/PcWsGchVSBM.en.md",
+   "url": "https://www.youtube.com/watch?v=PcWsGchVSBM",
+   "video_id": "PcWsGchVSBM"
+  },
+  {
+   "channel": "The Villans",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-04] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 577,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "rdm_man_mark_opp_10",
+     "field_kr": "3선 대인 마크",
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "「let's actually just stick a man on him」(아예 한 명을 붙이자 · auto-caption)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "RDM man-marks opponent's left-sided No.10 (Dewsbury-Hall)",
+     "value_kr": "RDM이 상대 왼쪽 10번(듀스버리-홀)을 전담 마크",
+     "verdict": "REJECTED",
+     "verdict_note": "실측 불일치 — WS 듀스버리-홀 터치 분당 전반 0.82 → 46–60′ 0.86(줄지 않음) → 60–74′ 0.43 · 하우드-벨리스와 직접 경합 1회 · 하우드-벨리스 위치는 같은 쪽(빌라 오른쪽, 좌우 34) 구역 배치. 재판정 조건: 하우드-벨리스 RDM 다음 출전에서 상대 핵심 미드필더 터치가 출전 구간에 30% 이상 줄면 다시 본다(쟁점 #86과 함께)"
+    },
+    {
+     "axis": "limit",
+     "field": "corner_gk_screen",
+     "field_kr": "코너 수비 · 골키퍼",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 29,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "세트피스 허용 억제와 득점 경로",
+      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "「why are we not getting this player away from Suzuki?」(왜 이 선수를 스즈키에게서 떼어내지 않나 · auto-caption)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "Nobody clears the opponent standing on Suzuki at corners",
+     "value_kr": "코너 때 스즈키 앞에 선 상대를 떼어내는 선수가 없다",
+     "verdict": "HELD",
+     "verdict_note": "장면은 실측과 일치(7′ 바리가 스즈키 앞) · 게임 코너 수비 설정에 골키퍼 앞 블로커 대응 항목 없음. 재판정 조건: 쟁점 #29 표본 누적 뒤 코너 수비(대인/지역) 판단"
+    }
+   ],
+   "key_points": [
+    "하우드-벨리스 = 듀스버리-홀 전담 마크 주장: 「let's actually just stick a man on him」(아예 한 명을 붙이자) → ✘ 46–60′ 듀스버리-홀 터치 분당 0.86(전반 0.82) · 직접 경합 1 · 감소는 60′ 이후(0.43)",
+    "카마라 전반 고전 · 위치가 전보다 높아 노출: 「he's so advanced now in that midfield」(이제 중원에서 너무 높이 선다) → 판정 보류(시즌 위치 비교 미수행)",
+    "카마라가 빠지자 고메스 활성: 「He was absolutely thriving once Kamara went off」(카마라가 나가자 완전히 살아났다) → ✔ D+1 실측 고메스 앞뒤 52.3 → 59.8과 같은 방향",
+    "코너 실점 = 스즈키 앞 블로커 방치 + 스즈키 책임 → ✔ 7′ 실점 장면(바리가 스즈키 앞에 섬 · 일본어 매체도 같은 서술) · 쟁점 #29",
+    "맥긴 오른쪽 이동이 캐시와의 조합을 살렸다 → ✔(D+1 캐시 폭 일치)"
+   ],
+   "kind": "경기반응",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-03",
+   "published_approx": 0,
+   "report_id": 74,
+   "summary": "The Villans 경기 후 패널(38분 · 진행 + Jay·Matt·Joe). 결론은 「후반 교체가 판을 뒤집었다」이며 세 가지를 짚는다. ① 하우드-벨리스를 에버턴의 가장 위험한 선수 듀스버리-홀에게 붙였다 — 「let's actually just stick a man on him」(아예 한 명을 붙이자) — 에메리가 이런 대인 대응을 한 건 처음 본다고 말한다. ② 카마라는 전반 듀스버리-홀·그릴리시에게 계속 벗겨졌고, 올 시즌 위치가 전보다 앞으로 올라가 「green grass around him」(주변에 빈 공간)이 많아져 약점이 드러난다고 본다. 카마라가 빠지자 고메스가 살아났다는 데 패널이 동의한다. ③ 코너 실점은 스즈키 앞 상대 선수를 아무도 떼어내지 않은 구조 문제이자 스즈키 본인의 책임이라고 본다. 실측 대조(WS 1983839): 듀스버리-홀 터치는 전반 37(분당 0.82) → 46–60′ 12(0.86) → 60–74′ 6(0.43) → 74′~ 14로, 교체 직후 15분에는 줄지 않았다. 하우드-벨리스와 직접 경합한 장면은 1번뿐이다. ⇒ 「전담 마크로 지웠다」는 실측과 맞지 않고, 같은 쪽(빌라 오른쪽) 구역을 맡은 배치로 읽는 게 맞다. 맥긴 오른쪽 이동이 캐시와의 조합을 살렸다는 서술은 D+1 판정(◐ 캐시 폭 ✔)과 같다.",
+   "team_code": "AVL",
+   "title": "What Has Happend To Kamara, Coming Of Age Gomes & Suzuki Accountability",
+   "transcript_path": "reports/transcripts/IKnsjembwes.en.md",
+   "url": "https://www.youtube.com/watch?v=IKnsjembwes",
+   "video_id": "IKnsjembwes"
+  },
+  {
    "channel": "UTV | Aston Villa Fan Channel",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 574,
    "impl_claims": [
     {
@@ -228,6 +385,90 @@
    "video_id": "bUreRswVGyQ"
   },
   {
+   "channel": "talkSPORT",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-04] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 575,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "rdm_man_mark_opp_10",
+     "field_kr": "3선 대인 마크",
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "「It was sort of a role that he had to take on man marking Dewsbury-Hall」(듀스버리-홀을 맨마킹하는 역할을 맡아야 했다 · auto-caption · 진행자 발언)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "RDM man-marks Dewsbury-Hall",
+     "value_kr": "RDM이 듀스버리-홀을 전담 마크",
+     "verdict": "REJECTED",
+     "verdict_note": "실측 불일치 — WS 듀스버리-홀 터치 분당 전반 0.82 → 46–60′ 0.86 · 하우드-벨리스와 직접 경합 1회. 재판정 조건: 하우드-벨리스 RDM 다음 출전에서 상대 핵심 미드필더 터치가 30% 이상 줄면 다시 본다"
+    }
+   ],
+   "key_points": [
+    "하우드-벨리스 = 듀스버리-홀 맨마킹 → ✘ 실측 불일치",
+    "카마라 부상 뒤 하락 → 판정 보류(시즌 추세 비교 미수행)",
+    "그릴리시가 캐시를 괴롭혔다 → 미대조"
+   ],
+   "kind": "경기반응",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-03",
+   "published_approx": 0,
+   "report_id": 74,
+   "summary": "talkSPORT 아그본라허·매터페이스의 경기 다음날 라디오 반응(18분 · 빌라 부분은 앞 10분). 하프타임 교체에 「shocked everyone」(모두를 놀라게 했다)고 하면서, 카마라는 「not been the Kamara of old after his latest injury」(최근 부상 뒤 예전 카마라가 아니다), 하우드-벨리스는 듀스버리-홀 「man marking」(맨마킹) 역할을 맡아 경기를 바꿨다고 본다. 마조 뒤꿈치 골과 에메리의 마조 육성 발언을 소개하고, 그릴리시가 캐시를 「ran ragged」(녹초로 만들었다)고 평한다. 맨마킹 주장은 실측과 맞지 않는다(46–60′ 듀스버리-홀 터치 분당 0.86 · 직접 경합 1).",
+   "team_code": "AVL",
+   "title": "\"GOT EVERY ATTRIBUTE!\" Gabby Agbonlahor REACTS to Brian Madjo's CLASSY FINISH for Aston Villa!",
+   "transcript_path": "reports/transcripts/3EgGVEY3TUM.en.md",
+   "url": "https://www.youtube.com/watch?v=3EgGVEY3TUM",
+   "video_id": "3EgGVEY3TUM"
+  },
+  {
+   "channel": "The Toffee Blues - Everton Fan Channel",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-04] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 579,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "에메리 하프타임 두 장 vs 모예스 67′ 수비적 교체 — 「the difference between the two managers and their approach to game management」(두 감독의 경기 관리 차이) → ✔ 교체 시각 일치(67′ 킨·암스트롱 · 74′ 마조 · 75′ 결승골)",
+    "전반 듀스버리-홀 = 에버턴의 엔진 → ✔ 전반 터치 37 · 패스 20/27",
+    "⚠️ 「Harvey Barnes for Alisson」(알리송 대신 하비 반스) = 착오(실제 하우드-벨리스·부엔디아)"
+   ],
+   "kind": "상대팀",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-02",
+   "published_approx": 0,
+   "report_id": 74,
+   "summary": "에버턴 팬 채널 The Toffee Blues의 경기 후 리액션(13분 · 상대 관점). 전반 에버턴은 물러앉은 게 아니라 역습 위주로 위협적이었고 듀스버리-홀이 「the motor in that Everton side」(에버턴의 엔진)였다고 본다. 핵심 비판은 두 감독의 경기 관리 차이다 — 에메리는 하프타임 두 장으로 흐름을 바꿨고, 모예스는 1-1이 된 뒤(67′) 메이틀랜드-나일스·해크니를 빼고 킨·암스트롱을 넣어 수비적으로 갔다가 곧 결승골을 내줬다. 동점골은 램지(자막 「Jacob Ramsey」(제이컵 램지))의 헤더가 상대에게 간 장면에서 나왔다고 서술한다. ⚠️ 하프타임 교체를 「Harvey Barnes for Alisson」(알리송 대신 하비 반스)라고 말한 대목은 화자 착오 또는 자막 오인식이다(실제 하우드-벨리스·부엔디아).",
+   "team_code": "AVL",
+   "title": "WHAT WAS MOYES DOING? | ASTON VILLA 2-1 EVERTON | MATCH REACTION",
+   "transcript_path": "reports/transcripts/bS7GsxpjyJw.en.md",
+   "url": "https://www.youtube.com/watch?v=bS7GsxpjyJw",
+   "video_id": "bS7GsxpjyJw"
+  },
+  {
    "channel": "UTV | Aston Villa Fan Channel",
    "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 572,
@@ -327,6 +568,49 @@
    "transcript_path": "reports/transcripts/mEG1MA-Nj9s.en.md",
    "url": "https://www.youtube.com/watch?v=mEG1MA-Nj9s",
    "video_id": "mEG1MA-Nj9s"
+  },
+  {
+   "channel": "Footy Post-Game Hub",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-04] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 580,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "「The structure is everything」(구조가 전부다) — 멘털·감정 통제·전술·개인 자신감",
+    "마무리 국면 진단: 박스 진입 뒤 최종 동작 부족",
+    "홈 1승 · 서포터 응원 요청 → 경기 후 「not having our fortress」(요새가 없다)와 이어짐",
+    "선발·역할 언급 없음"
+   ],
+   "kind": "감독회견",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-01",
+   "published_approx": 0,
+   "report_id": 74,
+   "summary": "에메리의 에버턴전 **경기 전** 회견(12-01 보디무어 히스 · 12분). 4연속 무승부를 놓고 「we are lack of some improves about the details」(디테일에서 개선이 부족하다)며, 박스에 들어가고도 마무리 국면(최종 패스·파이널 서드 점유)을 살리지 못한다고 진단한다. 「The structure is everything」(구조가 전부다)라며 구조 안에 멘털·감정 통제·전술·개인 자신감이 다 들어 있다고 말한다. 홈 1승뿐인 점을 인정하고 서포터의 응원을 요청했다. 선발·역할·하우드-벨리스 미드필더 기용 언급은 없다 — 이 경기의 전술 판정 근거는 아니고 맥락 자료다.",
+   "team_code": "AVL",
+   "title": "WE ONLY WON ONE MATCH AT HOME... WE NEED OUR SUPPORTERS TO PUSH US! | Aston Villa vs Everton (게시 2026-12-01 · 12분 · 에메리 경기 전 회견(보디무어 히스) · auto-caption · 에버턴전 D+2 수집 2026-12-04)",
+   "transcript_path": "reports/transcripts/d883nWpG6no.en.md",
+   "url": "https://www.youtube.com/watch?v=d883nWpG6no",
+   "video_id": "d883nWpG6no"
   },
   {
    "channel": "Talking Town #ITFC",
@@ -41506,8 +41790,14 @@
   ],
   "74": [
    573,
+   576,
+   578,
+   577,
    574,
-   572
+   575,
+   579,
+   572,
+   580
   ]
  },
  "issues": [
