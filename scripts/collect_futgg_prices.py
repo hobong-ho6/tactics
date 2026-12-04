@@ -206,7 +206,11 @@ FW_SNIPPET = r"""window.__fwPrices = {progress: 0}; (async () => {
     const r = await fetch(path);
     if (!r.ok) return null;
     const h = (await r.text()).replace(/\\"/g, '"');
-    const id = h.match(/"sku":"(\d+)","mpn":"(\d+)"/);          // sku = FUTWIZ line_id · mpn = EA 아이템 id
+    // sku = FUTWIZ line_id · mpn = EA 아이템 id. ⚠️ 2026-12-04 FUTWIZ가 JSON-LD에서 sku/mpn을 뺐다(213장 전부 NOTFOUND) —
+    //    그때는 RSC 선수 객체의 line_id + definitionid(= EA 아이템 id · 특별 카드 50544067 실측 일치)로 읽는다.
+    let id = h.match(/"sku":"(\d+)","mpn":"(\d+)"/);
+    if (!id) { const a = h.match(/"player":\{"line_id":(\d+),/), b = h.match(/"definitionid":(\d+)/);
+               if (a && b) id = [null, a[1], b[1]]; }
     if (!id) return null;
     const m = h.match(new RegExp('"prices":\\{"console":(\\{"line_id":' + id[1] + ',[^}]*\\}),"pc":'));
     const p = m ? JSON.parse(m[1]) : {};
