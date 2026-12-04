@@ -2821,14 +2821,14 @@
    "verdict": "applied"
   },
   {
-   "alt_style": "Maestro",
+   "alt_style": "Artist",
    "club_player_id": 31,
-   "reason_kr": "Ground Wire 완료(OVR 86) 뒤 CDM 딥라잉(로밍) 자리 — Powerhouse 72(시야 제외 45) · 홀딩 66 겸용 1위. 시야 작용 근거가 없어 패스·볼 다루기 우선이면 Maestro(57 · 시야 제외 48)",
+   "reason_kr": "사용자 적용 2026-12-05 「우선 마에스트로 적용함」 — 드리블·패스 함께 올리기 목적(패스 +18·드리블 +15 · 볼컨트롤 81→87). 두 축 최대는 Artist(+27·+21) · 수비 보너스 0",
    "report": null,
    "reviewed": "2026-12-05",
    "role_id": "dm_dlp",
-   "style": "Powerhouse",
-   "verdict": "change"
+   "style": "Maestro",
+   "verdict": "applied"
   }
  ],
  "chem_signals": [
@@ -38053,7 +38053,7 @@
     "card_ovr": 65,
     "chem_extra": "{\"club\": 0, \"league\": 0, \"nation\": 0}",
     "chem_points": 3,
-    "chem_style_ea": 250,
+    "chem_style_ea": 259,
     "club": "Aston Villa",
     "current_attrs": "{\"가속\": 81, \"질주 속도\": 81, \"공격 위치 선정\": 62, \"결정력\": 44, \"슈팅력\": 61, \"중거리슛\": 61, \"발리 슛\": 48, \"페널티킥\": 45, \"시야\": 84, \"크로스\": 80, \"프리킥 정확도\": 70, \"짧은 패스\": 84, \"긴 패스\": 84, \"커브\": 80, \"민첩성\": 80, \"균형 감각\": 83, \"반응력\": 84, \"볼컨트롤\": 81, \"드리블\": 80, \"침착\": 84, \"차단력\": 84, \"헤딩 정확도\": 82, \"수비 위치 선정\": 84, \"스탠딩 태클\": 83, \"슬라이딩 태클\": 85, \"점프\": 84, \"체력\": 86, \"힘\": 86, \"공격성\": 86, \"다이빙\": 13, \"핸들링\": 9, \"킥\": 8, \"포지셔닝\": 12, \"반사신경\": 12}",
     "current_ovr": 86,
@@ -93208,7 +93208,7 @@
     "card_art": "{\"frames\": [\"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/rarities-level-1-large/0.79b2a5aa3902a8b057f4acb6326065a1ec863510cce00fc702328e28451cb6c7.png\", \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/rarities-level-2-large/0.c17401f46193bac8fa70fc57cf2b3cfd322bf982152ec613f327934236667fb1.png\", \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/rarities-level-3-large/0.2bc4206d6031a959b4077ff2003606fe684cdf8f9de7138063ea96999d762785.png\"], \"render\": \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/player-item/27-82350.99d5a289b1da0fd45113f780ead1138fbfb96d5a11aacf2bb5babda33fb8533a.webp\", \"nation\": \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=80/2027/nation/14.78390863cddfae30b0df1723f63159b6dc1c09e4ecde31080b60ba3b9bee500e.png\", \"league\": \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=80/2027/league/13.c4f460c893b66c36c0bcd7b29919107d36f618772343eaedb21f946f16d80c96.png\", \"club\": \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=80/2027/club/2.0bf2cc2dd4effd284372989a5c226c74773c10050fcee391a5244c53dd7bc123.png\", \"text\": [\"3e281c\", \"1e252a\", \"2d2410\"], \"line\": [\"e6a46b\", \"c1c4cf\", \"e1be5d\"], \"rarity_ea\": 0, \"rarity\": \"Rare\", \"name\": \"George Hemmings\", \"pos\": \"CDM\", \"dyn\": false, \"card\": \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/player-item-card/27-82350.98d9e2034624091f18a97d4e88752d0ee416f0f82f62ce4241d6a810586802de.webp\"}",
     "card_image_url": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-82350.052851cfddef53c8aedaf3908452e7d67d3746d857e724814afe395fda801d3b.webp",
     "chem_points": 3,
-    "chem_style_ea": 250,
+    "chem_style_ea": 259,
     "club_player_id": 31,
     "evo_levels": 19,
     "evo_names": "Future Stars Regular Badge,Zoomaestro,Center Spectre,Strings of Fate,Shadow Striker++,Ground Wire",
