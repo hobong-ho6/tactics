@@ -454,3 +454,103 @@
 - 코너 수비 골키퍼 앞 블로커(쟁점 #29): 영상 4곳(UTV·1874·The Villans·Kelland)과 일본어 매체가 같은 장면을 지목했다. 게임 쪽 대응(코너 수비 대인/지역 · 니어포스트 배치)은 사용자 판단.
 
 출처: Tanswell X(https://x.com/J_Tanswell/status/2128262783196364952 · 스니펫) · My Old Man Said(https://myoldmansaid.com/unai-emery-boubacar-kamara-knee-everton/) · BBC Sport(Yahoo 전재 https://sports.yahoo.com/soccer/articles/aston-villa-2-1-everton-232743862.html) · avillafan(https://www.avillafan.com/41491/im-a-student-aston-villa-new-star-on-the-shocking-decision-on-him-in-everton-win/) · RTÉ(https://www.rte.ie/sport/soccer/2026/1203/1601573-he-has-to-step-up-moyes-takes-aim-at-obrien/) · Grand Old Team(https://www.grandoldteam.com/2026/12/03/david-moyes-everton-aston-villa-defeatdavid-moyes-everton-aston-villa-defeat/) · Balls.ie(https://balls.ie/football/jake-obrien-everton-aston-villa-david-moyes-668798) · Sonny Kelland(https://sonnyav.substack.com/p/a-masterclass-in-substitutions) · Rodger Armstrong(https://rodgerarmstrong677173.substack.com/p/roll-the-dice-just-once) · フットボールチャンネル(https://www.footballchannel.jp/2026/12/03/post1060609/) · ゲキサカ(Yahoo 전재 https://news.yahoo.co.jp/articles/7c4f1c7363cdf98b5dc3b88d3a1d75d8623c82f4) · L'essentiel(https://www.lessentiel.lu/fr/story/premier-league-brian-madjo-a-marque-un-but-decisif-avec-aston-villa-103678211) · RTBF(https://www.rtbf.be/article/un-premier-but-en-premier-league-memorable-une-madjer-de-brian-madjo-offre-la-victoire-a-aston-villa-contre-everton-11824749) · Flashscore PT/ES · Placar · 빌라 공식 뉴스 목록(https://www.avfc.co.uk/news).
+
+## D+3 종결 (2026-12-05)
+
+**결론: 3일 추적을 닫는다. 당일 판정 정정 0 · H1~H4 유지 · 구현 주장 HELD 1건은 판정 불가로 넘김(쟁점 #29) · `status` = complete · 정본 변경 0.**
+- 새 자료 4건. 모두 당일·D+1·D+2 판정과 같은 방향이다.
+- 하나만 보강했다. **하우드-벨리스가 「보유 시 3백으로 내려섰다」는 서술(Roundtable)은 60′ 이후에만 맞다.** 역전 흐름을 만든 46–60′에는 내려서지 않았다. D+1 정정(H2 · 「60′ 이후 간헐적 하강」)과 같은 결과다 → obs #1191.
+- **카마라 교체는 무릎 통증 때문이었다고 확정됐다**(팰리스전 사전 회견). 전술 선택과 부상 예방이 겹친 교체다.
+- **스즈키 공중볼 문제에 감독 1차 진술이 처음 나왔다** — 쟁점 #29 근거 보강 → obs #1192.
+- 리포트 완료 조건 중 빠져 있던 **74′ 이후 교체 3명의 경기 처방**(고레츠카·마조·음바예)을 채웠다. 그래서 complete로 올렸다.
+
+### 새 자료(D+2 이후)
+
+| 자료 | 게시 | 종류 · 등급 | 쓴 것 |
+|---|---|---|---|
+| 빌라 공식 「Team news for Crystal Palace clash」 · BBC(Yahoo 전재) 「Emery on Kamara's fitness, Suzuki's lack of confidence and Palace」 | 12-04 | 감독 1차 발언(팰리스전 사전 회견) · 원문 열람 | 카마라 무릎 · 스즈키(아래) |
+| Roundtable — Dan Bardell 「Taylor Harwood-Bellis is earning the trust of Unai Emery」 | 12-03 | 전술 칼럼 · 원문 열람 | 「3백 하강」 서술 → WS 대조 |
+| Brit Brief 「Dewsbury-Hall key to Everton but Villa expose lack of Plan B」 | 12-05 | 에버턴 관점 칼럼(바이라인 없음) · 원문 열람 | 맨마킹 주장 반복 — 기각 유지 |
+| readastonvilla 「Taylor Harwood-Bellis Gives Aston Villa a New Midfield Option」 | 12-03 | 팬 블로그 · 검색 요약만 | 새 주장 없음(카마라 무릎 서술) |
+
+### 감독 발언 — 팰리스전 사전 회견 중 에버턴전 관련 대목만
+
+**카마라 교체 사유**(빌라 공식 · BBC 동일):
+- 「He had pain on his knee on Wednesday and we stopped him.」(수요일에 무릎 통증이 있어 멈추게 했다.)
+- 「But after, every check we did he is getting better.」(이후 검사마다 나아지고 있다.)
+- 경기 후 Sky 발언 「We needed someone like Boubacar Kamara. He had some pain in his knee.」(카마라 같은 선수가 필요했다. 무릎 통증이 있었다)와 맞는다. ⇒ H2의 교체 배경은 「준비된 RDM 대체(D+2 · Bogarde 공백)」 + 「카마라 무릎」이다.
+
+**스즈키**(BBC · 에버턴전을 명시하지는 않음 — 쟁점 #29 맥락으로만 쓴다):
+- 「players are disturbing him and in that moment, he has not been feeling confidence to catch the ball」(선수들이 그를 방해하고, 그 순간 공을 잡을 자신감을 못 느끼고 있다)
+- 「Now we have to avoid conceding goals, struggling by not protecting our keeper.」(이제 골키퍼를 보호하지 못해 실점하는 일을 피해야 한다)
+- 7′ 코너 실점(스즈키 펀칭이 짧았음)과 같은 축이다. 영상 4곳·일본어 매체가 지목한 「골키퍼 앞 블로커」(구현 주장 #1007)에 감독이 「보호」라는 말로 같은 문제를 인정했다.
+
+⚠️ 회견에서 하우드-벨리스·하프타임 교체·코너 수비 설계는 언급이 없었다(빌라 공식·BBC 모두).
+
+### 「3백 하강」 서술 대조 — WS 1983839
+
+Roundtable 「would drop in alongside Victor Lindelöf and Pau Torres, effectively giving Villa a back three」(린델뢰프·토레스 옆으로 내려와 사실상 3백을 만들었다).
+
+| 구간 | 하우드-벨리스 터치 | 자기 진영 깊은 곳(앞뒤 35 미만) | 그중 중앙(좌우 20~80) |
+|---|---|---|---|
+| 46–60′ | 14 | **0** | 0 |
+| 60–74′ | 12 | **6** | 5 |
+| 74′~ | 12 | 4 | 3 |
+
+- 후반 평균 앞뒤: 하우드-벨리스 47.7 · 린델뢰프 31.8 · 토레스 37.5 — 센터백보다 10~16 앞이다.
+- ⇒ **부분 일치**. 동점(60′) 뒤 수비 라인 옆으로 내려오는 장면은 있었다. 하지만 역전을 만든 15분은 3선이었다. H2 「3백이 아니라 3선」은 유지한다.
+- Brit Brief 「when opponents assign someone to man-mark him, they suddenly look short of ideas」(상대가 그에게 전담 마크를 붙이면 갑자기 아이디어가 바닥난다)는 아그본라허 주장의 반복이다. 새 실측 근거가 없어 obs #1190 기각을 유지한다.
+
+### 다국어(불변규칙 10) — 새 자료 0건
+
+| 언어 | 검색어 | 결과 |
+|---|---|---|
+| 스페인어(부엔디아 · 에메리) | 「Buendía Aston Villa Everton asistencia Madjo Emery cambio entretiempo」 | 이 경기 기사 0 — 옛 시즌 에버턴전만 나옴 |
+| 포르투갈어(고메스) | 「João Gomes Aston Villa gol Everton volante Emery Harwood-Bellis」 | Placar·Brasil em Folhas — D+2와 같은 내용(새 전술 서술 없음) |
+| 영어(에버턴 현지) | 「Moyes Everton Aston Villa tactical Dewsbury-Hall half-time Liverpool Echo analysis」 | Liverpool Echo 분석 미노출 · Brit Brief만 새로 나옴 |
+| 영어(Tanswell) | 「Tanswell Athletic Harwood-Bellis midfield Emery Everton analysis」 | The Athletic 경기 분석 기사 없음(X 전재만) |
+
+- 일본어·프랑스어(룩셈부르크·벨기에)는 D+2에 훑었고 이번에 새 게시를 찾지 못했다. 영어 검색 결과로만 확인 — 일본어·프랑스어 재검색은 하지 않았다(D+2 이후 1일 · 스즈키 회견 발언은 영어 1차 소스로 확보).
+
+### 판정 종결
+
+| 대상 | D+2 | D+3 최종 | 근거 · 다음 재판정 조건 |
+|---|---|---|---|
+| H1 하프타임 교체가 경기를 바꿨다 | 일치 | **일치 · 종결** | 새 자료 모두 같은 방향 |
+| H2 하우드-벨리스 3선 | 일치(D+1 정밀화) | **일치 · 종결** | 3백 하강은 60′ 이후만(obs #1191) · 카마라 무릎 확정(obs #1192) |
+| H3 기존 구조 복귀 | 부분 일치 | **부분 일치 · 종결** | 새 반론 없음 |
+| H4 마조 결승골 | 부분 일치 | **부분 일치 · 종결** | 새 자료 없음 |
+| 구현 주장 #1006·#1011 「듀스버리-홀 맨마킹」 | REJECTED | **REJECTED 유지** | Brit Brief는 반복 주장 · 실측 근거 없음 |
+| 구현 주장 #1007 「코너 때 골키퍼 앞 블로커」 | HELD(#29) | **HELD — 판정 불가로 넘김** | 장면은 실측 일치 · 감독도 「protecting our keeper」(골키퍼 보호) 인정. 그러나 게임 코너 수비 설정에 대응 항목이 없다. **재판정 조건: 쟁점 #29 — 팰리스전(12-05)부터 다음 3경기 코너 실점 장면에서 골키퍼 앞 방해가 반복되면 사용자 판단 항목으로 올린다** |
+
+- 「당일 판정 정정」 없음 → `match_hypotheses` corrections 행 추가 안 함. 리포트 수치 정정 없음.
+
+### 완료 판정 — `status` draft → **complete**
+
+| 조건(런북 §2-2) | 상태 |
+|---|---|
+| 필수 섹션 1~8 | ✅ |
+| 출전 선수 전원 선수 리포트 | ✅ 16/16 |
+| 경기 전용 팀 설정 | ✅ 4-2-3-1 Wide · 경기 전용 |
+| 선발 11명 역할·포커스 | ✅ 11 |
+| 교체 출전 처방 | ✅ 5/5 — 이번 회차에 3행 보충(아래) |
+| 게이트 | ✅ 전항 통과 |
+
+**보충한 교체 처방**(경기 한 판 재현용 · 시즌 정본과 분리 · 3명 모두 45분 미만이라 스탯 미반영 · 히트맵 커널만):
+
+| 선수 | 투입 | 자리 | 1위 | 2위 | 격차 | 메모 |
+|---|---|---|---|---|---|---|
+| 고레츠카 | 74′ 고메스 대신 | LDM | 홀딩/로밍 0.465 | 와이드 하프/수비 0.425 | 0.040 **무결정** | 리드 뒤 깊은 커버 |
+| 마조 | 74′ 잭슨 대신 | ST | 폴스9/공격 0.532 | 어드밴스드/지원 0.459 | 0.073 | 볼 소유 그리드 1위는 어드밴스드/지원 0.624 — 16분 표본이라 폴스9 1위는 과대 해석 금지 |
+| 음바예 | 85′ 만잠비 대신 | CAM | 섀도/공격 0.857 | 플레이메이커/균형 0.624 | 0.233 | 터치 2 · 표본 극히 짧음 |
+
+- 함께 돌린 보유/비보유 분리 적합 재계산(16행 · 같은 정의)은 역할·포커스를 바꾸지 않는다.
+
+### 구현 함의 — 사용자 판단 대기(정본 불변)
+
+1. **하우드-벨리스 RDM 서열(쟁점 #86)** — 「Bogarde 공백 + 카마라 무릎」 때 쓰는 대체다. 대인 마크 지시로 재현하지 않는다. 팰리스전 카마라 출전 여부와 RDM 선발이 다음 표본이다(에메리는 카마라 출전을 예상).
+2. **교체 후 형태** — 46′ 맥긴 RM · 만잠비 CAM · 부엔디아 LM 복귀가 효과를 냈다. 하프타임 교체 프리셋(알리송 대신 부엔디아 → 맥긴 오른쪽)을 따로 둘지는 사용자 판단.
+3. **리드 뒤 하강** — 75–82′ 빌라 PPDA 23.0 · 수비 액션 평균 높이 20.9로 내려앉았다(입스위치전과 같은 경향 · 이번엔 실점 없음). 리드 시 라인·압박 조정 여부는 사용자 판단(쟁점 #59).
+4. **코너 수비(쟁점 #29)** — 감독이 「골키퍼 보호」를 직접 인정했다. 게임 코너 수비 대인/지역·니어포스트 배치 변경은 사용자 판단.
+
+출처: 빌라 공식(https://www.avfc.co.uk/news/2026/december/04/prematch-team-news-for-palace-clash/) · BBC(Yahoo 전재 https://sports.yahoo.com/soccer/articles/emery-kamaras-fitness-suzukis-lack-151639440.html) · Roundtable(https://roundtable.io/sports/soccer/premier-league/aston-villa/news/taylor-harwood-bellis-is-earning-the-trust-of-unai-emery-at-aston-villa) · Brit Brief(https://britbrief.co.uk/sports/football/dewsbury-hall-key-to-everton-but-villa-expose-lack-of-plan-b.html) · readastonvilla(https://readastonvilla.com/2026/12/03/taylor-harwood-bellis-aston-villa-midfield/) · Sky 경기 후(https://www.skysports.com/football/news/13618388/aston-villa-2-1-everton-incredible-brian-madjo-strike-ends-villas-winless-run-with-premier-league-victory) · WS 1983839(reports/match-watch/data/2026-12-02-avl-ws-1983839.json).
