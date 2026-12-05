@@ -212,6 +212,10 @@ def main():
                                           "nation": m.get("extraNationChemistry") or 0})
             r["is_icon"] = 1 if m.get("isIcon") else 0
             r["is_hero"] = 1 if m.get("isHero") else 0
+            # ⭐ 히어로 카드는 fut.gg가 club을 null로 준다 — GG Club 싱크 행과 같은 「HERO」로 적는다
+            #    (2026-11-22 Šašić 손보충 · 12-05 Sturridge 재발 → 불변규칙 13으로 구조화 · G23 오탐 방지).
+            if r["is_hero"] and not r["club"]:
+                r["club"] = "HERO"
             r["card_image_url"] = m.get("cardImageUrl") or r["card_image_url"]
             # 합성용 자산(migration 049) — 심플 카드에는 6대 스탯·이름이 없어 우리가 직접 그릴 수 있다.
             r["simple_card_url"] = m.get("simpleCardImageUrl")
