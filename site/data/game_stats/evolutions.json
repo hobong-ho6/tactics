@@ -18418,7 +18418,7 @@
    "accelerate": "Controlled",
    "ea_item_id": 266866,
    "style_name": "Basic",
-   "vote_pct": 47.0
+   "vote_pct": 42.0
   },
   {
    "accelerate": "Controlled",
@@ -18436,7 +18436,7 @@
    "accelerate": "Controlled",
    "ea_item_id": 266866,
    "style_name": "Engine",
-   "vote_pct": 17.0
+   "vote_pct": 14.0
   },
   {
    "accelerate": "Controlled",
@@ -18496,7 +18496,7 @@
    "accelerate": "Controlled",
    "ea_item_id": 266866,
    "style_name": "Shadow",
-   "vote_pct": 29.0
+   "vote_pct": 28.0
   },
   {
    "accelerate": "Controlled",
@@ -35712,7 +35712,7 @@
     "club": "HERO",
     "current_attrs": "{\"가속\": 90, \"질주 속도\": 92, \"공격 위치 선정\": 89, \"결정력\": 89, \"슈팅력\": 87, \"중거리슛\": 82, \"발리 슛\": 83, \"페널티킥\": 79, \"시야\": 78, \"크로스\": 68, \"프리킥 정확도\": 74, \"짧은 패스\": 81, \"긴 패스\": 68, \"커브\": 68, \"민첩성\": 87, \"균형 감각\": 80, \"반응력\": 88, \"볼컨트롤\": 87, \"드리블\": 88, \"침착\": 86, \"차단력\": 22, \"헤딩 정확도\": 70, \"수비 위치 선정\": 24, \"스탠딩 태클\": 23, \"슬라이딩 태클\": 24, \"점프\": 77, \"체력\": 77, \"힘\": 76, \"공격성\": 62, \"다이빙\": 7, \"핸들링\": 15, \"킥\": 9, \"포지셔닝\": 5, \"반사신경\": 13}",
     "current_ovr": 86,
-    "current_playstyles": null,
+    "current_playstyles": "Power Shot, Low Driven Shot, Game Changer, Technical, Quick Step, Finesse Shot+",
     "current_roles_plus": "[]",
     "current_roles_plus_plus": "[135, 136, 137, 141, 142, 143, 144, 123, 124, 125, 126]",
     "current_six": "{\"PAC\": 91, \"SHO\": 86, \"PAS\": 75, \"DRI\": 87, \"DEF\": 28, \"PHY\": 74}",
@@ -35798,7 +35798,7 @@
     "club": "Udinese Calcio",
     "current_attrs": "{\"가속\": 77, \"질주 속도\": 84, \"공격 위치 선정\": 75, \"결정력\": 65, \"슈팅력\": 87, \"중거리슛\": 82, \"발리 슛\": 71, \"페널티킥\": 83, \"시야\": 82, \"크로스\": 87, \"프리킥 정확도\": 89, \"짧은 패스\": 90, \"긴 패스\": 84, \"커브\": 80, \"민첩성\": 78, \"균형 감각\": 81, \"반응력\": 87, \"볼컨트롤\": 87, \"드리블\": 81, \"침착\": 88, \"차단력\": 89, \"헤딩 정확도\": 81, \"수비 위치 선정\": 90, \"스탠딩 태클\": 89, \"슬라이딩 태클\": 86, \"점프\": 85, \"체력\": 83, \"힘\": 85, \"공격성\": 80, \"다이빙\": 5, \"핸들링\": 7, \"킥\": 14, \"포지셔닝\": 15, \"반사신경\": 9}",
     "current_ovr": 87,
-    "current_playstyles": null,
+    "current_playstyles": "Dead Ball, Pinged Pass, Jockey, Intercept, Anticipate",
     "current_roles_plus": "[]",
     "current_roles_plus_plus": "[112, 113, 148, 111]",
     "current_six": "{\"PAC\": 81, \"SHO\": 75, \"PAS\": 86, \"DRI\": 83, \"DEF\": 88, \"PHY\": 84}",
@@ -40829,7 +40829,7 @@
     "club": "SSC Napoli",
     "current_attrs": "{\"가속\": 92, \"질주 속도\": 85, \"공격 위치 선정\": 84, \"결정력\": 88, \"슈팅력\": 85, \"중거리슛\": 85, \"발리 슛\": 87, \"페널티킥\": 81, \"시야\": 88, \"크로스\": 83, \"프리킥 정확도\": 66, \"짧은 패스\": 88, \"긴 패스\": 80, \"커브\": 86, \"민첩성\": 91, \"균형 감각\": 88, \"반응력\": 86, \"볼컨트롤\": 90, \"드리블\": 88, \"침착\": 87, \"차단력\": 65, \"헤딩 정확도\": 56, \"수비 위치 선정\": 54, \"스탠딩 태클\": 58, \"슬라이딩 태클\": 49, \"점프\": 78, \"체력\": 87, \"힘\": 72, \"공격성\": 83, \"다이빙\": 13, \"핸들링\": 7, \"킥\": 13, \"포지셔닝\": 12, \"반사신경\": 12}",
     "current_ovr": 86,
-    "current_playstyles": null,
+    "current_playstyles": "Game Changer, Incisive Pass, Technical, First Touch, Quick Step",
     "current_roles_plus": "[]",
     "current_roles_plus_plus": "[128, 129, 130, 138, 139, 140, 127]",
     "current_six": "{\"PAC\": 88, \"SHO\": 86, \"PAS\": 85, \"DRI\": 89, \"DEF\": 57, \"PHY\": 78}",
@@ -95725,6 +95725,60 @@
     "red_cards": 0,
     "yellow_cards": 0
    },
+   "1407": {
+    "assists": 0,
+    "club_player_id": 1407,
+    "ga": 0.0,
+    "games_played": 0,
+    "goals": 0,
+    "is_captain": 0,
+    "is_in_active_squad": 0,
+    "is_untradeable": 1,
+    "kit_number": 0,
+    "lifetime_assists": 0,
+    "lifetime_games_played": 0,
+    "lifetime_goals": 0,
+    "number_of_owners": 1,
+    "pulled": "2026-12-05",
+    "red_cards": 0,
+    "yellow_cards": 0
+   },
+   "1408": {
+    "assists": 0,
+    "club_player_id": 1408,
+    "ga": 0.0,
+    "games_played": 0,
+    "goals": 0,
+    "is_captain": 0,
+    "is_in_active_squad": 0,
+    "is_untradeable": 1,
+    "kit_number": 0,
+    "lifetime_assists": 0,
+    "lifetime_games_played": 0,
+    "lifetime_goals": 0,
+    "number_of_owners": 1,
+    "pulled": "2026-12-05",
+    "red_cards": 0,
+    "yellow_cards": 0
+   },
+   "1409": {
+    "assists": 0,
+    "club_player_id": 1409,
+    "ga": 0.0,
+    "games_played": 0,
+    "goals": 0,
+    "is_captain": 0,
+    "is_in_active_squad": 0,
+    "is_untradeable": 1,
+    "kit_number": 0,
+    "lifetime_assists": 0,
+    "lifetime_games_played": 0,
+    "lifetime_goals": 0,
+    "number_of_owners": 1,
+    "pulled": "2026-12-05",
+    "red_cards": 0,
+    "yellow_cards": 0
+   },
    "143": {
     "assists": 1,
     "club_player_id": 143,
@@ -136954,8 +137008,8 @@
    "has_price": 1,
    "momentum": null,
    "platform": "ps5",
-   "price": 1200,
-   "pulled": "2026-11-23"
+   "price": 850,
+   "pulled": "2026-12-05"
   },
   "238389": {
    "has_price": 1,
@@ -136967,9 +137021,9 @@
   "238616": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
+   "platform": "ps5",
    "price": 650,
-   "pulled": "2026-12-04"
+   "pulled": "2026-12-05"
   },
   "238631": {
    "has_price": 1,
@@ -137142,9 +137196,9 @@
   "242516": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
+   "platform": "ps5",
    "price": 700,
-   "pulled": "2026-12-04"
+   "pulled": "2026-12-05"
   },
   "242629": {
    "has_price": 1,
@@ -137226,9 +137280,9 @@
   "243780": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
+   "platform": "ps5",
    "price": 650,
-   "pulled": "2026-12-04"
+   "pulled": "2026-12-05"
   },
   "243830": {
    "has_price": 1,
@@ -137429,9 +137483,9 @@
   "247103": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
+   "platform": "ps5",
    "price": 700,
-   "pulled": "2026-12-04"
+   "pulled": "2026-12-05"
   },
   "247159": {
    "has_price": 1,
@@ -137828,9 +137882,9 @@
   "256079": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
-   "price": 5000,
-   "pulled": "2026-12-04"
+   "platform": "ps5",
+   "price": 3400,
+   "pulled": "2026-12-05"
   },
   "256118": {
    "has_price": 1,
@@ -137870,23 +137924,23 @@
   "256630": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
-   "price": 6600,
-   "pulled": "2026-12-04"
+   "platform": "ps5",
+   "price": 3500,
+   "pulled": "2026-12-05"
   },
   "256769": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
+   "platform": "ps5",
    "price": 650,
-   "pulled": "2026-12-04"
+   "pulled": "2026-12-05"
   },
   "256903": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
+   "platform": "ps5",
    "price": 650,
-   "pulled": "2026-12-04"
+   "pulled": "2026-12-05"
   },
   "256948": {
    "has_price": 1,
@@ -137926,9 +137980,9 @@
   "257279": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
+   "platform": "ps5",
    "price": 700,
-   "pulled": "2026-12-04"
+   "pulled": "2026-12-05"
   },
   "257289": {
    "has_price": 1,
@@ -137940,16 +137994,16 @@
   "257400": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
+   "platform": "ps5",
    "price": 650,
-   "pulled": "2026-12-04"
+   "pulled": "2026-12-05"
   },
   "257534": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
-   "price": 2500,
-   "pulled": "2026-12-04"
+   "platform": "ps5",
+   "price": 1800,
+   "pulled": "2026-12-05"
   },
   "257889": {
    "has_price": 0,
@@ -137982,16 +138036,16 @@
   "258371": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
+   "platform": "ps5",
    "price": 650,
-   "pulled": "2026-12-04"
+   "pulled": "2026-12-05"
   },
   "258437": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
+   "platform": "ps5",
    "price": 650,
-   "pulled": "2026-12-04"
+   "pulled": "2026-12-05"
   },
   "258464": {
    "has_price": 1,
@@ -138003,9 +138057,9 @@
   "258498": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
+   "platform": "ps5",
    "price": 650,
-   "pulled": "2026-12-04"
+   "pulled": "2026-12-05"
   },
   "258615": {
    "has_price": 1,
@@ -138052,9 +138106,9 @@
   "259307": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
+   "platform": "ps5",
    "price": 650,
-   "pulled": "2026-12-04"
+   "pulled": "2026-12-05"
   },
   "259356": {
    "has_price": 1,
@@ -138066,9 +138120,9 @@
   "259516": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
+   "platform": "ps5",
    "price": 650,
-   "pulled": "2026-12-04"
+   "pulled": "2026-12-05"
   },
   "259583": {
    "has_price": 1,
@@ -138136,9 +138190,9 @@
   "260247": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
-   "price": 850,
-   "pulled": "2026-12-04"
+   "platform": "ps5",
+   "price": 800,
+   "pulled": "2026-12-05"
   },
   "260264": {
    "has_price": 1,
@@ -138178,9 +138232,9 @@
   "260908": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
+   "platform": "ps5",
    "price": 650,
-   "pulled": "2026-12-04"
+   "pulled": "2026-12-05"
   },
   "261063": {
    "has_price": 1,
@@ -138311,9 +138365,9 @@
   "262859": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
-   "price": 700,
-   "pulled": "2026-12-04"
+   "platform": "ps5",
+   "price": 750,
+   "pulled": "2026-12-05"
   },
   "262865": {
    "has_price": 1,
@@ -138374,9 +138428,9 @@
   "263620": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
+   "platform": "ps5",
    "price": 650,
-   "pulled": "2026-12-04"
+   "pulled": "2026-12-05"
   },
   "263701": {
    "has_price": 1,
@@ -138416,9 +138470,9 @@
   "263964": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
+   "platform": "ps5",
    "price": 650,
-   "pulled": "2026-12-04"
+   "pulled": "2026-12-05"
   },
   "264173": {
    "has_price": 1,
@@ -138458,9 +138512,9 @@
   "264298": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
+   "platform": "ps5",
    "price": 650,
-   "pulled": "2026-12-04"
+   "pulled": "2026-12-05"
   },
   "264348": {
    "has_price": 1,
@@ -138507,9 +138561,9 @@
   "264738": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
-   "price": 550,
-   "pulled": "2026-12-04"
+   "platform": "ps5",
+   "price": 750,
+   "pulled": "2026-12-05"
   },
   "264763": {
    "has_price": 1,
@@ -138668,9 +138722,9 @@
   "265774": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
-   "price": 2800,
-   "pulled": "2026-12-04"
+   "platform": "ps5",
+   "price": 3300,
+   "pulled": "2026-12-05"
   },
   "265800": {
    "has_price": 1,
@@ -138731,16 +138785,16 @@
   "266032": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
-   "price": 700,
-   "pulled": "2026-12-04"
+   "platform": "ps5",
+   "price": 850,
+   "pulled": "2026-12-05"
   },
   "266039": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
+   "platform": "ps5",
    "price": 650,
-   "pulled": "2026-12-04"
+   "pulled": "2026-12-05"
   },
   "266127": {
    "has_price": 1,
@@ -138997,9 +139051,9 @@
   "270821": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
-   "price": 950,
-   "pulled": "2026-12-04"
+   "platform": "ps5",
+   "price": 750,
+   "pulled": "2026-12-05"
   },
   "270901": {
    "has_price": 1,
@@ -139102,9 +139156,9 @@
   "272449": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
+   "platform": "ps5",
    "price": 700,
-   "pulled": "2026-12-04"
+   "pulled": "2026-12-05"
   },
   "272607": {
    "has_price": 1,
@@ -139739,9 +139793,9 @@
   "50541306": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
+   "platform": "ps5",
    "price": 700,
-   "pulled": "2026-12-04"
+   "pulled": "2026-12-05"
   },
   "50541656": {
    "has_price": 1,
@@ -139795,9 +139849,9 @@
   "50557809": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
-   "price": 204000,
-   "pulled": "2026-12-04"
+   "platform": "ps5",
+   "price": 229000,
+   "pulled": "2026-12-05"
   },
   "50559444": {
    "has_price": 1,
@@ -139956,9 +140010,9 @@
   "50577752": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
-   "price": 95000,
-   "pulled": "2026-12-04"
+   "platform": "ps5",
+   "price": 104000,
+   "pulled": "2026-12-05"
   },
   "50577839": {
    "has_price": 0,
@@ -139970,9 +140024,9 @@
   "50580140": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
+   "platform": "ps5",
    "price": 15000,
-   "pulled": "2026-12-04"
+   "pulled": "2026-12-05"
   },
   "50582642": {
    "has_price": 1,
@@ -140033,9 +140087,9 @@
   "50588278": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
-   "price": 13750,
-   "pulled": "2026-12-04"
+   "platform": "ps5",
+   "price": 14250,
+   "pulled": "2026-12-05"
   },
   "50588551": {
    "has_price": 0,
@@ -140054,9 +140108,9 @@
   "50589048": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
-   "price": 15000,
-   "pulled": "2026-12-04"
+   "platform": "ps5",
+   "price": 18000,
+   "pulled": "2026-12-05"
   },
   "50589182": {
    "has_price": 1,
@@ -140068,9 +140122,9 @@
   "50590845": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
+   "platform": "ps5",
    "price": 650,
-   "pulled": "2026-12-04"
+   "pulled": "2026-12-05"
   },
   "50591227": {
    "has_price": 1,
@@ -140243,9 +140297,9 @@
   "50610776": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
-   "price": 468000,
-   "pulled": "2026-12-04"
+   "platform": "ps5",
+   "price": 362000,
+   "pulled": "2026-12-05"
   },
   "67179208": {
    "has_price": 1,
@@ -140257,9 +140311,9 @@
   "67308779": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
+   "platform": "ps5",
    "price": 14500,
-   "pulled": "2026-12-04"
+   "pulled": "2026-12-05"
   },
   "67319745": {
    "has_price": 1,
@@ -140446,9 +140500,9 @@
   "71651": {
    "has_price": 1,
    "momentum": null,
-   "platform": "futwiz-console",
-   "price": 6900,
-   "pulled": "2026-12-04"
+   "platform": "ps5",
+   "price": 8000,
+   "pulled": "2026-12-05"
   },
   "71671": {
    "has_price": 1,
@@ -142941,7 +142995,7 @@
     "awards_text": "[{\"name\": \"Silver Pack\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 2,
     "challenge_type": "BRICK_CHALLENGE",
-    "cheapest_price": 600,
+    "cheapest_price": 700,
     "chem_total": null,
     "description": "Exchange 2 Player Items with OVRs between 65 and 74.",
     "hidden_reason": null,
@@ -143021,7 +143075,7 @@
     "awards_text": "[{\"name\": \"Gold Pack\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 14,
     "challenge_type": "OPEN_CHALLENGE",
-    "cheapest_price": 2650,
+    "cheapest_price": 2900,
     "chem_total": null,
     "description": "Exchange a full squad with OVRs between 65 and 74.",
     "hidden_reason": null,
@@ -143141,7 +143195,7 @@
     "awards_text": "[{\"name\": \"Gold Pack\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 20,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 600,
+    "cheapest_price": 660,
     "chem_total": null,
     "description": "Submit any silver or bronze Player Items from your collection.",
     "hidden_reason": null,
@@ -143161,7 +143215,7 @@
     "awards_text": "[{\"name\": \"35x Bronze Players Pack\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 22,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 683,
+    "cheapest_price": 700,
     "chem_total": null,
     "description": "Submit Player Items from Premier League.",
     "hidden_reason": null,
@@ -143201,7 +143255,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 23,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 2550,
+    "cheapest_price": 2468,
     "chem_total": null,
     "description": "Submit 500 Score to earn Rewards.",
     "hidden_reason": null,
@@ -143221,7 +143275,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 24,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 2255,
+    "cheapest_price": 2285,
     "chem_total": null,
     "description": "Submit 1,250 Score to earn Rewards.",
     "hidden_reason": null,
@@ -143241,7 +143295,7 @@
     "awards_text": "[{\"name\": \"Small Electrum Players Pack\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 25,
     "challenge_type": "OPEN_CHALLENGE",
-    "cheapest_price": 7150,
+    "cheapest_price": 7300,
     "chem_total": null,
     "description": "Exchange a squad with three leagues and two nations.",
     "hidden_reason": null,
@@ -143261,7 +143315,7 @@
     "awards_text": "[{\"name\": \"Large Electrum Players Pack\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 26,
     "challenge_type": "OPEN_CHALLENGE",
-    "cheapest_price": 4150,
+    "cheapest_price": 4100,
     "chem_total": null,
     "description": "Exchange a squad with four leagues and five nations.",
     "hidden_reason": null,
@@ -143281,7 +143335,7 @@
     "awards_text": "[{\"name\": \"Small Gold Players Pack\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 27,
     "challenge_type": "OPEN_CHALLENGE",
-    "cheapest_price": 6000,
+    "cheapest_price": 5900,
     "chem_total": null,
     "description": "Exchange a squad with five leagues and six nations.",
     "hidden_reason": null,
@@ -143301,7 +143355,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 47,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 2850,
+    "cheapest_price": 3140,
     "chem_total": null,
     "description": "Complete the Intro to Player SBCs to earn Squad Foundations Cristian Espinoza.",
     "hidden_reason": null,
@@ -143321,7 +143375,7 @@
     "awards_text": "[{\"name\": \"Bundesliga Bronze & Silver Players Pack\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 136,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 2110,
+    "cheapest_price": 2265,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -143341,7 +143395,7 @@
     "awards_text": "[{\"name\": \"GPFBL Bronze & Silver Players Pack\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 137,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 2110,
+    "cheapest_price": 2265,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -143361,7 +143415,7 @@
     "awards_text": "[{\"name\": \"Ligue 1 Bronze & Silver Players Pack\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 138,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 2110,
+    "cheapest_price": 2265,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -143381,7 +143435,7 @@
     "awards_text": "[{\"name\": \"Arkema PL Bronze & Silver Players Pack\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 139,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 2110,
+    "cheapest_price": 2265,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -143401,7 +143455,7 @@
     "awards_text": "[{\"name\": \"Premier League Bronze & Silver Players Pack\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 140,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 3535,
+    "cheapest_price": 3775,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -143421,7 +143475,7 @@
     "awards_text": "[{\"name\": \"Barclays WSL Bronze & Silver Players Pack\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 141,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 3535,
+    "cheapest_price": 3775,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -143441,7 +143495,7 @@
     "awards_text": "[{\"name\": \"LALIGA Bronze & Silver Players Pack\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 142,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 2560,
+    "cheapest_price": 2745,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -143461,7 +143515,7 @@
     "awards_text": "[{\"name\": \"Liga F Bronze & Silver Players Pack\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 143,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 2560,
+    "cheapest_price": 2745,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -143481,7 +143535,7 @@
     "awards_text": "[{\"name\": \"Serie A Bronze & Silver Players Pack\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 148,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 1425,
+    "cheapest_price": 1470,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -143501,7 +143555,7 @@
     "awards_text": "[{\"name\": \"ROSHN SL Bronze & Silver Players Pack\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 149,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 1425,
+    "cheapest_price": 1470,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -143521,7 +143575,7 @@
     "awards_text": "[{\"name\": \"MLS Bronze & Silver Players Pack\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 150,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 1425,
+    "cheapest_price": 1470,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -143541,7 +143595,7 @@
     "awards_text": "[{\"name\": \"NWSL Bronze & Silver Players Pack\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 151,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 1425,
+    "cheapest_price": 1470,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -143561,7 +143615,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 182,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 9975,
+    "cheapest_price": 10890,
     "chem_total": null,
     "description": "Earn the Liga F Player of the Month for October.",
     "hidden_reason": null,
@@ -143581,7 +143635,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 189,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 3528985,
+    "cheapest_price": 3888015,
     "chem_total": null,
     "description": "Earn the LALIGA Player of the Month for October.",
     "hidden_reason": null,
@@ -143601,7 +143655,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 212,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 12085,
+    "cheapest_price": 13195,
     "chem_total": null,
     "description": "Earn the Premier League Player of the Month for October.",
     "hidden_reason": null,
@@ -143621,7 +143675,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 213,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 8550,
+    "cheapest_price": 9320,
     "chem_total": null,
     "description": "Earn the Ligue 1 Player of the Month for October.",
     "hidden_reason": null,
@@ -143641,7 +143695,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 216,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 15675,
+    "cheapest_price": 17270,
     "chem_total": null,
     "description": "Earn the Serie A Player of the Month for October.",
     "hidden_reason": null,
@@ -143801,7 +143855,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 224,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 8550,
+    "cheapest_price": 9320,
     "chem_total": null,
     "description": "Earn the Bundesliga Player of the Month for October.",
     "hidden_reason": null,
@@ -143841,7 +143895,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 231,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 4960,
+    "cheapest_price": 5345,
     "chem_total": null,
     "description": "Earn a pack containing 5 Gold Player Items, rated 81 or higher.",
     "hidden_reason": null,
@@ -143861,7 +143915,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 232,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 6435,
+    "cheapest_price": 7015,
     "chem_total": null,
     "description": "Earn a pack containing 2 Gold Player Items, rated 84 or higher.",
     "hidden_reason": null,
@@ -143901,7 +143955,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 240,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 285000,
+    "cheapest_price": 314000,
     "chem_total": null,
     "description": "Earn a special Thunderstruck Icon Dunga.",
     "hidden_reason": null,
@@ -143921,7 +143975,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 242,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 183820,
+    "cheapest_price": 202330,
     "chem_total": null,
     "description": "Earn a special Thunderstruck Alphonso Davies.",
     "hidden_reason": null,
@@ -143941,7 +143995,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 262,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 255070,
+    "cheapest_price": 280830,
     "chem_total": null,
     "description": "Earn a Flashback Paulo Dybala celebrating his remarkable season for Juventus in 2019-2020.",
     "hidden_reason": null,
@@ -143961,7 +144015,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 274,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 170175,
+    "cheapest_price": 187465,
     "chem_total": null,
     "description": "Earn a special Thunderstruck João Félix.",
     "hidden_reason": null,
@@ -143981,7 +144035,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 275,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 68400,
+    "cheapest_price": 75260,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -144001,7 +144055,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 277,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 68400,
+    "cheapest_price": 75260,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -144021,7 +144075,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 278,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 68400,
+    "cheapest_price": 75260,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -144041,7 +144095,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 279,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 68400,
+    "cheapest_price": 75260,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -144061,7 +144115,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 280,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 68400,
+    "cheapest_price": 75260,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -144081,7 +144135,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 300,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 68400,
+    "cheapest_price": 75260,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -144101,7 +144155,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 310,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 68400,
+    "cheapest_price": 75260,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -144121,7 +144175,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 311,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 68400,
+    "cheapest_price": 75260,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -144141,7 +144195,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 302,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 8700,
+    "cheapest_price": 10355,
     "chem_total": null,
     "description": "Earn a special Thunderstruck Noa Lang.",
     "hidden_reason": null,
@@ -144161,7 +144215,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 303,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 11370,
+    "cheapest_price": 13475,
     "chem_total": null,
     "description": "Earn a special FC Heritage Seko Fofana.",
     "hidden_reason": null,
@@ -144181,7 +144235,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 306,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 89775,
+    "cheapest_price": 98910,
     "chem_total": null,
     "description": "Earn a special Thunderstruck Julián Álvarez.",
     "hidden_reason": null,
@@ -144201,7 +144255,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 307,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 9345,
+    "cheapest_price": 10890,
     "chem_total": null,
     "description": "Earn a special Thunderstruck David Alaba.",
     "hidden_reason": null,
@@ -144221,7 +144275,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 308,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 22695,
+    "cheapest_price": 27230,
     "chem_total": null,
     "description": "Earn a special Thunderstruck Kerolin Nicoli.",
     "hidden_reason": null,
@@ -144241,7 +144295,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 309,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 17835,
+    "cheapest_price": 19575,
     "chem_total": null,
     "description": "Earn a special Thunderstruck Nestory Irankunda.",
     "hidden_reason": null,
@@ -144261,7 +144315,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 312,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 58390,
+    "cheapest_price": 64170,
     "chem_total": null,
     "description": "Earn a special Thunderstruck Rayan Cherki.",
     "hidden_reason": null,
@@ -144281,7 +144335,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 313,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 68400,
+    "cheapest_price": 75260,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -144301,7 +144355,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 314,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 68400,
+    "cheapest_price": 75260,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -144321,7 +144375,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 315,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 68400,
+    "cheapest_price": 75260,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -144341,7 +144395,7 @@
     "awards_text": "[{\"name\": \"Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 319,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 31350,
+    "cheapest_price": 34540,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -144361,7 +144415,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 316,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 58390,
+    "cheapest_price": 64170,
     "chem_total": null,
     "description": "Earn a special Thunderstruck Nico Williams.",
     "hidden_reason": null,
@@ -144381,7 +144435,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 317,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 24225,
+    "cheapest_price": 26590,
     "chem_total": null,
     "description": "Earn a Star Performer Arda Güler, celebrating his two assists in the latest UCL match against PSV.",
     "hidden_reason": null,
@@ -144401,7 +144455,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 318,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 11370,
+    "cheapest_price": 13475,
     "chem_total": null,
     "description": "Earn a special Thunderstruck Thomas Lemar.",
     "hidden_reason": null,
@@ -144421,7 +144475,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 321,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 10035,
+    "cheapest_price": 11865,
     "chem_total": null,
     "description": "Earn a pack containing 1 TOTW Player Item, rated 82 or higher, from TOTW 1 to 12.",
     "hidden_reason": null,
@@ -144441,7 +144495,7 @@
     "awards_text": "[{\"name\": \"Large Silver Players Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 322,
     "challenge_type": "OPEN_CHALLENGE",
-    "cheapest_price": 2800,
+    "cheapest_price": 3650,
     "chem_total": null,
     "description": "Exchange a squad themed around Olympique de Marseille and OGC Nice.",
     "hidden_reason": null,
@@ -144461,7 +144515,7 @@
     "awards_text": "[{\"name\": \"Small Gold Players Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 323,
     "challenge_type": "OPEN_CHALLENGE",
-    "cheapest_price": 2950,
+    "cheapest_price": 3750,
     "chem_total": null,
     "description": "Exchange a squad themed around SS Lazio and Bergamo Calcio.",
     "hidden_reason": null,
@@ -144481,7 +144535,7 @@
     "awards_text": "[{\"name\": \"Small Electrum Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 324,
     "challenge_type": "OPEN_CHALLENGE",
-    "cheapest_price": 3150,
+    "cheapest_price": 3800,
     "chem_total": null,
     "description": "Exchange a squad themed around Atlético de Madrid and Real Betis.",
     "hidden_reason": null,
@@ -144501,7 +144555,7 @@
     "awards_text": "[{\"name\": \"Large Mixed Electrum Players Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 325,
     "challenge_type": "OPEN_CHALLENGE",
-    "cheapest_price": 3700,
+    "cheapest_price": 4400,
     "chem_total": null,
     "description": "Exchange a squad themed around Chelsea and Liverpool.",
     "hidden_reason": null,
@@ -144521,7 +144575,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 329,
     "challenge_type": "OPEN_CHALLENGE",
-    "cheapest_price": 2600,
+    "cheapest_price": 2300,
     "chem_total": 17,
     "description": "Complete this challenge to earn a reward.",
     "hidden_reason": null,
@@ -144541,7 +144595,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 334,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 15840,
+    "cheapest_price": 18885,
     "chem_total": null,
     "description": "Earn the LALIGA Player of the Month for November.",
     "hidden_reason": null,
@@ -144561,7 +144615,7 @@
     "awards_text": "[{\"name\": \"Yaya Touré\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 336,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 13350,
+    "cheapest_price": 15820,
     "chem_total": null,
     "description": "Complete this challenge to earn the 7-Match Loan version of PL Barclaysmen Icon Yaya Touré.",
     "hidden_reason": null,
@@ -144581,7 +144635,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 337,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 64080,
+    "cheapest_price": 77140,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -144601,7 +144655,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 338,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 64080,
+    "cheapest_price": 77140,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -145730,7 +145784,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn a special Thunderstruck Nestory Irankunda.",
-    "end_time": "2026-12-05T18:00:01.202399Z",
+    "end_time": "2026-12-05T18:00:01.115333Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Nestory Irankunda",
@@ -145744,7 +145798,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn a special Thunderstruck Rayan Cherki.",
-    "end_time": "2026-12-05T18:00:01.221764Z",
+    "end_time": "2026-12-05T18:00:01.123231Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Rayan Cherki",
@@ -145758,7 +145812,7 @@
     "category": "upgrades",
     "challenges_count": 2,
     "description": "Complete these challenges to earn a total of 10 Bronze and 10 Silver Player Items from BL and GPFBL.",
-    "end_time": "2026-12-06T18:00:00.821791Z",
+    "end_time": "2026-12-06T18:00:00.796427Z",
     "is_expired": 0,
     "is_repeatable": 1,
     "name": "Bundesliga & Google Pixel Frauen-Bundesliga",
@@ -145772,7 +145826,7 @@
     "category": "upgrades",
     "challenges_count": 2,
     "description": "Complete these challenges to earn a total of 10 Bronze and 10 Silver Player Items from L1 and Arkema PL.",
-    "end_time": "2026-12-06T18:00:00.832478Z",
+    "end_time": "2026-12-06T18:00:00.808452Z",
     "is_expired": 0,
     "is_repeatable": 1,
     "name": "Ligue 1 & Arkema Première Ligue",
@@ -145786,7 +145840,7 @@
     "category": "upgrades",
     "challenges_count": 2,
     "description": "Complete these challenges to earn a total of 10 Bronze and 10 Silver Player Items from PL and WSL.",
-    "end_time": "2026-12-06T18:00:00.849183Z",
+    "end_time": "2026-12-06T18:00:00.819880Z",
     "is_expired": 0,
     "is_repeatable": 1,
     "name": "Premier League & Barclays WSL",
@@ -145800,7 +145854,7 @@
     "category": "upgrades",
     "challenges_count": 2,
     "description": "Complete these challenges to earn a total of 10 Bronze and 10 Silver Player Items from LL and LF.",
-    "end_time": "2026-12-06T18:00:00.859858Z",
+    "end_time": "2026-12-06T18:00:00.834391Z",
     "is_expired": 0,
     "is_repeatable": 1,
     "name": "LALIGA & Liga F",
@@ -145814,7 +145868,7 @@
     "category": "upgrades",
     "challenges_count": 2,
     "description": "Complete these challenges to earn a total of 10 Bronze and 10 Silver Player Items from Serie A & ROSHN Saudi League.",
-    "end_time": "2026-12-06T18:00:00.879487Z",
+    "end_time": "2026-12-06T18:00:00.842750Z",
     "is_expired": 0,
     "is_repeatable": 1,
     "name": "Serie A & ROSHN Saudi League",
@@ -145828,7 +145882,7 @@
     "category": "upgrades",
     "challenges_count": 2,
     "description": "Complete these challenges to earn a total of 10 Bronze and 10 Silver Player Items from MLS & NWSL.",
-    "end_time": "2026-12-06T18:00:00.890586Z",
+    "end_time": "2026-12-06T18:00:00.849461Z",
     "is_expired": 0,
     "is_repeatable": 1,
     "name": "MLS & NWSL",
@@ -145842,7 +145896,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn a special Thunderstruck Nico Williams.",
-    "end_time": "2026-12-06T18:00:01.238785Z",
+    "end_time": "2026-12-06T18:00:01.130742Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Nico Williams",
@@ -145856,7 +145910,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn a Star Performer Arda Güler, celebrating his two assists in the latest UCL match against PSV.",
-    "end_time": "2026-12-06T18:00:01.247432Z",
+    "end_time": "2026-12-06T18:00:01.144969Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Arda Güler",
@@ -145870,7 +145924,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn the LALIGA Player of the Month for October.",
-    "end_time": "2026-12-07T17:00:01.020783Z",
+    "end_time": "2026-12-07T17:00:00.963832Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "LALIGA POTM October",
@@ -145880,25 +145934,11 @@
     "url": "/sbc/players/27-128-laliga-potm-october/"
    },
    {
-    "awards_text": "[{\"name\": \"Gold Pack\", \"count\": 1, \"untradeable\": true}]",
-    "category": "challenges",
-    "challenges_count": 1,
-    "description": "Complete this challenge to earn a reward.",
-    "end_time": "2026-12-07T18:00:00.614907Z",
-    "is_expired": 0,
-    "is_repeatable": 0,
-    "name": "PL Barclaysmen Challenge 1",
-    "repeat_refresh_text": null,
-    "set_ea_id": 242,
-    "slug": "27-242-pl-barclaysmen-challenge-1",
-    "url": "/sbc/challenges/27-242-pl-barclaysmen-challenge-1/"
-   },
-   {
     "awards_text": "[{\"name\": \"2x 80+ Gold Players Pack\", \"count\": 1, \"untradeable\": true}]",
     "category": "upgrades",
     "challenges_count": 1,
     "description": "Earn a pack containing 2 Gold Player Items, rated 80 or higher.",
-    "end_time": "2026-12-07T18:00:00.919364Z",
+    "end_time": "2026-12-07T18:00:00.519882Z",
     "is_expired": 0,
     "is_repeatable": 1,
     "name": "2x 80+ Upgrade",
@@ -145908,25 +145948,25 @@
     "url": "/sbc/upgrades/27-157-2x-80-upgrade/"
    },
    {
-    "awards_text": "[{\"name\": \"David Alaba\", \"count\": 1, \"untradeable\": true}]",
-    "category": "players",
+    "awards_text": "[{\"name\": \"Gold Pack\", \"count\": 1, \"untradeable\": true}]",
+    "category": "challenges",
     "challenges_count": 1,
-    "description": "Earn a special Thunderstruck David Alaba.",
-    "end_time": "2026-12-07T18:00:01.166352Z",
+    "description": "Complete this challenge to earn a reward.",
+    "end_time": "2026-12-07T18:00:00.746979Z",
     "is_expired": 0,
     "is_repeatable": 0,
-    "name": "David Alaba",
+    "name": "PL Barclaysmen Challenge 1",
     "repeat_refresh_text": null,
-    "set_ea_id": 228,
-    "slug": "27-228-david-alaba",
-    "url": "/sbc/players/27-228-david-alaba/"
+    "set_ea_id": 242,
+    "slug": "27-242-pl-barclaysmen-challenge-1",
+    "url": "/sbc/challenges/27-242-pl-barclaysmen-challenge-1/"
    },
    {
     "awards_text": "[{\"name\": \"1 of 3 80+ Gold Player Pick\", \"count\": 1, \"untradeable\": true}]",
     "category": "upgrades",
     "challenges_count": 1,
     "description": "Earn 1 of 3 Gold Player Items, rated 80 or higher.",
-    "end_time": "2026-12-07T18:00:01.481482Z",
+    "end_time": "2026-12-07T18:00:00.869485Z",
     "is_expired": 0,
     "is_repeatable": 1,
     "name": "1 of 3 80+ Gold Player Pick",
@@ -145936,11 +145976,25 @@
     "url": "/sbc/upgrades/27-165-1-of-3-80-gold-player-pick/"
    },
    {
+    "awards_text": "[{\"name\": \"David Alaba\", \"count\": 1, \"untradeable\": true}]",
+    "category": "players",
+    "challenges_count": 1,
+    "description": "Earn a special Thunderstruck David Alaba.",
+    "end_time": "2026-12-07T18:00:01.095395Z",
+    "is_expired": 0,
+    "is_repeatable": 0,
+    "name": "David Alaba",
+    "repeat_refresh_text": null,
+    "set_ea_id": 228,
+    "slug": "27-228-david-alaba",
+    "url": "/sbc/players/27-228-david-alaba/"
+   },
+   {
     "awards_text": "[{\"name\": \"5x 81+ Gold Players Pack\", \"count\": 1, \"untradeable\": true}]",
     "category": "upgrades",
     "challenges_count": 1,
     "description": "Earn a pack containing 5 Gold Player Items, rated 81 or higher.",
-    "end_time": "2026-12-08T18:00:00.932356Z",
+    "end_time": "2026-12-08T18:00:00.872803Z",
     "is_expired": 0,
     "is_repeatable": 1,
     "name": "5x 81+ Upgrade",
@@ -145954,7 +146008,7 @@
     "category": "upgrades",
     "challenges_count": 1,
     "description": "Earn a pack containing 2 Gold Player Items, rated 84 or higher.",
-    "end_time": "2026-12-08T18:00:00.942961Z",
+    "end_time": "2026-12-08T18:00:00.884371Z",
     "is_expired": 0,
     "is_repeatable": 1,
     "name": "2x 84+ Upgrade",
@@ -145968,7 +146022,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn a special Thunderstruck Kerolin Nicoli.",
-    "end_time": "2026-12-08T18:00:01.177205Z",
+    "end_time": "2026-12-08T18:00:01.105621Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Kerolin Nicoli",
@@ -145982,7 +146036,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn a special Thunderstruck Thomas Lemar.",
-    "end_time": "2026-12-08T18:00:01.262762Z",
+    "end_time": "2026-12-08T18:00:01.153346Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Thomas Lemar",
@@ -145996,7 +146050,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn a special FC Heritage Seko Fofana.",
-    "end_time": "2026-12-09T18:00:01.139400Z",
+    "end_time": "2026-12-09T18:00:01.072576Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Seko Fofana",
@@ -146010,7 +146064,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn the Serie A Player of the Month for October.",
-    "end_time": "2026-12-10T13:00:01.057027Z",
+    "end_time": "2026-12-10T13:00:01.002879Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Serie A POTM October",
@@ -146024,7 +146078,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn the Bundesliga Player of the Month for October.",
-    "end_time": "2026-12-10T15:00:01.069129Z",
+    "end_time": "2026-12-10T15:00:01.019769Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Bundesliga POTM October",
@@ -146038,7 +146092,7 @@
     "category": "challenges",
     "challenges_count": 4,
     "description": "Complete challenges themed around this week's key matchups.",
-    "end_time": "2026-12-10T18:00:00.607338Z",
+    "end_time": "2026-12-10T18:00:00.736718Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Marquee Matchups",
@@ -146052,7 +146106,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn a special Thunderstruck Noa Lang.",
-    "end_time": "2026-12-10T18:00:01.128546Z",
+    "end_time": "2026-12-10T18:00:01.065447Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Noa Lang",
@@ -146066,7 +146120,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn the Premier League Player of the Month for October.",
-    "end_time": "2026-12-11T12:00:01.033009Z",
+    "end_time": "2026-12-11T12:00:00.976798Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Premier League POTM October",
@@ -146080,7 +146134,7 @@
     "category": "4",
     "challenges_count": 1,
     "description": "Earn a special Thunderstruck Icon Dunga.",
-    "end_time": "2026-12-11T18:00:00.583956Z",
+    "end_time": "2026-12-11T18:00:00.678746Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Dunga",
@@ -146094,7 +146148,7 @@
     "category": "upgrades",
     "challenges_count": 1,
     "description": "Earn a pack containing 1 TOTW Player Item, rated 82 or higher, from TOTW 1 to 12.",
-    "end_time": "2026-12-11T18:00:00.958391Z",
+    "end_time": "2026-12-11T18:00:00.912811Z",
     "is_expired": 0,
     "is_repeatable": 1,
     "name": "82+ TOTW 1-12 Upgrade",
@@ -146108,7 +146162,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn a Flashback Paulo Dybala celebrating his remarkable season for Juventus in 2019-2020.",
-    "end_time": "2026-12-11T18:00:01.094040Z",
+    "end_time": "2026-12-11T18:00:01.042324Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Paulo Dybala",
@@ -146122,7 +146176,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn a special Thunderstruck Julián Álvarez.",
-    "end_time": "2026-12-11T18:00:01.153344Z",
+    "end_time": "2026-12-11T18:00:01.085342Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Julián Álvarez",
@@ -146136,7 +146190,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn a special Thunderstruck Alphonso Davies.",
-    "end_time": "2026-12-12T18:00:01.084957Z",
+    "end_time": "2026-12-12T18:00:01.027033Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Alphonso Davies",
@@ -146150,7 +146204,7 @@
     "category": "4",
     "challenges_count": 5,
     "description": "Earn 1 of 2 Base Icon Player Item, between Marcel Desailly and Pepe. (see Reward Details)",
-    "end_time": "2026-12-13T18:00:00.627264Z",
+    "end_time": "2026-12-13T18:00:00.687201Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Base Icon Matchday Player Pick",
@@ -146164,7 +146218,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn a special Thunderstruck João Félix.",
-    "end_time": "2026-12-13T18:00:01.103769Z",
+    "end_time": "2026-12-13T18:00:01.051052Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "João Félix",
@@ -146178,7 +146232,7 @@
     "category": "4",
     "challenges_count": 3,
     "description": "Earn a special Thunderstruck Icon Roberto Baggio.",
-    "end_time": "2026-12-18T18:00:00.640893Z",
+    "end_time": "2026-12-18T18:00:00.702592Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Roberto Baggio",
@@ -146192,7 +146246,7 @@
     "category": "players",
     "challenges_count": 3,
     "description": "Build towards earning PL Barclaysmen Hero Kolo Touré, bundled with a 7-Match Loan PL Barclaysmen Icon Yaya Touré!",
-    "end_time": "2026-12-18T18:00:01.286479Z",
+    "end_time": "2026-12-18T18:00:01.168191Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Kolo Touré",
@@ -146206,7 +146260,7 @@
     "category": "4",
     "challenges_count": 4,
     "description": "Earn a special Thunderstruck Icon Philipp Lahm.",
-    "end_time": "2026-12-20T18:00:00.662211Z",
+    "end_time": "2026-12-20T18:00:00.709639Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Philipp Lahm",
@@ -146220,7 +146274,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn the Ligue 1 Player of the Month for October.",
-    "end_time": "2026-12-22T15:00:01.048937Z",
+    "end_time": "2026-12-22T15:00:00.993990Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Ligue 1 POTM October",
@@ -146234,7 +146288,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn the Liga F Player of the Month for October.",
-    "end_time": "2026-12-28T17:00:01.007353Z",
+    "end_time": "2026-12-28T17:00:00.945663Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Liga F POTM October",
@@ -146248,7 +146302,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn the LALIGA Player of the Month for November.",
-    "end_time": "2027-01-01T17:00:01.270743Z",
+    "end_time": "2027-01-01T17:00:01.160157Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "LALIGA POTM November",
@@ -146262,7 +146316,7 @@
     "category": "upgrades",
     "challenges_count": 1,
     "description": "Exchange Silver items for rewards.",
-    "end_time": "2035-08-20T11:00:00.953375Z",
+    "end_time": "2035-08-20T11:00:00.433151Z",
     "is_expired": 0,
     "is_repeatable": 1,
     "name": "Silver Upgrade",
@@ -146276,7 +146330,7 @@
     "category": "foundations",
     "challenges_count": 4,
     "description": "Complete these OVR-based challenges to earn rewards. ",
-    "end_time": "2035-08-20T17:00:00.457717Z",
+    "end_time": "2035-08-20T17:00:00.595896Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Intro to SBCs",
@@ -146290,7 +146344,7 @@
     "category": "foundations",
     "challenges_count": 3,
     "description": "Complete these Upgrade-based challenges to earn rewards. ",
-    "end_time": "2035-08-20T17:00:00.466095Z",
+    "end_time": "2035-08-20T17:00:00.607015Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Intro to Upgrade SBCs",
@@ -146304,7 +146358,7 @@
     "category": "foundations",
     "challenges_count": 4,
     "description": "Submit any players from your collection to earn rewards",
-    "end_time": "2035-08-20T17:00:00.471612Z",
+    "end_time": "2035-08-20T17:00:00.616422Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Intro to Streamlined SBCs",
@@ -146314,11 +146368,25 @@
     "url": "/sbc/foundations/27-7-getting-started/"
    },
    {
+    "awards_text": "[{\"name\": \"x2 Silver Players Pack\", \"count\": 1, \"untradeable\": true}]",
+    "category": "upgrades",
+    "challenges_count": 1,
+    "description": "Exchange Bronze items for rewards.",
+    "end_time": "2035-08-20T17:00:00.618019Z",
+    "is_expired": 0,
+    "is_repeatable": 1,
+    "name": "Bronze Upgrade",
+    "repeat_refresh_text": null,
+    "set_ea_id": 4,
+    "slug": "27-4-bronze-upgrade",
+    "url": "/sbc/upgrades/27-4-bronze-upgrade/"
+   },
+   {
     "awards_text": "[{\"name\": \"75+ Gold Player Pack\", \"count\": 1, \"untradeable\": true}]",
     "category": "foundations",
     "challenges_count": 1,
     "description": "Submit 500 Score to earn Rewards.",
-    "end_time": "2035-08-20T17:00:00.479718Z",
+    "end_time": "2035-08-20T17:00:00.625191Z",
     "is_expired": 0,
     "is_repeatable": 1,
     "name": "Bronze and Silver Re-roll",
@@ -146332,7 +146400,7 @@
     "category": "foundations",
     "challenges_count": 1,
     "description": "Submit 1,250 Score to earn Rewards.",
-    "end_time": "2035-08-20T17:00:00.493353Z",
+    "end_time": "2035-08-20T17:00:00.641405Z",
     "is_expired": 0,
     "is_repeatable": 1,
     "name": "Gold Re-Roll",
@@ -146346,7 +146414,7 @@
     "category": "upgrades",
     "challenges_count": 1,
     "description": "Exchange Gold items for rewards.",
-    "end_time": "2035-08-20T17:00:00.783535Z",
+    "end_time": "2035-08-20T17:00:00.830807Z",
     "is_expired": 0,
     "is_repeatable": 1,
     "name": "Gold Upgrade",
@@ -146356,25 +146424,11 @@
     "url": "/sbc/upgrades/27-6-gold-upgrade/"
    },
    {
-    "awards_text": "[{\"name\": \"x2 Silver Players Pack\", \"count\": 1, \"untradeable\": true}]",
-    "category": "upgrades",
-    "challenges_count": 1,
-    "description": "Exchange Bronze items for rewards.",
-    "end_time": "2035-08-20T17:00:00.815475Z",
-    "is_expired": 0,
-    "is_repeatable": 1,
-    "name": "Bronze Upgrade",
-    "repeat_refresh_text": null,
-    "set_ea_id": 4,
-    "slug": "27-4-bronze-upgrade",
-    "url": "/sbc/upgrades/27-4-bronze-upgrade/"
-   },
-   {
     "awards_text": "[{\"name\": \"Cristian Espinoza\", \"count\": 1, \"untradeable\": true}]",
     "category": "foundations",
     "challenges_count": 1,
     "description": "Complete the Intro to Player SBCs to earn Squad Foundations Cristian Espinoza.",
-    "end_time": "2035-08-31T17:00:00.509654Z",
+    "end_time": "2035-08-31T17:00:00.649065Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Intro to Player SBCs",
@@ -146388,7 +146442,7 @@
     "category": "challenges",
     "challenges_count": 3,
     "description": "Complete these Puzzle-based challenges to earn rewards.",
-    "end_time": "2035-08-31T17:00:00.600604Z",
+    "end_time": "2035-08-31T17:00:00.723434Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "League & Nation Advanced",
@@ -146402,7 +146456,7 @@
     "category": "foundations",
     "challenges_count": 7,
     "description": "Complete challenges to earn Squad Foundations Player Items, and a Squad Foundations Paula León as a group reward.",
-    "end_time": "2035-08-31T18:00:00.630150Z",
+    "end_time": "2035-08-31T18:00:00.692509Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Gallery Milestone SBC",
