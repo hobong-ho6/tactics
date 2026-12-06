@@ -348,3 +348,111 @@
 - 한계: 하우드-벨리스 RDM 역할 판정은 전반 45분 WS 이벤트 그리드(커널만 · 스탯 미포함). 후반 지표는 0-3 리드 뒤 팰리스 저블록 상대라 시즌 일반화에 쓰지 않는다.
 
 출처: SofaScore https://www.sofascore.com/api/v1/event/16363695 · FotMob https://www.fotmob.com/matches/crystal-palace-vs-aston-villa/3c0md7#5795546 · WhoScored https://www.whoscored.com/matches/1983857/live/ · 빌라 공식(https://www.avfc.co.uk/news/2026/december/05/postmatch-unai-emery-post-crystal-palace/ · https://www.avfc.co.uk/news/2026/december/05/report-aston-villa-v-crystal-palace/ · https://www.avfc.co.uk/news/2026/december/04/prematch-team-news-for-palace-clash/ · https://avfc.co.uk/news/2026/december/04/prematch-emery-eyes-eagles-encounter) · BBC(https://sports.yahoo.com/soccer/articles/aston-villa-3-3-crystal-175256088.html · https://sports.yahoo.com/soccer/articles/aston-villa-3-3-crystal-173629930.html · https://sports.yahoo.com/soccer/articles/emery-kamaras-fitness-suzukis-lack-151639440.html) · GOAL(https://www.goal.com/en/news/unai-emery-hails-aston-villa-fightback-against-crystal-palace/blt25c99998b31330ef) · PA(https://www.irishnews.com/sport/soccer/thomas-frank-crystal-palace-have-plenty-of-spirit-despite-letting-leads-slip-RQVNLHTVIFNJTIOSTQR7YGAYSU/) · Sky(https://www.skysports.com/football/news/13619628/) · 팰리스 공식(https://www.cpfc.co.uk/news/match-reports/report-highlights-palace-draw-at-villa-after-hosts-late-fightback/) · Roundtable(https://sports.yahoo.com/soccer/articles/aston-villa-super-subs-capitalise-202907292.html · https://roundtable.io/sports/soccer/premier-league/aston-villa/news/aston-villa-still-have-a-midfield-conundrum-with-joao-gomes-and-boubacar-kamara) · MOMS(https://myoldmansaid.com/aston-villa-3-3-crystal-palace-player-ratings/) · GiveMeSport(https://www.yardbarker.com/soccer/articles/emery_knows_he_must_drop_buendia_after_aston_villa_vs_crystal_palace/s1_17898_44669229) · Villa News(https://www.astonvillanews.co.uk/match/aston-villa-to-raise-query-to-proref-after-var-blunder-in-crystal-palace-draw-keith-hackett) · The Eagles Beak(https://theeaglesbeak.com/2026/12/05/palace-forced-to-settle-for-point-after-villa-comeback/) · Holmesdale(https://www.holmesdale.net/page.php?id=82&story=8288) · TV 2(https://sport.tv2.dk/fodbold/2026-12-05-efter-nyt-kollaps-aldrig-proevet-noget-lignende-siger-frank) · Blick(https://www.blick.ch/sport/fussball/international/premierleague/premier-league-aston-villa-crystal-palace-05122026/k6rextz) · 게키사카(https://web.gekisaka.jp/news/world/detail/?464663-464663-fl=) · Football Zone(https://www.football-zone.net/archives/689097) · EFE(https://www.elnacional.com/2026/12/el-aston-villa-iguala-un-3-3-ante-el-colista-en-diez-minutos/) · Terra(https://www.terra.com.br/esportes/futebol/internacional/inglaterra/campeonato-ingles/aston-villa-busca-empate-apos-sair-perdendo-por-3-a-0-brasileiro-alysson-marca,63d878880e7276db7525c1989821ab83tzxofhcp.html) · Wiwsport(https://wiwsport.com/2026/12/05/aston-villa-ibrahim-mbaye-heroique-un-but-et-une-passe-decisive-pour-arracher-un-nul-inespere-face-a-crystal-palace-3-3/) · FCBinside(https://fcbinside.de/2025/12/10/bayern-aus-droht-goretzka-kaempft-doch-die-argumente-werden-weniger/) · SPOX(https://www.spox.com/fussball/news/war-ein-bisschen-komisch-leon-goretzka-verteilt-seitenhieb-an-julian-nagelsmann/blt827464b33fb61384) · UTV 3sbymr8ZqRk·5UcMtlMrDCI·Me7l6nbyi0U·tfV6JcVbBNk(reports/transcripts/ · auto-caption).
+
+## D+1 보강 (2026-12-06 13:30)
+
+### 결론 먼저
+
+- **판정 3건을 새 행으로 다시 냈다**(원래 행은 그대로) — ⑴ **H2 일치 → 부분**: 하우드-벨리스 개인 스탯은 좋았지만 백4 앞 스크리닝은 의문이다. 13′ 실점 직전 마지막 경합이 그의 구역(오른쪽 하프스페이스)에서 **LDM 고메스**였다. ⑵ **H9 부분 유지**: 「교체 = 경기력·스코어 교정」 쪽 진술 1건이 늘었다. ⑶ **H20 일치 유지**: 무세리머니 이유를 에메리가 직접 말했다.
+- **에메리 새 발언(Tanswell X 직접 열람)**: 「I wanted to correct (it) with some decisions in the first half, but for me, I felt it. The worst moment in four years.」(전반에 몇 가지 결정으로 바로잡고 싶었지만, 나로서는 그걸 느꼈다. 4년 중 최악의 순간) — **하우드-벨리스 선발·카마라 벤치·윙어 교체 사유를 직접 설명한 발언은 여전히 없다.**
+- **필수 채널 3곳 새 영상 0편**(13:35 기준) — UTV 최신은 이미 전사한 3sbymr8ZqRk, The Villans·1874는 12-04 프리뷰가 마지막.
+- 하이라이트 해설로 장면 확인: 79′ 알리송 = 턴 → 운반 → 엔드라인 방향 → **직접 슈팅(오른발 · 컷백 아님)** · 90+5′ 음바예 = 걷어낸 공을 「gather」(잡아서) 슈팅.
+
+### 새 자료
+
+| 자료 | 종류 | 핵심 | 쓰인 곳 |
+|---|---|---|---|
+| Tanswell X 4건(12-06 02:47~03:19 KST) | 회견 verbatim | 무세리머니 이유 · 「decisions in the first half」(전반의 결정들) · 잭슨 오프사이드 실망 · 밍스 햄스트링 결장 | H9·H20 |
+| VillaTV 에메리 인터뷰 5KTumfDWlp8 | 영상 전사(auto-caption) | 「we were being wrong in different ways」(여러 방식으로 틀렸다) · 선발·교체 사유 없음 | H20 |
+| 빌라 공식 하이라이트 TcUFYtRaqjU | 영상 전사(auto-caption) | 6장면 해설 | 장면 확인 |
+| 팰리스 공식 하이라이트 t3x2GHvJPc4 | 영상 전사(auto-caption · 상대 관점) | 79′ 「HE'S STILL GOING」(계속 간다) | 장면 확인 |
+| The False 9 빌라·팰리스 평점(Arjun Rao) | 기사 | 하우드-벨리스 5 「didn't screen the back four」(백4 앞을 막지 못했다) | H2 |
+| dsports.sn(세네갈 · 프랑스어) | 기사 | 음바예 「sur le côté droit」(오른쪽 측면에서) — WS와 충돌 → 기각 | H16b |
+
+### 에메리 회견 — 추가 대목(Tanswell verbatim)
+
+| 대목 | 원문 → 번역 | 판정 연결 |
+|---|---|---|
+| 무세리머니 | 「I was feeling all my responsibilities from the first half. I am not forgetting the first half and how we played.」(전반의 모든 책임을 느끼고 있었다. 전반과 우리가 어떻게 뛰었는지를 잊지 않는다) | H20 — 불만 대상 = 전반 경기력 + 자기 책임 |
+| 전반 대응 | 「They scored so, so easy. I was feeling so, so disappointed. I wanted to correct (it) with some decisions in the first half」(그들은 너무 쉽게 넣었다. 몹시 실망했다. 전반에 몇 가지 결정으로 바로잡고 싶었다) | H9 — 교체·조정이 경기력 교정 의도였다는 진술(전반 중 교체를 고려했는지는 단정 불가) |
+| 하프타임 메시지 | 「the message in the dressing room was "ok, we are so so bad with the result" but we have an opportunity in the second half.」(라커룸 메시지는 「결과가 아주 나쁘다, 하지만 후반에 기회가 있다」였다) | 음바예 「keep going, it's nothing」(계속 가라, 별것 아니다)과 결이 같은 쪽 |
+| 잭슨 | Tanswell 요약 — 잭슨 오프사이드에 실망(훈련에서 함께 다듬던 부분) | 쟁점 #4·#5(잭슨 배후 침투 타이밍) 표본 · 판정 불변 |
+| 결장 | Tanswell — 밍스는 훈련 중 가벼운 햄스트링(심각하지 않음 · 아니면 뛰었을 것) | 선발 대조 참고 |
+
+- ⚠️ The Athletic 본문(nytimes.com)은 이번 회차에 열지 않았다 — 트윗에 남은 인용만 썼다.
+- 선발 사유 찾기 시도: 「Emery Harwood-Bellis Palace」·「Kamara why started」·Birmingham Live 「everything he said」·스페인어 「Emery Crystal Palace declaraciones」(EFE 기사만 · 원어 인터뷰 0건) — 전부 사유 발언 0건. 빌라 공식 경기 후 기사·VillaTV 인터뷰·BBC·Sky에도 없다.
+
+### H2 재판정 — 하우드-벨리스 스크리닝(WS 이벤트 · 빌라 기준 좌표)
+
+| 시각 | 이벤트 | 좌표(앞뒤, 좌우 · 좌우 0 = 빌라 오른쪽) |
+|---|---|---|
+| 10′15″ | 하우드-벨리스 패스(실점 전 마지막 이벤트) | (27, 15) |
+| 12′41″ | 캐시 패스 실패 | (16, 3) |
+| 12′42″ | 디사시 전진 패스 | (44, 16) |
+| 12′43″ | 마테타 볼 회수 | (24, 28) |
+| 12′44″ | **고메스 경합 실패**(전반 평균 좌우 68 = 왼쪽 피벗) | (23, 35) |
+| 12′46″ | 마테타 골 | (21, 42) |
+
+- 마테타가 공을 받은 곳은 **하우드-벨리스 쪽 구역**(전반 평균 좌우 38)인데 막으러 나온 사람은 왼쪽 피벗 고메스였다. 실점 순간 하우드-벨리스 위치는 이벤트로 특정할 수 없다(10′15″ 뒤 이벤트 없음).
+- 평점 사이트 둘이 같은 방향: The False 9 5점 「didn't screen the back four」(백4 앞을 막지 못했다) · MOMS 6점 「chasing shadows」(그림자를 쫓았다).
+- ⇒ **H2 부분 일치(D1)** — 선발 RDM·개인 스탯(패스 27/32 · 수비 6/6 · 공중 3/3)은 그대로 일치. 백4 앞 차단은 의문(정황 1건 · 오프더볼 위치 미확보). 쟁점 #86 표본에 「자기 구역 부재 1건」을 더한다.
+- FC 함의(사용자 판단 대기): 하우드-벨리스를 RDM에 둘 때 홀딩/수비 정본은 유지하되, 이 경기만 보면 전반 그리드 1위가 딥라잉/로밍이었다는 09:30 판정과 「앞으로 나가 있어 자기 구역이 빈다」는 정황이 같은 방향이다 — 정본 변경 근거는 아님(단일 경기).
+
+### 하이라이트 장면 확인(해설 자막 · 영상 미시청)
+
+| 장면 | 해설(원문 → 번역) | WS와 대조 |
+|---|---|---|
+| 13′ 실점 | 「It's Cash. Rolling a ball … sees it cut out」(캐시가 공을 굴려 보냈지만 끊겼다) | 일치 |
+| 35′ 실점 | 워튼 → 오소리오(오른쪽) → 피노 「Drills it across the face of the Villa goal」(골문 앞을 가로질러 차 넣었다) | 일치(시작인 토레스 칩 실패는 하이라이트에 없음) |
+| 42′ 실점 | 「Mateta found himself unmarked」(마테타가 완전히 자유로웠다) | 일치 — 박스 중앙 마크 실패 |
+| 79′ 알리송 | 「That's a lovely turn by Allison … little step over. Goes for the byline. Fires it in」(멋진 턴 … 작은 스텝오버, 엔드라인 쪽으로 가서 차 넣는다) | 일치 — 직접 슈팅 · **오른발**(Terra 「finalização com o pé direito」(오른발 마무리) + WS RightFoot · TNT 「왼발」 기각) |
+| 84′ 마조 | 크로스 헤더(이름 오인식 「MACHO」(마조)) | 일치 |
+| 90+5′ 음바예 | 「It's nodded away. We gather by Ibrahim」(헤더로 걷어낸 공을 음바예가 잡았다) · 팰리스 쪽 「It breaks to Mumbai」(음바예에게 흘렀다) | 「잡아서」 쪽 — ESPN 원터치 서술보다 트래핑 후 슈팅에 가깝다(WS 클리어 2초 뒤 슈팅과 모순 없음 · 판정 보류) |
+
+- 사용자 가설 장면: H7a(왼쪽 교대)·H16b(음바예-마트센)·H2(하우드-벨리스)는 하이라이트에 나오지 않는다(득점 장면만 편집) — WS 근거 유지.
+
+### 영상 전수 확인(AVL 필수 채널 · 12-05 이후 업로드 · 제목으로 거르지 않음)
+
+| 채널 | 12-05 이후 영상 | 판정 |
+|---|---|---|
+| UTV | 3sbymr8ZqRk · 5UcMtlMrDCI · Me7l6nbyi0U · tfV6JcVbBNk(전부 09:30 전사 완료) | 새 영상 0편 · 다시 전사하지 않음 |
+| The Villans | 없음(동영상·쇼츠·라이브 각 10편 확인 · 최신 fPwJS73FPRA 12-04) | 확인 · 새 영상 없음 |
+| 1874 | 없음(동영상·쇼츠·라이브 각 10편 확인 · 최신 O67O3tAS6IY 12-04 · 라이브 최신 FUBi0fY_IjQ 12-02 에버턴전) | 확인 · 새 영상 없음 |
+
+- 날짜 확인한 오래된 후보: vdedfRNDC08·VDybJxdbyYA(UTV 11-28) · BTp1ufQOV-I(The Villans 11-26) · VN1MftBIRVY(UTV 12-03) — 전부 경기 전이라 대상 아님.
+- 영상 3편 요약·구현 주장 적재(3편 모두 주장 없음 = `none` 1행).
+
+### 다국어 추가(불변규칙 10)
+
+| 언어 | 자료 | 결과 |
+|---|---|---|
+| 프랑스어(세네갈) | dsports.sn · Africafoot | 음바예 「sur le côté droit」(오른쪽 측면에서) → WS 좌우 85~86(왼쪽)과 충돌 · **기각** |
+| 포르투갈어 | Terra 문자 중계 | 알리송 오른발 확인 · ge.globo 기사 검색 결과 없음 |
+| 스페인어 | EFE 재게재(TVN-2·Unitel) | 에메리 원어 인터뷰 0건 |
+| 영어(팰리스 쪽) | The False 9 팰리스 평점 · 팰리스 공식 하이라이트 | 워튼 「Kept Palace compact for an hour」(한 시간 동안 팰리스를 촘촘히 유지했다) · 프랑크 77·78′ 마테타·피노·칠웰 동시 교체 뒤 3실점 비판 — H10 보강(저블록 + 핵심 3명 교체) |
+
+### 판정 상태(D+1 이후)
+
+| 가설 | 09:30 | D+1 | 남은 일 |
+|---|---|---|---|
+| H2 | 일치 | **부분** | 오프더볼 위치(전술 캠·분석 영상) D+2~D+4 |
+| H9 | 부분 | 부분(진술 1건 추가) | PSG전(12-08) 선발 대조 D+3 |
+| H20 | 일치 | 일치(무세리머니 이유 직접 발언) | — |
+| H5 · H6a | 판정 불가 | 변화 없음(새 자료 0) | 누적 |
+| H6 · H12 · H17 | 대기 | 변화 없음 | D+3~D+4 |
+| H18 | 부분 | 변화 없음 | 선수별 구간 per90 표·그리드 시각화 D+2 |
+| 나머지 | — | 변화 없음 | — |
+
+### 정형 축 점검
+
+- 09:30 회차가 이미 채웠다: WS JSON 저장 · 구간 지표 85행(`--cuts` 13·35·42·46·60·78·79·84) · 세트피스 22 · FotMob 경기·선수 스탯 · 경기 이벤트 22 · 슈팅 27 · 하프별 2 · 모멘텀 92 · 전술 4칸·변화 단계·선발 Δ(G37). **이번 회차 추가 정형 결손 없음.**
+- 이번 회차 적재: observations #1197~#1199 · 가설 정정 3행(H2·H9·H20 · D1) · 요약 2줄 갱신 · 영상 3편(match_videos #585~#587 · 요약·주장).
+
+### 미수행 + 사유(D+2로 넘김)
+
+- The Athletic 본문(nytimes.com) — 이번 회차에 열지 않음. 트윗 인용만 사용.
+- 에메리 선발 사유(하우드-벨리스·카마라) — 어느 출처에도 없음. PSG전 사전 회견(12-07)에서 카마라 상태 질문이 나올 가능성 → D+2에서 확인.
+- The Villans·1874 경기 후 영상 — 아직 없음(재조회).
+- H18 선수별 구간 per90 표·그리드 시각화.
+
+출처(D+1): Tanswell X https://x.com/J_Tanswell/status/2129271466931724635 · https://x.com/J_Tanswell/status/2129270411074347485 · https://x.com/J_Tanswell/status/2129269548226367700 · https://x.com/J_Tanswell/status/2129279411673333837 · The False 9(https://thefalse9.com/2026/12/aston-villa-player-ratings-vs-crystal-palace-3-3-mbaye-5-december.html · https://thefalse9.com/2026/12/crystal-palace-player-ratings-vs-aston-villa-3-3-mateta-5-december.html) · dsports.sn(https://dsports.sn/aston-villa-ibrahim-mbaye-renverse-palace-et-lance-les-retrouvailles-avec-le-psg/) · Terra(https://www.terra.com.br/esportes/futebol/internacional/inglaterra/campeonato-ingles/ao-vivo/aston-villa-x-crystal-palace/98288/) · Birmingham Live(https://uk.sports.yahoo.com/news/unai-emery-slams-worst-aston-175857449.html) · YouTube 5KTumfDWlp8 · TcUFYtRaqjU · t3x2GHvJPc4(reports/transcripts/ · auto-caption)

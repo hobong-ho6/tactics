@@ -1,8 +1,137 @@
 {
  "all": [
   {
-   "channel": "UTV | Aston Villa Fan Channel",
+   "channel": "AVFC 공식",
    "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-06] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 585,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "전반 진단: 에너지 부족 + 「여러 방식으로 틀렸다」 — 구체 전술 언급 없음",
+    "후반: 선수 반응·팬 연결 강조",
+    "교체·선발 사유 발언 없음(H9·H20 보강 불가)",
+    "자막 오인식: 「Playing Kudus」(쿠두스와 뛰다 · 오인식) = playing with courage(맥락상 · 빌라 공식 기사 「Playing with courage」(용기 있게 뛰다)와 대조)"
+   ],
+   "kind": "감독회견",
+   "lang": "en-orig",
+   "obs_points": [],
+   "published": "2026-12-05",
+   "published_approx": 0,
+   "report_id": 75,
+   "summary": "빌라 공식 VillaTV 경기 후 에메리 인터뷰(2분 · auto-caption). 전반 진단 「we were not transmitting even the positive energy we needed」(필요한 긍정적 에너지조차 전하지 못했다) · 「was how we were being wrong in different ways」(여러 방식으로 우리가 틀렸다) · 후반 선수 반응을 「fantastic」(환상적)으로 평가 · 「some supporter they were leaving from the stadium」(일부 팬은 경기장을 떠나고 있었다) · 무승부는 「not enough」(충분치 않다)지만 리그 10경기 무패. 교체 의도·하우드-벨리스 선발·카마라 벤치 사유는 말하지 않았다.",
+   "team_code": "AVL",
+   "title": "\"We played a fantastic second half\" | Unai Emery on 3-3 draw with Palace",
+   "transcript_path": "reports/transcripts/5KTumfDWlp8.en-orig.md",
+   "url": "https://www.youtube.com/watch?v=5KTumfDWlp8",
+   "video_id": "5KTumfDWlp8"
+  },
+  {
+   "channel": "AVFC 공식",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-06] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 586,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "13′ 캐시 패스 차단 → 마테타 = WS 이벤트 순서와 일치",
+    "42′ 마테타 무마크 헤더 — 박스 중앙 마크 실패(토레스 쪽 · MOMS·TheFalse9 서술과 같은 방향)",
+    "79′ 알리송: 턴 → 운반 → 엔드라인 방향 → 직접 슈팅(컷백 아님) — H16a 보정 재확인",
+    "90+5′ 음바예: 해설 「gather」(잡아서) — 원터치보다 트래핑 후 슈팅 쪽(WS 클리어 2초 뒤 슈팅과 모순 없음 · 영상 미시청)",
+    "자막 오인식: Allison=알리송 · Jaden Gomez=고메스 · Sorio=오소리오 · Ibrahim Bamba=음바예"
+   ],
+   "kind": "경기반응",
+   "lang": "en-orig",
+   "obs_points": [],
+   "published": "2026-12-05",
+   "published_approx": 0,
+   "report_id": 75,
+   "summary": "빌라 공식 하이라이트(2분 19초 · 중계 해설 auto-caption). 득점·실점 6장면 해설: 13′ 「It's Cash. Rolling a ball … sees it cut out」(캐시가 공을 굴려 보냈지만 끊겼다) → 마테타 박스 앞 슈팅 · 35′ 워튼→오소리오(오른쪽)→피노 슈팅 · 42′ 「Mateta found himself unmarked」(마테타가 완전히 자유로웠다) 칠웰·피노 왼쪽 크로스 헤더 · 79′ 「That's a lovely turn by Allison … little step over. Goes for the byline. Fires it in」(알리송의 멋진 턴 … 작은 스텝오버, 엔드라인 쪽으로 가서 차 넣는다) · 84′ 크로스 헤더(마조) · 90+5′ 코너 「It's nodded away. We gather by Ibrahim」(헤더로 걷어낸 공을 음바예가 잡아) 슈팅.",
+   "team_code": "AVL",
+   "title": "MBAYE COMPLETES THE COME BACK!! | Aston Villa 3-3 Crystal Palace | Premier League Highlights",
+   "transcript_path": "reports/transcripts/TcUFYtRaqjU.en-orig.md",
+   "url": "https://www.youtube.com/watch?v=TcUFYtRaqjU",
+   "video_id": "TcUFYtRaqjU"
+  },
+  {
+   "channel": "Crystal Palace FC",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-06] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 587,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "상대 관점에서도 79′ 알리송은 개인 돌파 운반 골",
+    "90+5′ 「breaks to」(흘러왔다) — 세컨볼 서술",
+    "전술 구현 주장 없음"
+   ],
+   "kind": "상대팀",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-05",
+   "published_approx": 0,
+   "report_id": 75,
+   "summary": "팰리스 공식 하이라이트(2분 7초 · auto-caption · 상대 관점). 도입 해설 「stretch high up the pitch and Matt Cash and Matson … dictated in that midfield」(캐시·마트센이 높이 벌렸고 … 중원을 지배했다 · 오인식 많아 문맥 불확실) · 13′ 「A SCREAMER OF A STRIKE … OUT OF ABSOLUTELY NOWHERE」(난데없는 강슛) · 35′ 피노 「LOVELY FIRST TOUCH. EVEN BETTER SECOND」(멋진 첫 터치, 더 좋은 두 번째 터치) · 79′ 「Allison breaking into the Palace box here and HE'S STILL GOING」(알리송이 박스로 파고들어 계속 간다) · 90+5′ 「It breaks to Mumbai」(공이 음바예에게 흘렀다).",
+   "team_code": "AVL",
+   "title": "Aston Villa 3-3 Crystal Palace | Premier League Highlights",
+   "transcript_path": "reports/transcripts/t3x2GHvJPc4.en.md",
+   "url": "https://www.youtube.com/watch?v=t3x2GHvJPc4",
+   "video_id": "t3x2GHvJPc4"
+  },
+  {
+   "channel": "UTV | Aston Villa Fan Channel",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 581,
    "impl_claims": [
     {
@@ -113,7 +242,7 @@
   },
   {
    "channel": "UTV | Aston Villa Fan Channel",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-06] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 582,
    "impl_claims": [
     {
@@ -153,7 +282,7 @@
   },
   {
    "channel": "UTV | Aston Villa Fan Channel",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-06] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 583,
    "impl_claims": [
     {
@@ -194,7 +323,7 @@
   },
   {
    "channel": "UTV | Aston Villa Fan Channel",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-06] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 584,
    "impl_claims": [
     {
@@ -42032,6 +42161,9 @@
    580
   ],
   "75": [
+   585,
+   586,
+   587,
    581,
    582,
    583,
