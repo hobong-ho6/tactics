@@ -216,6 +216,9 @@ def main():
             #    (2026-11-22 Šašić 손보충 · 12-05 Sturridge 재발 → 불변규칙 13으로 구조화 · G23 오탐 방지).
             if r["is_hero"] and not r["club"]:
                 r["club"] = "HERO"
+            #    아이콘도 같다 — GG Club 행 표기는 「ICON」(2026-12-06 Lampard Base Icon · G23 4→5 초과).
+            if r["is_icon"] and not r["club"]:
+                r["club"] = "ICON"
             r["card_image_url"] = m.get("cardImageUrl") or r["card_image_url"]
             # 합성용 자산(migration 049) — 심플 카드에는 6대 스탯·이름이 없어 우리가 직접 그릴 수 있다.
             r["simple_card_url"] = m.get("simpleCardImageUrl")
