@@ -36605,11 +36605,6 @@
   ],
   "음바예": [
    [
-    "2026-10-21",
-    7.2,
-    "UEFA Champions League"
-   ],
-   [
     "2026-10-24",
     6.6,
     "Premier League"
@@ -36652,6 +36647,11 @@
    [
     "2026-12-02",
     6.4,
+    "Premier League"
+   ],
+   [
+    "2026-12-05",
+    8.7,
     "Premier League"
    ]
   ],
@@ -38490,7 +38490,7 @@
     "metric": "Goals",
     "metric_kr": "골",
     "player_id": 51,
-    "pulled": "2026-11-29",
+    "pulled": "2026-12-06",
     "season": "2026/2027",
     "value": "3"
    },
@@ -38499,7 +38499,7 @@
     "metric": "Assists",
     "metric_kr": "어시스트",
     "player_id": 51,
-    "pulled": "2026-11-29",
+    "pulled": "2026-12-06",
     "season": "2026/2027",
     "value": "1"
    },
@@ -38508,43 +38508,43 @@
     "metric": "Started",
     "metric_kr": "선발",
     "player_id": 51,
-    "pulled": "2026-11-29",
+    "pulled": "2026-12-06",
     "season": "2026/2027",
-    "value": "9"
+    "value": "11"
    },
    {
     "league": "Premier League",
     "metric": "Matches",
     "metric_kr": "경기",
     "player_id": 51,
-    "pulled": "2026-11-29",
+    "pulled": "2026-12-06",
     "season": "2026/2027",
-    "value": "9"
+    "value": "12"
    },
    {
     "league": "Premier League",
     "metric": "Minutes played",
     "metric_kr": "출전 시간",
     "player_id": 51,
-    "pulled": "2026-11-29",
+    "pulled": "2026-12-06",
     "season": "2026/2027",
-    "value": "664"
+    "value": "933"
    },
    {
     "league": "Premier League",
     "metric": "Rating",
     "metric_kr": "평점",
     "player_id": 51,
-    "pulled": "2026-11-29",
+    "pulled": "2026-12-06",
     "season": "2026/2027",
-    "value": "7.48"
+    "value": "7.51"
    },
    {
     "league": "Premier League",
     "metric": "Yellow cards",
     "metric_kr": "경고",
     "player_id": 51,
-    "pulled": "2026-11-29",
+    "pulled": "2026-12-06",
     "season": "2026/2027",
     "value": "1"
    },
@@ -38553,7 +38553,7 @@
     "metric": "Red cards",
     "metric_kr": "퇴장",
     "player_id": 51,
-    "pulled": "2026-11-29",
+    "pulled": "2026-12-06",
     "season": "2026/2027",
     "value": "0"
    }
@@ -41920,8 +41920,8 @@
      "label": "소보슬라이",
      "minutes": 32,
      "now_kind": "injury_none",
-     "now_pulled": "2026-11-29",
-     "now_pulled_kr": "2026년 11월 29일(일)",
+     "now_pulled": "2026-12-06",
+     "now_pulled_kr": "2026년 12월 6일(일)",
      "player_id": 51,
      "pulled": "2026-10-19",
      "source": "fotmob.com/api/data (player 846005, scripts/collect_fotmob_players.py, 2026-10-19 수집)",
@@ -43857,8 +43857,8 @@
      "label": "소보슬라이",
      "minutes": null,
      "now_kind": "injury_none",
-     "now_pulled": "2026-11-29",
-     "now_pulled_kr": "2026년 11월 29일(일)",
+     "now_pulled": "2026-12-06",
+     "now_pulled_kr": "2026년 12월 6일(일)",
      "player_id": 51,
      "pulled": "2026-10-19",
      "source": "fotmob.com/api/data (player 846005, scripts/collect_fotmob_players.py, 2026-10-19 수집)",
@@ -45869,8 +45869,8 @@
      "label": "소보슬라이",
      "minutes": null,
      "now_kind": "injury_none",
-     "now_pulled": "2026-11-29",
-     "now_pulled_kr": "2026년 11월 29일(일)",
+     "now_pulled": "2026-12-06",
+     "now_pulled_kr": "2026년 12월 6일(일)",
      "player_id": 51,
      "pulled": "2026-10-19",
      "source": "fotmob.com/api/data (player 846005, scripts/collect_fotmob_players.py, 2026-10-19 수집)",
@@ -69805,18 +69805,18 @@
    "xg_pg": 0.139
   },
   {
-   "avg_rating": 6.89,
-   "dw_pg": 1.71,
-   "ic_pg": 0.18,
+   "avg_rating": 6.92,
+   "dw_pg": 1.78,
+   "ic_pg": 0.17,
    "kp_pg": 0.66,
    "label": "음바예",
-   "minutes": 2402,
-   "n": 85,
+   "minutes": 2447,
+   "n": 86,
    "player_id": 86,
    "pos_group": "WM",
-   "tk_pg": 0.39,
-   "xa_pg": 0.083,
-   "xg_pg": 0.182
+   "tk_pg": 0.41,
+   "xa_pg": 0.088,
+   "xg_pg": 0.179
   },
   {
    "avg_rating": 6.92,
@@ -69956,7 +69956,7 @@
    "player_id": 43,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 319784, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "2027-06-30"
   },
   {
@@ -69969,7 +69969,7 @@
    "player_id": 44,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 209405, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "2027-06-30"
   },
   {
@@ -69982,7 +69982,7 @@
    "player_id": 47,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 1195281, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "2030-06-30"
   },
   {
@@ -69995,7 +69995,7 @@
    "player_id": 48,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 966018, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "2030-06-30"
   },
   {
@@ -70008,7 +70008,7 @@
    "player_id": 49,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 956683, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "2032-06-30"
   },
   {
@@ -70021,7 +70021,7 @@
    "player_id": 50,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 831489, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "2028-06-30"
   },
   {
@@ -70032,9 +70032,9 @@
    "played_after": null,
    "played_after_minutes": null,
    "player_id": 51,
-   "pulled": "2026-11-29",
-   "source": "fotmob.com/api/data (player 846005, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "pulled": "2026-12-06",
+   "source": "fotmob.com/api/data (player 846005, scripts/collect_fotmob_players.py, 2026-12-06 수집)",
+   "stale_days": 0,
    "value": "2031-06-30"
   },
   {
@@ -70047,7 +70047,7 @@
    "player_id": 52,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 1152455, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "2030-06-30"
   },
   {
@@ -70060,7 +70060,7 @@
    "player_id": 53,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 806552, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "2030-06-30"
   },
   {
@@ -70073,7 +70073,7 @@
    "player_id": 70,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 671529, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "2027-06-30"
   },
   {
@@ -70086,7 +70086,7 @@
    "player_id": 72,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 690107, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "2031-06-30"
   },
   {
@@ -70099,7 +70099,7 @@
    "player_id": 73,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 948800, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "2031-06-30"
   },
   {
@@ -70112,7 +70112,7 @@
    "player_id": 81,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 1297165, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "2031-06-30"
   },
   {
@@ -70125,7 +70125,7 @@
    "player_id": 85,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 921253, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "2031-06-30"
   },
   {
@@ -70138,7 +70138,7 @@
    "player_id": 88,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 1553105, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "2032-06-30"
   },
   {
@@ -70151,7 +70151,7 @@
    "player_id": 89,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 1473534, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "2031-06-30"
   },
   {
@@ -70164,7 +70164,7 @@
    "player_id": 114,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 1597668, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "2028-06-30"
   },
   {
@@ -70177,7 +70177,7 @@
    "player_id": 116,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 1436258, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "2030-06-30"
   },
   {
@@ -70190,7 +70190,7 @@
    "player_id": 207,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 1197030, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "2031-06-30"
   },
   {
@@ -70203,7 +70203,7 @@
    "player_id": 208,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 1609209, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "2031-06-30"
   },
   {
@@ -70216,7 +70216,7 @@
    "player_id": 209,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 1113690, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "2029-06-30"
   },
   {
@@ -70229,7 +70229,7 @@
    "player_id": 212,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 1068920, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "2028-06-30"
   },
   {
@@ -70242,7 +70242,7 @@
    "player_id": 48,
    "pulled": "2026-10-19",
    "source": "fotmob.com/api/data (player 966018, scripts/collect_fotmob_players.py, 2026-10-19 수집)",
-   "stale_days": 47,
+   "stale_days": 48,
    "value": "Hamstring injury"
   },
   {
@@ -70255,7 +70255,7 @@
    "player_id": 49,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 956683, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "Heel injury"
   },
   {
@@ -70268,7 +70268,7 @@
    "player_id": 51,
    "pulled": "2026-10-19",
    "source": "fotmob.com/api/data (player 846005, scripts/collect_fotmob_players.py, 2026-10-19 수집)",
-   "stale_days": 47,
+   "stale_days": 48,
    "value": "Hamstring injury"
   },
   {
@@ -70281,7 +70281,7 @@
    "player_id": 53,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 806552, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "Muscle injury"
   },
   {
@@ -70294,7 +70294,7 @@
    "player_id": 72,
    "pulled": "2026-10-18",
    "source": "fotmob.com/api/data (player 690107, scripts/collect_fotmob_players.py, 2026-10-18 수집)",
-   "stale_days": 48,
+   "stale_days": 49,
    "value": "Thigh injury"
   },
   {
@@ -70307,7 +70307,7 @@
    "player_id": 88,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 1553105, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "Knock"
   },
   {
@@ -70320,7 +70320,7 @@
    "player_id": 207,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 1197030, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "Achilles tendon injury"
   },
   {
@@ -70333,7 +70333,7 @@
    "player_id": 208,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 1609209, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "Cruciate ligament injury"
   },
   {
@@ -70346,7 +70346,7 @@
    "player_id": 209,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 1113690, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": "Knee injury"
   },
   {
@@ -70359,7 +70359,7 @@
    "player_id": 43,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 319784, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": null
   },
   {
@@ -70372,7 +70372,7 @@
    "player_id": 44,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 209405, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": null
   },
   {
@@ -70385,7 +70385,7 @@
    "player_id": 47,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 1195281, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": null
   },
   {
@@ -70398,7 +70398,7 @@
    "player_id": 48,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 966018, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": null
   },
   {
@@ -70411,7 +70411,7 @@
    "player_id": 49,
    "pulled": "2026-10-19",
    "source": "fotmob.com/api/data (player 956683, scripts/collect_fotmob_players.py, 2026-10-19 수집)",
-   "stale_days": 47,
+   "stale_days": 48,
    "value": null
   },
   {
@@ -70424,7 +70424,7 @@
    "player_id": 50,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 831489, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": null
   },
   {
@@ -70435,9 +70435,9 @@
    "played_after": null,
    "played_after_minutes": null,
    "player_id": 51,
-   "pulled": "2026-11-29",
-   "source": "fotmob.com/api/data (player 846005, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "pulled": "2026-12-06",
+   "source": "fotmob.com/api/data (player 846005, scripts/collect_fotmob_players.py, 2026-12-06 수집)",
+   "stale_days": 0,
    "value": null
   },
   {
@@ -70450,7 +70450,7 @@
    "player_id": 52,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 1152455, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": null
   },
   {
@@ -70463,7 +70463,7 @@
    "player_id": 53,
    "pulled": "2026-10-19",
    "source": "fotmob.com/api/data (player 806552, scripts/collect_fotmob_players.py, 2026-10-19 수집)",
-   "stale_days": 47,
+   "stale_days": 48,
    "value": null
   },
   {
@@ -70476,7 +70476,7 @@
    "player_id": 70,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 671529, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": null
   },
   {
@@ -70489,7 +70489,7 @@
    "player_id": 72,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 690107, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": null
   },
   {
@@ -70502,7 +70502,7 @@
    "player_id": 73,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 948800, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": null
   },
   {
@@ -70515,7 +70515,7 @@
    "player_id": 81,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 1297165, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": null
   },
   {
@@ -70528,7 +70528,7 @@
    "player_id": 85,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 921253, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": null
   },
   {
@@ -70541,7 +70541,7 @@
    "player_id": 88,
    "pulled": "2026-10-19",
    "source": "fotmob.com/api/data (player 1553105, scripts/collect_fotmob_players.py, 2026-10-19 수집)",
-   "stale_days": 47,
+   "stale_days": 48,
    "value": null
   },
   {
@@ -70554,7 +70554,7 @@
    "player_id": 89,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 1473534, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": null
   },
   {
@@ -70567,7 +70567,7 @@
    "player_id": 114,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 1597668, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": null
   },
   {
@@ -70580,7 +70580,7 @@
    "player_id": 116,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 1436258, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": null
   },
   {
@@ -70593,7 +70593,7 @@
    "player_id": 212,
    "pulled": "2026-11-29",
    "source": "fotmob.com/api/data (player 1068920, scripts/collect_fotmob_players.py, 2026-11-29 수집)",
-   "stale_days": 6,
+   "stale_days": 7,
    "value": null
   }
  ],
@@ -73612,12 +73612,12 @@
   ],
   "음바예": [
    {
-    "assists": 1,
-    "avg_rating": 6.68,
+    "assists": 2,
+    "avg_rating": 6.86,
     "competition": "Premier League",
-    "goals": 0,
-    "minutes": 216,
-    "n": 10,
+    "goals": 1,
+    "minutes": 261,
+    "n": 11,
     "season": "2026-27",
     "starts": 0
    },
@@ -77427,44 +77427,44 @@
    {
     "metric": "Aerial duels",
     "metric_kr": "공중 볼 경합",
-    "percentile": 62,
-    "pos_group": "Stats compared to other attacking midfielders/wingers",
-    "pulled": "2026-11-29"
+    "percentile": 42,
+    "pos_group": "Stats compared to other midfielders",
+    "pulled": "2026-12-06"
    },
    {
     "metric": "Chances created",
     "metric_kr": "기회 창출",
-    "percentile": 95,
-    "pos_group": "Stats compared to other attacking midfielders/wingers",
-    "pulled": "2026-11-29"
+    "percentile": 99,
+    "pos_group": "Stats compared to other midfielders",
+    "pulled": "2026-12-06"
    },
    {
     "metric": "Defensive actions",
     "metric_kr": "수비적 행동",
-    "percentile": 80,
-    "pos_group": "Stats compared to other attacking midfielders/wingers",
-    "pulled": "2026-11-29"
+    "percentile": 21,
+    "pos_group": "Stats compared to other midfielders",
+    "pulled": "2026-12-06"
    },
    {
     "metric": "Goals",
     "metric_kr": "득점",
-    "percentile": 59,
-    "pos_group": "Stats compared to other attacking midfielders/wingers",
-    "pulled": "2026-11-29"
+    "percentile": 95,
+    "pos_group": "Stats compared to other midfielders",
+    "pulled": "2026-12-06"
    },
    {
     "metric": "Shot attempts",
     "metric_kr": "슛 시도",
-    "percentile": 50,
-    "pos_group": "Stats compared to other attacking midfielders/wingers",
-    "pulled": "2026-11-29"
+    "percentile": 93,
+    "pos_group": "Stats compared to other midfielders",
+    "pulled": "2026-12-06"
    },
    {
     "metric": "Touches",
     "metric_kr": "터치",
-    "percentile": 98,
-    "pos_group": "Stats compared to other attacking midfielders/wingers",
-    "pulled": "2026-11-29"
+    "percentile": 91,
+    "pos_group": "Stats compared to other midfielders",
+    "pulled": "2026-12-06"
    }
   ],
   "52": [

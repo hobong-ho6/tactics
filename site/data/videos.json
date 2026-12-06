@@ -1,6 +1,238 @@
 {
  "all": [
   {
+   "channel": "UTV | Aston Villa Fan Channel",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-06] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 581,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "starting_wide_players",
+     "field_kr": "선발 측면 구성",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 6,
+      "phase": "decide",
+      "resolution": null,
+      "status": "open",
+      "title": "RM 인선: 침투형 윙어 vs 맥긴 체제",
+      "trigger": "2026-08-11 이후 음바예 RM,RAM,RW 선발 3경기 (2/3)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "「got to have one of the wingers starting because … we need pace in our team」(윙어 중 하나는 선발이어야 한다 … 팀에 속도가 필요하다 · auto-caption)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "start at least one pace winger (Alysson or Mbaye) at home",
+     "value_kr": "홈경기에는 속도형 윙어(알리송·음바예) 최소 1명 선발",
+     "verdict": "PENDING",
+     "verdict_note": "팰리스전은 맥긴 RM 선발 → 후반 윙어 2명 체제로 xG 0.68 → 1.28이지만 상대가 0-3 리드 뒤 저블록(팰리스 수비 액션 평균 높이(def_x) 60–75′ 20.1)이라 선발 비교로 쓰기 어렵다 — 시즌 표본: 윙어 1명+ 선발 12경기 xG 1.87 · 빅찬스 3.4 vs 0명 10경기 1.43 · 2.0. 쟁점 #6(RM 인선)에서 판정"
+    },
+    {
+     "axis": "instruction",
+     "field": "rdm_selection_without_kamara",
+     "field_kr": "카마라 결장 시 RDM 선발",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 86,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "카마라 결장 시 RDM 대체 서열",
+      "trigger": "2026-11-30 이후 공식전 5경기 (2/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "「He can play there, but it doesn't mean he should start there」(거기서 뛸 수는 있지만 선발해야 한다는 뜻은 아니다 · auto-caption)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "Harwood-Bellis not the best RDM option",
+     "value_kr": "하우드-벨리스는 RDM 최선 선택이 아니다",
+     "verdict": "HELD",
+     "verdict_note": "실측: 전반 RDM 하우드-벨리스 패스 27/32 · 짧은 패스 26/31 · 수비 액션 6/6 · 공중볼 3/3 · 볼 손실 1 — 3실점 장면 직접 관여 0(13′·35′는 고메스 경합 실패 · 42′는 오른쪽 크로스). 쟁점 #86(카마라 결장 시 RDM 대체 서열) 3번째 표본으로 재판정"
+    },
+    {
+     "axis": "team_axis",
+     "field": "low_block_crossing",
+     "field_kr": "저블록 상대 크로스",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 30,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "설정 축 없는 성향: 볼 처리 속도·크로스 빈도",
+      "trigger": "2026-12-03 이후 리그 5경기 (1/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "「Get it wide … make them defend」(측면으로 빼서 … 수비하게 만들어라 · auto-caption)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "go wide and cross early against low blocks",
+     "value_kr": "저블록 상대로는 측면으로 빼서 일찍 크로스",
+     "verdict": "HELD",
+     "verdict_note": "후반 크로스 23회 시도 5 성공(SofaScore 전체 7/30) · 84′ 마조 헤더 = 음바예 크로스 — 한 경기 · 쟁점 #30(크로스 빈도 성향)에서 리그 5경기 뒤 재판정"
+    }
+   ],
+   "key_points": [
+    "「Why not do that at the start of the game?」(왜 그걸 경기 시작부터 안 하나?) — 하프타임 윙어 2명 투입을 두고 · auto-caption",
+    "「McGinn out wide, Buendia going through the middle … a slow, passive style」(맥긴 바깥, 부엔디아 중앙 … 느리고 수동적인 스타일) — 전반 2선 배치 서술 · WS 전반 맥긴 볼 터치 평균 위치(앞뒤, 좌우 · 0~100 · 좌우 0 = 빌라 오른쪽) (63, 19) · 부엔디아 (60, 79)로 부엔디아는 전반 왼쪽이었다(「중앙」 서술 불일치 · 후반엔 중앙 (69, 43))",
+    "「not having an outlet for Matty Cash」(매티 캐시에게 출구가 없었다) — 실점 원인 서술 · WS 13′ 실점 직전 캐시 패스 실패(16, 3 → 40, 27)와 같은 방향",
+    "「It was absolutely evident from the first half that we cannot drive through the middle of Crystal Palace」(전반을 보면 팰리스 중앙으로 밀고 들어갈 수 없다는 게 분명했다) — 전반 오픈플레이 xG 0.05(FotMob)와 같은 방향",
+    "「He can play there, but it doesn't mean he should start there」(하우드-벨리스는 거기서 뛸 수 있지만 선발해야 한다는 뜻은 아니다) — 실측은 전반 패스 27/32 · 수비 액션 6/6 · 공중볼 3/3로 개인 지표는 나쁘지 않았다(사용자 H2·H2a)",
+    "「Get it wide … make them defend … first action is stop the cross, second action is clear it」(측면으로 빼서 크로스 — 수비가 막고, 걷어내고, 세컨볼까지 해야 한다) — 후반 크로스 23회(전반 7) · 동점골은 코너 세컨볼"
+   ],
+   "kind": "경기반응",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-05",
+   "published_approx": 0,
+   "report_id": 75,
+   "summary": "UTV 팰리스전 경기 후 리액션(23분 · 진행자 + 경기장 팬 패널 4~5명 · 12-05 게시). 전원이 「전반은 수동적이고 느렸다」는 데 동의하고, 하프타임 윙어 2명 투입(음바예·알리송)으로 경기가 바뀐 것을 근거로 「왜 처음부터 윙어를 쓰지 않나」를 반복한다 — 사용자 가설 H6(에메리 윙어 활용)·H9(교체 원인)의 팬 쪽 근거. 실점은 「추적 실패·잘못된 지역의 빌드업」, 피노 골은 「캐시에게 출구가 없었다」로 서술(WS: 13′ 실점은 캐시의 자기 진영 오른쪽 패스 실책 → 디사시 → 마테타 개인 돌파 · 35′는 토레스 롱볼 실패에서 시작해 실측과 일부만 맞음). 하우드-벨리스 RDM 선발은 「can play there but doesn't mean he should start there」(거기서 뛸 수는 있지만 선발해야 한다는 뜻은 아니다)로 비판, 한 패널은 린델뢰프 대신 CB 기용을 주장. 마트센은 「flaky」(물렁하다)로 혹평. 자막은 음바예를 Buendia·Ibrahimovic, 마조를 Brian Mbeumo, 알리송을 Andersen으로 오인식한다(교차검증 완료).",
+   "team_code": "AVL",
+   "title": "MBAYE SENDS HUGE ATTACKING MESSAGE TO UNAI EMERY!",
+   "transcript_path": "reports/transcripts/3sbymr8ZqRk.en.md",
+   "url": "https://www.youtube.com/watch?v=3sbymr8ZqRk",
+   "video_id": "3sbymr8ZqRk"
+  },
+  {
+   "channel": "UTV | Aston Villa Fan Channel",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-06] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 582,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "「Why not do that at the start of the game?」(왜 경기 시작부터 그렇게 하지 않나?) · auto-caption — 원본 3sbymr8ZqRk와 같은 대목"
+   ],
+   "kind": "경기반응",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-05",
+   "published_approx": 0,
+   "report_id": 75,
+   "summary": "UTV 쇼츠(2분 51초) — 3sbymr8ZqRk 리액션 첫 대목 발췌. 「하프타임 윙어 2명 투입이 메시지였다 — 왜 처음부터 그렇게 하지 않나」와 전반 「passive, lethargic」(수동적이고 무기력했다) 서술. 새 주장 없음(원본 영상 주장으로 집계).",
+   "team_code": "AVL",
+   "title": "Emery MUST ATTACK from the start! #avfc #astonvilla #premierleague",
+   "transcript_path": "reports/transcripts/5UcMtlMrDCI.en.md",
+   "url": "https://www.youtube.com/watch?v=5UcMtlMrDCI",
+   "video_id": "5UcMtlMrDCI"
+  },
+  {
+   "channel": "UTV | Aston Villa Fan Channel",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-06] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 583,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "「took on like four or five men」(네다섯 명을 제쳤다) — 알리송 79′ 골 · WS 드리블 성공 1회 후 운반 · auto-caption",
+    "「Howard Belles' passing … distribution is much better, but in midfield he shouldn't be playing」(하우드-벨리스는 배급이 훨씬 낫지만 미드필드에서 뛰면 안 된다) — 원본 3sbymr8ZqRk 주장과 같음"
+   ],
+   "kind": "경기반응",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-05",
+   "published_approx": 0,
+   "report_id": 75,
+   "summary": "UTV 쇼츠(3분) — 3sbymr8ZqRk 리액션 중 팬 패널 대목 발췌. 음바예 동점골 칭찬, 「We needed wingers. You got McGinn playing out wide」(윙어가 필요했다. 맥긴이 바깥에 서 있었다), 알리송 골을 「took on like four or five men」(네다섯 명을 제쳤다)로 묘사(WS: 78′ 알리송 TakeOn 성공 (72, 13) → 9초 뒤 (97, 33)에서 득점 — 개인 돌파 맞음 · 「네다섯 명」은 과장). 하우드-벨리스는 미드필드가 아니라 CB로 써야 한다는 의견. 새 주장 없음(원본 영상 주장으로 집계).",
+   "team_code": "AVL",
+   "title": "Ibrahim Mbaye sends huge message to Unai Emery #astonvilla #premierleague #senegal #ibrahimmbaye",
+   "transcript_path": "reports/transcripts/Me7l6nbyi0U.en.md",
+   "url": "https://www.youtube.com/watch?v=Me7l6nbyi0U",
+   "video_id": "Me7l6nbyi0U"
+  },
+  {
+   "channel": "UTV | Aston Villa Fan Channel",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-06] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 584,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "「Get the ball, take him on」(공을 받으면 상대를 제친다) — 음바예 평가 · auto-caption(이름 오인식)"
+   ],
+   "kind": "경기반응",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-05",
+   "published_approx": 0,
+   "report_id": 75,
+   "summary": "UTV 쇼츠(1분 51초) — 3sbymr8ZqRk 진행자 대목 발췌. 음바예를 「everything that every Villa fan … can see what we need from a winger. Get the ball, take him on」(빌라 팬 모두가 윙어에게 원하는 전부 — 공을 받으면 상대를 제친다)로 평가(자막은 음바예를 Buendia·Mahrez로 오인식). 실측 음바예 드리블 3/7(WS) · 키패스 1 · 크로스 성공 1(84′ 마조 어시스트). 새 주장 없음.",
+   "team_code": "AVL",
+   "title": "Ibrahim Mbaye has arrived at Aston Villa #avfc #astonvilla #mbaye #senegal #premierleague",
+   "transcript_path": "reports/transcripts/tfV6JcVbBNk.en.md",
+   "url": "https://www.youtube.com/watch?v=tfV6JcVbBNk",
+   "video_id": "tfV6JcVbBNk"
+  },
+  {
    "channel": "1874 : The Aston Villa Channel",
    "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 573,
@@ -20,7 +252,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "2선 재배치(맥긴 RM·만잠비 CAM·부엔디아 LM) 효과",
-      "trigger": "2026-12-03 이후 리그 4경기 (0/4)"
+      "trigger": "2026-12-03 이후 리그 4경기 (1/4)"
      },
      "player": null,
      "player_id": null,
@@ -48,7 +280,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "세트피스 허용 억제와 득점 경로",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -76,7 +308,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "카마라 결장 시 RDM 대체 서열",
-      "trigger": "2026-11-30 이후 공식전 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 공식전 5경기 (2/5)"
      },
      "player": "하우드-벨리스",
      "player_id": 178,
@@ -116,7 +348,7 @@
   },
   {
    "channel": "Live xG",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-04] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 576,
    "impl_claims": [
     {
@@ -159,7 +391,7 @@
   },
   {
    "channel": "Royal Blue: Everton FC",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-04] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 578,
    "impl_claims": [
     {
@@ -201,7 +433,7 @@
   },
   {
    "channel": "The Villans",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-04] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 577,
    "impl_claims": [
     {
@@ -237,7 +469,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "세트피스 허용 억제와 득점 경로",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -291,7 +523,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "2선 재배치(맥긴 RM·만잠비 CAM·부엔디아 LM) 효과",
-      "trigger": "2026-12-03 이후 리그 4경기 (0/4)"
+      "trigger": "2026-12-03 이후 리그 4경기 (1/4)"
      },
      "player": null,
      "player_id": null,
@@ -319,7 +551,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "세트피스 허용 억제와 득점 경로",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -347,7 +579,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "카마라 결장 시 RDM 대체 서열",
-      "trigger": "2026-11-30 이후 공식전 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 공식전 5경기 (2/5)"
      },
      "player": "하우드-벨리스",
      "player_id": 178,
@@ -386,7 +618,7 @@
   },
   {
    "channel": "talkSPORT",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-04] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 575,
    "impl_claims": [
     {
@@ -428,7 +660,7 @@
   },
   {
    "channel": "The Toffee Blues - Everton Fan Channel",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-04] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 579,
    "impl_claims": [
     {
@@ -506,7 +738,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "2선 재배치(맥긴 RM·만잠비 CAM·부엔디아 LM) 효과",
-      "trigger": "2026-12-03 이후 리그 4경기 (0/4)"
+      "trigger": "2026-12-03 이후 리그 4경기 (1/4)"
      },
      "player": null,
      "player_id": null,
@@ -534,7 +766,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "카마라 결장 시 RDM 대체 서열",
-      "trigger": "2026-11-30 이후 공식전 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 공식전 5경기 (2/5)"
      },
      "player": "하우드-벨리스",
      "player_id": 178,
@@ -571,7 +803,7 @@
   },
   {
    "channel": "Footy Post-Game Hub",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-04] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 580,
    "impl_claims": [
     {
@@ -632,7 +864,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -660,7 +892,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -741,7 +973,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "설정 축 없는 성향: 볼 처리 속도·크로스 빈도",
-      "trigger": "2026-12-03 이후 리그 5경기 (0/5)"
+      "trigger": "2026-12-03 이후 리그 5경기 (1/5)"
      },
      "player": null,
      "player_id": null,
@@ -769,7 +1001,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "리드·수세 시 하강 형태: 편중 백5 vs 백6",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -854,7 +1086,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "만잠비 비CAM 배치(피벗·측면) 역할",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "만잠비",
      "player_id": 55,
@@ -882,7 +1114,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -903,14 +1135,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": null,
      "player_id": null,
@@ -931,14 +1163,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -995,7 +1227,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "중앙 트랩·짧은 골킥 빌드업 턴오버",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -1023,7 +1255,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "실점 장면 수비 귀속: 침투 추적·박스 앞",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -1051,7 +1283,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": "카마라",
      "player_id": 12,
@@ -1079,7 +1311,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "만잠비 비CAM 배치(피벗·측면) 역할",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "만잠비",
      "player_id": 55,
@@ -1107,7 +1339,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "세트피스 허용 억제와 득점 경로",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -1164,7 +1396,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -1217,7 +1449,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -1270,7 +1502,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "실점 장면 수비 귀속: 침투 추적·박스 앞",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -1323,7 +1555,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -1351,7 +1583,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "중앙 트랩·짧은 골킥 빌드업 턴오버",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -1405,7 +1637,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "실점 장면 수비 귀속: 침투 추적·박스 앞",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -1433,7 +1665,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -1461,7 +1693,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -1482,14 +1714,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -1539,14 +1771,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": null,
      "player_id": null,
@@ -1574,7 +1806,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "설정 축 없는 성향: 볼 처리 속도·크로스 빈도",
-      "trigger": "2026-12-03 이후 리그 5경기 (0/5)"
+      "trigger": "2026-12-03 이후 리그 5경기 (1/5)"
      },
      "player": null,
      "player_id": null,
@@ -1602,7 +1834,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -1658,7 +1890,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "윙어 드리블·폭 재량",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -1679,14 +1911,14 @@
      "headline_kr": "만잠비 10번 · 음바예 왼쪽",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": null,
      "player_id": null,
@@ -1707,14 +1939,14 @@
      "headline_kr": "하우드-벨리스 RB = 세 번째 센터백",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -1769,7 +2001,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "중앙 트랩·짧은 골킥 빌드업 턴오버",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -1822,7 +2054,7 @@
       "resolution": "REJECTED",
       "status": "closed",
       "title": "잭슨 오프사이드·침투 타이밍",
-      "trigger": "2026-10-28 이후 잭슨 선발 5경기 (5/5)"
+      "trigger": "2026-10-28 이후 잭슨 선발 5경기 (6/5)"
      },
      "player": null,
      "player_id": null,
@@ -1869,14 +2101,14 @@
      "headline_kr": "3-2-5에 5-3-2 대인 맞대응",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 2,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -1897,14 +2129,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 55,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "9번의 기능과 9번 없는 구성",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -1932,7 +2164,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "중앙 트랩·짧은 골킥 빌드업 턴오버",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -1979,14 +2211,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 2,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -2068,7 +2300,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -2096,7 +2328,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -2145,14 +2377,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": null,
      "player_id": null,
@@ -2180,7 +2412,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -2208,7 +2440,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -2264,7 +2496,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -2285,14 +2517,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": null,
      "player_id": null,
@@ -2342,14 +2574,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": null,
      "player_id": null,
@@ -2377,7 +2609,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "설정 축 없는 성향: 볼 처리 속도·크로스 빈도",
-      "trigger": "2026-12-03 이후 리그 5경기 (0/5)"
+      "trigger": "2026-12-03 이후 리그 5경기 (1/5)"
      },
      "player": null,
      "player_id": null,
@@ -2405,7 +2637,7 @@
       "resolution": "REJECTED",
       "status": "closed",
       "title": "잭슨 오프사이드·침투 타이밍",
-      "trigger": "2026-10-28 이후 잭슨 선발 5경기 (5/5)"
+      "trigger": "2026-10-28 이후 잭슨 선발 5경기 (6/5)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -2433,7 +2665,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "세트피스 허용 억제와 득점 경로",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -2481,14 +2713,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": null,
      "player_id": null,
@@ -2544,7 +2776,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -2572,7 +2804,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -2648,14 +2880,14 @@
      "headline_kr": "앞 4명 최적안: 만잠비 10번",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": null,
      "player_id": null,
@@ -2683,7 +2915,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -2738,7 +2970,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -2836,7 +3068,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "고레츠카–카마라 피벗 짝 연결·간격",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -2864,7 +3096,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -2892,7 +3124,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "만잠비 비CAM 배치(피벗·측면) 역할",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "만잠비",
      "player_id": 55,
@@ -2913,14 +3145,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -2977,7 +3209,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "고레츠카–카마라 피벗 짝 연결·간격",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -3005,7 +3237,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "만잠비 비CAM 배치(피벗·측면) 역할",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "만잠비",
      "player_id": 55,
@@ -3033,7 +3265,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -3054,14 +3286,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 2,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -3089,7 +3321,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "세트피스 허용 억제와 득점 경로",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -3117,7 +3349,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "설정 축 없는 성향: 볼 처리 속도·크로스 빈도",
-      "trigger": "2026-12-03 이후 리그 5경기 (0/5)"
+      "trigger": "2026-12-03 이후 리그 5경기 (1/5)"
      },
      "player": null,
      "player_id": null,
@@ -3168,14 +3400,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 55,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "9번의 기능과 9번 없는 구성",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -3221,14 +3453,14 @@
      "headline_kr": "선덜랜드 4-4-2 두 줄 저블록 → 백5~6",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 2,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -3321,14 +3553,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 55,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "9번의 기능과 9번 없는 구성",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -3425,7 +3657,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "윙어 드리블·폭 재량",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -3509,7 +3741,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -3537,7 +3769,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "설정 축 없는 성향: 볼 처리 속도·크로스 빈도",
-      "trigger": "2026-12-03 이후 리그 5경기 (0/5)"
+      "trigger": "2026-12-03 이후 리그 5경기 (1/5)"
      },
      "player": null,
      "player_id": null,
@@ -3644,14 +3876,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -3699,14 +3931,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": "완비사카",
      "player_id": 90,
@@ -3734,7 +3966,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -3789,7 +4021,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -3843,7 +4075,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "고레츠카–카마라 피벗 짝 연결·간격",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -3871,7 +4103,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "설정 축 없는 성향: 볼 처리 속도·크로스 빈도",
-      "trigger": "2026-12-03 이후 리그 5경기 (0/5)"
+      "trigger": "2026-12-03 이후 리그 5경기 (1/5)"
      },
      "player": null,
      "player_id": null,
@@ -3899,7 +4131,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -3955,7 +4187,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "토레스·린델뢰프 CB 포커스: Build-Up vs Aggressive",
-      "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (2/3)"
      },
      "player": "파우 토레스",
      "player_id": 4,
@@ -3983,7 +4215,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -4044,7 +4276,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "중앙 트랩·짧은 골킥 빌드업 턴오버",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -4072,7 +4304,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -4129,7 +4361,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -4157,7 +4389,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -4211,7 +4443,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "윙어 드리블·폭 재량",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -4232,14 +4464,14 @@
      "headline_kr": "RB가 좁혀 백3 · 반대편 풀백이 폭",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -4295,7 +4527,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "설정 축 없는 성향: 볼 처리 속도·크로스 빈도",
-      "trigger": "2026-12-03 이후 리그 5경기 (0/5)"
+      "trigger": "2026-12-03 이후 리그 5경기 (1/5)"
      },
      "player": null,
      "player_id": null,
@@ -4323,7 +4555,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -4426,7 +4658,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -4454,7 +4686,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -4482,7 +4714,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "실점 장면 수비 귀속: 침투 추적·박스 앞",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -4510,7 +4742,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -4538,7 +4770,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "고레츠카–카마라 피벗 짝 연결·간격",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "고레츠카",
      "player_id": 190,
@@ -4566,7 +4798,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -4594,7 +4826,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "토레스·린델뢰프 CB 포커스: Build-Up vs Aggressive",
-      "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (2/3)"
      },
      "player": "파우 토레스",
      "player_id": 4,
@@ -4622,7 +4854,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "만잠비 비CAM 배치(피벗·측면) 역할",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "만잠비",
      "player_id": 55,
@@ -4650,7 +4882,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -4741,7 +4973,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "하우드-벨리스 CB: 슬롯별 포커스와 공중볼",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -4769,7 +5001,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "카마라 결장 시 RDM 대체 서열",
-      "trigger": "2026-11-30 이후 공식전 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 공식전 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -4911,7 +5143,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -4939,7 +5171,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -4960,14 +5192,14 @@
      "headline_kr": "만잠비 왼쪽 이동·잭슨과 교대",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": null,
      "player_id": null,
@@ -5167,7 +5399,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "고레츠카–카마라 피벗 짝 연결·간격",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -5195,7 +5427,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "토레스·린델뢰프 CB 포커스: Build-Up vs Aggressive",
-      "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -5223,7 +5455,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -5251,7 +5483,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "카마라 구역 고립·rest-defense",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -5309,7 +5541,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "실점 장면 수비 귀속: 침투 추적·박스 앞",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -5337,7 +5569,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -5358,14 +5590,14 @@
      "headline_kr": "만잠비 10번 · 맥긴 좌측 안쪽형",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": null,
      "player_id": null,
@@ -5386,14 +5618,14 @@
      "headline_kr": "고메스 인버티드 RB 안",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -5421,7 +5653,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -5449,7 +5681,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "고레츠카–카마라 피벗 짝 연결·간격",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "고레츠카",
      "player_id": 190,
@@ -5622,7 +5854,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "리드·수세 시 하강 형태: 편중 백5 vs 백6",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -5643,14 +5875,14 @@
      "headline_kr": "하우드-벨리스 RB 첫 경험",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -5704,7 +5936,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -5732,7 +5964,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "실점 장면 수비 귀속: 침투 추적·박스 앞",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -5760,7 +5992,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "세트피스 허용 억제와 득점 경로",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -5906,7 +6138,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "실점 장면 수비 귀속: 침투 추적·박스 앞",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -5979,7 +6211,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "리드·수세 시 하강 형태: 편중 백5 vs 백6",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -6007,7 +6239,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -6035,7 +6267,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "실점 장면 수비 귀속: 침투 추적·박스 앞",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -6090,7 +6322,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "고레츠카–카마라 피벗 짝 연결·간격",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -6118,7 +6350,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "실점 장면 수비 귀속: 침투 추적·박스 앞",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -6146,7 +6378,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "리드·수세 시 하강 형태: 편중 백5 vs 백6",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -6174,7 +6406,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "만잠비 비CAM 배치(피벗·측면) 역할",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -6202,7 +6434,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "리드·수세 시 하강 형태: 편중 백5 vs 백6",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -6258,7 +6490,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "고레츠카–카마라 피벗 짝 연결·간격",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -6286,7 +6518,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "실점 장면 수비 귀속: 침투 추적·박스 앞",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -6314,7 +6546,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "세트피스 허용 억제와 득점 경로",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -6342,7 +6574,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "고레츠카–카마라 피벗 짝 연결·간격",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "고레츠카",
      "player_id": 190,
@@ -6398,7 +6630,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -6426,7 +6658,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "만잠비 비CAM 배치(피벗·측면) 역할",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -6454,7 +6686,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -6510,7 +6742,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": null,
      "player_id": null,
@@ -6584,7 +6816,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "리드·수세 시 하강 형태: 편중 백5 vs 백6",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -6726,7 +6958,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -6825,7 +7057,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -6853,7 +7085,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": null,
      "player_id": null,
@@ -6881,7 +7113,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "고레츠카–카마라 피벗 짝 연결·간격",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -6948,14 +7180,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -6983,7 +7215,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -7011,7 +7243,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "만잠비 비CAM 배치(피벗·측면) 역할",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -7039,7 +7271,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "고레츠카–카마라 피벗 짝 연결·간격",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -7282,14 +7514,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": null,
      "player_id": null,
@@ -7317,7 +7549,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": null,
      "player_id": null,
@@ -7338,14 +7570,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 2,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -7373,7 +7605,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -7401,7 +7633,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -7457,7 +7689,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -7485,7 +7717,7 @@
       "resolution": "REJECTED",
       "status": "closed",
       "title": "팀 인터셉트·볼 회수 25/26 대비",
-      "trigger": "2026-10-28 이후 리그 5경기 (5/5)"
+      "trigger": "2026-10-28 이후 리그 5경기 (6/5)"
      },
      "player": null,
      "player_id": null,
@@ -7675,7 +7907,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "중앙 트랩·짧은 골킥 빌드업 턴오버",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -7787,7 +8019,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -7844,7 +8076,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -7997,7 +8229,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -8025,7 +8257,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -8072,14 +8304,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 2,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -8133,7 +8365,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -8161,7 +8393,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "중앙 트랩·짧은 골킥 빌드업 턴오버",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -8221,7 +8453,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "만잠비 비CAM 배치(피벗·측면) 역할",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "만잠비",
      "player_id": 55,
@@ -8249,7 +8481,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -8277,7 +8509,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -8389,7 +8621,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -8474,7 +8706,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "중앙 트랩·짧은 골킥 빌드업 턴오버",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -8634,14 +8866,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": null,
      "player_id": null,
@@ -8687,7 +8919,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -8708,14 +8940,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 2,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -8802,7 +9034,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -8898,7 +9130,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "리드·수세 시 하강 형태: 편중 백5 vs 백6",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -8980,7 +9212,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "리드·수세 시 하강 형태: 편중 백5 vs 백6",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -9001,14 +9233,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 2,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -9036,7 +9268,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": null,
      "player_id": null,
@@ -9064,7 +9296,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -9085,14 +9317,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": null,
      "player_id": null,
@@ -9148,7 +9380,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -9197,14 +9429,14 @@
      "headline_kr": "고라인 상대엔 GK 롱볼로 채널 공략",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 2,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -9257,7 +9489,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "리드·수세 시 하강 형태: 편중 백5 vs 백6",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -9313,7 +9545,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "만잠비 비CAM 배치(피벗·측면) 역할",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "만잠비",
      "player_id": 55,
@@ -9341,7 +9573,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -9402,7 +9634,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -9455,7 +9687,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -9501,7 +9733,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -9580,7 +9812,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -9677,7 +9909,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -9731,7 +9963,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "중앙 트랩·짧은 골킥 빌드업 턴오버",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -9953,7 +10185,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "카마라 구역 고립·rest-defense",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -9981,7 +10213,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "중앙 트랩·짧은 골킥 빌드업 턴오버",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "보가르드",
      "player_id": 11,
@@ -10055,7 +10287,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "하우드-벨리스 CB: 슬롯별 포커스와 공중볼",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "하우드-벨리스",
      "player_id": 178,
@@ -10114,7 +10346,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -10240,7 +10472,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "카마라 구역 고립·rest-defense",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -10324,7 +10556,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "중앙 트랩·짧은 골킥 빌드업 턴오버",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -10475,7 +10707,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -10627,14 +10859,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -10688,7 +10920,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -10716,7 +10948,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -10744,7 +10976,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "만잠비 비CAM 배치(피벗·측면) 역할",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "만잠비",
      "player_id": 55,
@@ -10772,7 +11004,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -10828,7 +11060,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -10885,7 +11117,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -10966,7 +11198,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -11021,7 +11253,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -11104,7 +11336,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -11186,7 +11418,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -11214,7 +11446,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -11311,7 +11543,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -11358,14 +11590,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -11461,7 +11693,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -11556,7 +11788,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -11637,7 +11869,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "실점 장면 수비 귀속: 침투 추적·박스 앞",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -11658,14 +11890,14 @@
      "headline_kr": "중원 4인 박스 + 잭슨 하강",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": null,
      "player_id": null,
@@ -11721,7 +11953,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -11777,7 +12009,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -11834,7 +12066,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -11880,14 +12112,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 2,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -11915,7 +12147,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -11943,7 +12175,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -11971,7 +12203,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -12099,7 +12331,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -12127,7 +12359,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -12211,7 +12443,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -12265,7 +12497,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -12293,7 +12525,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "세트피스 허용 억제와 득점 경로",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -12347,7 +12579,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -12401,7 +12633,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -12429,7 +12661,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -12485,7 +12717,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -12513,7 +12745,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -12541,7 +12773,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -12596,7 +12828,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -12624,7 +12856,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -12679,7 +12911,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -12707,7 +12939,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -12762,7 +12994,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -12790,7 +13022,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -12845,7 +13077,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": null,
      "player_id": null,
@@ -12873,7 +13105,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -12921,14 +13153,14 @@
      "headline_kr": "바이킹전 한정: 고메스가 RB에서 중원으로",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -12956,7 +13188,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -13046,14 +13278,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -13074,14 +13306,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -13109,7 +13341,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -13187,14 +13419,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 2,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -13222,7 +13454,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -13467,7 +13699,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -13495,7 +13727,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "윙어 드리블·폭 재량",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -13559,14 +13791,14 @@
      "headline_kr": "비보유 백4 → 보유 백3·고메스 피벗 진입",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -13622,7 +13854,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -13650,7 +13882,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -13700,14 +13932,14 @@
      "headline_kr": "3백 + 고메스 안쪽 진입, 가운데 3·윙어 폭",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 2,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -13735,7 +13967,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -13784,14 +14016,14 @@
      "headline_kr": "로우블록 상대: RB 안쪽 이동 + 윙어 바이라인",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 2,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -13812,14 +14044,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -13875,7 +14107,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -13925,14 +14157,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -13960,7 +14192,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "윙어 드리블·폭 재량",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -13981,14 +14213,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -14016,7 +14248,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -14066,14 +14298,14 @@
      "headline_kr": "보유 시 백3 + 고메스 중원·맥긴 우측 이동",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -14101,7 +14333,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "맥긴 RM: 터치라인 윙어 vs 안쪽형",
-      "trigger": "2026-11-30 이후 맥긴 RM,RAM,RW 선발 3경기 (0/3)"
+      "trigger": "2026-11-30 이후 맥긴 RM,RAM,RW 선발 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -14140,14 +14372,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -14175,7 +14407,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -14203,7 +14435,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "토레스·린델뢰프 CB 포커스: Build-Up vs Aggressive",
-      "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (2/3)"
      },
      "player": "린델뢰프",
      "player_id": 7,
@@ -14253,14 +14485,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 2,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -14288,7 +14520,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -14316,7 +14548,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -14365,14 +14597,14 @@
      "headline_kr": "고정 3백 + 고메스 중원 진입(RB 비움)",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 2,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -14393,14 +14625,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -14428,7 +14660,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "윙어 드리블·폭 재량",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -14449,14 +14681,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -14484,7 +14716,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -14540,7 +14772,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -14597,7 +14829,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": null,
      "player_id": null,
@@ -14625,7 +14857,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -14653,7 +14885,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -14701,14 +14933,14 @@
      "headline_kr": "보유 시 백3·파우 토레스 중앙·고메스 중원",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 2,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -14764,7 +14996,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "맥긴 RM: 터치라인 윙어 vs 안쪽형",
-      "trigger": "2026-11-30 이후 맥긴 RM,RAM,RW 선발 3경기 (0/3)"
+      "trigger": "2026-11-30 이후 맥긴 RM,RAM,RW 선발 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -14803,14 +15035,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -14866,7 +15098,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -14894,7 +15126,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -15075,7 +15307,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -15096,14 +15328,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -15159,7 +15391,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -15295,14 +15527,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -15351,14 +15583,14 @@
      "headline_kr": "상대 전진 인원에 따라 백3 전환",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 2,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -15386,7 +15618,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "맥긴 RM: 터치라인 윙어 vs 안쪽형",
-      "trigger": "2026-11-30 이후 맥긴 RM,RAM,RW 선발 3경기 (0/3)"
+      "trigger": "2026-11-30 이후 맥긴 RM,RAM,RW 선발 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -15425,14 +15657,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -15460,7 +15692,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -15537,14 +15769,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -15601,14 +15833,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -15629,14 +15861,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -15664,7 +15896,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -15748,7 +15980,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "맥긴 RM: 터치라인 윙어 vs 안쪽형",
-      "trigger": "2026-11-30 이후 맥긴 RM,RAM,RW 선발 3경기 (0/3)"
+      "trigger": "2026-11-30 이후 맥긴 RM,RAM,RW 선발 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -15769,14 +16001,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -15804,7 +16036,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -15860,7 +16092,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -15969,7 +16201,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -15997,7 +16229,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -16018,14 +16250,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": "만잠비",
      "player_id": 55,
@@ -16053,7 +16285,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -16214,7 +16446,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "왼쪽 풀백 결원 시 대체 구성(밍스·보가르드)",
-      "trigger": "2026-11-30 이후 공식전 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 공식전 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -16242,7 +16474,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -16298,7 +16530,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -16354,7 +16586,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "왼쪽 풀백 결원 시 대체 구성(밍스·보가르드)",
-      "trigger": "2026-11-30 이후 공식전 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 공식전 5경기 (2/5)"
      },
      "player": "보가르드",
      "player_id": 11,
@@ -16455,7 +16687,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -16507,14 +16739,14 @@
      "headline_kr": "좌우 반전: 10번이 왼쪽, 부엔디아 왼쪽 터치라인",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": null,
      "player_id": null,
@@ -16605,14 +16837,14 @@
      "headline_kr": "중원·2선 위치 교대가 잦다",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": null,
      "player_id": null,
@@ -16667,7 +16899,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -16715,14 +16947,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": null,
      "player_id": null,
@@ -16770,14 +17002,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": "만잠비",
      "player_id": 55,
@@ -16945,7 +17177,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -17096,7 +17328,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -17151,7 +17383,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -17206,7 +17438,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "맥긴 RM: 터치라인 윙어 vs 안쪽형",
-      "trigger": "2026-11-30 이후 맥긴 RM,RAM,RW 선발 3경기 (0/3)"
+      "trigger": "2026-11-30 이후 맥긴 RM,RAM,RW 선발 3경기 (1/3)"
      },
      "player": "맥긴",
      "player_id": 10,
@@ -17350,7 +17582,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -17457,7 +17689,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": null,
      "player_id": null,
@@ -17685,7 +17917,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -17740,7 +17972,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -17835,14 +18067,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 2,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -17958,14 +18190,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": "부엔디아",
      "player_id": 14,
@@ -18126,7 +18358,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "리드·수세 시 하강 형태: 편중 백5 vs 백6",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -18394,7 +18626,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -18448,7 +18680,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -18469,14 +18701,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": "만잠비",
      "player_id": 55,
@@ -18617,7 +18849,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "리드·수세 시 하강 형태: 편중 백5 vs 백6",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -18645,7 +18877,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -18728,7 +18960,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -18961,14 +19193,14 @@
      "headline_kr": "전반 보유 시 4-2-2-2 박스 미드필드",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": null,
      "player_id": null,
@@ -19119,7 +19351,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -19219,7 +19451,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "상대 형태별 센터백 간격",
-      "trigger": "2026-11-30 이후 공식전 6경기 (1/6)"
+      "trigger": "2026-11-30 이후 공식전 6경기 (2/6)"
      },
      "player": null,
      "player_id": null,
@@ -19247,7 +19479,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "맥긴 RM: 터치라인 윙어 vs 안쪽형",
-      "trigger": "2026-11-30 이후 맥긴 RM,RAM,RW 선발 3경기 (0/3)"
+      "trigger": "2026-11-30 이후 맥긴 RM,RAM,RW 선발 3경기 (1/3)"
      },
      "player": "맥긴",
      "player_id": 10,
@@ -19344,7 +19576,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "리드·수세 시 하강 형태: 편중 백5 vs 백6",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -19372,7 +19604,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -19448,14 +19680,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -19539,7 +19771,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "토레스·린델뢰프 CB 포커스: Build-Up vs Aggressive",
-      "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (2/3)"
      },
      "player": "파우 토레스",
      "player_id": 4,
@@ -19656,14 +19888,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -19858,7 +20090,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "토레스·린델뢰프 CB 포커스: Build-Up vs Aggressive",
-      "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (2/3)"
      },
      "player": "린델뢰프",
      "player_id": 7,
@@ -20011,7 +20243,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "리드·수세 시 하강 형태: 편중 백5 vs 백6",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -20106,7 +20338,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "세트피스 허용 억제와 득점 경로",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -20134,7 +20366,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -20229,7 +20461,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "맥긴 RM: 터치라인 윙어 vs 안쪽형",
-      "trigger": "2026-11-30 이후 맥긴 RM,RAM,RW 선발 3경기 (0/3)"
+      "trigger": "2026-11-30 이후 맥긴 RM,RAM,RW 선발 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -20501,7 +20733,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "실점 장면 수비 귀속: 침투 추적·박스 앞",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -20529,7 +20761,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "중앙 트랩·짧은 골킥 빌드업 턴오버",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -20557,7 +20789,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -20666,7 +20898,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "실점 장면 수비 귀속: 침투 추적·박스 앞",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -20819,7 +21051,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "중앙 트랩·짧은 골킥 빌드업 턴오버",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -20907,7 +21139,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -20935,7 +21167,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -20991,7 +21223,7 @@
       "resolution": "HELD",
       "status": "closed",
       "title": "카마라·고메스 동시 선발 시 배급 주도권(CB 1·2위)",
-      "trigger": "2026-10-21 이후 주앙 고메스 선발 3경기 (6/3)"
+      "trigger": "2026-10-21 이후 주앙 고메스 선발 3경기 (7/3)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -21278,7 +21510,7 @@
       "resolution": "HELD",
       "status": "closed",
       "title": "카마라·고메스 동시 선발 시 배급 주도권(CB 1·2위)",
-      "trigger": "2026-10-21 이후 주앙 고메스 선발 3경기 (6/3)"
+      "trigger": "2026-10-21 이후 주앙 고메스 선발 3경기 (7/3)"
      },
      "player": null,
      "player_id": null,
@@ -21306,7 +21538,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "실점 장면 수비 귀속: 침투 추적·박스 앞",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": "캐시",
      "player_id": 2,
@@ -21362,7 +21594,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "카마라 구역 고립·rest-defense",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -21390,7 +21622,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -21981,7 +22213,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "카마라 구역 고립·rest-defense",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "카마라",
      "player_id": 12,
@@ -22070,7 +22302,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "세트피스 허용 억제와 득점 경로",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -22098,7 +22330,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "토레스·린델뢰프 CB 포커스: Build-Up vs Aggressive",
-      "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (2/3)"
      },
      "player": "파우 토레스",
      "player_id": 4,
@@ -22126,7 +22358,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -22203,14 +22435,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": "부엔디아",
      "player_id": 14,
@@ -22438,7 +22670,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -22511,7 +22743,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -22532,14 +22764,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -22587,14 +22819,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -22650,7 +22882,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "토레스·린델뢰프 CB 포커스: Build-Up vs Aggressive",
-      "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (2/3)"
      },
      "player": "파우 토레스",
      "player_id": 4,
@@ -22734,7 +22966,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -22818,7 +23050,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -22873,7 +23105,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "설정 축 없는 성향: 볼 처리 속도·크로스 빈도",
-      "trigger": "2026-12-03 이후 리그 5경기 (0/5)"
+      "trigger": "2026-12-03 이후 리그 5경기 (1/5)"
      },
      "player": null,
      "player_id": null,
@@ -22977,14 +23209,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": "만잠비",
      "player_id": 55,
@@ -23012,7 +23244,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -23068,7 +23300,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -23121,7 +23353,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -23142,14 +23374,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 55,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "9번의 기능과 9번 없는 구성",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -23177,7 +23409,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "설정 축 없는 성향: 볼 처리 속도·크로스 빈도",
-      "trigger": "2026-12-03 이후 리그 5경기 (0/5)"
+      "trigger": "2026-12-03 이후 리그 5경기 (1/5)"
      },
      "player": null,
      "player_id": null,
@@ -23225,14 +23457,14 @@
      "headline_kr": "한쪽 풀백 전진, 반대쪽이 좁혀 백3",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -23288,7 +23520,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "하우드-벨리스 CB: 슬롯별 포커스와 공중볼",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "하우드-벨리스",
      "player_id": 178,
@@ -23344,7 +23576,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -23399,7 +23631,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": null,
      "player_id": null,
@@ -23427,7 +23659,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": null,
      "player_id": null,
@@ -23455,7 +23687,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -23539,7 +23771,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -23567,7 +23799,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "윙어 드리블·폭 재량",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -23651,7 +23883,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -23672,14 +23904,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 2,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -23707,7 +23939,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "리드·수세 시 하강 형태: 편중 백5 vs 백6",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -23735,7 +23967,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "리드·수세 시 하강 형태: 편중 백5 vs 백6",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -23756,14 +23988,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": "만잠비",
      "player_id": 55,
@@ -23856,7 +24088,7 @@
       "resolution": "HELD",
       "status": "closed",
       "title": "카마라·고메스 동시 선발 시 배급 주도권(CB 1·2위)",
-      "trigger": "2026-10-21 이후 주앙 고메스 선발 3경기 (6/3)"
+      "trigger": "2026-10-21 이후 주앙 고메스 선발 3경기 (7/3)"
      },
      "player": null,
      "player_id": null,
@@ -24999,7 +25231,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "리드·수세 시 하강 형태: 편중 백5 vs 백6",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -25027,7 +25259,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -25464,7 +25696,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -25718,7 +25950,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "실점 장면 수비 귀속: 침투 추적·박스 앞",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -25772,7 +26004,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -26521,7 +26753,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -27586,7 +27818,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "세트피스 허용 억제와 득점 경로",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -27802,7 +28034,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "세트피스 허용 억제와 득점 경로",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -28216,7 +28448,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "중앙 트랩·짧은 골킥 빌드업 턴오버",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "바클리",
      "player_id": 21,
@@ -28328,7 +28560,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "중앙 트랩·짧은 골킥 빌드업 턴오버",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -28783,14 +29015,14 @@
      "headline_kr": "우측 해방 시 좌측 풀백 고립",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -28818,7 +29050,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -28867,14 +29099,14 @@
      "headline_kr": "상대 백3 대응이 구조적 약점",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 2,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -29518,7 +29750,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "설정 축 없는 성향: 볼 처리 속도·크로스 빈도",
-      "trigger": "2026-12-03 이후 리그 5경기 (0/5)"
+      "trigger": "2026-12-03 이후 리그 5경기 (1/5)"
      },
      "player": null,
      "player_id": null,
@@ -30362,7 +30594,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -30717,7 +30949,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -30745,7 +30977,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "토레스·린델뢰프 CB 포커스: Build-Up vs Aggressive",
-      "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (2/3)"
      },
      "player": "파우 토레스",
      "player_id": 4,
@@ -30810,7 +31042,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -30865,7 +31097,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -30893,7 +31125,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -30977,7 +31209,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -31005,7 +31237,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -31105,7 +31337,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -31133,7 +31365,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -31161,7 +31393,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "토레스·린델뢰프 CB 포커스: Build-Up vs Aggressive",
-      "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (2/3)"
      },
      "player": "파우 토레스",
      "player_id": 4,
@@ -31287,7 +31519,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -31382,7 +31614,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "리드·수세 시 하강 형태: 편중 백5 vs 백6",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -31438,7 +31670,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -31519,7 +31751,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "윙어 드리블·폭 재량",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -31820,14 +32052,14 @@
      "headline_kr": "2CB+피벗 박스, 양 풀백이 폭",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -31855,7 +32087,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -31943,7 +32175,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -32345,7 +32577,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "윙어 드리블·폭 재량",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -32488,14 +32720,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": "만잠비",
      "player_id": 55,
@@ -32523,7 +32755,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -32551,7 +32783,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -32879,7 +33111,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": null,
      "player_id": null,
@@ -32962,7 +33194,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "중앙 트랩·짧은 골킥 빌드업 턴오버",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -33264,7 +33496,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": null,
      "player_id": null,
@@ -33285,14 +33517,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -33347,7 +33579,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "실점 장면 수비 귀속: 침투 추적·박스 앞",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -33375,7 +33607,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -33557,7 +33789,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -33618,7 +33850,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "윙어 드리블·폭 재량",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -33707,7 +33939,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "하우드-벨리스 CB: 슬롯별 포커스와 공중볼",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "하우드-벨리스",
      "player_id": 178,
@@ -33796,7 +34028,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -33986,7 +34218,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -34093,7 +34325,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "하우드-벨리스 CB: 슬롯별 포커스와 공중볼",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "하우드-벨리스",
      "player_id": 178,
@@ -34121,7 +34353,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "하우드-벨리스 CB: 슬롯별 포커스와 공중볼",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "하우드-벨리스",
      "player_id": 178,
@@ -34264,7 +34496,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -34413,7 +34645,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "중앙 트랩·짧은 골킥 빌드업 턴오버",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -34467,7 +34699,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -34813,14 +35045,14 @@
      "headline_kr": "채널 침투·홀드업·연계를 다 하는 9번",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 55,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "9번의 기능과 9번 없는 구성",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -34867,14 +35099,14 @@
      "headline_kr": "9번 없는 구성은 작동하지 않는다",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 55,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "9번의 기능과 9번 없는 구성",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -35286,14 +35518,14 @@
      "headline_kr": "라인을 늘리고 연계해 공간을 만드는 9번",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 55,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "9번의 기능과 9번 없는 구성",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -35374,7 +35606,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "중앙 트랩·짧은 골킥 빌드업 턴오버",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -35651,7 +35883,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": null,
      "player_id": null,
@@ -35679,7 +35911,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -35775,7 +36007,7 @@
       "resolution": "APPLIED",
       "status": "closed",
       "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+      "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -35831,7 +36063,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "실점 장면 수비 귀속: 침투 추적·박스 앞",
-      "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -35859,7 +36091,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -35962,14 +36194,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 55,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "9번의 기능과 9번 없는 구성",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": "마조",
      "player_id": 61,
@@ -35997,7 +36229,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -36192,7 +36424,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -36404,7 +36636,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "윙어 드리블·폭 재량",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "가르나초",
      "player_id": 58,
@@ -36991,7 +37223,7 @@
       "resolution": "REJECTED",
       "status": "closed",
       "title": "잭슨 오프사이드·침투 타이밍",
-      "trigger": "2026-10-28 이후 잭슨 선발 5경기 (5/5)"
+      "trigger": "2026-10-28 이후 잭슨 선발 5경기 (6/5)"
      },
      "player": null,
      "player_id": null,
@@ -37038,14 +37270,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -37073,7 +37305,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -37391,7 +37623,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -37419,7 +37651,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "만잠비 비CAM 배치(피벗·측면) 역할",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "만잠비",
      "player_id": 55,
@@ -37473,7 +37705,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "만잠비 비CAM 배치(피벗·측면) 역할",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "만잠비",
      "player_id": 55,
@@ -37527,7 +37759,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "맥긴 RM: 터치라인 윙어 vs 안쪽형",
-      "trigger": "2026-11-30 이후 맥긴 RM,RAM,RW 선발 3경기 (0/3)"
+      "trigger": "2026-11-30 이후 맥긴 RM,RAM,RW 선발 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -37555,7 +37787,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "만잠비 비CAM 배치(피벗·측면) 역할",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "만잠비",
      "player_id": 55,
@@ -37610,7 +37842,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -37664,7 +37896,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "만잠비 비CAM 배치(피벗·측면) 역할",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "만잠비",
      "player_id": 55,
@@ -37775,14 +38007,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 21,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+      "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
      },
      "player": "만잠비",
      "player_id": 55,
@@ -37836,7 +38068,7 @@
       "resolution": "HELD",
       "status": "closed",
       "title": "카마라·고메스 동시 선발 시 배급 주도권(CB 1·2위)",
-      "trigger": "2026-10-21 이후 주앙 고메스 선발 3경기 (6/3)"
+      "trigger": "2026-10-21 이후 주앙 고메스 선발 3경기 (7/3)"
      },
      "player": null,
      "player_id": null,
@@ -37908,7 +38140,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "고메스 박스 도착·최종 패스 비중",
-      "trigger": "2026-11-30 이후 주앙 고메스 선발 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 주앙 고메스 선발 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -38043,7 +38275,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "만잠비 비CAM 배치(피벗·측면) 역할",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "만잠비",
      "player_id": 55,
@@ -38139,7 +38371,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "토레스·린델뢰프 CB 포커스: Build-Up vs Aggressive",
-      "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (2/3)"
      },
      "player": "파우 토레스",
      "player_id": 4,
@@ -38167,7 +38399,7 @@
       "resolution": "REJECTED",
       "status": "closed",
       "title": "팀 인터셉트·볼 회수 25/26 대비",
-      "trigger": "2026-10-28 이후 리그 5경기 (5/5)"
+      "trigger": "2026-10-28 이후 리그 5경기 (6/5)"
      },
      "player": null,
      "player_id": null,
@@ -38378,7 +38610,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "카마라 결장 시 RDM 대체 서열",
-      "trigger": "2026-11-30 이후 공식전 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 공식전 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -38901,14 +39133,14 @@
      "headline_kr": "투톱 상대엔 CB를 미드필드에 둬 +1",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 2,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -38936,7 +39168,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "토레스·린델뢰프 CB 포커스: Build-Up vs Aggressive",
-      "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (2/3)"
      },
      "player": "파우 토레스",
      "player_id": 4,
@@ -39215,14 +39447,14 @@
      "headline_kr": "앵커+전진 피벗+버티는 ST로 압박 해제",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 2,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -39243,14 +39475,14 @@
      "headline_kr": "대인 압박엔 6명 빌드업이 묶인다",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 2,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -39368,14 +39600,14 @@
      "headline_kr": null,
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 13,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+      "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
      },
      "player": "캐시",
      "player_id": 2,
@@ -39506,7 +39738,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -39610,14 +39842,14 @@
      "headline_kr": "고라인엔 중앙발 뒷공간 직선 패스",
      "issue": {
       "closed": null,
-      "due": false,
+      "due": true,
       "hold": false,
       "id": 2,
       "phase": "watch",
       "resolution": "HELD",
       "status": "open",
       "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-      "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+      "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
      },
      "player": null,
      "player_id": null,
@@ -39859,7 +40091,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -39993,7 +40225,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -40096,7 +40328,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -40124,7 +40356,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -40152,7 +40384,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": "잭슨",
      "player_id": 76,
@@ -40238,7 +40470,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -40393,7 +40625,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -40481,7 +40713,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": "스즈키 지온",
      "player_id": 132,
@@ -40810,7 +41042,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "알리송",
      "player_id": 59,
@@ -40838,7 +41070,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "만잠비 비CAM 배치(피벗·측면) 역할",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "만잠비",
      "player_id": 55,
@@ -40866,7 +41098,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": null,
      "player_id": null,
@@ -40894,7 +41126,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -40922,7 +41154,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
      },
      "player": "주앙 고메스",
      "player_id": 56,
@@ -40995,7 +41227,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+      "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
      },
      "player": null,
      "player_id": null,
@@ -41051,7 +41283,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "중앙 트랩·짧은 골킥 빌드업 턴오버",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -41112,7 +41344,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "리드·수세 시 하강 형태: 편중 백5 vs 백6",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -41176,7 +41408,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "수비 블록 높이·후반 붕괴",
-      "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
      },
      "player": null,
      "player_id": null,
@@ -41204,7 +41436,7 @@
       "resolution": "HELD",
       "status": "open",
       "title": "고레츠카–카마라 피벗 짝 연결·간격",
-      "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+      "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
      },
      "player": "고레츠카",
      "player_id": 190,
@@ -41798,6 +42030,12 @@
    579,
    572,
    580
+  ],
+  "75": [
+   581,
+   582,
+   583,
+   584
   ]
  },
  "issues": [
@@ -41810,18 +42048,18 @@
    "resolution": "HELD",
    "status": "open",
    "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
-   "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+   "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
   },
   {
    "closed": null,
-   "due": false,
+   "due": true,
    "hold": false,
    "id": 2,
    "phase": "watch",
    "resolution": "HELD",
    "status": "open",
    "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
-   "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+   "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
   },
   {
    "closed": "2026-11-23",
@@ -41832,7 +42070,7 @@
    "resolution": "APPLIED",
    "status": "closed",
    "title": "스즈키 GK 역할·배급: ballplaying vs sweeper",
-   "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (3/3)"
+   "trigger": "2026-11-23 이후 스즈키 지온 GK 선발 3경기 (4/3)"
   },
   {
    "closed": null,
@@ -41843,7 +42081,7 @@
    "resolution": "HELD",
    "status": "open",
    "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
-   "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+   "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
   },
   {
    "closed": null,
@@ -41854,7 +42092,7 @@
    "resolution": "HELD",
    "status": "open",
    "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
-   "trigger": "2026-11-30 이후 잭슨 선발 3경기 (1/3)"
+   "trigger": "2026-11-30 이후 잭슨 선발 3경기 (2/3)"
   },
   {
    "closed": null,
@@ -41887,7 +42125,7 @@
    "resolution": "HELD",
    "status": "open",
    "title": "맥긴 RM: 터치라인 윙어 vs 안쪽형",
-   "trigger": "2026-11-30 이후 맥긴 RM,RAM,RW 선발 3경기 (0/3)"
+   "trigger": "2026-11-30 이후 맥긴 RM,RAM,RW 선발 3경기 (1/3)"
   },
   {
    "closed": null,
@@ -41909,7 +42147,7 @@
    "resolution": "HELD",
    "status": "open",
    "title": "윙어 드리블·폭 재량",
-   "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+   "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
   },
   {
    "closed": null,
@@ -41935,14 +42173,14 @@
   },
   {
    "closed": null,
-   "due": false,
+   "due": true,
    "hold": false,
    "id": 13,
    "phase": "watch",
    "resolution": "HELD",
    "status": "open",
    "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
-   "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (4/5)"
+   "trigger": "2026-10-21 이후 캐시 RB 선발 5경기 (5/5)"
   },
   {
    "closed": null,
@@ -41953,7 +42191,7 @@
    "resolution": "HELD",
    "status": "open",
    "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
-   "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+   "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
   },
   {
    "closed": null,
@@ -41975,7 +42213,7 @@
    "resolution": "HELD",
    "status": "open",
    "title": "리드·수세 시 하강 형태: 편중 백5 vs 백6",
-   "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+   "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
   },
   {
    "closed": null,
@@ -41997,7 +42235,7 @@
    "resolution": "HELD",
    "status": "closed",
    "title": "카마라·고메스 동시 선발 시 배급 주도권(CB 1·2위)",
-   "trigger": "2026-10-21 이후 주앙 고메스 선발 3경기 (6/3)"
+   "trigger": "2026-10-21 이후 주앙 고메스 선발 3경기 (7/3)"
   },
   {
    "closed": null,
@@ -42019,18 +42257,18 @@
    "resolution": "HELD",
    "status": "open",
    "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
-   "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (1/3)"
+   "trigger": "2026-11-30 이후 주앙 고메스 LDM 선발 3경기 (2/3)"
   },
   {
    "closed": null,
-   "due": false,
+   "due": true,
    "hold": false,
    "id": 21,
    "phase": "watch",
    "resolution": "HELD",
    "status": "open",
    "title": "2선(만잠비·부엔디아) 배치와 만잠비 역할",
-   "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (1/2)"
+   "trigger": "2026-10-21 이후 만잠비 CAM 선발 2경기 (2/2)"
   },
   {
    "closed": null,
@@ -42052,7 +42290,7 @@
    "resolution": "HELD",
    "status": "open",
    "title": "토레스·린델뢰프 CB 포커스: Build-Up vs Aggressive",
-   "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (1/3)"
+   "trigger": "2026-11-30 이후 파우 토레스 LCB 선발 3경기 (2/3)"
   },
   {
    "closed": null,
@@ -42063,7 +42301,7 @@
    "resolution": "HELD",
    "status": "open",
    "title": "하우드-벨리스 CB: 슬롯별 포커스와 공중볼",
-   "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+   "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
   },
   {
    "closed": "2026-11-01",
@@ -42118,7 +42356,7 @@
    "resolution": "HELD",
    "status": "open",
    "title": "세트피스 허용 억제와 득점 경로",
-   "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+   "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
   },
   {
    "closed": null,
@@ -42129,7 +42367,7 @@
    "resolution": "HELD",
    "status": "open",
    "title": "설정 축 없는 성향: 볼 처리 속도·크로스 빈도",
-   "trigger": "2026-12-03 이후 리그 5경기 (0/5)"
+   "trigger": "2026-12-03 이후 리그 5경기 (1/5)"
   },
   {
    "closed": "2026-11-18",
@@ -42338,7 +42576,7 @@
    "resolution": "HELD",
    "status": "open",
    "title": "만잠비 비CAM 배치(피벗·측면) 역할",
-   "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+   "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
   },
   {
    "closed": null,
@@ -42371,7 +42609,7 @@
    "resolution": "HELD",
    "status": "open",
    "title": "중앙 트랩·짧은 골킥 빌드업 턴오버",
-   "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+   "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
   },
   {
    "closed": null,
@@ -42382,7 +42620,7 @@
    "resolution": "HELD",
    "status": "open",
    "title": "실점 장면 수비 귀속: 침투 추적·박스 앞",
-   "trigger": "2026-11-30 이후 리그 3경기 (1/3)"
+   "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
   },
   {
    "closed": null,
@@ -42393,18 +42631,18 @@
    "resolution": "HELD",
    "status": "open",
    "title": "카마라 구역 고립·rest-defense",
-   "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+   "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
   },
   {
    "closed": null,
-   "due": false,
+   "due": true,
    "hold": false,
    "id": 55,
    "phase": "watch",
    "resolution": "HELD",
    "status": "open",
    "title": "9번의 기능과 9번 없는 구성",
-   "trigger": "2026-11-09 이후 공식전 5경기 (4/5)"
+   "trigger": "2026-11-09 이후 공식전 5경기 (5/5)"
   },
   {
    "closed": null,
@@ -42448,7 +42686,7 @@
    "resolution": "HELD",
    "status": "open",
    "title": "수비 블록 높이·후반 붕괴",
-   "trigger": "2026-11-30 이후 리그 5경기 (1/5)"
+   "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
   },
   {
    "closed": null,
@@ -42657,7 +42895,7 @@
    "resolution": "HELD",
    "status": "open",
    "title": "왼쪽 풀백 결원 시 대체 구성(밍스·보가르드)",
-   "trigger": "2026-11-30 이후 공식전 5경기 (1/5)"
+   "trigger": "2026-11-30 이후 공식전 5경기 (2/5)"
   },
   {
    "closed": null,
@@ -42701,7 +42939,7 @@
    "resolution": "HELD",
    "status": "open",
    "title": "상대 형태별 센터백 간격",
-   "trigger": "2026-11-30 이후 공식전 6경기 (1/6)"
+   "trigger": "2026-11-30 이후 공식전 6경기 (2/6)"
   },
   {
    "closed": "2026-12-03",
@@ -42712,7 +42950,7 @@
    "resolution": "REJECTED",
    "status": "closed",
    "title": "잭슨 오프사이드·침투 타이밍",
-   "trigger": "2026-10-28 이후 잭슨 선발 5경기 (5/5)"
+   "trigger": "2026-10-28 이후 잭슨 선발 5경기 (6/5)"
   },
   {
    "closed": "2026-12-03",
@@ -42723,7 +42961,7 @@
    "resolution": "REJECTED",
    "status": "closed",
    "title": "팀 인터셉트·볼 회수 25/26 대비",
-   "trigger": "2026-10-28 이후 리그 5경기 (5/5)"
+   "trigger": "2026-10-28 이후 리그 5경기 (6/5)"
   },
   {
    "closed": null,
@@ -42734,7 +42972,7 @@
    "resolution": "HELD",
    "status": "open",
    "title": "고메스 박스 도착·최종 패스 비중",
-   "trigger": "2026-11-30 이후 주앙 고메스 선발 5경기 (1/5)"
+   "trigger": "2026-11-30 이후 주앙 고메스 선발 5경기 (2/5)"
   },
   {
    "closed": null,
@@ -42745,7 +42983,7 @@
    "resolution": "HELD",
    "status": "open",
    "title": "카마라 결장 시 RDM 대체 서열",
-   "trigger": "2026-11-30 이후 공식전 5경기 (1/5)"
+   "trigger": "2026-11-30 이후 공식전 5경기 (2/5)"
   },
   {
    "closed": null,
@@ -42756,7 +42994,7 @@
    "resolution": "HELD",
    "status": "open",
    "title": "고레츠카–카마라 피벗 짝 연결·간격",
-   "trigger": "2026-12-03 이후 공식전 3경기 (0/3)"
+   "trigger": "2026-12-03 이후 공식전 3경기 (1/3)"
   },
   {
    "closed": "2026-11-04",
@@ -42833,7 +43071,7 @@
    "resolution": "HELD",
    "status": "open",
    "title": "2선 재배치(맥긴 RM·만잠비 CAM·부엔디아 LM) 효과",
-   "trigger": "2026-12-03 이후 리그 4경기 (0/4)"
+   "trigger": "2026-12-03 이후 리그 4경기 (1/4)"
   }
  ]
 }

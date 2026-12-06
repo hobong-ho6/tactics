@@ -55,11 +55,13 @@ def main():
     ap.add_argument("--resolve", action="store_true", help="FotMob 팀 일정으로 날짜 매칭(공식전 전부)")
     ap.add_argument("--since", default="2026-08-12")
     ap.add_argument("--pulled", default=dt.date.today().isoformat())
+    ap.add_argument("--json", nargs="*", default=[], help="matches.id=저장한 matchDetails JSON 경로 — 페이지 안 fetch가 401일 때(2026-12-06: FotMob API가 사이트 JS 헤더 없이 401) 경기 페이지 응답을 가로채 저장한 파일")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
     con = connect_db(DB)
     by_fm = {r[0]: r[1] for r in con.execute("SELECT fotmob_id, id FROM players WHERE fotmob_id IS NOT NULL")}
     pairs = [(int(kv.split("=")[0]), int(kv.split("=")[1])) for kv in a.map]
+    files = {int(kv.split("=")[0]): kv.split("=", 1)[1] for kv in a.json}
     from playwright.sync_api import sync_playwright
     unknown_keys, report = set(), []
     with sync_playwright() as p:
@@ -79,7 +81,7 @@ def main():
                         pairs.append((mid, byd[dd][0]))
                         break
         for mid, fm_id in pairs:
-            d = fetch_match(page, fm_id)
+            d = json.load(open(files[mid], encoding="utf-8")) if mid in files else fetch_match(page, fm_id)
             ps = ((d or {}).get("content") or {}).get("playerStats") or {}
             if not ps:
                 report.append((mid, fm_id, "playerStats 없음"))
