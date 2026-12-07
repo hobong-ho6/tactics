@@ -2,7 +2,7 @@
 
 <!-- 구조 규칙(2026-10-14 v2): 헤더 15줄 안에 착수 조건 · 현재 상태 표 10행 이내 · 다음 할 일은 열린 항목만(항목당 2줄) · 세션 기록 최대 5개 · 목표 10~15KB · 상한 20KB(`wc -c`). 넘치면 지우지 말고 docs/handoff-context.md · docs/decisions.md로 포인터 압축. 절차 정본: .claude/skills/handoff/SKILL.md -->
 
-- **담당자** 김호근 · **갱신** 2026-11-30 · **세션** 부모 세션(대화 · 클럽 싱크·진화 비교) · **작업 PC** `AL02359162.local` · **브랜치** main · **WIP** 없음
+- **담당자** 김호근 · **갱신** 2026-12-07 · **세션** 스케줄 match-watch-weekly · **작업 PC** `AL02359162.local` · **브랜치** main · **WIP** 없음
 - **마지막 커밋** = `git log -1`(이 문서를 갱신한 커밋) · 직전 `609ffc2` · **문서 버전** v2 · **분량** 아래 「분량」 줄
 - 실축 감독 전술(**AVL/에메리(주) · CHE/알론소 · LIV/이라올라 · ATM/시메오네**)을 실측으로 분해해 FC26·FC27 전술로 재현. 규약 정본 `CLAUDE.md`(불변규칙 1~14) · `docs/00-overview.md`.
 
@@ -19,7 +19,7 @@
 | 영역 | 상태 | 정본 |
 |---|---|---|
 | 게이트 | 전항 통과(11-05) · 11-04 추가: **G24 ⑸**(정본 표시 포메이션 `slots.is_canon` = 현행 optimal 포메이션) · **G23 `game_system_changes.title` 결손 0** · G12 메뉴 3칸 형식 · G37·G8+ 범위 **AVL·CHE** | `gates.py` |
-| 경기 수집 | **11-28 PL 입스위치 원정 2-2** = matches #137 · 리포트 #73 draft(iMac 수집 `9adaf35`) · D+2(11-30 20:00)·D+3(12-01 20:00) 예약 · **11-30 주간 회차가 팀 스탯 PPDA 7.54/9.86·수비 액션 평균 높이(def_x) 37.0/41.7 결손을 WS JSON으로 보충** · 다음 **12-02 에버턴 홈**(수집·D+2·D+3 예약 있음) · 12-05 팰리스 홈 | `reports/match-watch/2026-11-28-avl-ipswich.md` |
+| 경기 수집 | **12-05 PL 팰리스 홈 3-3** = matches #139 · 리포트 #75 draft · 12-02 에버턴 2-1(#138 · 리포트 #74) · 11-28 입스위치 2-2(#137 · #73) · 12-07 주간 회차 새 경기 없음 · **다음 12-08 CL PSG 홈**(event 16938850) → 12-13 코번트리 원정 → 12-21 첼시 원정 | `reports/match-watch/` |
 | 전술 정본 | AVL: optimal #46(4-2-3-1 Wide · Balanced/Balanced/52) · **3선 = RDM 홀딩/수비 · LDM 딥라잉/로밍 유지 + 계속 검토**(근거 `measured:pair:gomes/kamara` #1023·#1024 · 히트맵+경기 스탯) · 선발은 자동 산출(현재 LDM 고레츠카·RDM 고메스 — 사용자 「자동에 맡긴다」) · CHE: **optimal 신설 4-2-3-1 Wide · Balanced/Balanced/52**(LDM 딥라잉/빌드업 · 감시 쟁점 #91 = 다음 PL 3경기 3-4-2-1 복귀 시 재판단 · 수동 수집 때만) | `team_tactic_setups` · `slot_canon_roles` · [CHE 검토](reports/research/2026-11-04-che-season-review.md) |
 | 사이트 UI | **11-04 전면 개편**(불변규칙 14): 메뉴 흐름 순서 · 「리포트」→「팀 전술」 · 허브=팀 대시보드 · 경기 분석 결론 카드 · 긴 패널 접기 · 팀 전술 39k→6.9k px · 게임 시스템 숫자 타일·영역 카드·**한 줄 제목**(migration 130)·인용 번역/원문 분리 · 이적 숫자 타일 · 스쿼드 표 접기 · 공용 부품 `data.js`(`matchScore`·`foldLong`·`mountPanelToc`)·`style.css` `ux-*` | `site/*.html` · `assets/data.js` |
 | 게임 시스템 | `game_system_changes` 91행(전 행 `title`) · 11-04 코너·세트피스 #79~84 · 진화 포지션 조건은 보조 포지션 인정·제거 직후 재접속 #91(C) · **예약 `fc27-patch-watch` 매일 10:30 재생성(iMac) · 월요일 3선 역할 커뮤니티 체감** · TU v1.2.0(11월 중순) 대기 | `game.html` 시스템 분석 · `reports/patch-watch/` |
@@ -55,12 +55,6 @@
 - 2026-11-24 · 가르나초 ← Forked Lightning 4단계 · OVR 77→81 · 완료 2026-11-25
 - 2026-11-24 · 맥긴 ← Cutting Edge 5단계 · OVR 83→87 · 완료 2026-11-24
 - 2026-11-23 · 오나나 ← Lightning Rod 4단계 · OVR 81→84 · 완료 2026-11-24
-- 2026-11-22 · Cissé ← CB Roles++ 1단계 · OVR 86→86 · 완료 2026-11-22
-- 2026-11-22 · Cissé ← Storm Wall 4단계 · OVR 80→86 · 완료 2026-11-22
-- 2026-11-22 · Madjo ← ST Roles++ 1단계 · OVR 84→84 · 완료 2026-11-22
-- 2026-11-22 · 바클리 ← CDM Roles++ 1단계 · OVR 85→85 · 완료 2026-11-22
-- 2026-11-22 · 바클리 ← Full Overload 5단계 · OVR 83→85 · 완료 2026-11-22
-- 2026-11-22 · 바클리 ← High Voltage 3단계 · OVR 82→83 · 완료 2026-11-22
 <!-- evo-ledger:end -->
 
 **분량**: 이 문서 약 18.3KB(목표 10~15 · 상한 20) — 11-30 갱신(세션 기록 5개 유지 · 초과분은 자동 진화 원장 블록).
@@ -112,12 +106,12 @@
 
 ## 최근 세션 기록
 
+- **12-07 · 스케줄 match-watch-weekly(`AL02359162`)** — 새 경기 없음(12-05 팰리스까지 적재 · 다음 12-08 PSG 홈 CL) · 채널 스윕 신규 6편(UTV 2 `GXsM-QUH9MM`·`ElM0iMj0tRg` · The Villans 2 `Xhu7Qw0YZcQ`·`oxbDRaTn36U` · 1874 2 `snxODY8Wv2g`(탄스웰)·`36y9hg58Tcs`(브이로그)) · 주장 9 · 건너뜀 9 · **재판정 쟁점 4건 HELD 재무장**(#2 백3 상대 누적 3경기 도달 — 프리셋 신설은 근거 부족·사용자 판단 대상 · #13 · #21 · #55) · ⚠️ SofaScore API가 headless Playwright에 403 challenge → 앱 브라우저 fetch로 우회 · 자막은 앱 브라우저 CC 클릭 + `performance.setResourceTimingBufferSize` 필요
 - **11-30 · 부모 세션(대화 · `AL02359162`)**(`1bebfcf`~`609ffc2`) — 클럽 싱크 선수+진화+sbc · **G34 수정**(리포트에 적힌 다른 PC 예약 id `mw-…-dN` 인정 — iMac 예약 때문에 싱크가 막힘) · 마조 Shock & Awe 29속성 비교(유지) · Enforcer 근거 `game_system_changes` #124(A)·#125(FC26 A/FC27 D) · SBC 제출 1 · 비조·벼락의 일격 추천
 - **11-30 · 스케줄 match-watch-weekly(`AL02359162`)** — 새 경기 없음 · FotMob 선수 상태 AVL 갱신 · 채널 스윕 신규 분석 2편(The Villans `mi8CZJpPelU`·1874 `xt5hgeO5Zxk` · 주장 6) · **판정 쟁점 19건 전부 HELD 재무장**(서브에이전트 3 실측) — **정본 변경 후보 4건 사용자 판단 대기**: #29 세트피스 실점 누적(PL 10-21 이후 4) · #51 카마라 RDM(합산 홀딩 ↔ 인게임 딥라잉) · #53 오른쪽 크로스 실점 2경기째(RM 추적) · #20 고메스 LDM 최근 3경기 홀딩/로밍 Δ.169
 - **11-26 밤 · 부모 세션(대화 · `AL02359162`)** — 스위치백 다이너모 EFL 후보 검토(fut.gg EFL 1,955장 → 조건 충족 235 → 완주 투영 상위 4 · DB 변경 0 · 대화만) · iMac 저녁 싱크로 migration 140 포지션 키 확정
 - **11-26 · 부모 세션(대화 · `AL02359162`)**(`2682e06`) — 갈라타사라이전 리포트 브리핑 · D+2 수동 보강(영상 3편 · 주장 12 · 밍스 1차) · 이적 감시(가르나초 MEDIUM-HIGH · 서브에이전트 스캔) · **G29 해소 B안**(migration 140 · evolve/complete/remove·싱크·export·라벨 · 임시 DB 검증) · FC Pro Live WIP 마무리
-- **11-24 · Codex · FC Pro Live 카드 수집** — FC Pro Open 연계 공개 카드 8장 EA item ID·세부값 반영 · 유출 후보 16명은 미공개/C로만 보고 · Alysson이 AVL 선수임을 기본 카드 82968과 현행 스쿼드에서 확인 · 비공식 콘셉트는 86 RM, 발매 11-30~12-11 추정(정확한 날짜·이벤트 ID 미확인) · [리포트](reports/research/2026-11-24-fc-pro-live-cards.md)
-- 아카이브: 11-17 주간 match-watch(새 경기 없음 · 채널 스윕 10편 전사) · 11-04~05 iMac 부모 세션 UI 전면 개편·CHE 1회성 수집(`16b86d3`~`eff029c`) · 11-05 AL02359162 시세 빛나는 가드 검토(→`eff029c`) · 11-02 SBC GK 규칙·진화 예약 화면(migration 128)·dump 형식 고정(`671ed8c`~) · 10-29 본머스전 수집·Jauregizar 빈 카드 상세 API 보충 · 10-28 AVL 시즌 검토·선발 자동 산출·G42 번역 2,900건(`a2b2664`~) · 10-22 FC27 구현 검토·optimal #46·migration 116~121 · 10-20 진화 수집 병렬·하위 세션 커밋 규칙 · 10-19 주간 match-watch(#57~#61) · 10-17 이적 감시·페네르바흐체 D+3 · 10-14 이전 → [handoff-context](docs/handoff-context.md#최근-작업) · `git log`
+- 아카이브: 11-24 Codex FC Pro Live 카드 8장([리포트](reports/research/2026-11-24-fc-pro-live-cards.md)) · 11-17 주간 match-watch(새 경기 없음 · 채널 스윕 10편 전사) · 11-04~05 iMac 부모 세션 UI 전면 개편·CHE 1회성 수집(`16b86d3`~`eff029c`) · 11-05 AL02359162 시세 빛나는 가드 검토(→`eff029c`) · 11-02 SBC GK 규칙·진화 예약 화면(migration 128)·dump 형식 고정(`671ed8c`~) · 10-29 본머스전 수집·Jauregizar 빈 카드 상세 API 보충 · 10-28 AVL 시즌 검토·선발 자동 산출·G42 번역 2,900건(`a2b2664`~) · 10-22 FC27 구현 검토·optimal #46·migration 116~121 · 10-20 진화 수집 병렬·하위 세션 커밋 규칙 · 10-19 주간 match-watch(#57~#61) · 10-17 이적 감시·페네르바흐체 D+3 · 10-14 이전 → [handoff-context](docs/handoff-context.md#최근-작업) · `git log`
 
 ## 문서 맵
 

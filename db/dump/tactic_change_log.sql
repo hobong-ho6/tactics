@@ -366,3 +366,5 @@ INSERT INTO tactic_change_log VALUES(365,1,'starter','LDM','카마라: dm_dlp/Ro
 INSERT INTO tactic_change_log VALUES(366,2,'starter','LB','요렐 하토: fb_wingback/Support','팔레스트라: fb_wingback/Support','2026-11-29','자동 산출 core.opt_starters — 최근 클럽 공식전 5경기 슬롯 선발 최다(장기 부상 제외)','core.opt_starters');
 INSERT INTO tactic_change_log VALUES(367,2,'starter','ST','주앙 페드루: st_false9/Build-Up','페드루 네투: st_false9/Build-Up','2026-11-29','자동 산출 core.opt_starters — 최근 클럽 공식전 5경기 슬롯 선발 최다(장기 부상 제외)','core.opt_starters');
 INSERT INTO tactic_change_log VALUES(368,1,'starter','RB','하우드-벨리스: fb_wingback/Balanced','캐시: fb_wingback/Balanced','2026-12-06','자동 산출 core.opt_starters — 최근 클럽 공식전 5경기 슬롯 선발 최다(장기 부상 제외)','core.opt_starters');
+INSERT INTO tactic_change_log VALUES(369,2,'starter','LB','팔레스트라: fb_wingback/Support','요렐 하토: fb_wingback/Support','2026-12-07','자동 산출 core.opt_starters — 최근 클럽 공식전 5경기 슬롯 선발 최다(장기 부상 제외)','core.opt_starters');
+INSERT INTO tactic_change_log VALUES(370,2,'starter','ST','페드루 네투: st_false9/Build-Up','주앙 페드루: st_false9/Build-Up','2026-12-07','자동 산출 core.opt_starters — 최근 클럽 공식전 5경기 슬롯 선발 최다(장기 부상 제외)','core.opt_starters');
