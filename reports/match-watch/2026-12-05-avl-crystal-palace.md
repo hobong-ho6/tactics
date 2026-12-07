@@ -456,3 +456,121 @@
 - H18 선수별 구간 per90 표·그리드 시각화.
 
 출처(D+1): Tanswell X https://x.com/J_Tanswell/status/2129271466931724635 · https://x.com/J_Tanswell/status/2129270411074347485 · https://x.com/J_Tanswell/status/2129269548226367700 · https://x.com/J_Tanswell/status/2129279411673333837 · The False 9(https://thefalse9.com/2026/12/aston-villa-player-ratings-vs-crystal-palace-3-3-mbaye-5-december.html · https://thefalse9.com/2026/12/crystal-palace-player-ratings-vs-aston-villa-3-3-mateta-5-december.html) · dsports.sn(https://dsports.sn/aston-villa-ibrahim-mbaye-renverse-palace-et-lance-les-retrouvailles-avec-le-psg/) · Terra(https://www.terra.com.br/esportes/futebol/internacional/inglaterra/campeonato-ingles/ao-vivo/aston-villa-x-crystal-palace/98288/) · Birmingham Live(https://uk.sports.yahoo.com/news/unai-emery-slams-worst-aston-175857449.html) · YouTube 5KTumfDWlp8 · TcUFYtRaqjU · t3x2GHvJPc4(reports/transcripts/ · auto-caption)
+
+## D+2 추적 (2026-12-07)
+
+### 결론 먼저
+
+- **H2 하우드-벨리스 RDM = 「부분」 유지, 의문은 더 굳었다** — 본인이 직접 「the manager's thinking of playing you like holding midfield」(감독이 너를 홀딩 미드필더로 쓸 생각이다)라고 들었다고 말했다(빌라 공식 경기 후 라이브). 그런데 전반 실제 움직임은 앞쪽으로 섞였다 — Tanswell 「standing around the edge of the attacking box」(상대 박스 가장자리에 서 있다) · WS 전반 터치 34 중 앞쪽 3분의 1 9개(30′ 박스 가장자리 터치 · 45′ 박스 안 유효 슈팅). **감독 의도 = 홀딩, 실행 = 전진 혼합.** 정본(RDM 홀딩/수비)은 의도와 같은 방향이라 바꿀 근거 아님.
+- **판정 새 행 4건(D2)** — H2 부분 · H3 불일치 · H9 부분 · H10 일치. 뒤집힌 판정은 없다.
+- **필수 3채널 전수 확인: 경기 후 새 영상 3편**(1874 Tanswell 라이브 · UTV 쇼츠 · The Villans PSG 프리뷰) — 전부 전사. 그 밖에 상대·중립·회견 7편을 더 전사했다(총 10편 · 요약 10 · 구현 주장 11행).
+- **서술 3건을 WS로 기각** — ⑴ UTV 쇼츠 「후반 부엔디아가 왼쪽 폭」 ⑵ 블로그 「하우드-벨리스 후반 CB·3-5-2」 ⑶ Bardell 「하우드-벨리스 도움 2개」.
+- **PSG전 사전 회견(12-07)은 아직 없음**(영국 시각 11시 기준) → D+3에서 확인.
+
+### 영상 전수 확인(AVL 필수 채널 · 12-05 이후 · 동영상·쇼츠·라이브 탭 각 7편 · 제목으로 거르지 않음)
+
+| 채널 | 12-05 이후 영상 | 이번 회차 | 판정 |
+|---|---|---|---|
+| UTV | 3sbymr8ZqRk · 5UcMtlMrDCI · Me7l6nbyi0U · tfV6JcVbBNk(D+0 전사) · GXsM-QUH9MM(12-07 주간 전사) · **jVFnxq0VwdA**(쇼츠 · 12-06) | jVFnxq0VwdA 전사 | GXsM 요약판 — 새 주장 없음 · 「부엔디아 왼쪽 폭」 서술 기각 |
+| The Villans | Xhu7Qw0YZcQ(12-07 주간 전사) · **G6FlC1HYRfs**(12-07 · PSG 프리뷰) | G6FlC1HYRfs 전사 | 확인 · 팰리스전 대목 미미(음바예 「팰리스전 같은 후반 카메오」 예상 1대목) |
+| 1874 | **VtBDl5cLkzw**(라이브 · 12-06 · Bardell + Tanswell 30분) | 전사 | **핵심 자료** — 아래 표 |
+
+- 대상 아님(날짜 확인): kQzg_-8sGgM(UTV 12-04 프리뷰) · O67O3tAS6IY(1874 12-04) · fPwJS73FPRA(The Villans 12-04) · aF2xltKwKmE(The Villans 라이브 2025-03) · 1874 쇼츠 최신 PpFti5uRFCE(11-06).
+- 자막 경로: yt-dlp가 HTTP 429 → 앱 브라우저에서 자막 요청 URL을 잡아 셸에서 받음(뮤트·정지 후 전사).
+
+### 새 자료(전사 10편 + 기사)
+
+| 자료 | 종류 | 핵심 | 쓰인 곳 |
+|---|---|---|---|
+| 1874 VtBDl5cLkzw(Tanswell) | 기자 분석(auto-caption) | 고메스 「a problem at the moment」(지금은 문제) · 하우드-벨리스 「quick solution for one or two games」(한두 경기용 해법) · 13′ 「Manzambi's actually on his heels」(만잠비 반응이 늦었다) · 「Villa have never been a pressing team」(압박 팀이었던 적 없다) | H2·H3·H4·H6·H20 |
+| 빌라 공식 라이브 Y5pdQUy1P7k | 선수 본인 인터뷰(auto-caption) | 하우드-벨리스 홀딩 기용 경위 · 「we defend better when we've got the ball」(공을 가질 때 더 잘 막는다) | H2·H2a |
+| Footy Post-Game Hub vvDh4wFGeSU | 에메리 방송 인터뷰 | 하프타임 지시 전문 | H9·H20 |
+| FOOTBALL REACTION _5Imn1t4qEA | 프랑크 경기 후 회견 | 「want to hang on to it」(지키고 싶었다) | H10 |
+| 팰리스 공식 9BN9rgDFGNg | 프랑크 사전 회견(12-03) | 「경기 전 회견」 절 검색 요약 → **1차 원문 확인** · 빌라 분석 대목 없음 | 경기 전 회견 |
+| Back of The Nest 8f7Qkj7M6AE | 상대 팬 평점 | 「We just sat back from minute one」(후반 1분부터 내려앉았다) · 팰리스 3백 복귀 · 워튼 vs 만잠비·고메스 경합 6/9 | H10·쟁점 #2 |
+| 팰리스 공식 확장 하이라이트 fnPpx1Mszeg | 장면 해설 | 13′ 「Little nutmeg on Joao Gomes」(고메스 다리 사이) · 79′ 직접 슈팅 | H3·H16a |
+| Second Look FC NP-ZK3MPogg | 중립 리뷰 | 60′ 교체 확인 · FotMob 평점 맥긴 7.7 · 하우드-벨리스 7.5 | H18 |
+| Football Insider · Talk Villa · SPORT1 · FOOTBALL ZONE | 기사 | 라인 브레이킹 패스 23 · 「McGinn dropped back」(맥긴이 내려갔다) · 고레츠카 · 스즈키 | H2·H5·H12 |
+
+### 에메리 경기 후 인터뷰 — 추가 대목(vvDh4wFGeSU · auto-caption)
+
+| 대목 | 원문 → 번역 | 판정 연결 |
+|---|---|---|
+| 하프타임 지시 | 「the second half we needed play time to score one goal, play not losing our mind … and in case scoring one goal try to play to score the second goal」(후반엔 한 골을 넣을 시간이 있었다, 정신을 잃지 말고 … 한 골을 넣으면 두 번째 골을 노려라) | H9 — 스코어 교정 진술 +1 |
+| 관중 | 「some supporter the first half they were leaving from the stadium」(전반에 일부 팬이 경기장을 떠나고 있었다) | H20 |
+| 흐름 진단 | 「we are drawing out of matches the last two months, not losing, but as well we need wins」(두 달간 지지 않고 비기지만 승리도 필요하다) | — |
+
+- 하우드-벨리스 선발·카마라 벤치·윙어 배치 사유를 에메리가 직접 말한 대목은 **여전히 0건**. Talk Villa는 카마라가 에버턴전 하프타임에 가벼운 무릎 문제로 빠졌다고 적었다(2차).
+
+### 프랑크 경기 후 회견(_5Imn1t4qEA · auto-caption)
+
+- 「first half was exceptional, probably the best first half of the season」(전반은 탁월했다, 아마 시즌 최고의 전반)
+- 「after that three one goal … made us a little bit to say nervous we want to hang on to it」(3-1 골 뒤에 … 지키고 싶어 조금 긴장했다) — 후반 저블록이 의도된 지키기였다는 상대 감독 진술.
+
+### 가설 재판정(D+2)
+
+| 가설 | D+1 | D+2 | 근거 |
+|---|---|---|---|
+| H2 하우드-벨리스 RDM | 부분 | **부분**(새 행) | 배치 의도 「holding midfield」(본인) · 박스 가장자리 진술 2(Tanswell·UTV) · WS 전진 터치 9/34 · obs#1200 |
+| H2a 짧은 패스·볼 다루기 | 일치 | 일치(행 없음) | 본인 「passes, passes, passes and then we look for the space」(패스, 패스, 그리고 공간을 찾는다) · 볼 뺏김 0(FotMob 2차) |
+| H3 고메스 ↔ 카마라 | 불일치 | **불일치**(새 행) | 13′ 「Little nutmeg on Joao Gomes」 · Tanswell 「누구와 뛰든 문제」 · obs#1201 |
+| H4 만잠비 중앙 | 부분 | 부분(행 없음) | Tanswell 13′ 캐시 패스 수신 대상 = 만잠비(반응 늦음) · 팰리스 팬 「워튼이 만잠비에게 거칠었다」 — 시즌 수치 판정 불변 |
+| H5 맥긴 오른쪽 | 판정 불가 | 판정 불가 | 전반 (62, 19) 오른쪽 확인 · 후반 **안쪽 이동**(좌우 28 → 36) · 「내려갔다」는 46–60′만(앞뒤 −4.7) · obs#1203 |
+| H6 에메리 윙어 활용 | 대기 | 대기 | 진술 3건 추가(Tanswell 「선수 구성이 강제」 · 매키널리 「넣어 보고 보자」 · UTV) — 판정은 D+4 |
+| H9 교체 원인 | 부분 | **부분**(새 행) | 하프타임 지시 전문 · 「다리 아끼기」는 해설자 해석 · obs#1205 |
+| H10 팰리스 저블록 | 일치 | **일치**(새 행) | 프랑크 「hang on」 · 팰리스 팬 「sat back」 · obs#1202 |
+| H12 고레츠카 | 대기 | 대기 | SPORT1 태도 서술(동점 뒤 하프라인으로 재촉) — 적응·에이징 판정 재료 아님 |
+| H16a 알리송 운반 → 컷백 | 부분 | 부분 | 확장 하이라이트 79′ = 직접 슈팅 재확인 |
+| H17 RB 하우드-벨리스 vs 캐시 | 대기 | 대기 | 「도움 2개」 서술 **기각**(WS: 79′ 패스 차단 뒤 루즈볼 · 90+5′ 공중볼 패배 → 상대 헤더 클리어 → 음바예) |
+| H20 에메리 불만 | 일치 | 일치(행 없음) | Tanswell 현장 관찰 「turned away looked at his shoes」(3-3 때 돌아서서 신발을 봤다) |
+| H18 선수별 분석 | 부분 | 부분 | 아래 「선수 보강」 · 구간 per90 표·그리드 시각화는 D+3~D+4 |
+
+- **당일 판정 정정 없음**(뒤집힌 판정 0).
+
+### 위치 서술 대조 — WS 구간별 볼 터치 평균 위치(앞뒤, 좌우 · 0~100 · 좌우 0 = 빌라 오른쪽)
+
+| 선수 | 전반 | 46–60′ | 60–78′ | 78′~ | 서술 → 판정 |
+|---|---|---|---|---|---|
+| 부엔디아 | (60, 81) | (66, 35) | (76, 41) | (75, 46) | UTV 쇼츠 「후반 왼쪽 폭」 → **기각**(후반 중앙~오른쪽 안쪽) |
+| 음바예 | — | (69, 86) | (76, 85) | (84, 85) | 후반 왼쪽 폭은 음바예 |
+| 하우드-벨리스 | (50, 40) | (51, 11) | (68, 11) | (58, 15) | 「후반 CB·3-5-2」 → **기각**(오른쪽 터치라인 = RB) |
+| 맥긴 | (62, 19) | (58, 28) | (66, 36) | — | Talk Villa 「더 깊이」 → **부분**(46–60′만 · 공통점은 안쪽 이동) |
+| 알리송 | — | (65, 26) | (77, 19) | (80, 16) | 오른쪽 폭 담당 |
+
+### 선수 보강(H18 · 앞 회차가 못 닫은 몫)
+
+- **하우드-벨리스**: 미드필더 출전은 에버턴전 후반 45 + 팰리스전 전반 45가 전부(본인). 선호 「I've been enjoying playing right back」(라이트백도 즐기고 있다). 경기 전체 크로스 50% · 롱볼 4/5 · 지상 경합 3/4 · 공중 2/3(진행자 인용 · 조회 안 함). 활동량 11.5km(빌라 2위 · FotMob 2차).
+- **고메스**: 13′ 마테타에게 다리 사이로 뚫림(방송 해설) · Tanswell 「he just ends up in like these mad positions where he's like running 1v1 down the left wing」(왼쪽 측면을 1대1로 뛰어 내려가는 엉뚱한 위치에 가 있다).
+- **만잠비**: 13′ 캐시의 중앙 패스를 받을 대상이었다는 서술(Tanswell) · 워튼과의 경합에서 밀렸다(팰리스 팬).
+- **알리송**: Tanswell 「one of my favorite performances … this season」(올 시즌 가장 좋아하는 개인 경기 중 하나). 팰리스 쪽 「Allison's man would be the left back」(알리송 담당은 왼쪽 풀백이었다).
+- **고레츠카**: 동점 직후 팀원들을 하프라인으로 재촉(SPORT1) · 헤더 1개를 헨더슨이 막음.
+- **스즈키**: 버밍엄 메일 「마테타 첫 골은 막을 방법이 거의 없었다」(FOOTBALL ZONE 인용) · 76′ 마테타 해트트릭 저지 선방.
+- **린델뢰프**: 맥긴 프리킥 뒤 자유 헤더를 헨더슨이 막음(H11 표본) · Bardell 「He was poor yesterday」(어제는 부진했다).
+
+### 다국어(불변규칙 10)
+
+| 언어 | 자료 | 결과 |
+|---|---|---|
+| 독일어 | SPORT1(12-07 · AI 보조 작성 명시) | 「Leon Goretzka wollte sich mit dem späten Ausgleich nicht zufriedengeben」(고레츠카는 늦은 동점골에 만족하지 않으려 했다) · 「Fitnessprobleme bremsten ihn zunächst aus」(체력 문제가 처음엔 그를 붙잡았다) |
+| 일본어 | FOOTBALL ZONE(버밍엄 메일 인용) · Hurricane Football 89EQln7txJ0 | 「マテタの1点目は防ぐ術がほとんどなかった。」(마테타 첫 골은 막을 방법이 거의 없었다) · 89EQln7txJ0은 경기 전 회견 번역 영상 → 기존 절에 원문 있음 · 전사 생략 |
+| 영어(팰리스 쪽) | 프랑크 회견 · Back of The Nest · 팰리스 공식 하이라이트 | H10 · 3백 복귀 확인 |
+| 프랑스어·포르투갈어·스페인어 | D+1 회차에서 훑음 | 이번 회차 새 검색 안 함(음바예·알리송·에메리 원어 자료는 D+1 결과 그대로) |
+
+### 정형 축 · 적재
+
+- 이번 회차 적재: observations **#1200~#1205** · 가설 정정 **4행**(H2·H3·H9·H10 · D2) · 영상 **10편**(match_videos #594~#603 · 요약 10 · 구현 주장 11행 — 하우드-벨리스 홀딩 2건은 쟁점 #86, 압박 1건은 쟁점 #59에 HELD로 묶음) · 영상 귀속 표(`_video_overrides.json`) 10행.
+- 정형 결손 추가 없음.
+
+### 사용자 판단 대기(구현 함의 · 정본은 바꾸지 않았다)
+
+- **하우드-벨리스를 RDM에 둘 때 역할**: 감독 의도(본인 전달) = 홀딩 → 현행 정본 RDM 홀딩/수비와 같은 방향. 실측 전반 그리드 1위는 딥라잉/로밍(0.697)이고 전진 터치 정황이 3건 쌓였다 — 단일 경기라 정본 변경 근거는 아님. 쟁점 #86(카마라 결장 시 RDM 대체 서열)에 표본으로 누적.
+
+### 미수행 + 사유(D+3·D+4로 넘김)
+
+- **에메리 PSG전 사전 회견** — 12-07 영국 시각 11시 기준 미게시. 팰리스전 관련 발언(카마라·하우드-벨리스·윙어)은 D+3에서.
+- **The Athletic 본문**(Tanswell 「What Unai Emery's touchline reactions tell you about Aston Villa's current predicament」(에메리의 터치라인 반응이 말해주는 빌라의 현재 처지)) — 유료라 열지 않음. 라이브 발언으로 대체.
+- 팬 반응 영상(Villa On Tour · The Villa Park Podcast · Penno · The 12th Man · Justin Talks Villa · From Villa Park · Villa4Ever · AVFC Vlogger · The Claret & Blue · The Holy Trinity X6ELCMj8vVA · The Terrace View · 팰리스 쪽 PALACE MAD MASON · SE25EaglesTv · Palace to the Core · Always Be Palace · Back of The Nest 경기 반응 F8KrLZK4ggU) — 목록만 확인, 전사 안 함(필수 채널 아님 · 전술 분석보다 팬 감상 위주 제목). 필요하면 D+3에서 The Holy Trinity와 Back of The Nest 경기 반응부터.
+- astonvilla.news 분석 기사 — HTTP 402(유료)로 열지 못함.
+- 시도한 검색어: 유튜브(업로드 = 이번 주) 「aston villa crystal palace 3-3」 · 「aston villa crystal palace tactical analysis」 · 「crystal palace aston villa reaction」 · 「emery crystal palace press conference」 · 「thomas frank aston villa press conference」 · 「aston villa palace player ratings」 · 「aston villa PSG press conference emery」 / 웹 「Aston Villa Crystal Palace 3-3 Emery Harwood-Bellis midfield analysis」 · 「Emery press conference PSG … Kamara Mings」 · 「Goretzka Aston Villa Crystal Palace 3:3 Emery Mittelfeld」 · 「鈴木彩艶 パレス 3-3 失点 アストン・ヴィラ 評価」 · 「Tanswell The Athletic Emery … subdued」.
+
+출처(D+2): YouTube VtBDl5cLkzw · jVFnxq0VwdA · G6FlC1HYRfs · Y5pdQUy1P7k · vvDh4wFGeSU · _5Imn1t4qEA · 9BN9rgDFGNg · 8f7Qkj7M6AE · fnPpx1Mszeg · NP-ZK3MPogg(reports/transcripts/ · 9BN9rgDFGNg·NP-ZK3MPogg 외 auto-caption) · Football Insider https://www.footballinsider247.com/aston-villa/23-line-breaking-passes-harwood-bellis-has-just-changed-the-conversation-at-aston-villa · Talk Villa https://talkvilla.substack.com/p/villa-fight-back-to-snatch-draw-in · Aston Villa News and Views https://www.astonvillanewsandviews.co.uk/aston-villa-3-3-crystal-palace-remarkable-comeback-and-a-case-for-3-5-2/ · SPORT1 https://www.sport1.de/news/internationaler-fussball/premier-league/2026/12/leon-goretzka-treibt-aston-villa-nach-spaetem-33-an · FOOTBALL ZONE https://www.football-zone.net/archives/689163 · AVillaFan https://www.avillafan.com/41501/how-aston-villa-pushed-it-in-crystal-palace-draw/ · WS 1983857 events(reports/match-watch/data/2026-12-05-avl-ws-1983857.json)
