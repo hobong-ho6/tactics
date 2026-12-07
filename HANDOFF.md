@@ -34,7 +34,7 @@
 
 - 2026-12-06 · Ruben Loftus-Cheek ← Lightning in a Bottle 1단계 · OVR 79→86 · 진행 중
 - 2026-12-06 · 곤살루 하무스 ← Studge Shuffle 1단계 · OVR 80→85 · 진행 중
-- 2026-12-05 · 하우드-벨리스 ← Cold Tuesday Night 1단계 · OVR 83→87 · 진행 중
+- 2026-12-05 · 하우드-벨리스 ← Cold Tuesday Night 5단계 · OVR 83→87 · 진행 중
 - 2026-12-02 · Hemmings ← Ground Wire 5단계 · OVR 82→86 · 완료 2026-12-02
 - 2026-12-02 · 잭슨 ← Shock & Awe 5단계 · OVR 81→86 · 완료 2026-12-02
 - 2026-12-02 · Marcus Bettinelli ← Line of Sight [SP 7] 2단계 · OVR 72→83 · 완료 2026-12-02
