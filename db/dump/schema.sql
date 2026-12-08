@@ -1551,3 +1551,12 @@ CREATE TABLE match_opp_players(
   source TEXT, confidence TEXT,
   UNIQUE(event_id, sofascore_id)
 );
+CREATE TABLE fut_evo_verify_ack (
+  id INTEGER PRIMARY KEY,
+  club_player_id INTEGER NOT NULL REFERENCES fut_club_players(id),
+  attrs TEXT NOT NULL,          -- JSON {한글 속성 라벨: 확인한 EA 값}
+  reason TEXT NOT NULL,
+  acked_at TEXT NOT NULL,
+  source TEXT NOT NULL,
+  UNIQUE (club_player_id, attrs)
+);

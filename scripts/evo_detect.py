@@ -184,6 +184,12 @@ def report(con, cp, catalog, verify):
             print(f"   ⚪ 사슬 검산 불가 — {ch[1]}")
         elif not ch[1]:
             print(f"   ✅ **원장에 적힌 진화를 순서대로 이으면 29속성이 전부 맞는다** (갈림길 {ch[0]})")
+        elif all(any(json.loads(r[0]).get(k) == b for r in con.execute(
+                "SELECT attrs FROM fut_evo_verify_ack WHERE club_player_id=?", (cp["id"],)))
+                 for k, (_, b) in ch[1].items()):
+            # 사용자가 「EA 실제 스탯이 정본」으로 확인한 속성·값(migration 142) — 값이 바뀌면 다시 ⛔
+            print(f"   ☑️ 원장 사슬과 {len(ch[1])}개가 다르지만 **사용자 확인: EA 실제 스탯이 정본**"
+                  " (" + " · ".join(f"{k} {b}" for k, (_, b) in ch[1].items()) + ")")
         else:
             print(f"   ⛔ **원장을 순서대로 이어도 {len(ch[1])}개가 안 맞는다** — 기록이 틀렸거나 싱크가 낡았다.")
             print("      " + " · ".join(f"{k} 계산 {a} ↔ EA {b}" for k, (a, b) in list(ch[1].items())[:6]))
