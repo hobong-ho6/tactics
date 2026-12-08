@@ -33,7 +33,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from core import DB                                    # noqa: E402
 from core.db import connect as connect_db              # noqa: E402  DB 연결 정본(G36)
-from core.whoscored import pass_network, team_touch_cells  # noqa: E402  집계 정본(불변규칙 4)
+from core.whoscored import pass_network, segment_positions, team_touch_cells  # noqa: E402  집계 정본(불변규칙 4)
 
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 TEMPLATE = ROOT / "scripts/social/template.html"
@@ -80,11 +80,25 @@ def _plain(s):
 
 
 def load_db(con, rid):
-    r = con.execute("""SELECT r.report_path, r.regime_id, r.team_code, m.date, m.opponent, m.competition, m.venue, m.result
+    r = con.execute("""SELECT r.report_path, r.regime_id, r.team_code, m.date, m.opponent, m.competition, m.venue, m.result, m.id
                          FROM match_reports r JOIN matches m ON m.id=r.match_id WHERE r.id=?""", (rid,)).fetchone()
     if not r:
         sys.exit(f"⛔ match_reports #{rid} 없음")
-    path, regime, team, date, opp, comp, venue, result = r
+    path, regime, team, date, opp, comp, venue, result, mid = r
+    # 새 카드 6종(2026-12-08 — 슈팅맵 · 스코어 타임라인 · 구간 막대 · xG 구성 · 모멘텀 · 선수 위치 이동)의 재료
+    pn = {i: (n, k) for i, n, k in con.execute("SELECT id, name, name_kr FROM players")}
+    def who(pid, pname):
+        n, k = pn.get(pid, (pname or "", None))
+        return (k if LANG != "en" and k else (n or "").split()[-1]) if n else ""
+    shots = [dict(side=sd, min=m + (a or 0), name=who(pid, pnm), xg=xg or 0, xgot=xgot, outcome=oc, sit=(st or "").lower(), x=x, y=y)
+             for sd, m, a, pid, pnm, xg, xgot, oc, st, x, y in con.execute(
+                 """SELECT side, minute, added, player_id, player_name, xg, xgot, outcome, situation, x, y FROM match_shots
+                     WHERE match_id=? AND provider='SofaScore' AND x IS NOT NULL ORDER BY minute""", (mid,))]
+    evs = [dict(min=m, side=sd, kind=k, name=who(pid, pnm), out=who(po, pon), sv=sv, so=so)
+           for m, sd, k, pid, pnm, po, pon, sv, so in con.execute(
+               """SELECT minute, side, kind, player_id, player_name, player_out_id, player_out_name, score_v, score_o FROM match_events
+                   WHERE match_id=? AND kind IN ('goal','own_goal','penalty_goal','sub','red') ORDER BY minute, id""", (mid,))]
+    mom = con.execute("SELECT minute, value FROM match_momentum WHERE match_id=? ORDER BY minute", (mid,)).fetchall()
     setup = con.execute("""SELECT formation, build_up_style, defensive_approach, line_height, game_version,
                                   shape_in_possession, shape_out_possession FROM match_game_setups WHERE report_id=?""", (rid,)).fetchone()
     if not setup:
@@ -108,7 +122,7 @@ def load_db(con, rid):
                            WHERE report_id=? AND metric='def_x' ORDER BY seg_from""", (rid,)).fetchall()
     names_kr = {_plain(n.split()[-1]): k for n, k in con.execute("SELECT name, name_kr FROM players WHERE name_kr IS NOT NULL")}
     return dict(path=path, team=team, date=date, opp=opp, comp=comp, venue=venue, result=result, setup=setup,
-                players=players, segs=segs, names_kr=names_kr)
+                players=players, segs=segs, names_kr=names_kr, shots=shots, evs=evs, mom=mom)
 
 
 def chart_from_segs(segs, events):
@@ -147,6 +161,122 @@ def label(d, pid, ko):
     return ko.get(n) or ko.get(last) or last
 
 
+SETPIECE = {"corner", "set-piece", "free-kick", "throw-in-set-piece", "fromcorner", "setpiece", "freekick", "throwinsetpiece"}
+
+
+def match_end(db):
+    return max([90] + [e["min"] for e in db["evs"]] + [s["min"] for s in db["shots"]] + [m for m, _ in db["mom"]])
+
+
+def seg_cuts(content_card, db):
+    """기본 구간 = 전반 · 후반을 빌라 교체 시점으로 나눈 것(6분 안에 붙은 교체는 하나로) — 구간 지표 경계를 그대로 쓰면 13구간이 돼 못 읽는다(팰리스전 시험)."""
+    if content_card.get("cuts"):
+        return content_card["cuts"]
+    cuts = [0, 45]
+    for m in sorted({e["min"] for e in db["evs"] if e["kind"] == "sub" and e["side"] == "v"}):
+        if m - cuts[-1] >= 6 and match_end(db) - m >= 6:
+            cuts.append(m)
+    return cuts + [match_end(db) + 1]
+
+
+def seg_label(a, b, end):
+    return f"{a}′+" if b > end else f"{a}–{b}′"
+
+
+def auto_card(c, t, db, d, events, vid, oid, ko):
+    """새 카드 6종 — 숫자는 DB·WS에서 스크립트가 채우고, 세션은 제목·해설(notes)만 쓴다."""
+    en = LANG == "en"
+    base = {k: c[k] for k in ("kicker", "title", "notes", "note") if k in c}
+    if t == "shotmap_auto":
+        sh = db["shots"]
+        if not sh:
+            sys.exit("⛔ shotmap_auto — match_shots(SofaScore)가 없다")
+        top = sorted(sh, key=lambda s: -s["xg"])[:c.get("label_top", 3)]
+        pts = []
+        for s in sh:   # SofaScore 슛맵: x = 공격 골라인까지 거리 · y = 좌우(낮음 = 오른쪽) → 빌라는 위로, 상대는 아래로 공격
+            x, y = (100 - s["y"], 100 - s["x"]) if s["side"] == "v" else (s["y"], s["x"])
+            lab = f"{s['min']}′" if (s in top or s["outcome"] == "goal") else ""
+            pts.append(dict(side=s["side"], x=round(x, 1), y=round(y, 1), xg=round(s["xg"], 2), outcome=s["outcome"], lab=lab))
+        def tot(side):
+            ss = [s for s in sh if s["side"] == side]
+            return len(ss), sum(s["xg"] for s in ss), sum(1 for s in ss if s["outcome"] in ("goal", "save")), sum(1 for s in ss if s["outcome"] == "goal")
+        cards = []
+        for side, nm, cls in (("v", L2("빌라", "Villa"), "v"), ("o", db["opp_short_name"], "p")):
+            n, xg, ot, g = tot(side)
+            cards.append(dict(who=nm, cls=cls, head=f"{L2('슈팅', 'Shots')} {n} · xG {xg:.2f}", body=f"{L2('유효', 'On target')} {ot} · {L2('골', 'Goals')} {g}"))
+        cards.append(dict(pill=L2("가장 큰 기회", "Biggest chances"), head="<br>".join(
+            f"{s['min']}′ {s['name']} <span class='m'>{s['xg']:.2f}</span> · {OUTCOME[s['outcome']][1 if en else 0] if s['outcome'] in OUTCOME else s['outcome']}" for s in top)))
+        return dict(base, type="shotmap", shots=pts, cards=c.get("cards") or cards,
+                    note=c.get("note") or L2("원 크기 = xG · 채운 원 = 골 · 빌라는 위로, 상대는 아래로 공격 · SofaScore 슛맵",
+                                             "Circle size = xG · filled = goal · Villa attack up, opponent down · SofaScore shot map"))
+    if t == "timeline_auto":
+        end = match_end(db)
+        goals = [e for e in db["evs"] if e["kind"] in ("goal", "own_goal", "penalty_goal")]
+        state, segs, last, sv, so = 0, [], 0, 0, 0
+        for g in goals:
+            segs.append(dict(a=last, b=g["min"], s=(sv > so) - (sv < so)))
+            sv, so, last = g["sv"] if g["sv"] is not None else sv + (g["side"] == "v"), g["so"] if g["so"] is not None else so + (g["side"] == "o"), g["min"]
+        segs.append(dict(a=last, b=end, s=(sv > so) - (sv < so)))
+        mins = {k: sum(x["b"] - x["a"] for x in segs if x["s"] == k) for k in (1, 0, -1)}
+        marks = [dict(min=g["min"], side=g["side"], lab=f"{g['min']}′ {g['name']}", score=f"{g['sv']}–{g['so']}") for g in goals]
+        subs = [dict(min=e["min"], side=e["side"], lab=f"{e['min']}′ {e['name']}") for e in db["evs"] if e["kind"] == "sub" and e["side"] == "v"]
+        return dict(base, type="timeline", end=end, segs=segs, marks=marks, subs=subs,
+                    tiles=[dict(l=L2("리드", "Leading"), n=f"{mins[1]}′"), dict(l=L2("동점", "Level"), n=f"{mins[0]}′"), dict(l=L2("열세", "Trailing"), n=f"{mins[-1]}′")])
+    if t == "segbars_auto":
+        cuts, end = seg_cuts(c, db), match_end(db)
+        bars = []
+        for a, b in zip(cuts, cuts[1:]):
+            row = dict(lab=seg_label(a, b, end), len=min(b, end) - a)
+            for side in ("v", "o"):
+                ss = [s for s in db["shots"] if s["side"] == side and a <= s["min"] < b]
+                row[side] = dict(n=len(ss), xg=round(sum(s["xg"] for s in ss), 2))
+            bars.append(row)
+        return dict(base, type="segbars", bars=bars)
+    if t == "xgmix_auto":
+        def mix(side):
+            o = {"open": 0.0, "set": 0.0, "pen": 0.0}
+            for s in db["shots"]:
+                if s["side"] == side:
+                    o["pen" if s["sit"] == "penalty" else "set" if s["sit"] in SETPIECE else "open"] += s["xg"]
+            return {k: round(v, 2) for k, v in o.items()}
+        return dict(base, type="xgmix", v=mix("v"), o=mix("o"))
+    if t == "momentum_auto":
+        if not db["mom"]:
+            sys.exit("⛔ momentum_auto — match_momentum이 없다")
+        sign = 1 if db["venue"] == "H" else -1   # SofaScore 모멘텀: 양수 = 홈
+        marks = [dict(min=e["min"], side=e["side"], kind="goal" if e["kind"] != "sub" else "sub", lab=f"{e['min']}′ {e['name']}")
+                 for e in db["evs"] if e["kind"] in ("goal", "own_goal", "penalty_goal") or (e["kind"] == "sub" and e["side"] == "v" and c.get("subs", True))]
+        return dict(base, type="momentum", pts=[[m, v * sign] for m, v in db["mom"]], end=match_end(db), marks=marks)
+    if t == "playermove_auto":
+        if not events:
+            sys.exit("⛔ playermove_auto에는 content.ws_json이 필요하다")
+        cuts, end = seg_cuts(c, db), match_end(db)
+        tid = vid if c.get("team", "v") == "v" else oid
+        pos = segment_positions(events, tid, cuts)
+        names = d["playerIdNameDictionary"]
+        lines = []
+        for want in c["players"]:
+            pid = next((int(p) for p, n in names.items() if want.lower() in n.lower() and int(p) in pos), None)
+            if pid is None:
+                sys.exit(f"⛔ playermove_auto — WS JSON에 「{want}」(이 팀 볼 관여)가 없다")
+            pts = [None if q is None or q[2] < c.get("min_events", 3) else dict(x=round(100 - q[1], 1), y=q[0], n=q[2]) for q in pos[pid]]
+            lines.append(dict(name=label(d, pid, ko), pts=pts))
+        return dict(base, type="playermove", segs=[seg_label(a, b, end) for a, b in zip(cuts, cuts[1:])], lines=lines,
+                    color=V_COLOR if c.get("team", "v") == "v" else P_COLOR)
+    return None
+
+
+def L2(ko, en):
+    return en if LANG == "en" else ko
+
+
+OUTCOME = {"goal": ("골", "goal"), "save": ("선방", "saved"), "miss": ("빗나감", "off target"), "block": ("블록", "blocked"), "post": ("골대", "woodwork")}
+V_COLOR, P_COLOR = "#b8336a", "#2f63c9"
+
+
+NEW_AUTO = ("shotmap_auto", "timeline_auto", "segbars_auto", "xgmix_auto", "momentum_auto", "playermove_auto")
+
+
 def expand(content, db):
     ws = content.get("ws_json")
     d = events = None
@@ -158,6 +288,9 @@ def expand(content, db):
     cards = []
     for c in content["cards"]:
         t = c["type"]
+        if t in NEW_AUTO:
+            cards.append(dict(auto_card(c, t, db, d, events, vid if ws else None, oid if ws else None, ko), **{k: c[k] for k in ("match_special", "special_why") if k in c}))
+            continue
         if t == "roles_auto":
             st = [p for p in db["players"] if p["starter"]]
             pts = []
@@ -369,7 +502,13 @@ def main():
 
     s = db["setup"]
     vs, os_ = (db["result"] or "-").split("-")[:2] if db["venue"] == "H" else list(reversed((db["result"] or "-").split("-")[:2]))
-    opp_short = db["opp"].split()[-1].upper()
+    # 카드 머리 상대 약칭 — 마지막 단어만 쓰면 「Ipswich Town → TOWN」이 된다(2026-12-08 입스위치전 발견)
+    SHORT = {"Manchester United": "MAN UTD", "Manchester City": "MAN CITY", "Paris Saint-Germain": "PSG",
+             "Tottenham Hotspur": "SPURS", "Nottingham Forest": "FOREST", "Brighton & Hove Albion": "BRIGHTON"}
+    GENERIC = {"FC", "AFC", "CF", "KV", "FK", "Club", "Town", "City", "United", "Albion"}
+    words = [w for w in db["opp"].split() if w not in GENERIC] or db["opp"].split()
+    opp_short = SHORT.get(db["opp"], words[-1]).upper()
+    db["opp_short_name"] = SHORT.get(db["opp"], words[-1]).title() if LANG == "en" else (content.get("opp_ko") or "상대")   # 한국어판은 content.opp_ko(예: 「팰리스」) · 없으면 「상대」
     data = dict(header=f"<b>VILLA {vs}–{os_} {opp_short}</b> · {db['comp']} · {db['date'][5:].replace('-', '.')}",
                 brand=content.get("brand"), source=content.get("source", "데이터 WhoScored(Opta) · FotMob · SofaScore"),
                 shapes=content.get("shapes"), morph=content.get("morph"), people=people, lang=LANG)

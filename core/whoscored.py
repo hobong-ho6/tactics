@@ -372,3 +372,19 @@ def pass_network(events, team_id, period=None):
             break
     nodes = {p: (round(sum(a for a, _ in v) / len(v), 1), round(sum(b for _, b in v) / len(v), 1), len(v)) for p, v in pos.items()}
     return dict(nodes=nodes, edges=edges, passes=n_pass, method=PASSNET_METHOD)
+
+
+def segment_positions(events, team_id, cuts):
+    """선수별 구간 평균 위치(볼 관여 이벤트) — 경기 해설 캐러셀 「선수 위치 이동」 카드(2026-12-08).
+    cuts = 구간 경계 분(예: [0, 46, 60, 74, 95]) → {playerId: [(x평균, y평균, 이벤트 수) 또는 None, …]} · 좌표는 WS 그대로(x = 공격 방향)."""
+    out = {}
+    for e in events:
+        if e.get("teamId") != team_id or e.get("playerId") is None or _type(e) not in POSS_TYPES or e.get("x") is None:
+            continue
+        m = _clock(e)
+        for i in range(len(cuts) - 1):
+            if cuts[i] <= m < cuts[i + 1]:
+                out.setdefault(e["playerId"], [[] for _ in range(len(cuts) - 1)])[i].append((float(e["x"]), float(e["y"])))
+                break
+    return {p: [(round(sum(a for a, _ in v) / len(v), 1), round(sum(b for _, b in v) / len(v), 1), len(v)) if v else None for v in segs]
+            for p, segs in out.items()}
