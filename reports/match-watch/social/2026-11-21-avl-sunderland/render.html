@@ -133,22 +133,26 @@ heat:c=>{const W=440,H=590;const pit=h=>{const m=Math.max(...h.cells)||1;return 
  `;},
 pass:c=>{const W=440,H=590;const pit=h=>{const mk=Math.max(1,...h.edges.map(e=>e.k)),mn=Math.max(1,...h.nodes.map(n=>n.n));return pitch(W,H,(sx,sy)=>
   h.edges.map(e=>`<line x1="${sx(e.a[0])}" y1="${sy(e.a[1])}" x2="${sx(e.b[0])}" y2="${sy(e.b[1])}" stroke="${c.color}" stroke-width="${(2+12*e.k/mk).toFixed(1)}" stroke-linecap="round" opacity="${(.25+.65*e.k/mk).toFixed(2)}"/>`).join('')+
-  (()=>{const placed=[];return [...h.nodes].sort((a,b)=>b.n-a.n).map(n=>{const r=9+11*n.n/mn,cx=sx(n.x);let ly=sy(n.y)-r-6;
-   if(placed.some(p=>Math.abs(p[0]-cx)<70&&Math.abs(p[1]-ly)<22))ly=sy(n.y)+r+20;
-   if(placed.some(p=>Math.abs(p[0]-cx)<70&&Math.abs(p[1]-ly)<22))ly=sy(n.y)+r+42;placed.push([cx,ly]);
-   return `<circle cx="${cx}" cy="${sy(n.y)}" r="${r.toFixed(1)}" fill="${c.color}" stroke="#0f1220" stroke-width="3"/><text x="${cx}" y="${ly}" text-anchor="middle" font-size="18" font-weight="700" fill="#f3f1ea" stroke="#141a2e" stroke-width="4" paint-order="stroke">${n.name}</text>`;}).join('');})());};
+  (()=>{   // 이름표 자리 고르기 — 후보 8곳 중 다른 이름표·점과 안 겹치는 첫 자리(없으면 가장 덜 겹치는 자리) · 2026-12-08 사용자 「패스맵 이름표 겹침도 고쳐줘」
+   const ns=[...h.nodes].sort((a,b)=>b.n-a.n).map(n=>({...n,r:9+11*n.n/mn,cx:sx(n.x),cy:sy(n.y)})),tw=s=>[...s].reduce((a,ch)=>a+(/[\u3131-\uD79D]/.test(ch)?18:10.5),0)+6,
+    boxes=ns.map(n=>[n.cx-n.r,n.cy-n.r,n.cx+n.r,n.cy+n.r]),ov=(a,b)=>Math.max(0,Math.min(a[2],b[2])-Math.max(a[0],b[0]))*Math.max(0,Math.min(a[3],b[3])-Math.max(a[1],b[1]));
+   const labs=ns.map(n=>{const w=tw(n.name),hh=20,r=n.r,C=[[0,-r-4-hh/2],[0,r+4+hh/2],[r+6+w/2,0],[-r-6-w/2,0],[r+2+w/2,-r-hh/2],[-r-2-w/2,-r-hh/2],[r+2+w/2,r+hh/2],[-r-2-w/2,r+hh/2],[0,-r-26-hh/2],[0,r+26+hh/2]];
+    let best=null;for(const [dx,dy] of C){let x=n.cx+dx,y=n.cy+dy;x=Math.max(w/2+2,Math.min(W-w/2-2,x));const b=[x-w/2,y-hh/2,x+w/2,y+hh/2];
+     const sc=boxes.reduce((a,o)=>a+ov(b,o),0);if(!best||sc<best.sc)best={x,y,b,sc};if(sc===0)break;}
+    boxes.push(best.b);return `<text x="${best.x}" y="${best.y+6}" text-anchor="middle" font-size="18" font-weight="700" fill="#f3f1ea" stroke="#141a2e" stroke-width="4" paint-order="stroke">${n.name}</text>`;});
+   return ns.map(n=>`<circle cx="${n.cx}" cy="${n.cy}" r="${n.r.toFixed(1)}" fill="${c.color}" stroke="#0f1220" stroke-width="3"/>`).join('')+labs.join('');})());};
  return `<div class="kick">${c.kicker}</div><h2 style="font-size:50px">${c.title}</h2>
  <div class="row" style="margin-top:18px;gap:16px">${c.halves.map(h=>`<div><div style="font-size:26px;font-weight:800;text-align:center">${h.label} <span class="m" style="font-size:21px;font-weight:400">${L('성공 패스','completed passes')} ${h.passes}</span></div>${pit(h)}</div>`).join('')}</div>
  <div style="display:flex;flex-direction:column;gap:12px;margin-top:12px">${(c.notes||[]).map(n=>`<div class="rw" style="padding:16px 24px"><div class="vv" style="font-size:26px">${n.head}</div><div class="why" style="font-size:22px">${n.body}</div></div>`).join('')}</div>
  `;},
 shotmap:c=>`<div class="kick">${c.kicker}</div><h2>${c.title}</h2><div style="display:flex;gap:28px;margin-top:22px;align-items:flex-start"><div>${pitch(560,820,(sx,sy)=>[...c.shots].sort((a,b)=>b.xg-a.xg).map(s=>{const r=7+44*Math.sqrt(s.xg),col=s.side==='v'?V:P,g=s.outcome==='goal';
   return `<circle cx="${sx(s.x)}" cy="${sy(s.y)}" r="${r.toFixed(1)}" fill="${col}" fill-opacity="${g?.95:.12}" stroke="${g?'#ffd166':col}" stroke-width="${g?5:3}"/>`+(s.lab?`<text x="${sx(s.x)+r+6}" y="${sy(s.y)+7}" font-size="20" font-weight="800" fill="#f3f1ea" stroke="#141a2e" stroke-width="4" paint-order="stroke">${s.lab}</text>`:'');}).join(''))}</div>${side(c.cards||[])}</div><div class="note">${c.note||''}</div>${notes(c)}`,
-timeline:c=>{const W=936,H=430,x0=30,x1=W-30,X=m=>x0+(x1-x0)*Math.min(m,c.end)/c.end,by=190,bh=56,COL={'1':'#5fd38a','0':'#6f7590','-1':'#e0607e'};let s='',lv=[];
+timeline:c=>{const W=936,H=520,x0=30,x1=W-30,X=m=>x0+(x1-x0)*Math.min(m,c.end)/c.end,by=190,bh=56,COL={'1':'#5fd38a','0':'#6f7590','-1':'#e0607e'};let s='',lv=[];
   c.segs.forEach(g=>{if(g.b>g.a)s+=`<rect x="${X(g.a)}" y="${by}" width="${Math.max(0,X(g.b)-X(g.a))}" height="${bh}" fill="${COL[g.s]}" opacity=".85"/>`;});
   s+=`<line x1="${X(45)}" y1="${by-14}" x2="${X(45)}" y2="${by+bh+14}" stroke="#f3f1ea" stroke-width="3" stroke-dasharray="6 6"/><text x="${X(45)}" y="${by+bh+40}" text-anchor="middle" font-size="18" fill="#9aa0b4">HT</text>`;
   c.marks.forEach(m=>{let k=0;while(lv.some(p=>p[1]===k&&Math.abs(p[0]-X(m.min))<190))k++;lv.push([X(m.min),k]);const ty=by-24-k*52,col=m.side==='v'?V:P,an=X(m.min)>W-200?'end':'start';
    s+=`<line x1="${X(m.min)}" y1="${by}" x2="${X(m.min)}" y2="${ty+6}" stroke="${col}" stroke-width="4"/><circle cx="${X(m.min)}" cy="${by+bh/2}" r="11" fill="${col}" stroke="#0f1220" stroke-width="3"/><text x="${X(m.min)+(an==='start'?6:-6)}" y="${ty}" text-anchor="${an}" font-size="21" font-weight="800" fill="#f3f1ea">${m.lab} <tspan fill="#ffd166">${m.score}</tspan></text>`;});
-  let sl=[];c.subs.forEach(m=>{let k=0;while(sl.some(p=>p[1]===k&&Math.abs(p[0]-X(m.min))<150))k++;sl.push([X(m.min),k]);const ty=by+bh+70+k*30;
+  let sl=[];c.subs.forEach(m=>{let k=0;while(sl.some(p=>p[1]===k&&Math.abs(p[0]-X(m.min))<150))k++;sl.push([X(m.min),k]);const ty=by+bh+66+k*26;
    s+=`<line x1="${X(m.min)}" y1="${by+bh}" x2="${X(m.min)}" y2="${ty-18}" stroke="#95bfe5" stroke-width="2" stroke-dasharray="4 4"/><text x="${X(m.min)}" y="${ty}" text-anchor="middle" font-size="17" fill="#95bfe5">↑ ${m.lab}</text>`;});
   return `<div class="kick">${c.kicker}</div><h2>${c.title}</h2><svg width="${W}" height="${H}" style="margin-top:20px">${s}</svg>
   <div class="note"><span style="color:#5fd38a">■</span> ${L('리드','Leading')} &nbsp; <span style="color:#6f7590">■</span> ${L('동점','Level')} &nbsp; <span style="color:#e0607e">■</span> ${L('열세','Trailing')} &nbsp; · ${L('아래 = 빌라 교체 투입','Below = Villa subs on')}</div>${tiles(c.tiles)}${notes(c)}`;},

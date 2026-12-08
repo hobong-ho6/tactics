@@ -133,10 +133,14 @@ heat:c=>{const W=440,H=590;const pit=h=>{const m=Math.max(...h.cells)||1;return 
  `;},
 pass:c=>{const W=440,H=590;const pit=h=>{const mk=Math.max(1,...h.edges.map(e=>e.k)),mn=Math.max(1,...h.nodes.map(n=>n.n));return pitch(W,H,(sx,sy)=>
   h.edges.map(e=>`<line x1="${sx(e.a[0])}" y1="${sy(e.a[1])}" x2="${sx(e.b[0])}" y2="${sy(e.b[1])}" stroke="${c.color}" stroke-width="${(2+12*e.k/mk).toFixed(1)}" stroke-linecap="round" opacity="${(.25+.65*e.k/mk).toFixed(2)}"/>`).join('')+
-  (()=>{const placed=[];return [...h.nodes].sort((a,b)=>b.n-a.n).map(n=>{const r=9+11*n.n/mn,cx=sx(n.x);let ly=sy(n.y)-r-6;
-   if(placed.some(p=>Math.abs(p[0]-cx)<70&&Math.abs(p[1]-ly)<22))ly=sy(n.y)+r+20;
-   if(placed.some(p=>Math.abs(p[0]-cx)<70&&Math.abs(p[1]-ly)<22))ly=sy(n.y)+r+42;placed.push([cx,ly]);
-   return `<circle cx="${cx}" cy="${sy(n.y)}" r="${r.toFixed(1)}" fill="${c.color}" stroke="#0f1220" stroke-width="3"/><text x="${cx}" y="${ly}" text-anchor="middle" font-size="18" font-weight="700" fill="#f3f1ea" stroke="#141a2e" stroke-width="4" paint-order="stroke">${n.name}</text>`;}).join('');})());};
+  (()=>{   // 이름표 자리 고르기 — 후보 8곳 중 다른 이름표·점과 안 겹치는 첫 자리(없으면 가장 덜 겹치는 자리) · 2026-12-08 사용자 「패스맵 이름표 겹침도 고쳐줘」
+   const ns=[...h.nodes].sort((a,b)=>b.n-a.n).map(n=>({...n,r:9+11*n.n/mn,cx:sx(n.x),cy:sy(n.y)})),tw=s=>[...s].reduce((a,ch)=>a+(/[\u3131-\uD79D]/.test(ch)?18:10.5),0)+6,
+    boxes=ns.map(n=>[n.cx-n.r,n.cy-n.r,n.cx+n.r,n.cy+n.r]),ov=(a,b)=>Math.max(0,Math.min(a[2],b[2])-Math.max(a[0],b[0]))*Math.max(0,Math.min(a[3],b[3])-Math.max(a[1],b[1]));
+   const labs=ns.map(n=>{const w=tw(n.name),hh=20,r=n.r,C=[[0,-r-4-hh/2],[0,r+4+hh/2],[r+6+w/2,0],[-r-6-w/2,0],[r+2+w/2,-r-hh/2],[-r-2-w/2,-r-hh/2],[r+2+w/2,r+hh/2],[-r-2-w/2,r+hh/2],[0,-r-26-hh/2],[0,r+26+hh/2]];
+    let best=null;for(const [dx,dy] of C){let x=n.cx+dx,y=n.cy+dy;x=Math.max(w/2+2,Math.min(W-w/2-2,x));const b=[x-w/2,y-hh/2,x+w/2,y+hh/2];
+     const sc=boxes.reduce((a,o)=>a+ov(b,o),0);if(!best||sc<best.sc)best={x,y,b,sc};if(sc===0)break;}
+    boxes.push(best.b);return `<text x="${best.x}" y="${best.y+6}" text-anchor="middle" font-size="18" font-weight="700" fill="#f3f1ea" stroke="#141a2e" stroke-width="4" paint-order="stroke">${n.name}</text>`;});
+   return ns.map(n=>`<circle cx="${n.cx}" cy="${n.cy}" r="${n.r.toFixed(1)}" fill="${c.color}" stroke="#0f1220" stroke-width="3"/>`).join('')+labs.join('');})());};
  return `<div class="kick">${c.kicker}</div><h2 style="font-size:50px">${c.title}</h2>
  <div class="row" style="margin-top:18px;gap:16px">${c.halves.map(h=>`<div><div style="font-size:26px;font-weight:800;text-align:center">${h.label} <span class="m" style="font-size:21px;font-weight:400">${L('성공 패스','completed passes')} ${h.passes}</span></div>${pit(h)}</div>`).join('')}</div>
  <div style="display:flex;flex-direction:column;gap:12px;margin-top:12px">${(c.notes||[]).map(n=>`<div class="rw" style="padding:16px 24px"><div class="vv" style="font-size:26px">${n.head}</div><div class="why" style="font-size:22px">${n.body}</div></div>`).join('')}</div>
