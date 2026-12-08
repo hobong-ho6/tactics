@@ -6823,6 +6823,17 @@
    "recorded": "2026-11-30",
    "source": "https://www.ea.com/games/ea-sports-fc/fc-27/news/what-are-playstyles (「PlayStyles: Everything You Need to Know」 · 2026-09-25)",
    "title": "Enforcer 정의 — 드리블 중 어깨 경합·쉴딩 강화 · FC27 리밸런스 대상 아님"
+  },
+  {
+   "area": "meta",
+   "change": "「뛰어난 위치 선정」(Positional Excellence) 진화 — 카드 레어리티만 바꾸는 꾸밈형 진화로, **자리만 맞으면 링크와 무관하게 케미 3**(아이콘·히어로식). 「자리가 맞다」 = 카드에 적힌 **주 포지션 + 보조 포지션 전부**(FC24부터의 일반 규칙). 포지션을 새로 주지 않고, 스탯·OVR·PlayStyle은 바뀌지 않는다(2차 자료). 팀원 링크에 기여하는지는 EA가 밝히지 않았다. 입수: Premier League Showcase 목표(12-05~12-12 · 선발 PL 7명 이상으로 FUT 아무 모드 8승) · 1회.",
+   "confidence": "B — 인게임 문구는 2차 인용(EA 원문 미열람) · 보조 포지션 포함은 FC24 규칙의 이월(B) · 링크 기여 여부 미확인",
+   "evidence": "인게임 설명 「This item rarity offers full chemistry in position!」(이 아이템 레어리티는 포지션에 맞으면 최대 케미를 준다!) — timesaver.gg가 인용 · 보조 포지션 규칙: 「you can place the player in either spot and they will be considered \"in position\"」(어느 자리에 둬도 「포지션에 맞음」으로 본다) — FC24 케미 개편 설명을 인용한 커뮤니티 가이드",
+   "id": 126,
+   "impact": "⚠️ 우리 케미 계산(core/chem.py)은 아이콘·히어로만 무조건 3으로 센다 — 이 레어리티 카드는 실제보다 케미를 낮게 잡는다(#66 Ultimate Scream과 같은 구멍 · 반영 필요). 쓰임: 링크가 안 맞는 고OVR 카드(리그·국적 외톨이)를 넣을 때 · 보조 포지션이 많은 카드일수록 유리.",
+   "recorded": "2026-12-08",
+   "source": "https://timesaver.gg/blog/fc-27-positional-excellence-evolution-how-to-get-full-chemistry (2026-12) · https://www.ea.com/games/ea-sports-fc/fc-27/news/pitch-notes-fc27-launch-update",
+   "title": "뛰어난 위치 선정 진화 = 보유 포지션 어디서든 케미 3"
   }
  ],
  "tactic_params": [
