@@ -16,7 +16,8 @@ from .encode import cells_from_points, encode
 
 __all__ = ["ppda", "def_x", "phase_cells", "segment_metrics", "set_pieces", "gk_ids_of", "PHASE_METRICS", "PHASE_GROUPS", "phase_verdicts",
            "receptions", "RECV_METHOD",
-           "PPDA_METHOD", "DEF_X_METHOD", "carry_est", "CARRY_EST_METHOD"]
+           "PPDA_METHOD", "DEF_X_METHOD", "carry_est", "CARRY_EST_METHOD",
+           "team_touch_cells", "pass_network", "PASSNET_METHOD"]
 
 PPDA_DEN = {"Tackle", "Interception", "Challenge", "Foul"}
 DEF_TYPES = PPDA_DEN | {"Clearance", "BlockedPass", "Aerial", "BallRecovery"}
@@ -324,3 +325,50 @@ def receptions(events, player_id):
             break                                      # 같은 팀의 첫 볼 이벤트가 수신자 — 그 뒤는 보지 않는다
     return dict(recv_n=len(xs), recv_x_mean=round(sum(xs) / len(xs), 1) if xs else None,
                 recv_deep_n=deep, recv_deep80_n=deep80, recv_prog_n=prog, recv_through_n=through, recv_method=RECV_METHOD)
+
+
+# ── 팀 히트맵 · 패스맵 (2026-12-08 사용자 지시 「캐러셀에 전반적인 지표들을 볼 수 있는 히트맵이나 패스맵」) ──────────────
+# 경기 해설 캐러셀(scripts/social_cards.py)이 전반/후반을 나눠 그린다. 좌표는 WS 원본(x=그 팀 공격 방향 · y 낮음=오른쪽) →
+# 툴 규약(열0=좌측 · 행0=공격 방향)은 cells_from_points가 맡는다(SofaScore와 같은 관례).
+PASSNET_METHOD = ("패스맵 = 그 구간 같은 팀 성공 패스의 패서→수신자 횟수(수신자 귀속은 receptions와 같은 규칙 — 10초 이내 같은 팀 다음 볼 이벤트 주체) · "
+                  "점 = 그 선수의 볼 이벤트(POSS_TYPES) 평균 위치 · 굵기 = 연결 횟수. 원천=WhoScored matchCentreData(Opta) — core.whoscored.pass_network")
+
+
+def _period(e):
+    p = e.get("period")
+    return p.get("value") if isinstance(p, dict) else p
+
+
+def team_touch_cells(events, team_id, period=None):
+    """팀 볼 이벤트(POSS_TYPES)의 5×5 카운트(툴 방향) — period=1/2면 그 하프만. (cells, n)."""
+    pts = [{"x": e["x"], "y": e["y"]} for e in events
+           if e.get("teamId") == team_id and _type(e) in POSS_TYPES and e.get("x") is not None
+           and (period is None or _period(e) == period)]
+    return cells_from_points(pts), len(pts)
+
+
+def pass_network(events, team_id, period=None):
+    """→ dict(nodes={playerId: (x평균, y평균, 이벤트 수)}, edges={(패서, 수신자): 횟수}, passes=성공 패스 수, method)."""
+    seq = sorted((e for e in events if e.get("playerId") is not None and (period is None or _period(e) == period)),
+                 key=lambda e: (_clock(e), e.get("second") or 0, e.get("eventId") or 0))
+    pos, edges, n_pass = {}, {}, 0
+    for i, e in enumerate(seq):
+        if e.get("teamId") != team_id:
+            continue
+        if _type(e) in POSS_TYPES and e.get("x") is not None:
+            pos.setdefault(e["playerId"], []).append((float(e["x"]), float(e["y"])))
+        if _type(e) != "Pass" or not _successful(e):
+            continue
+        n_pass += 1
+        t0 = _secs(e)
+        for n in seq[i + 1:]:
+            if _secs(n) - t0 > _RECV_MAX_SEC:
+                break
+            if n.get("teamId") != team_id or _type(n) not in POSS_TYPES | {"Aerial"}:
+                continue
+            if n.get("playerId") != e.get("playerId"):
+                k = (e["playerId"], n["playerId"])
+                edges[k] = edges.get(k, 0) + 1
+            break
+    nodes = {p: (round(sum(a for a, _ in v) / len(v), 1), round(sum(b for _, b in v) / len(v), 1), len(v)) for p, v in pos.items()}
+    return dict(nodes=nodes, edges=edges, passes=n_pass, method=PASSNET_METHOD)

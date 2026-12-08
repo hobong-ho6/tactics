@@ -27,6 +27,23 @@
       ],
       "port": 8125,
       "autoPort": true
+    },
+    {
+      "name": "social-preview",
+      "_note": "인스타 콘텐츠 미리보기 — reports/match-watch/social/<경기>/를 /private/tmp/tactics-social로 복사한 뒤 띄운다(미리보기 데몬은 ~/Documents를 못 읽는다)",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-I",
+        "-m",
+        "http.server",
+        "8131",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "/private/tmp/tactics-social"
+      ],
+      "port": 8131,
+      "autoPort": true
     }
   ]
 }

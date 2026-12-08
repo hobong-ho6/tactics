@@ -1,0 +1,387 @@
+#!/usr/bin/env python3
+"""경기 해설 캐러셀 자동 생성 (2026-12-08 사용자 지시).
+
+왜:
+  「이 내용을 좀더 시각화하거나 인스타그램 피드 같은걸로 사람들에게 잘 전달하기 위한 컨텐츠」
+  「PSG전부터 경기마다 자동으로 만들어줘」 · 「게임 구현 시 선수들의 역할과 왜 그렇게 설정했는지에 대한 내용이 부족해」
+  「캐러셀에 전반적인 지표들을 볼 수 있는 히트맵이나 패스맵도 있으면 좋을것 같고 그 데이터를 해설해주면 좋겠어」
+
+나누는 법 — 숫자는 DB가, 해설(왜)은 세션이:
+  ⑴ 숫자·역할·히트맵·패스맵·흐름 그래프는 이 스크립트가 DB·WhoScored JSON에서 채운다(손으로 옮겨 적지 않는다).
+  ⑵ 해설 문장은 content.json에 세션이 쓴다. **경기 처방(match_player_prescriptions)에 있는 선수 전원의 「왜」가
+     없으면 렌더하지 않는다** — 역할 설명이 빠진 카드가 나갈 수 없게(불변규칙 13 ① 구조).
+
+사용:
+    python3 scripts/social_cards.py --report 75 --scaffold   # content.json 뼈대(채울 칸은 "TODO")
+    python3 scripts/social_cards.py --report 75              # 렌더 → slide-NN.png · anim-*.gif/mp4 · reel-4x5.mp4 · gallery.html · caption.md
+    python3 scripts/social_cards.py --report 75 --no-anim    # 정지 카드만(빠름)
+산출: reports/match-watch/social/<리포트 파일명>/ · 미리보기 미러 /private/tmp/tactics-social/<같은 이름>/ (launch.json 「social-preview」)
+카드 종류는 scripts/social/template.html의 R 표가 정본이다. 자동 카드: roles_auto · heat_auto · pass_auto · chart(데이터 자동).
+"""
+import argparse
+import glob
+import json
+import re
+import shutil
+import subprocess
+import sys
+import unicodedata
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+from core import DB                                    # noqa: E402
+from core.db import connect as connect_db              # noqa: E402  DB 연결 정본(G36)
+from core.whoscored import pass_network, team_touch_cells  # noqa: E402  집계 정본(불변규칙 4)
+
+CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+TEMPLATE = ROOT / "scripts/social/template.html"
+MIRROR = Path("/private/tmp/tactics-social")
+FPS = 12
+
+POS_XY = {"GK": (50, 6), "RB": (86, 28), "RCB": (64, 18), "CB": (50, 18), "LCB": (36, 18), "LB": (14, 28),
+          "RWB": (88, 44), "LWB": (12, 44), "RDM": (64, 40), "CDM": (50, 40), "DM": (50, 40), "LDM": (36, 40),
+          "RCM": (66, 52), "CM": (50, 52), "LCM": (34, 52), "RM": (86, 64), "LM": (14, 64), "RAM": (74, 66),
+          "CAM": (50, 64), "LAM": (26, 66), "RW": (86, 76), "LW": (14, 76), "RF": (66, 82), "LF": (34, 82),
+          "ST": (50, 84), "RS": (62, 84), "LS": (38, 84)}
+GROUP_TITLES = {"back": ("선수 역할 ① 후방", "골키퍼·센터백·풀백 —<br>왜 이렇게 두나"),
+                "mid": ("선수 역할 ② 3선", "더블 피벗 —<br>누가 남고 누가 나가나"),
+                "att": ("선수 역할 ③ 2선·최전방", "측면·10번·공격수 —<br>폭은 누가 만드나"),
+                "sub": ("선수 역할 ④ 교체", "경기를 바꾼 교체의 역할")}
+
+
+def group_of(pos, starter):
+    if not starter:
+        return "sub"
+    if pos == "GK" or pos.endswith("B"):
+        return "back"
+    if "DM" in pos or "CM" in pos:
+        return "mid"
+    return "att"
+
+
+def verdict(canon, mrole, mfocus, delta):
+    if not canon or not mrole:
+        return "none"
+    if canon[0] == mrole and (not mfocus or canon[1] == mfocus):
+        return "same"
+    if delta is not None and delta < 0.05:
+        return "nodecide"
+    return "diff"
+
+
+def _plain(s):
+    return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+
+
+def load_db(con, rid):
+    r = con.execute("""SELECT r.report_path, r.regime_id, r.team_code, m.date, m.opponent, m.competition, m.venue, m.result
+                         FROM match_reports r JOIN matches m ON m.id=r.match_id WHERE r.id=?""", (rid,)).fetchone()
+    if not r:
+        sys.exit(f"⛔ match_reports #{rid} 없음")
+    path, regime, team, date, opp, comp, venue, result = r
+    setup = con.execute("""SELECT formation, build_up_style, defensive_approach, line_height, game_version,
+                                  shape_in_possession, shape_out_possession FROM match_game_setups WHERE report_id=?""", (rid,)).fetchone()
+    if not setup:
+        sys.exit(f"⛔ match_game_setups(report {rid}) 없음 — 경기 전용 설정을 먼저 적재한다(G12)")
+    formation, gv = setup[0], setup[4]
+    rname = {k: v for k, v in con.execute("SELECT role_id, name FROM game_roles WHERE game_version=?", (gv,))}
+    canon = {p: (ro, fo) for p, ro, fo in con.execute(
+        "SELECT pos, role_id, focus FROM slot_canon_roles WHERE regime_id=? AND formation=? AND game_version=?",
+        (regime, formation, gv))}
+    players = []
+    for (pid, name, nkr, pos, role, focus, fit, delta, starter, mon) in con.execute(
+            """SELECT p.id, p.name, p.name_kr, mp.pos_label, mp.role_id, mp.focus, mp.fit_sim, mp.fit_delta, mp.starter, mp.minute_on
+                 FROM match_player_prescriptions mp JOIN players p ON p.id=mp.player_id
+                WHERE mp.report_id=? ORDER BY mp.starter DESC, mp.sort_order""", (rid,)):
+        c = canon.get(pos)
+        players.append(dict(pid=pid, key=name, name=nkr or name, pos=pos, starter=bool(starter), minute_on=mon,
+                            canon_role=rname.get(c[0], c[0]) if c else None, canon_focus=c[1] if c else None,
+                            match_role=rname.get(role, role), match_focus=focus, fit=fit, delta=delta,
+                            verdict=verdict(c, role, focus, delta)))
+    segs = con.execute("""SELECT side, seg_from, seg_to, value FROM match_phase_metrics
+                           WHERE report_id=? AND metric='def_x' ORDER BY seg_from""", (rid,)).fetchall()
+    names_kr = {_plain(n.split()[-1]): k for n, k in con.execute("SELECT name, name_kr FROM players WHERE name_kr IS NOT NULL")}
+    return dict(path=path, team=team, date=date, opp=opp, comp=comp, venue=venue, result=result, setup=setup,
+                players=players, segs=segs, names_kr=names_kr)
+
+
+def chart_from_segs(segs, events):
+    """def_x 구간(5분 이상 · 열린 끝 구간 포함)을 빌라/상대 두 줄로. events={'against':[분], 'for':[분]}."""
+    keep = sorted({(a, b) for s, a, b, _ in segs if b is None or b - a >= 5})
+    val = {(s, a, b): v for s, a, b, v in segs}
+    labels = [f"{a}–{b}′" if b is not None else f"{a}′~" for a, b in keep]
+    bands = []
+    for kind in ("against", "for"):
+        for mnt in events.get(kind, []):
+            idx = [i for i, (a, b) in enumerate(keep) if a <= mnt]          # 생략된 짧은 구간의 사건은 직전 구간에 붙인다
+            if idx:
+                bands.append(dict(i=idx[-1], kind=kind))
+    half = max([i for i, (a, b) in enumerate(keep) if b is not None and b <= 45] or [0])
+    return dict(labels=labels, villa=[val.get(("v", a, b)) for a, b in keep], opp=[val.get(("o", a, b)) for a, b in keep],
+                bands=bands, divider=dict(after=half, label="하프타임"),
+                ylabel="수비 액션 평균 높이(0=자기 골문 · 100=상대 골문)")
+
+
+def ws_load(path):
+    d = json.loads((ROOT / path).read_text())
+    return d, d["events"]
+
+
+def ws_ids(d, team_name):
+    for side in ("home", "away"):
+        if team_name.lower() in d[side]["name"].lower() or d[side]["name"].lower() in team_name.lower():
+            return d[side]["teamId"]
+    sys.exit(f"⛔ WS JSON에 「{team_name}」 팀이 없다")
+
+
+def label(d, pid, ko):
+    n = d["playerIdNameDictionary"].get(str(pid), str(pid))
+    last = n.split()[-1]
+    return ko.get(n) or ko.get(last) or last
+
+
+def expand(content, db):
+    ws = content.get("ws_json")
+    d = events = None
+    if ws:
+        d, events = ws_load(ws)
+        vid = ws_ids(d, "Aston Villa")
+        oid = [d[s]["teamId"] for s in ("home", "away") if d[s]["teamId"] != vid][0]
+    ko = dict(content.get("names_ko", {}))
+    cards = []
+    for c in content["cards"]:
+        t = c["type"]
+        if t == "roles_auto":
+            st = [p for p in db["players"] if p["starter"]]
+            pts = []
+            for p in st:
+                x, y = POS_XY.get(p["pos"], (50, 50))
+                pts.append(dict(x=x, y=y, short=p["name"], role=p["canon_role"] or p["match_role"],
+                                focus=p["canon_focus"] or p["match_focus"], verdict=p["verdict"]))
+            counts = {}
+            for p in st:
+                counts[p["verdict"]] = counts.get(p["verdict"], 0) + 1
+            cards.append(dict(type="rolepitch", kicker=c.get("kicker", "FC27 선수 역할 — 한눈에"),
+                              title=c.get("title", "시즌 정본 역할과<br>이 경기 실측 비교"), players=pts, counts=counts,
+                              legend={"same": "실측 1위 역할이 정본과 같다", "nodecide": "1·2위 격차 0.05 미만 — 판정 보류",
+                                      "diff": "실측이 다른 역할을 가리킨다 — 한 경기로 정본을 바꾸지 않는다"},
+                              src="역할 판정 = 히트맵 + 경기 스탯 합산(core/role_stats) · 정본 = 시즌 슬롯 정본"))
+            for g in ("back", "mid", "att", "sub"):
+                ps = [p for p in db["players"] if group_of(p["pos"], p["starter"]) == g]
+                for i in range(0, len(ps), 3):
+                    k, ti = c.get("titles", {}).get(g, GROUP_TITLES[g])
+                    cards.append(dict(type="roles", kicker=k + (f" ({i // 3 + 1})" if len(ps) > 3 else ""), title=ti,
+                                      players=[dict(p, why=content["why"][p["key"]]) for p in ps[i:i + 3]],
+                                      note=c.get("notes", {}).get(g) if i + 3 >= len(ps) else None,
+                                      src="정본 = 시즌 슬롯 정본 · 이 경기 = 실측 1위 역할(적합도 · 1·2위 격차)"))
+        elif t in ("heat_auto", "pass_auto"):
+            if not events:
+                sys.exit(f"⛔ {t}에는 content.ws_json(WhoScored matchCentreData)이 필요하다")
+            tid = vid if c.get("team", "v") == "v" else oid
+            halves = []
+            for per, lab in ((1, "전반"), (2, "후반")):
+                if t == "heat_auto":
+                    cells, n = team_touch_cells(events, tid, per)
+                    halves.append(dict(label=lab, cells=cells, n=n))
+                else:
+                    net = pass_network(events, tid, per)
+                    keep = {p: v for p, v in net["nodes"].items() if v[2] >= c.get("min_events", 10)}
+                    nodes = [dict(id=p, x=round(100 - v[1], 1), y=v[0], n=v[2], name=label(d, p, ko)) for p, v in keep.items()]
+                    edges = [dict(a=[100 - keep[a][1], keep[a][0]], b=[100 - keep[b][1], keep[b][0]], k=k)
+                             for (a, b), k in net["edges"].items() if a in keep and b in keep and k >= c.get("min_pass", 3)]
+                    top = sorted(((k, label(d, a, ko), label(d, b, ko)) for (a, b), k in net["edges"].items()), reverse=True)[:3]
+                    halves.append(dict(label=lab, nodes=nodes, edges=edges, passes=net["passes"], top=top))
+            cards.append(dict(c, type="heat" if t == "heat_auto" else "pass", halves=halves,
+                              color="#e05a92" if c.get("team", "v") == "v" else "#5b8cf0",
+                              src=c.get("src", "WhoScored(Opta) 이벤트 · 위 = 공격 방향 · " + ("숫자 = 최다 칸(X) 대비 /10" if t == "heat_auto" else "점 크기 = 볼 이벤트 · 선 굵기 = 패스 연결"))))
+        else:
+            cards.append(c)
+    return cards
+
+
+def todo_paths(o, path=""):
+    if isinstance(o, dict):
+        for k, v in o.items():
+            yield from todo_paths(v, f"{path}.{k}")
+    elif isinstance(o, list):
+        for i, v in enumerate(o):
+            yield from todo_paths(v, f"{path}[{i}]")
+    elif isinstance(o, str) and "TODO" in o:
+        yield path
+
+
+def scaffold(db, out, rid):
+    f = out / "content.json"
+    if f.exists():
+        sys.exit(f"⛔ {f} 이미 있음 — 덮어쓰지 않는다")
+    ws = sorted(glob.glob(str(ROOT / f"reports/match-watch/data/{db['date']}-avl-ws-*.json")))
+    ko = {}
+    for p in db["players"]:
+        ko[p["key"]] = p["name"]
+    skel = {
+        "_how": "TODO 문자열이 남아 있으면 렌더가 멈춘다. 카드 종류·필드는 scripts/social/template.html R 표 · 팰리스전 content.json이 완성 예시.",
+        "brand": "tactics 매치 해설",
+        "ws_json": str(Path(ws[0]).relative_to(ROOT)) if ws else "TODO WhoScored matchCentreData JSON 경로",
+        "names_ko": ko,
+        "chart_events": {"against": ["TODO 실점 분(숫자)"], "for": ["TODO 득점 분(숫자)"]},
+        "chart_title": "TODO 흐름 그래프 제목",
+        "shapes": {"villa": [["TODO 이름", 50, 6, 50, 6]], "opp": [["TODO 이름", 50, 96, 50, 96]], "opp_hl": [], "villa_hl": [], "opp_back": []},
+        "morph": {"kicker": "TODO", "a": "TODO 전반 형태", "b": "TODO 후반 형태", "note": "형태 도식(국면 형태 · 실측 평균 위치 아님)"},
+        "why": {p["key"]: f"TODO {p['pos']} {p['name']} — 왜 이 역할인가(정본 근거 + 이 경기 장면·숫자)" for p in db["players"]},
+        "cards": [
+            {"type": "cover", "kicker": "경기 해설", "title": "TODO", "sub": "TODO", "tiles": [], "next": "TODO"},
+            {"type": "facts", "kicker": "한눈에", "title": "TODO", "tiles": [], "items": []},
+            {"type": "shape", "kicker": "1 · 두 감독의 계획", "title": "TODO", "t": 0, "cards": []},
+            {"type": "events", "kicker": "2 · 실점", "title": "TODO", "arrows": [], "cards": []},
+            {"type": "heat_auto", "team": "v", "kicker": "3 · 빌라 히트맵", "title": "TODO", "notes": [{"head": "TODO", "body": "TODO"}]},
+            {"type": "pass_auto", "team": "v", "kicker": "4 · 빌라 패스맵", "title": "TODO", "notes": [{"head": "TODO", "body": "TODO"}]},
+            {"type": "heat_auto", "team": "o", "kicker": "5 · 상대 히트맵", "title": "TODO", "notes": [{"head": "TODO", "body": "TODO"}]},
+            {"type": "pass_auto", "team": "o", "kicker": "6 · 상대 패스맵", "title": "TODO", "min_pass": 2, "notes": [{"head": "TODO", "body": "TODO"}]},
+            {"type": "shape", "kicker": "7 · 전술 변화", "title": "TODO", "t": 1, "cards": []},
+            {"type": "chart", "kicker": "8 · 경기 흐름", "title": "TODO", "tiles": []},
+            {"type": "events", "kicker": "9 · 득점", "title": "TODO", "arrows": [], "cards": []},
+            {"type": "rows", "kicker": "10 · FC27 팀 설정", "title": "TODO", "rows": []},
+            {"type": "roles_auto"},
+            {"type": "rows", "kicker": "FC27 · 교체/전환 프리셋", "title": "TODO", "rows": []},
+            {"type": "list", "kicker": "TODO 이 경기 특화", "title": "TODO", "items": [], "match_special": True,
+             "special_why": "TODO 왜 이 경기에 이 카드가 필요한가 — 기본 구성에 없는 이 경기만의 이야기(필요하면 여러 장 · 아무 카드 종류나)"},
+            {"type": "list", "kicker": "다음 경기", "title": "TODO", "items": [], "note": "TODO"},
+        ],
+        "caption": "TODO 인스타 캡션(해시태그 포함)",
+    }
+    f.write_text(json.dumps(skel, ensure_ascii=False, indent=1))
+    print(f"✅ 뼈대 → {f.relative_to(ROOT)} — TODO를 채운 뒤 `python3 scripts/social_cards.py --report {rid}`")
+
+
+def shot(html, out_png, query):
+    subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1",
+                    "--window-size=1080,1350", "--virtual-time-budget=1200", f"--screenshot={out_png}",
+                    f"{html.as_uri()}?{query}"], check=True, capture_output=True)
+
+
+def ff(*a):
+    subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", *a], check=True)
+
+
+def anim(html, out, name, kind, tmp):
+    fr = tmp / kind
+    fr.mkdir(parents=True, exist_ok=True)
+    seq = ([0.0] * 14 + [k / 24 for k in range(1, 25)] + [1.0] * 22) if kind == "morph" else ([k / 32 for k in range(33)] + [1.0] * 24)
+    cache = {}
+    for i, t in enumerate(seq, 1):
+        p = fr / f"f{i:03d}.png"
+        if t in cache:
+            shutil.copy(cache[t], p)
+        else:
+            shot(html, p, f"a={kind}&t={t}")
+            cache[t] = p
+    ff("-framerate", str(FPS), "-i", str(fr / "f%03d.png"), "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "20",
+       "-movflags", "+faststart", str(out / f"{name}.mp4"))
+    ff("-framerate", str(FPS), "-i", str(fr / "f%03d.png"), "-vf",
+       "scale=540:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=96[p];[b][p]paletteuse=dither=bayer", "-loop", "0",
+       str(out / f"{name}.gif"))
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--report", type=int, required=True)
+    ap.add_argument("--scaffold", action="store_true")
+    ap.add_argument("--no-anim", action="store_true")
+    a = ap.parse_args()
+
+    con = connect_db(DB)
+    db = load_db(con, a.report)
+    con.close()
+    slug = Path(db["path"]).stem if db["path"] else f"report-{a.report}"
+    out = ROOT / "reports/match-watch/social" / slug
+    out.mkdir(parents=True, exist_ok=True)
+    if a.scaffold:
+        return scaffold(db, out, a.report)
+
+    content = json.loads((out / "content.json").read_text())
+    left = list(todo_paths(content))
+    miss = [p["key"] for p in db["players"] if not content.get("why", {}).get(p["key"])]
+    if left or miss:
+        sys.exit("⛔ 렌더 거부 — " + (f"TODO {len(left)}칸: {', '.join(left[:8])} " if left else "")
+                 + (f"· 역할 「왜」 없는 선수 {len(miss)}명: {', '.join(miss)}" if miss else ""))
+    if not any(c["type"] == "roles_auto" for c in content["cards"]):
+        sys.exit("⛔ roles_auto 카드가 없다 — 선수 역할·이유 카드는 빠질 수 없다(2026-12-08 사용자 지시)")
+    # ⭐ 경기 특화 카드(2026-12-08 사용자 지시 「기본적인 템플릿이나 구성은 가져가더라도 해당 경기마다 좀 더 보완하거나
+    #    제공할 컨텐츠가 있다면 경기에 맞게 제공」) — 기본 구성만 복사한 캐러셀은 렌더하지 않는다.
+    sp = [c for c in content["cards"] if c.get("match_special")]
+    if not sp or not all(c.get("special_why") for c in sp):
+        sys.exit("⛔ 경기 특화 카드가 없다 — 이 경기만의 이야기(결정적 선수·장면·상대 특성·이적 신입 등)를 담은 카드에 "
+                 "\"match_special\": true와 \"special_why\": \"왜 이 경기에 필요한가\"를 붙여 1장 이상 넣는다")
+
+    s = db["setup"]
+    vs, os_ = (db["result"] or "-").split("-")[:2] if db["venue"] == "H" else list(reversed((db["result"] or "-").split("-")[:2]))
+    opp_short = db["opp"].split()[-1].upper()
+    data = dict(header=f"<b>VILLA {vs}–{os_} {opp_short}</b> · {db['comp']} · {db['date'][5:].replace('-', '.')}",
+                brand=content.get("brand"), source=content.get("source", "데이터 WhoScored(Opta) · FotMob · SofaScore"),
+                shapes=content.get("shapes"), morph=content.get("morph"))
+    if db["segs"]:
+        data["chart"] = dict(chart_from_segs(db["segs"], content.get("chart_events", {})), title=content.get("chart_title", ""))
+    data["cards"] = expand(content, db)
+    html = out / "render.html"
+    html.write_text(TEMPLATE.read_text().replace("/*__DATA__*/null", json.dumps(data, ensure_ascii=False)))
+
+    for old in out.glob("slide-*.png"):
+        old.unlink()
+    n = len(data["cards"])
+    for i in range(1, n + 1):
+        shot(html, out / f"slide-{i:02d}.png", f"s={i}")
+    print(f"✅ 카드 {n}장 → {out.relative_to(ROOT)}/slide-01..{n:02d}.png")
+
+    vids = []
+    if not a.no_anim:
+        tmp = Path("/private/tmp/tactics-social-frames") / slug
+        shutil.rmtree(tmp, ignore_errors=True)
+        if data.get("shapes") and data.get("morph"):
+            anim(html, out, "anim-shape", "morph", tmp)
+            vids.append(("anim-shape", "형태 변화"))
+        if data.get("chart"):
+            anim(html, out, "anim-flow", "chart", tmp)
+            vids.append(("anim-flow", "흐름 그래프"))
+        # 릴스: 카드 3.2초씩 · 형태 카드(t=1) 앞에 형태 애니 · 흐름 카드 자리에 흐름 애니
+        parts, i = [], 0
+        for k, c in enumerate(data["cards"], 1):
+            if c["type"] == "shape" and c.get("t") and (out / "anim-shape.mp4").exists():
+                parts.append(["-i", str(out / "anim-shape.mp4")])
+            if c["type"] == "chart" and (out / "anim-flow.mp4").exists():
+                parts.append(["-i", str(out / "anim-flow.mp4")])
+                continue
+            parts.append(["-loop", "1", "-t", "3.2", "-i", str(out / f"slide-{k:02d}.png")])
+        lst = tmp / "list.txt"
+        with lst.open("w") as fh:
+            for p in parts:
+                i += 1
+                seg = tmp / f"p{i:02d}.mp4"
+                ff(*p, "-c:v", "libx264", "-pix_fmt", "yuv420p", "-r", "30", "-vf", "scale=1080:1350,setsar=1", str(seg))
+                fh.write(f"file '{seg}'\n")
+        ff("-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(out / "reel-4x5.mp4"))
+        print(f"✅ 애니 {len(vids)} · 릴스 reel-4x5.mp4")
+
+    gal = ["<!doctype html><html lang='ko'><head><meta charset='utf-8'><title>" + slug + "</title><style>body{margin:0;background:#0b0d17;color:#eee;"
+           "font-family:'Apple SD Gothic Neo',sans-serif;padding:32px}h2{color:#ffd166;font-size:18px;margin:32px 0 12px}"
+           ".g{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}.g img,.g video{width:100%;border-radius:12px}"
+           ".c{font-size:13px;color:#9aa0b4;margin-top:6px}</style></head><body><h1 style='font-size:22px'>" + slug + f"</h1><p>카드 {n}장</p>"]
+    if (out / "reel-4x5.mp4").exists():
+        gal.append("<h2>릴스 · 움직이는 그림</h2><div class='g'><div><video src='reel-4x5.mp4' controls muted playsinline></video><div class='c'>릴스</div></div>"
+                   + "".join(f"<div><img src='{v}.gif'><div class='c'>{t}</div></div>" for v, t in vids) + "</div>")
+    gal.append("<h2>캐러셀</h2><div class='g'>" + "".join(f"<div><img src='slide-{k:02d}.png'><div class='c'>{k}/{n}</div></div>" for k in range(1, n + 1)) + "</div></body></html>")
+    (out / "gallery.html").write_text("".join(gal))
+    (out / "caption.md").write_text(f"# 인스타 캡션 — {slug}\n\n{content['caption']}\n\n"
+                                    f"> 카드 {n}장(1080×1350) · 릴스 reel-4x5.mp4 · 그림은 전부 자체 도식(중계 화면·로고·사진 없음)\n")
+
+    dst = MIRROR / slug
+    shutil.rmtree(dst, ignore_errors=True)
+    shutil.copytree(out, dst)
+    idx = sorted(p.name for p in MIRROR.iterdir() if p.is_dir())
+    (MIRROR / "index.html").write_text("<!doctype html><meta charset='utf-8'><body style='background:#0b0d17;color:#eee;font-family:sans-serif;padding:32px'>"
+                                       + "".join(f"<p><a style='color:#ffd166' href='{s}/gallery.html'>{s}</a></p>" for s in idx))
+    print(f"✅ 미리보기 미러 → {dst} (launch.json social-preview · /{slug}/gallery.html)")
+
+
+if __name__ == "__main__":
+    main()

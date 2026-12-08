@@ -48,6 +48,7 @@
       from scripts.gates import run                 (프로그램 내 호출)
 """
 import difflib
+import json
 import os
 import re
 import sqlite3
@@ -2258,6 +2259,26 @@ def run(db_path=None, verbose=True):
               + ("✅" if not g45 else "❌ match-watch §2-3 — load_opp_players.py · load_match_extras.py opp_tactics · " + " · ".join(g45[:4])))
     if g45:
         fails.append("G45")
+
+    # G46 — ⭐ **경기 해설 캐러셀**(2026-12-08 사용자 지시 「PSG전부터 경기마다 자동으로」 · match-watch §2-4).
+    #   AVL 리포트(report_date ≥ 2026-12-08)가 complete면 reports/match-watch/social/<리포트 파일명>/에
+    #   content.json(경기 특화 카드 ≥1 · 선수 「왜」) + slide-01.png가 있어야 한다. 렌더는 scripts/social_cards.py.
+    g46 = []
+    for rid, rdate, rpath in con.execute("""SELECT id, report_date, report_path FROM match_reports
+                                               WHERE team_code='AVL' AND report_date >= '2026-12-08' AND status='complete'"""):
+        sd = ROOT / "reports/match-watch/social" / Path(rpath or f"report-{rid}").stem
+        cj = sd / "content.json"
+        if not cj.exists() or not (sd / "slide-01.png").exists():
+            g46.append(f"#{rid}({rdate}) 캐러셀 없음")
+            continue
+        cards = json.loads(cj.read_text()).get("cards", [])
+        if not any(c.get("match_special") and c.get("special_why") for c in cards):
+            g46.append(f"#{rid}({rdate}) 경기 특화 카드 0장")
+    if verbose:
+        print(f"G46 경기 해설 캐러셀(AVL ≥12-08 complete): 위반 {len(g46)} "
+              + ("✅" if not g46 else "❌ match-watch §2-4 — scripts/social_cards.py · " + " · ".join(g46[:4])))
+    if g46:
+        fails.append("G46")
 
     con.close()
     if verbose:

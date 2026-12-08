@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<!-- 경기 해설 캐러셀 템플릿 (2026-12-08 사용자 지시 「PSG전부터 경기마다 자동으로」 · 「캐러셀 형태가 내용 요약이 잘되기 때문에 카드는 좀 더 많아도 돼」)
+     scripts/social_cards.py가 DATA를 주입해 render.html로 쓴다 — 이 파일을 직접 열지 않는다.
+     ?s=N 정지 카드 · ?a=morph&t=0..1 형태 변화 프레임 · ?a=chart&t=0..1 흐름 그래프 프레임 -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#0f1220;color:#f3f1ea;
+ font-family:"Apple SD Gothic Neo","AppleSDGothicNeo",sans-serif;-webkit-font-smoothing:antialiased;word-break:keep-all}
+.slide{position:relative;width:1080px;height:1350px;padding:72px 72px 0}
+.top{display:flex;justify-content:space-between;font-size:26px;color:#9aa0b4}
+.top b{color:#f3f1ea;font-weight:700}
+.kick{margin-top:44px;font-size:30px;color:#ffd166;font-weight:700}
+h1{font-size:76px;line-height:1.12;font-weight:800;margin-top:14px;letter-spacing:-1.5px}
+h2{font-size:56px;line-height:1.18;font-weight:800;margin-top:12px;letter-spacing:-1px}
+.sub{font-size:32px;line-height:1.5;color:#c9cbd6;margin-top:22px}
+.foot{position:absolute;left:72px;right:72px;bottom:48px;display:flex;justify-content:space-between;font-size:22px;color:#6f7590}
+.v{color:#e07aa4}.p{color:#7fa6f0}.y{color:#ffd166}.g{color:#5fd38a}.r{color:#ff6b6b}.m{color:#9aa0b4}
+.card{background:#181c30;border-radius:28px;padding:30px 36px}
+.row{display:flex;gap:24px}
+.tile{flex:1;background:#181c30;border-radius:28px;padding:28px 32px}
+.tile .l{font-size:26px;color:#9aa0b4}.tile .n{font-size:60px;font-weight:800;margin-top:8px;letter-spacing:-1px}
+.tile .d{font-size:25px;color:#c9cbd6;margin-top:6px}
+.pill{display:inline-block;font-size:22px;font-weight:700;padding:5px 14px;border-radius:999px;margin-right:8px;color:#0f1220}
+.list{margin-top:30px;display:flex;flex-direction:column;gap:20px}
+.item{display:flex;gap:26px;align-items:flex-start;background:#181c30;border-radius:24px;padding:24px 30px}
+.min{font-size:40px;font-weight:800;min-width:140px;letter-spacing:-1px}
+.item .t{font-size:30px;font-weight:700;line-height:1.35}.item .s{font-size:25px;color:#aab0c4;margin-top:6px;line-height:1.42}
+.side{flex:1;display:flex;flex-direction:column;gap:18px;margin-top:20px}
+.side .card .w{font-size:24px}.side .card .h{font-size:27px;font-weight:700;margin-top:8px;line-height:1.4}.side .card .b{font-size:23px;color:#aab0c4;margin-top:6px;line-height:1.45}
+.note{font-size:21px;color:#6f7590;margin-top:6px}
+.rc{background:#181c30;border-radius:24px;padding:20px 28px}
+.rc .nm{display:flex;align-items:baseline;gap:14px;font-size:29px;font-weight:800}
+.rc .pos{font-size:22px;color:#9aa0b4;font-weight:700;min-width:58px}
+.rc .rl{font-size:25px;margin-top:6px;line-height:1.4}
+.rc .why{font-size:22.5px;color:#b9bdcc;margin-top:6px;line-height:1.45}
+.rows{margin-top:28px;display:flex;flex-direction:column;gap:16px}
+.rw{background:#181c30;border-radius:24px;padding:20px 28px}
+.rw .k{font-size:22px;color:#9aa0b4;font-weight:700}.rw .vv{font-size:30px;font-weight:800;margin-top:4px}
+.rw .why{font-size:23px;color:#b9bdcc;margin-top:6px;line-height:1.45}
+</style></head><body><div id="root"></div>
+<script>
+const DATA=/*__DATA__*/null;
+const Q=new URLSearchParams(location.search);const S=+(Q.get('s')||1),A=Q.get('a'),T=Math.max(0,Math.min(1,+(Q.get('t')||0)));
+const N=DATA.cards.length;const V='#b8336a',P='#2f63c9';
+const hdr=n=>`<div class="top"><span>${DATA.header}</span><span>${n}/${N}</span></div>`;
+const foot=src=>`<div class="foot"><span>${src||DATA.source||''}</span><span>${DATA.brand||'tactics 매치 해설'}</span></div>`;
+const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;const lerp=(a,b,t)=>a+(b-a)*t;
+const VERD={same:['정본과 같음','#5fd38a'],nodecide:['실측 무결정','#9aa0b4'],diff:['정본과 다름 · 관찰','#ffb36b'],none:['정본 없음','#9aa0b4']};
+
+function pitch(W,H,inner){const sx=x=>40+x*(W-80)/100,sy=y=>H-40-y*(H-80)/100;const L='stroke="#3a4266" stroke-width="3" fill="none"';
+ return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="context-stroke" stroke-width="2"/></marker></defs>
+ <rect x="40" y="40" width="${W-80}" height="${H-80}" rx="14" fill="#141a2e" ${L}/><line x1="40" y1="${H/2}" x2="${W-40}" y2="${H/2}" ${L}/><circle cx="${W/2}" cy="${H/2}" r="${(W-80)*.12}" ${L}/>
+ <rect x="${sx(22)}" y="${sy(100)}" width="${sx(78)-sx(22)}" height="${sy(84)-sy(100)}" ${L}/><rect x="${sx(22)}" y="${sy(16)}" width="${sx(78)-sx(22)}" height="${sy(0)-sy(16)}" ${L}/>
+ <rect x="${sx(40)}" y="${sy(100)-6}" width="${sx(60)-sx(40)}" height="6" fill="#3a4266"/><rect x="${sx(40)}" y="${sy(0)}" width="${sx(60)-sx(40)}" height="6" fill="#3a4266"/>${inner(sx,sy)}</svg>`;}
+function dot(sx,sy,x,y,c,label,op=1,r=18,hi=false,pos='below',ring){const lx=pos==='right'?sx(x)+r+10:sx(x),ly=pos==='above'?sy(y)-r-10:pos==='right'?sy(y)+7:sy(y)+r+22;
+ return `<g opacity="${op}"><circle cx="${sx(x)}" cy="${sy(y)}" r="${r}" fill="${c}" stroke="${ring||(hi?'#ffd166':'#0f1220')}" stroke-width="${hi||ring?6:3}"/>${label?`<text x="${lx}" y="${ly}" text-anchor="${pos==='right'?'start':'middle'}" font-size="20" font-weight="700" fill="#e9e9f0">${label}</text>`:''}</g>`;}
+function shapes(t,W,H,o={}){const e=ease(t),sh=DATA.shapes,back=sh.opp_back||[];return pitch(W,H,(sx,sy)=>{let s='';
+ sh.opp.forEach(p=>{const hi=o.hlOpp&&(sh.opp_hl||[]).includes(p[0]);s+=dot(sx,sy,lerp(p[1],p[3],e),lerp(p[2],p[4],e),P,p[0],1,17,hi,back.includes(p[0])&&e>.5?'below':'above');});
+ sh.villa.forEach(p=>{const pos=p[6]||'below';
+  if(p[5]){s+=dot(sx,sy,p[1],p[2],V,p[0],1-Math.min(1,e*2),18,false,pos);s+=dot(sx,sy,p[3],p[4],V,p[5],Math.max(0,e*2-1),18,true,pos);}
+  else s+=dot(sx,sy,lerp(p[1],p[3],e),lerp(p[2],p[4],e),V,p[0],1,18,o.hlVilla&&(sh.villa_hl||[]).includes(p[0]),pos);});return s;});}
+function chart(t,W,H){const c=DATA.chart,n=c.labels.length-1,x0=90,x1=W-40,y0=H-80,y1=30,ymax=c.ymax||80,X=i=>x0+i*(x1-x0)/n,Y=v=>y0-(v/ymax)*(y0-y1),upto=t*n;
+ const pts=a=>{let o=[];const i0=Math.floor(upto);for(let i=0;i<=i0;i++)o.push([X(i),Y(a[i])]);const f=upto-i0;if(i0<n&&f>0)o.push([X(i0+f),Y(lerp(a[i0],a[i0+1],f))]);return o;};
+ const pl=(a,col,dash)=>{const p=pts(a);if(!p.length)return'';const l=p[p.length-1];return `<polyline points="${p.map(q=>q.join(',')).join(' ')}" fill="none" stroke="${col}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" ${dash?'stroke-dasharray="18 12"':''}/><circle cx="${l[0]}" cy="${l[1]}" r="12" fill="${col}" stroke="#0f1220" stroke-width="4"/>`;};
+ let g='';for(let v=0;v<=ymax;v+=20)g+=`<line x1="${x0}" x2="${x1}" y1="${Y(v)}" y2="${Y(v)}" stroke="#262c45" stroke-width="2"/><text x="${x0-16}" y="${Y(v)+8}" text-anchor="end" font-size="22" fill="#6f7590">${v}</text>`;
+ (c.bands||[]).forEach(b=>g+=`<rect x="${X(b.i)-36}" y="${y1}" width="72" height="${y0-y1}" rx="10" fill="${b.kind==='for'?'#2fbf71':'#d6283b'}" opacity="${upto>=b.i-.3?.22:0}"/>`);
+ if(c.divider){const dx=X(c.divider.after+.5),on=upto>=c.divider.after+.5?1:0;g+=`<line x1="${dx}" x2="${dx}" y1="${y1}" y2="${y0}" stroke="#ffd166" stroke-width="3" stroke-dasharray="6 8" opacity="${on}"/><text x="${dx+12}" y="${y1+30}" font-size="24" font-weight="700" fill="#ffd166" opacity="${on}">${c.divider.label}</text>`;}
+ c.labels.forEach((s,i)=>g+=`<text x="${X(i)}" y="${y0+44}" text-anchor="middle" font-size="22" fill="#9aa0b4">${s}</text>`);
+ return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${g}${pl(c.opp,'#5b8cf0',true)}${pl(c.villa,'#e05a92')}</svg>`;}
+const legend=`<span class="v">━ 빌라</span> &nbsp; <span class="p">╍ 상대</span> &nbsp; <span class="r">■ 실점</span> &nbsp; <span class="g">■ 득점</span>`;
+const tiles=ts=>`<div class="row" style="margin-top:36px">${ts.map(t=>`<div class="tile"><div class="l">${t.l}</div><div class="n">${t.n}</div>${t.d?`<div class="d">${t.d}</div>`:''}</div>`).join('')}</div>`;
+const items=it=>`<div class="list">${it.map(i=>`<div class="item"><div class="min ${i.cls||'y'}">${i.min}</div><div><div class="t">${i.t}</div>${i.s?`<div class="s">${i.s}</div>`:''}</div></div>`).join('')}</div>`;
+const side=cs=>`<div class="side">${cs.map(c=>`<div class="card">${c.pill?`<span class="pill" style="background:${c.color||'#ffd166'}">${c.pill}</span>`:''}${c.who?`<div class="w ${c.cls||''}">${c.who}</div>`:''}<div class="h">${c.head}</div>${c.body?`<div class="b">${c.body}</div>`:''}</div>`).join('')}</div>`;
+const arrow=(sx,sy,a)=>`<polyline points="${a.pts.map(p=>sx(p[0])+','+sy(p[1])).join(' ')}" fill="none" stroke="${a.color}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" ${a.dash?'stroke-dasharray="12 10"':''} marker-end="url(#ah)"/>`+
+ (a.tag?`<g><rect x="${sx(a.tagAt[0])-50}" y="${sy(a.tagAt[1])-24}" width="100" height="44" rx="22" fill="${a.color}"/><text x="${sx(a.tagAt[0])}" y="${sy(a.tagAt[1])+8}" text-anchor="middle" font-size="24" font-weight="800" fill="#0f1220">${a.tag}</text></g>`:'');
+const verd=v=>{const x=VERD[v]||VERD.none;return `<span class="pill" style="background:${x[1]}">${x[0]}</span>`;};
+const rolestr=(r,f)=>r?`${r}${f?` <span class="m">/ ${f}</span>`:''}`:'<span class="m">—</span>';
+
+const R={
+cover:c=>`<div class="kick">${c.kicker}</div><h1>${c.title}</h1>${c.sub?`<div class="sub">${c.sub}</div>`:''}${tiles(c.tiles||[])}${c.next?`<div class="card" style="margin-top:28px;font-size:29px;line-height:1.5">${c.next}</div>`:''}`,
+facts:c=>`<div class="kick">${c.kicker}</div><h2>${c.title}</h2>${c.tiles?tiles(c.tiles):''}${items(c.items||[])}`,
+list:c=>`<div class="kick">${c.kicker}</div><h2>${c.title}</h2>${items(c.items||[])}${c.note?`<div class="card" style="margin-top:28px;font-size:25px;line-height:1.6;color:#aab0c4">${c.note}</div>`:''}`,
+shape:c=>`<div class="kick">${c.kicker}</div><h2>${c.title}</h2><div style="display:flex;gap:28px;margin-top:22px;align-items:flex-start"><div>${shapes(c.t||0,560,820,{hlOpp:!c.t,hlVilla:!!c.t})}</div>${side(c.cards||[])}</div><div class="note">${c.note||'형태 도식(국면 형태 · 실측 평균 위치 아님)'}</div>`,
+events:c=>`<div class="kick">${c.kicker}</div><h2>${c.title}</h2><div style="display:flex;gap:28px;margin-top:22px;align-items:flex-start"><div>${pitch(560,820,(sx,sy)=>c.arrows.map(a=>arrow(sx,sy,a)).join(''))}</div>${side(c.cards||[])}</div><div class="note">${c.note||'장면 도식'}</div>`,
+chart:c=>`<div class="kick">${c.kicker}</div><h2>${c.title}</h2><div class="sub" style="font-size:27px;margin-top:14px">${DATA.chart.ylabel}<br>${legend}</div><div style="margin-top:18px">${chart(1,936,620)}</div>${c.tiles?`<div class="row" style="margin-top:8px">${c.tiles.map(t=>`<div class="tile" style="padding:20px 28px"><div class="l">${t.l}</div><div class="n" style="font-size:46px">${t.n}</div><div class="d">${t.d||''}</div></div>`).join('')}</div>`:''}`,
+delta:c=>`<div class="kick">${c.kicker}</div><h2>${c.title}</h2><div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px">${c.tiles.map(r=>`<div class="tile"><div class="l">${r.l}</div><div class="n" style="font-size:54px"><span class="m">${r.a}</span> <span style="font-size:38px" class="m">→</span> <span class="y">${r.b}</span></div><div class="d">${r.d||'전반 → 후반'}</div></div>`).join('')}</div>${c.warn?`<div class="card" style="margin-top:28px;font-size:28px;line-height:1.55">${c.warn}</div>`:''}`,
+rows:c=>`<div class="kick">${c.kicker}</div><h2>${c.title}</h2><div class="rows">${c.rows.map(r=>`<div class="rw"><div class="k">${r.k}${r.tag?` &nbsp;<span class="pill" style="background:${r.tagc||'#ffd166'}">${r.tag}</span>`:''}</div><div class="vv">${r.v}</div>${r.why?`<div class="why">${r.why}</div>`:''}</div>`).join('')}</div>${c.note?`<div class="note" style="margin-top:16px;font-size:22px">${c.note}</div>`:''}`,
+heat:c=>{const W=440,H=590;const pit=h=>{const m=Math.max(...h.cells)||1;return pitch(W,H,(sx,sy)=>{let s='';
+  for(let r=0;r<5;r++)for(let k=0;k<5;k++){const v=h.cells[r*5+k],x0=sx(k*20),x1=sx(k*20+20),y0=sy(100-r*20),y1=sy(80-r*20);
+   s+=`<rect x="${x0+3}" y="${y0+3}" width="${x1-x0-6}" height="${y1-y0-6}" rx="8" fill="${c.color}" opacity="${(.06+.9*v/m).toFixed(2)}"/>
+   <text x="${(x0+x1)/2}" y="${(y0+y1)/2+10}" text-anchor="middle" font-size="28" font-weight="800" fill="#f3f1ea" opacity="${v/m>.35?1:.55}">${v===m?'X':Math.min(9,Math.round(v/m*10))}</text>`;}
+  return s;});};
+ return `<div class="kick">${c.kicker}</div><h2 style="font-size:50px">${c.title}</h2>
+ <div class="row" style="margin-top:18px;gap:16px">${c.halves.map(h=>`<div><div style="font-size:26px;font-weight:800;text-align:center">${h.label} <span class="m" style="font-size:21px;font-weight:400">볼 이벤트 ${h.n}</span></div>${pit(h)}</div>`).join('')}</div>
+ <div style="display:flex;flex-direction:column;gap:12px;margin-top:6px">${(c.notes||[]).map(n=>`<div class="rw" style="padding:16px 24px"><div class="vv" style="font-size:26px">${n.head}</div><div class="why" style="font-size:22px">${n.body}</div></div>`).join('')}</div>
+ `;},
+pass:c=>{const W=440,H=590;const pit=h=>{const mk=Math.max(1,...h.edges.map(e=>e.k)),mn=Math.max(1,...h.nodes.map(n=>n.n));return pitch(W,H,(sx,sy)=>
+  h.edges.map(e=>`<line x1="${sx(e.a[0])}" y1="${sy(e.a[1])}" x2="${sx(e.b[0])}" y2="${sy(e.b[1])}" stroke="${c.color}" stroke-width="${(2+12*e.k/mk).toFixed(1)}" stroke-linecap="round" opacity="${(.25+.65*e.k/mk).toFixed(2)}"/>`).join('')+
+  (()=>{const placed=[];return [...h.nodes].sort((a,b)=>b.n-a.n).map(n=>{const r=9+11*n.n/mn,cx=sx(n.x);let ly=sy(n.y)-r-6;
+   if(placed.some(p=>Math.abs(p[0]-cx)<70&&Math.abs(p[1]-ly)<22))ly=sy(n.y)+r+20;
+   if(placed.some(p=>Math.abs(p[0]-cx)<70&&Math.abs(p[1]-ly)<22))ly=sy(n.y)+r+42;placed.push([cx,ly]);
+   return `<circle cx="${cx}" cy="${sy(n.y)}" r="${r.toFixed(1)}" fill="${c.color}" stroke="#0f1220" stroke-width="3"/><text x="${cx}" y="${ly}" text-anchor="middle" font-size="18" font-weight="700" fill="#f3f1ea" stroke="#141a2e" stroke-width="4" paint-order="stroke">${n.name}</text>`;}).join('');})());};
+ return `<div class="kick">${c.kicker}</div><h2 style="font-size:50px">${c.title}</h2>
+ <div class="row" style="margin-top:18px;gap:16px">${c.halves.map(h=>`<div><div style="font-size:26px;font-weight:800;text-align:center">${h.label} <span class="m" style="font-size:21px;font-weight:400">성공 패스 ${h.passes}</span></div>${pit(h)}</div>`).join('')}</div>
+ <div style="display:flex;flex-direction:column;gap:12px;margin-top:12px">${(c.notes||[]).map(n=>`<div class="rw" style="padding:16px 24px"><div class="vv" style="font-size:26px">${n.head}</div><div class="why" style="font-size:22px">${n.body}</div></div>`).join('')}</div>
+ `;},
+rolepitch:c=>`<div class="kick">${c.kicker}</div><h2>${c.title}</h2>
+ <div style="display:flex;gap:24px;margin-top:20px;align-items:flex-start"><div>${pitch(600,860,(sx,sy)=>c.players.map(p=>{const col=(VERD[p.verdict]||VERD.none)[1];
+  return dot(sx,sy,p.x,p.y,V,'',1,20,false,'below',col)+`<text x="${sx(p.x)}" y="${sy(p.y)+44}" text-anchor="middle" font-size="21" font-weight="800" fill="#f3f1ea">${p.short}</text><text x="${sx(p.x)}" y="${sy(p.y)+70}" text-anchor="middle" font-size="18" fill="#c9cbd6">${p.role}</text><text x="${sx(p.x)}" y="${sy(p.y)+92}" text-anchor="middle" font-size="17" fill="#8d93a8">${p.focus||''}</text>`;}).join(''))}</div>
+ <div class="side" style="margin-top:30px">${Object.entries(VERD).filter(([k])=>k!=='none').map(([k,v])=>`<div class="card"><span class="pill" style="background:${v[1]}">${v[0]}</span><div class="b" style="margin-top:10px">${c.legend[k]}</div><div class="h" style="font-size:40px">${c.counts[k]||0}칸</div></div>`).join('')}</div></div>
+ <div class="note">원 테두리 색 = 이 경기 실측이 시즌 정본 역할과 맞았는지 · 이름 아래 = 시즌 정본 역할 / 포커스</div>`,
+roles:c=>`<div class="kick">${c.kicker}</div><h2 style="font-size:50px">${c.title}</h2><div class="list" style="gap:14px;margin-top:22px">${c.players.map(p=>`<div class="rc">
+ <div class="nm"><span class="pos">${p.pos}</span><span>${p.name}</span>${p.minute_on?`<span class="pill" style="background:#95bfe5">${p.minute_on}′ 투입</span>`:''}${verd(p.verdict)}</div>
+ <div class="rl"><span class="m">정본</span> ${rolestr(p.canon_role,p.canon_focus)} &nbsp; <span class="m">· 이 경기</span> ${rolestr(p.match_role,p.match_focus)}${p.fit!=null?` <span class="m">(적합 ${p.fit.toFixed(2)}${p.delta!=null?` · 격차 ${p.delta.toFixed(2)}`:''})</span>`:''}</div>
+ <div class="why">${p.why}</div></div>`).join('')}</div>${c.note?`<div class="note" style="margin-top:12px">${c.note}</div>`:''}`
+};
+
+const root=document.getElementById('root');
+if(A==='morph'){const m=DATA.morph||{};root.innerHTML=`<div class="slide">${hdr('▶')}<div class="kick">${m.kicker||'형태 변화'}</div>
+ <h2 style="font-size:52px"><span style="opacity:${1-T}">${m.a||''}</span></h2><h2 style="font-size:52px;margin-top:-4px"><span style="opacity:${T}">${m.b||''}</span></h2>
+ <div style="display:flex;justify-content:center;margin-top:16px">${shapes(T,720,900,{hlOpp:T<.5,hlVilla:T>=.5})}</div><div class="note" style="text-align:center">${m.note||'형태 도식'}</div>${foot()}</div>`;}
+else if(A==='chart'){const m=DATA.chart;root.innerHTML=`<div class="slide">${hdr('▶')}<div class="kick">경기 흐름</div><h2>${m.title||''}</h2>
+ <div class="sub" style="font-size:27px;margin-top:14px">${m.ylabel} · ${legend}</div><div style="margin-top:40px">${chart(T,936,760)}</div>${foot()}</div>`;}
+else{const c=DATA.cards[S-1];root.innerHTML=`<div class="slide">${hdr(S)}${R[c.type](c)}${foot(c.src)}</div>`;}
+</script></body></html>
