@@ -1,0 +1,809 @@
+{
+ "_how": "Instagram English edition (≤20 cards · one post). Render: python3 scripts/social_cards.py --report 75 --lang en → en/. Korean edition = content.json (site).",
+ "brand": "@astonvillainfc27",
+ "ws_json": "reports/match-watch/data/2026-12-05-avl-ws-1983857.json",
+ "source": "Data: WhoScored (Opta) · FotMob · SofaScore",
+ "chart_events": {
+  "against": [
+   13,
+   35,
+   42
+  ],
+  "for": [
+   79,
+   84,
+   95
+  ]
+ },
+ "chart_title": "At 46′ the two lines <span class=\"y\">crossed</span>",
+ "shapes": {
+  "villa": [
+   [
+    "Suzuki",
+    50,
+    5,
+    50,
+    5,
+    null,
+    "right"
+   ],
+   [
+    "Torres",
+    36,
+    22,
+    38,
+    22
+   ],
+   [
+    "Lindelöf",
+    64,
+    22,
+    62,
+    22
+   ],
+   [
+    "Cash",
+    88,
+    40,
+    93,
+    76,
+    "Alysson"
+   ],
+   [
+    "Harwood-Bellis",
+    62,
+    37,
+    76,
+    42
+   ],
+   [
+    "Gomes",
+    38,
+    37,
+    38,
+    40
+   ],
+   [
+    "Maatsen",
+    12,
+    40,
+    29,
+    76
+   ],
+   [
+    "McGinn",
+    84,
+    74,
+    57,
+    40
+   ],
+   [
+    "Manzambi",
+    64,
+    74,
+    7,
+    76,
+    "Mbaye"
+   ],
+   [
+    "Jackson",
+    36,
+    74,
+    50,
+    76
+   ],
+   [
+    "Buendía",
+    16,
+    74,
+    71,
+    76
+   ]
+  ],
+  "opp": [
+   [
+    "",
+    50,
+    98,
+    50,
+    98
+   ],
+   [
+    "Richards",
+    30,
+    86,
+    30,
+    91
+   ],
+   [
+    "Disasi",
+    50,
+    87,
+    50,
+    92
+   ],
+   [
+    "Canvot",
+    70,
+    86,
+    70,
+    91
+   ],
+   [
+    "Mingueza",
+    8,
+    80,
+    10,
+    91
+   ],
+   [
+    "Chilwell",
+    92,
+    80,
+    90,
+    91
+   ],
+   [
+    "Wharton",
+    44,
+    60,
+    42,
+    64
+   ],
+   [
+    "Kamada",
+    56,
+    60,
+    58,
+    64
+   ],
+   [
+    "Osorio",
+    25,
+    50,
+    22,
+    64
+   ],
+   [
+    "Pino",
+    75,
+    50,
+    78,
+    64
+   ],
+   [
+    "Mateta",
+    50,
+    44,
+    50,
+    52
+   ]
+  ],
+  "opp_hl": [
+   "Mateta",
+   "Pino",
+   "Osorio"
+  ],
+  "villa_hl": [
+   "Harwood-Bellis",
+   "McGinn",
+   "Buendía"
+  ],
+  "opp_back": [
+   "Richards",
+   "Disasi",
+   "Canvot",
+   "Mingueza",
+   "Chilwell"
+  ]
+ },
+ "morph": {
+  "kicker": "The half-time switch",
+  "a": "1st half <span class=\"v\">2-4-4</span> vs <span class=\"p\">3-4-2-1 high block</span>",
+  "b": "2nd half <span class=\"v\">2-3-5</span> vs <span class=\"p\">5-4-1 low block</span>",
+  "note": "Shape diagram · yellow ring = 46′ subs (Mbaye · Alysson)"
+ },
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "Match analysis",
+   "title": "0–3 to 3–3.<br>What turned<br>the game?",
+   "sub": "1st half: <span class=\"p\">Palace's trap</span>. 2nd half: <span class=\"v\">Emery's move</span>.<br>All three goals came from <span class=\"y\">substitutes</span>.",
+   "tiles": [
+    {
+     "l": "1st half",
+     "n": "<span class=\"v\">0</span> – <span class=\"p\">3</span>",
+     "d": "2 build-up errors · 1 cross"
+    },
+    {
+     "l": "2nd half",
+     "n": "<span class=\"v\">3</span> – <span class=\"p\">0</span>",
+     "d": "79′ · 84′ · 90+5′"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">plans · goals conceded · heatmap · pass maps · half-time switch · flow · goals · how to build it in FC27</span>"
+  },
+  {
+   "type": "facts",
+   "kicker": "At a glance",
+   "title": "Villa had the ball,<br>Palace had the chances",
+   "tiles": [
+    {
+     "l": "Possession",
+     "n": "<span class=\"v\">68</span> : <span class=\"p\">32</span>"
+    },
+    {
+     "l": "Villa 1st-half xG",
+     "n": "<span class=\"y\">0.68</span>",
+     "d": "open play only <b class=\"r\">0.05</b>"
+    }
+   ],
+   "items": [
+    {
+     "min": "13′",
+     "cls": "r",
+     "t": "Pass cut out in the wide corner",
+     "s": "Palace high block → Cash pass intercepted → Mateta"
+    },
+    {
+     "min": "46′",
+     "cls": "y",
+     "t": "Two wingers on at once",
+     "s": "Mbaye · Alysson on, 2-4-4 → 2-3-5"
+    },
+    {
+     "min": "60–75′",
+     "cls": "g",
+     "t": "Palace pinned in their half",
+     "s": "Villa PPDA 3.5 · Palace defending height 20 → 3 goals in the last 15"
+    }
+   ]
+  },
+  {
+   "type": "shape",
+   "kicker": "1 · Two managers' plans (1st half)",
+   "title": "<span class=\"v\">Villa 2-4-4</span> vs <span class=\"p\">Palace 3-4-2-1</span>",
+   "t": 0,
+   "cards": [
+    {
+     "who": "Emery",
+     "cls": "v",
+     "head": "Keep the ball, push them back",
+     "body": "No wingers — a flat front four. The only outlet was wide"
+    },
+    {
+     "who": "Frank",
+     "cls": "p",
+     "head": "Give up the ball, win it wide",
+     "body": "<span class=\"y\">Pino · Osorio</span>, two 10s in the half-spaces beside the pivots"
+    },
+    {
+     "who": "1st-half winner",
+     "cls": "p",
+     "head": "Palace",
+     "body": "80–86% pass accuracy in their own half — Villa's press was easy to beat"
+    }
+   ],
+   "note": "Shape diagram (phase shape · not measured average positions)"
+  },
+  {
+   "type": "events",
+   "kicker": "2 · Three goals conceded (1st half)",
+   "title": "Three goals, only <span class=\"y\">0.42 xG</span>.<br>Palace won it on <span class=\"p\">ball recoveries</span>",
+   "arrows": [
+    {
+     "pts": [
+      [
+       88,
+       22
+      ],
+      [
+       62,
+       14
+      ],
+      [
+       52,
+       3
+      ]
+     ],
+     "color": "#ff6b6b",
+     "tag": "13′",
+     "tagAt": [
+      88,
+      30
+     ]
+    },
+    {
+     "pts": [
+      [
+       40,
+       46
+      ],
+      [
+       20,
+       24
+      ],
+      [
+       50,
+       12
+      ],
+      [
+       48,
+       3
+      ]
+     ],
+     "color": "#ffb36b",
+     "dash": true,
+     "tag": "35′",
+     "tagAt": [
+      40,
+      54
+     ]
+    },
+    {
+     "pts": [
+      [
+       20,
+       52
+      ],
+      [
+       82,
+       40
+      ],
+      [
+       78,
+       24
+      ],
+      [
+       50,
+       8
+      ]
+     ],
+     "color": "#ffd166",
+     "tag": "42′",
+     "tagAt": [
+      20,
+      60
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "pill": "13′",
+     "color": "#ff6b6b",
+     "head": "Wide-corner pass cut out",
+     "body": "Cash → Disasi interception → Mateta (xG 0.03)"
+    },
+    {
+     "pill": "35′",
+     "color": "#ffb36b",
+     "head": "Space beside the pivot after a turnover",
+     "body": "Torres chip fails → Osorio cut-back → Pino (0.04)"
+    },
+    {
+     "pill": "42′",
+     "color": "#ffd166",
+     "head": "Switch behind a high line",
+     "body": "Switch of play → Pino chipped cross → Mateta header (0.35)"
+    }
+   ],
+   "note": "Scene diagram · Villa's goal at the bottom",
+   "src": "Data: WhoScored (Opta) events · FotMob xG"
+  },
+  {
+   "type": "quote",
+   "person": "emery",
+   "kicker": "Interview · 0–3, that moment",
+   "when": "Post-match press conference",
+   "quotes": [
+    {
+     "orig": "“3-0 is the worst moment I have had here with this team in four years.”"
+    },
+    {
+     "orig": "“I was so disappointed in the first half with myself.”"
+    }
+   ],
+   "ctx": "He pointed at <b>himself</b> — not the players, not the referee. The three goals were worth just 0.42 xG: Villa didn't give up many chances, they gave them up <b>cheaply</b>.",
+   "src": "Emery post-match · via The Athletic (Tanswell)"
+  },
+  {
+   "type": "heat_auto",
+   "team": "v",
+   "kicker": "3 · Villa heatmap — where they touched the ball",
+   "title": "1st half: stuck outside the box.<br>2nd half: <span class=\"y\">both flanks</span> lit up",
+   "notes": [
+    {
+     "head": "1st half — into Palace's half, then blocked in the last 20m",
+     "body": "Top row (in front of goal) 4·1·1·2·3, the row below 9 to X. Palace's block stopped them outside the box — that's what 0.05 open-play xG looks like."
+    },
+    {
+     "head": "2nd half — top row far left 7 · far right 6",
+     "body": "Two wingers (Mbaye · Alysson) hugging the touchlines. Ball events 337 → 444 — Palace dropped off and Villa kept the ball longer."
+    }
+   ]
+  },
+  {
+   "type": "pass_auto",
+   "team": "v",
+   "kicker": "4 · Villa pass map — who passed to whom",
+   "title": "1st half: <span class=\"r\">a U at the back</span>.<br>2nd half: <span class=\"y\">a left-side axis</span>",
+   "min_events": 10,
+   "min_pass": 4,
+   "notes": [
+    {
+     "head": "Top 1st-half links all at the back",
+     "body": "Lindelöf→Cash 15 · Torres→Lindelöf 14 · Torres↔Maatsen 12 — no thick line to the front four. The 13′ goal came from the right end of that U (Cash)."
+    },
+    {
+     "head": "2nd half: Maatsen→Mbaye 17",
+     "body": "A left full-back–winger axis appeared. Lindelöf→Harwood-Bellis 17: Harwood-Bellis dropped to right-back and became the right-side outlet."
+    }
+   ]
+  },
+  {
+   "type": "pass_auto",
+   "team": "o",
+   "kicker": "5 · Palace pass map",
+   "title": "Canvot straight into <span class=\"y\">Pino</span> —<br>then even that was cut off",
+   "min_events": 6,
+   "min_pass": 2,
+   "notes": [
+    {
+     "head": "1st half: 170 completed — Canvot→Chilwell 10 · Canvot→Pino 9",
+     "body": "The weapon: from the left centre-back straight to Pino in the half-space. Pino scored at 35′ and assisted at 42′."
+    },
+    {
+     "head": "2nd half: 74 — Canvot→Henderson 4",
+     "body": "Only back-passes and clearances left. With no passing network, Villa just had to press to win it back (60–75′ PPDA 3.5)."
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "person": "mbaye",
+   "kicker": "Interview · the half-time dressing room",
+   "when": "Post-match · Sky · BBC",
+   "quotes": [
+    {
+     "orig": "“He said keep going, it's nothing.”"
+    },
+    {
+     "orig": "“It's the mentality we have. We are together, so we keep going.”"
+    }
+   ],
+   "ctx": "“The worst moment” in the press room, “it's nothing” in the dressing room. Calm on the surface — and <b>two wingers</b> to change the game.",
+   "src": "Mbaye post-match · Sky Sports · BBC"
+  },
+  {
+   "type": "shape",
+   "kicker": "6 · The half-time switch",
+   "title": "<span class=\"v\">2-3-5</span> for width —<br><span class=\"p\">5-4-1</span> dropped deep",
+   "t": 1,
+   "cards": [
+    {
+     "who": "46′ double sub",
+     "cls": "y",
+     "head": "Cash → <span class=\"y\">Alysson</span> RW<br>Manzambi → <span class=\"y\">Mbaye</span> LW"
+    },
+    {
+     "who": "Positions moved",
+     "cls": "v",
+     "head": "Harwood-Bellis to RB<br>McGinn to the pivot · Buendía to 10"
+    },
+    {
+     "who": "Frank's answer",
+     "cls": "p",
+     "head": "“hang on”",
+     "body": "— protect 0-3 with a 5-4-1"
+    }
+   ],
+   "note": "Shape diagram · yellow ring = sub · highlight = moved position"
+  },
+  {
+   "type": "chart",
+   "kicker": "7 · Match flow",
+   "title": "At 46′ the two lines <span class=\"y\">crossed</span>",
+   "tiles": [
+    {
+     "l": "60–75′ Villa",
+     "n": "<span class=\"v\">67.2</span>",
+     "d": "PPDA 3.5 — instant regains"
+    },
+    {
+     "l": "60–75′ Palace",
+     "n": "<span class=\"p\">20.1</span>",
+     "d": "22% possession — gave up the ball"
+    }
+   ],
+   "src": "Data: WhoScored (Opta) events · segments under 5 min omitted"
+  },
+  {
+   "type": "delta",
+   "kicker": "8 · Before and after half-time",
+   "title": "What two wingers changed",
+   "tiles": [
+    {
+     "l": "Touches in the box",
+     "a": "9",
+     "b": "28"
+    },
+    {
+     "l": "Crosses",
+     "a": "4",
+     "b": "17"
+    },
+    {
+     "l": "xG",
+     "a": "0.68",
+     "b": "1.28"
+    },
+    {
+     "l": "PPDA (lower = harder press)",
+     "a": "14.3",
+     "b": "5.3"
+    }
+   ],
+   "warn": "<b class=\"r\">⚠ Don't over-read it</b><br>In the 2nd half Palace <b>sat back on their own to protect 0-3</b>.<br>It wasn't only the wingers — the opponent gave up the ball.",
+   "src": "Data: FotMob · WhoScored (Opta)"
+  },
+  {
+   "type": "events",
+   "kicker": "9 · Three goals scored (2nd half)",
+   "title": "All three from <span class=\"y\">substitutes</span>",
+   "arrows": [
+    {
+     "pts": [
+      [
+       84,
+       70
+      ],
+      [
+       64,
+       84
+      ],
+      [
+       52,
+       97
+      ]
+     ],
+     "color": "#5fd38a",
+     "tag": "79′",
+     "tagAt": [
+      88,
+      62
+     ]
+    },
+    {
+     "pts": [
+      [
+       55,
+       60
+      ],
+      [
+       36,
+       66
+      ],
+      [
+       14,
+       82
+      ],
+      [
+       48,
+       92
+      ]
+     ],
+     "color": "#95bfe5",
+     "dash": true,
+     "tag": "84′",
+     "tagAt": [
+      56,
+      52
+     ]
+    },
+    {
+     "pts": [
+      [
+       98,
+       99
+      ],
+      [
+       56,
+       90
+      ],
+      [
+       40,
+       86
+      ],
+      [
+       48,
+       98
+      ]
+     ],
+     "color": "#ffd166",
+     "tag": "90+5′",
+     "tagAt": [
+      30,
+      80
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "pill": "79′ Alysson",
+     "color": "#5fd38a",
+     "head": "1v1 on the right → inside → shot",
+     "body": "A 1v1 created by a winger holding the width. Rating 7.8"
+    },
+    {
+     "pill": "84′ Madjo",
+     "color": "#95bfe5",
+     "head": "Barkley wins it → Mbaye cross → header",
+     "body": "High-line press + left-side width. xG 0.41"
+    },
+    {
+     "pill": "90+5′ Mbaye",
+     "color": "#ffd166",
+     "head": "Finishes the corner second ball",
+     "body": "Corners 12 : 0 finally told. Rating 8.7"
+    }
+   ],
+   "note": "Scene diagram · Villa attacking upwards",
+   "src": "Data: WhoScored (Opta) events · FotMob xG · SofaScore ratings"
+  },
+  {
+   "type": "quote",
+   "person": "emery",
+   "kicker": "Interview · the second-half answer",
+   "when": "VillaTV post-match",
+   "auto_caption": true,
+   "quotes": [
+    {
+     "orig": "“We were being wrong in different ways. But the players responded — fantastic second half.”"
+    }
+   ],
+   "ctx": "After “wrong in different ways”, he never explained the line-up or the subs. The numbers do: all three goals came from <b>substitutes</b>.",
+   "src": "VillaTV Emery interview · auto-captions (may contain errors)"
+  },
+  {
+   "type": "quote",
+   "person": "frank",
+   "kicker": "Interview · the other manager",
+   "when": "Post-match press conference",
+   "auto_caption": true,
+   "quotes": [
+    {
+     "orig": "“First half was exceptional, probably the best first half of the season.”"
+    },
+    {
+     "orig": "“[The 3-1 goal] made us a little bit nervous — we want to hang on to it.”"
+    }
+   ],
+   "ctx": "Palace admit they <b>dropped off</b>. Mateta · Pino · Chilwell all came off at 77–78′, then three goals conceded — half of Villa's comeback is on Palace's side.",
+   "src": "Frank post-match · FOOTBALL REACTION · auto-captions (may contain errors)"
+  },
+  {
+   "type": "list",
+   "match_special": true,
+   "special_why": "Subs decided this match — all three goals came from substitutes. The goal card shows scenes; this card groups who came on, why, and what changed.",
+   "kicker": "This match's story · 3 subs = 3 goals",
+   "title": "Three players off the bench<br><span class=\"y\">made it 3-3</span>",
+   "items": [
+    {
+     "min": "46′",
+     "cls": "y",
+     "t": "Mbaye — 1 goal 1 assist · rating 8.7",
+     "s": "Touchline winger on the left. 28 combinations with Maatsen · 84′ assist · 90+5′ equaliser. Best in the match by the press too (avg 8.2)"
+    },
+    {
+     "min": "46′",
+     "cls": "y",
+     "t": "Alysson — 79′ goal · rating 7.8",
+     "s": "Cut inside from a 1v1 on the right and shot. Brought back the right-side width McGinn had left empty"
+    },
+    {
+     "min": "60′",
+     "cls": "g",
+     "t": "Madjo — 84′ header · scored in 2 in a row",
+     "s": "A box target instead of Jackson. The 17 second-half crosses finally had someone to aim at (xG 0.41)"
+    }
+   ],
+   "note": "<b style=\"color:#f3f1ea\">In FC27</b> · a sub doesn't just change the player, it changes the role — same LM slot, Inside Forward → Winger / Attack. More on the next cards."
+  },
+  {
+   "type": "rows",
+   "kicker": "10 · FC27 team setup — what and why",
+   "title": "Keep the base plan,<br><span class=\"y\">watch these</span>",
+   "rows": [
+    {
+     "k": "Formation",
+     "v": "4-2-3-1 Wide",
+     "why": "2-3-5 in possession, 4-4-1-1 without it. Wide midfielders hold the touchline — right for a game decided by width."
+    },
+    {
+     "k": "Build-up",
+     "v": "Balanced <span class=\"m\" style=\"font-size:24px\">(this match's numbers say Short Passing)</span>",
+     "why": "The numbers say Short Passing, but the 13′ and 35′ goals were short build-up caught by a high block. Against a high press, Balanced is safer (grade D · community wisdom)."
+    },
+    {
+     "k": "Defensive approach",
+     "v": "Balanced",
+     "why": "PPDA 14.3 → 5.3. The 1st-half problem was line height, not approach."
+    },
+    {
+     "k": "Line height",
+     "v": "52 <span class=\"m\" style=\"font-size:24px\">(56 in this match)</span>",
+     "why": "Pressing worked at defending height 67. Team press does nothing in your own third (EA official · grade A) — push the line up to press."
+    },
+    {
+     "k": "Watch out",
+     "v": "Switching tactics mid-game",
+     "why": "EA-confirmed positioning bug (grade A) — after a half-time preset swap, check positions."
+    }
+   ],
+   "src": "Game evidence: EA pitch notes · Q&A · grade A = EA official · D = community wisdom"
+  },
+  {
+   "type": "roles_auto",
+   "pitch_only": true,
+   "kicker": "11 · FC27 player roles",
+   "title": "How to set up<br>each player"
+  },
+  {
+   "type": "rows",
+   "kicker": "12 · Key roles — why",
+   "title": "Three roles that<br><span class=\"y\">decide this setup</span>",
+   "rows": [
+    {
+     "k": "GK · Suzuki",
+     "v": "Ball-Playing Keeper / Build-Up",
+     "why": "Steps up to receive in build-up. 10/10 short passes in the 1st half — the role worked; the goals were about saves, not the role."
+    },
+    {
+     "k": "RDM · Harwood-Bellis",
+     "v": "Holding / Defend",
+     "why": "One pivot must stay in front of the back four. Here both pivots went forward — the 35′ goal came from the space beside them."
+    },
+    {
+     "k": "LB · Maatsen + LM",
+     "v": "Attacking Wingback / Support + Inside Forward / Balanced",
+     "why": "Maatsen gives the left width, so the LM comes inside. Maatsen→Mbaye 17 links powered the comeback."
+    }
+   ],
+   "src": "Roles: season role plan · this match = data-based role fit"
+  },
+  {
+   "type": "rows",
+   "kicker": "FC27 · Chasing-the-game preset (to test)",
+   "title": "When they sit deep:<br><span class=\"y\">two wingers + one stays</span>",
+   "rows": [
+    {
+     "k": "LM",
+     "v": "Winger / Attack <span class=\"m\" style=\"font-size:24px\">← plan: Inside Forward</span>",
+     "why": "When behind, go to the touchline. Mbaye fit 0.86 · 17 links from Maatsen · 84′ assist."
+    },
+    {
+     "k": "RM",
+     "v": "Winger / Attack <span class=\"m\" style=\"font-size:24px\">(same role · new player)</span>",
+     "why": "Same role, a real winger (Alysson) — the 79′ 1v1 goal."
+    },
+    {
+     "k": "RB",
+     "v": "Attacking Wingback / Support <span class=\"m\" style=\"font-size:24px\">← plan: Wingback / Balanced</span>",
+     "why": "Top fit after Harwood-Bellis moved to RB (0.80) — the right-side outlet."
+    },
+    {
+     "k": "RDM",
+     "v": "Holding / Defend — keep",
+     "why": "If both full-backs go, one pivot stays — the lesson of the 35′ goal."
+    },
+    {
+     "k": "Line height",
+     "v": "52 → 60s",
+     "why": "Defending height 67 · PPDA 3.5 at 60–75′. Only vs a low block — else risk a 42′-style goal in behind."
+    }
+   ],
+   "note": "⚠️ One match · opponent in a low block — a test candidate, not a new plan"
+  }
+ ],
+ "caption": "0-3 → 3-3. What turned it? 🔄\n\n1st half: Villa had the ball (68%), Palace had the chances. Frank's 3-4-2-1 high block pushed Villa's build-up into the wide corners — three goals worth only 0.42 xG. The pass map shows Villa just circulating in a U at the back.\n\nHalf-time: Emery threw on two wingers (Mbaye · Alysson) for a 2-3-5. Both ends of the top row lit up on the heatmap, and Maatsen→Mbaye became the key link (17 passes). Palace dropped into a 5-4-1 to protect 0-3.\n\nAll three goals came from substitutes. ⚠️ But remember: Palace chose to sit back.\n\nHow to build it in FC27 👉 the last cards: team setup, player roles, and a chasing-the-game preset.\n\nData: WhoScored (Opta) · FotMob · SofaScore\nPhotos: Emery — u/reepers_hellcat (CC BY 4.0) · Mbaye — Bryan Berlin (CC BY-SA 4.0), Wikimedia Commons, edited. Illustrations: original.\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #UTV #CrystalPalace #PremierLeague #Emery #FootballTactics #TacticalAnalysis #Heatmap #PassMap #EAFC27 #FC27 #UltimateTeam #FUT"
+}

@@ -37,6 +37,8 @@ from core.whoscored import pass_network, team_touch_cells  # noqa: E402  집계 
 
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 TEMPLATE = ROOT / "scripts/social/template.html"
+LANG = "ko"   # --lang en = 인스타용 영문판(content.en.json → <slug>/en/) · 2026-12-08 사용자 「컨텐츠는 2벌 — 내가 보는 한국어와 인스타용 영문」
+EN_MAX_CARDS = 20   # 인스타 캐러셀 한 게시물 상한 — 영문판은 게시물 하나로 올린다
 PEOPLE = ROOT / "scripts/social/people.json"   # 인터뷰 카드 인물 일러스트 사양
 SITE_MIRROR = Path("/private/tmp/tactics-preview/site/social")
 FPS = 12
@@ -87,7 +89,7 @@ def load_db(con, rid):
     if not setup:
         sys.exit(f"⛔ match_game_setups(report {rid}) 없음 — 경기 전용 설정을 먼저 적재한다(G12)")
     formation, gv = setup[0], setup[4]
-    rname = {k: v for k, v in con.execute("SELECT role_id, name FROM game_roles WHERE game_version=?", (gv,))}
+    rname = {k: v for k, v in con.execute(f"SELECT role_id, {'name_en' if LANG == 'en' else 'name'} FROM game_roles WHERE game_version=?", (gv,))}
     canon = {p: (ro, fo) for p, ro, fo in con.execute(
         "SELECT pos, role_id, focus FROM slot_canon_roles WHERE regime_id=? AND formation=? AND game_version=?",
         (regime, formation, gv))}
@@ -97,7 +99,7 @@ def load_db(con, rid):
                  FROM match_player_prescriptions mp JOIN players p ON p.id=mp.player_id
                 WHERE mp.report_id=? ORDER BY mp.starter DESC, mp.sort_order""", (rid,)):
         c = canon.get(pos)
-        players.append(dict(pid=pid, key=name, name=nkr or name, pos=pos, starter=bool(starter), minute_on=mon,
+        players.append(dict(pid=pid, key=name, name=name.split()[-1] if LANG == "en" else (nkr or name), pos=pos, starter=bool(starter), minute_on=mon,
                             canon_role=rname.get(c[0], c[0]) if c else None, canon_focus=c[1] if c else None,
                             match_role=rname.get(role, role), match_focus=focus, fit=fit, delta=delta,
                             verdict=verdict(c, role, focus, delta)))
@@ -121,8 +123,9 @@ def chart_from_segs(segs, events):
                 bands.append(dict(i=idx[-1], kind=kind))
     half = max([i for i, (a, b) in enumerate(keep) if b is not None and b <= 45] or [0])
     return dict(labels=labels, villa=[val.get(("v", a, b)) for a, b in keep], opp=[val.get(("o", a, b)) for a, b in keep],
-                bands=bands, divider=dict(after=half, label="하프타임"),
-                ylabel="수비 액션 평균 높이(0=자기 골문 · 100=상대 골문)")
+                bands=bands, divider=dict(after=half, label="Half-time" if LANG == "en" else "하프타임"),
+                ylabel="Average defensive-action height (0 = own goal · 100 = opponent goal)" if LANG == "en"
+                else "수비 액션 평균 높이(0=자기 골문 · 100=상대 골문)")
 
 
 def ws_load(path):
@@ -150,7 +153,7 @@ def expand(content, db):
         d, events = ws_load(ws)
         vid = ws_ids(d, "Aston Villa")
         oid = [d[s]["teamId"] for s in ("home", "away") if d[s]["teamId"] != vid][0]
-    ko = dict(content.get("names_ko", {}))
+    ko = {} if LANG == "en" else dict(content.get("names_ko", {}))   # 영문판은 WhoScored 이름(성)을 그대로
     cards = []
     for c in content["cards"]:
         t = c["type"]
@@ -164,12 +167,15 @@ def expand(content, db):
             counts = {}
             for p in st:
                 counts[p["verdict"]] = counts.get(p["verdict"], 0) + 1
-            cards.append(dict(type="rolepitch", kicker=c.get("kicker", "FC27 선수 역할 — 한눈에"),
-                              title=c.get("title", "시즌 정본 역할과<br>이 경기 실측 비교"), players=pts, counts=counts,
-                              legend={"same": "실측 1위 역할이 정본과 같다", "nodecide": "1·2위 격차 0.05 미만 — 판정 보류",
+            en = LANG == "en"
+            cards.append(dict(type="rolepitch", kicker=c.get("kicker", "FC27 player roles — at a glance" if en else "FC27 선수 역할 — 한눈에"),
+                              title=c.get("title", "Season plan roles vs<br>this match's data" if en else "시즌 정본 역할과<br>이 경기 실측 비교"), players=pts, counts=counts,
+                              legend={"same": "Top role from match data = plan role", "nodecide": "Top two roles within 0.05 — no call",
+                                      "diff": "Data points to another role — one match doesn't change the plan"} if en else
+                                     {"same": "실측 1위 역할이 정본과 같다", "nodecide": "1·2위 격차 0.05 미만 — 판정 보류",
                                       "diff": "실측이 다른 역할을 가리킨다 — 한 경기로 정본을 바꾸지 않는다"},
-                              src="역할 판정 = 히트맵 + 경기 스탯 합산(core/role_stats) · 정본 = 시즌 슬롯 정본"))
-            for g in ("back", "mid", "att", "sub"):
+                              src="Role fit = heatmap + match stats · plan = season role plan" if en else "역할 판정 = 히트맵 + 경기 스탯 합산(core/role_stats) · 정본 = 시즌 슬롯 정본"))
+            for g in (() if c.get("pitch_only") else ("back", "mid", "att", "sub")):   # pitch_only = 한눈에 카드만(인스타 20장 상한)
                 ps = [p for p in db["players"] if group_of(p["pos"], p["starter"]) == g]
                 for i in range(0, len(ps), 3):
                     k, ti = c.get("titles", {}).get(g, GROUP_TITLES[g])
@@ -182,7 +188,7 @@ def expand(content, db):
                 sys.exit(f"⛔ {t}에는 content.ws_json(WhoScored matchCentreData)이 필요하다")
             tid = vid if c.get("team", "v") == "v" else oid
             halves = []
-            for per, lab in ((1, "전반"), (2, "후반")):
+            for per, lab in ((1, "1st half"), (2, "2nd half")) if LANG == "en" else ((1, "전반"), (2, "후반")):
                 if t == "heat_auto":
                     cells, n = team_touch_cells(events, tid, per)
                     halves.append(dict(label=lab, cells=cells, n=n))
@@ -196,7 +202,8 @@ def expand(content, db):
                     halves.append(dict(label=lab, nodes=nodes, edges=edges, passes=net["passes"], top=top))
             cards.append(dict(c, type="heat" if t == "heat_auto" else "pass", halves=halves,
                               color="#e05a92" if c.get("team", "v") == "v" else "#5b8cf0",
-                              src=c.get("src", "WhoScored(Opta) 이벤트 · 위 = 공격 방향 · " + ("숫자 = 최다 칸(X) 대비 /10" if t == "heat_auto" else "점 크기 = 볼 이벤트 · 선 굵기 = 패스 연결"))))
+                              src=c.get("src", ("WhoScored (Opta) events · up = attacking direction · " + ("number = vs busiest cell (X) /10" if t == "heat_auto" else "dot size = ball events · line width = pass links"))
+                                        if LANG == "en" else ("WhoScored(Opta) 이벤트 · 위 = 공격 방향 · " + ("숫자 = 최다 칸(X) 대비 /10" if t == "heat_auto" else "점 크기 = 볼 이벤트 · 선 굵기 = 패스 연결")))))
         else:
             cards.append(c)
     return cards
@@ -294,7 +301,10 @@ def main():
     ap.add_argument("--report", type=int, required=True)
     ap.add_argument("--scaffold", action="store_true")
     ap.add_argument("--no-anim", action="store_true")
+    ap.add_argument("--lang", choices=("ko", "en"), default="ko", help="en = 인스타용 영문판(content.en.json → <slug>/en/ · 카드 20장 이하)")
     a = ap.parse_args()
+    global LANG
+    LANG = a.lang
 
     con = connect_db(DB)
     db = load_db(con, a.report)
@@ -305,9 +315,18 @@ def main():
     if a.scaffold:
         return scaffold(db, out, a.report)
 
-    content = json.loads((out / "content.json").read_text())
+    if LANG == "en":
+        src = out / "content.en.json"
+        if not src.exists():
+            sys.exit(f"⛔ {src.relative_to(ROOT)} 없음 — 한국어판 content.json을 바탕으로 인스타용 영문판을 쓴다(카드 {EN_MAX_CARDS}장 이하 · 인용은 orig만)")
+        out = out / "en"
+        out.mkdir(exist_ok=True)
+    else:
+        src = out / "content.json"
+    content = json.loads(src.read_text())
     left = list(todo_paths(content))
-    miss = [p["key"] for p in db["players"] if not content.get("why", {}).get(p["key"])]
+    need_why = any(c["type"] == "roles_auto" and not c.get("pitch_only") for c in content["cards"])
+    miss = [p["key"] for p in db["players"] if need_why and not content.get("why", {}).get(p["key"])]
     if left or miss:
         sys.exit("⛔ 렌더 거부 — " + (f"TODO {len(left)}칸: {', '.join(left[:8])} " if left else "")
                  + (f"· 역할 「왜」 없는 선수 {len(miss)}명: {', '.join(miss)}" if miss else ""))
@@ -335,7 +354,7 @@ def main():
     for c in qs:
         if c.get("person") not in people:
             sys.exit(f"⛔ 인터뷰 카드 인물 {c.get('person')!r}가 scripts/social/people.json에 없다 — 머리·수염·안경·옷 색을 넣어 등록한다")
-        if not c.get("quotes") or not all(q.get("ko") and q.get("orig") for q in c["quotes"]):
+        if not c.get("quotes") or not all((LANG == "en" or q.get("ko")) and q.get("orig") for q in c["quotes"]):
             sys.exit(f"⛔ 인터뷰 카드({c.get('person')}) — 인용마다 ko(번역)와 orig(원문)가 둘 다 있어야 한다(불변규칙 11)")
 
     s = db["setup"]
@@ -343,10 +362,12 @@ def main():
     opp_short = db["opp"].split()[-1].upper()
     data = dict(header=f"<b>VILLA {vs}–{os_} {opp_short}</b> · {db['comp']} · {db['date'][5:].replace('-', '.')}",
                 brand=content.get("brand"), source=content.get("source", "데이터 WhoScored(Opta) · FotMob · SofaScore"),
-                shapes=content.get("shapes"), morph=content.get("morph"), people=people)
+                shapes=content.get("shapes"), morph=content.get("morph"), people=people, lang=LANG)
     if db["segs"]:
         data["chart"] = dict(chart_from_segs(db["segs"], content.get("chart_events", {})), title=content.get("chart_title", ""))
     data["cards"] = expand(content, db)
+    if LANG == "en" and len(data["cards"]) > EN_MAX_CARDS:
+        sys.exit(f"⛔ 영문판 카드 {len(data['cards'])}장 — 인스타 한 게시물 상한 {EN_MAX_CARDS}장을 넘는다(roles_auto에 pitch_only · 카드 줄이기)")
     html = out / "render.html"
     html.write_text(TEMPLATE.read_text().replace("/*__DATA__*/null", json.dumps(data, ensure_ascii=False)))
 
@@ -359,7 +380,7 @@ def main():
 
     vids = []
     if not a.no_anim:
-        tmp = Path("/private/tmp/tactics-social-frames") / slug
+        tmp = Path("/private/tmp/tactics-social-frames") / (slug + ("-en" if LANG == "en" else ""))
         shutil.rmtree(tmp, ignore_errors=True)
         if data.get("shapes") and data.get("morph"):
             anim(html, out, "anim-shape", "morph", tmp)
@@ -386,7 +407,7 @@ def main():
         print(f"✅ 애니 {len(vids)} · 릴스 reel-4x5.mp4")
 
     # 갤러리 = 인스타식 뷰어(site/assets/ig-carousel.js — 경기 분석 화면과 같은 모듈). 사이트 미러의 site/social/<slug>/에서 열린다.
-    LBL = {"anim-shape": "형태 변화", "anim-flow": "흐름 그래프"}
+    LBL = {"anim-shape": "Shape change", "anim-flow": "Match flow"} if LANG == "en" else {"anim-shape": "형태 변화", "anim-flow": "흐름 그래프"}
     anims = [dict(src=(p.with_suffix(".mp4") if p.with_suffix(".mp4").exists() else p).name, label=LBL.get(p.stem, p.stem))
              for p in sorted(out.glob("anim-*.gif"))]   # --no-anim이어도 있는 파일은 싣는다 · MP4가 있으면 영상으로(크게 보기 자동 재생)
     opts = dict(slides=[f"slide-{k:02d}.png" for k in range(1, n + 1)], title=content.get("brand") or "tactics 매치 해설",
@@ -395,14 +416,14 @@ def main():
     (out / "gallery.html").write_text(
         "<!doctype html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"
         f"<title>{slug}</title></head><body style='margin:0;background:#fafafa;padding:16px'><div id='m'></div>"
-        "<script type='module'>import { mountIgCarousel } from '../../assets/ig-carousel.js?v=20261208d';"
+        f"<script type='module'>import {{ mountIgCarousel }} from '{'../../../' if LANG == 'en' else '../../'}assets/ig-carousel.js?v=20261208d';"
         f"mountIgCarousel(document.getElementById('m'), {json.dumps(opts, ensure_ascii=False)});</script></body></html>")
     (out / "caption.md").write_text(f"# 인스타 캡션 — {slug}\n\n{content['caption']}\n\n"
                                     f"> 카드 {n}장(1080×1350) · 릴스 reel-4x5.mp4 · 그림은 전부 자체 도식(중계 화면·로고·사진 없음)\n")
 
     # 사이트 미러(site-nocache 서버)에 바로 얹는다 — 경기 분석 화면 「경기 해설 캐러셀」이 social/<slug>/를 읽는다(export.py·serve.py도 같은 복사)
     if SITE_MIRROR.parent.is_dir():
-        dst = SITE_MIRROR / slug
+        dst = SITE_MIRROR / slug / ("en" if LANG == "en" else "")
         shutil.rmtree(dst, ignore_errors=True)
         shutil.copytree(out, dst)
         print(f"✅ 사이트 미러 → {dst} · 확인: 경기 분석 화면(site-nocache) 또는 /social/{slug}/gallery.html")

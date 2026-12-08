@@ -1,5 +1,5 @@
 {
-  "_note": "인터뷰 카드 인물 일러스트 사양(2026-12-08 사용자 지시 「인터뷰 전문 내용들을 실제 감독 얼굴등을 일러스트처럼 넣어서」). 사진·중계 화면을 쓰지 않고 template.html avatar()가 특징(머리·수염·안경·옷 색)만 단순화해 그린다. hair: short|receding|bald|curly · beard: none|stubble|full · mood: stern|neutral|smile. 닮지 않으면 이 파일의 값만 고친다. ⭐ 실제 얼굴: photo(scripts/social/photos/<id>.jpg — stylize_photo.py로 일러스트풍 가공)가 있으면 그림 대신 쓴다. 재사용 허락된 사진만(Wikimedia Commons CC BY·CC BY-SA) · photo_credit이 카드 하단에 붙는다.",
+  "_note": "인터뷰 카드 인물 일러스트 사양(2026-12-08 사용자 지시 「인터뷰 전문 내용들을 실제 감독 얼굴등을 일러스트처럼 넣어서」). 사진·중계 화면을 쓰지 않고 template.html avatar()가 특징(머리·수염·안경·옷 색)만 단순화해 그린다. hair: short|receding|bald|curly|wavy · beard: none|stubble|full · mood: stern|neutral|smile|raised · face{rx,ry,cy}·brow·eye_white·nose_long(얼굴형 조정) · name_en/role_en(영문판). 닮지 않으면 이 파일의 값만 고친다. ⭐ 실제 얼굴: photo(scripts/social/photos/<id>.jpg — stylize_photo.py로 일러스트풍 가공)가 있으면 그림 대신 쓴다. 재사용 허락된 사진만(Wikimedia Commons CC BY·CC BY-SA) · photo_credit이 카드 하단에 붙는다.",
   "emery": {
     "name": "우나이 에메리",
     "role": "아스톤 빌라 감독",
@@ -20,21 +20,33 @@
       690,
       880,
       560
-    ]
+    ],
+    "name_en": "Unai Emery",
+    "role_en": "Aston Villa head coach"
   },
   "frank": {
     "name": "토마스 프랑크",
     "role": "크리스털 팰리스 감독",
-    "skin": "#eab99a",
-    "hair": "bald",
-    "hair_color": "#9a948d",
+    "skin": "#efc3a4",
+    "hair": "wavy",
+    "hair_color": "#5b3a26",
     "beard": "stubble",
-    "beard_color": "#8f8a84",
-    "glasses": true,
-    "jacket": "#1f3f8f",
-    "shirt": "#e9e6df",
+    "beard_color": "#7a5a48",
+    "glasses": false,
+    "jacket": "#1b2a5e",
+    "shirt": "#f2f2f2",
     "ring": "#2f63c9",
-    "mood": "neutral"
+    "mood": "raised",
+    "name_en": "Thomas Frank",
+    "role_en": "Crystal Palace manager",
+    "face": {
+      "rx": 37,
+      "ry": 55,
+      "cy": 103
+    },
+    "brow": 6,
+    "eye_white": true,
+    "nose_long": true
   },
   "mbaye": {
     "name": "이브라힘 음바예",
@@ -55,6 +67,8 @@
       560,
       640,
       1000
-    ]
+    ],
+    "name_en": "Ibrahim Mbaye",
+    "role_en": "Aston Villa winger"
   }
 }
