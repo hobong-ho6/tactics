@@ -36,6 +36,7 @@ from core.whoscored import pass_network, team_touch_cells  # noqa: E402  집계 
 
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 TEMPLATE = ROOT / "scripts/social/template.html"
+PEOPLE = ROOT / "scripts/social/people.json"   # 인터뷰 카드 인물 일러스트 사양
 SITE_MIRROR = Path("/private/tmp/tactics-preview/site/social")
 FPS = 12
 
@@ -234,6 +235,8 @@ def scaffold(db, out, rid):
             {"type": "facts", "kicker": "한눈에", "title": "TODO", "tiles": [], "items": []},
             {"type": "shape", "kicker": "1 · 두 감독의 계획", "title": "TODO", "t": 0, "cards": []},
             {"type": "events", "kicker": "2 · 실점", "title": "TODO", "arrows": [], "cards": []},
+            {"type": "quote", "person": "emery", "kicker": "TODO 언제·어디서 한 말(경기 전/후 회견)", "when": "TODO", "auto_caption": False,
+             "quotes": [{"ko": "TODO 한국어 번역", "orig": "TODO 원문"}], "ctx": "TODO 이 말이 가리키는 장면·숫자", "src": "TODO 출처"},
             {"type": "heat_auto", "team": "v", "kicker": "3 · 빌라 히트맵", "title": "TODO", "notes": [{"head": "TODO", "body": "TODO"}]},
             {"type": "pass_auto", "team": "v", "kicker": "4 · 빌라 패스맵", "title": "TODO", "notes": [{"head": "TODO", "body": "TODO"}]},
             {"type": "heat_auto", "team": "o", "kicker": "5 · 상대 히트맵", "title": "TODO", "notes": [{"head": "TODO", "body": "TODO"}]},
@@ -241,6 +244,8 @@ def scaffold(db, out, rid):
             {"type": "shape", "kicker": "7 · 전술 변화", "title": "TODO", "t": 1, "cards": []},
             {"type": "chart", "kicker": "8 · 경기 흐름", "title": "TODO", "tiles": []},
             {"type": "events", "kicker": "9 · 득점", "title": "TODO", "arrows": [], "cards": []},
+            {"type": "quote", "person": "TODO 상대 감독 id(scripts/social/people.json에 없으면 등록)", "kicker": "TODO 상대 감독의 말", "when": "TODO",
+             "auto_caption": False, "quotes": [{"ko": "TODO 한국어 번역", "orig": "TODO 원문"}], "ctx": "TODO 이 말이 가리키는 장면·숫자", "src": "TODO 출처"},
             {"type": "rows", "kicker": "10 · FC27 팀 설정", "title": "TODO", "rows": []},
             {"type": "roles_auto"},
             {"type": "rows", "kicker": "FC27 · 교체/전환 프리셋", "title": "TODO", "rows": []},
@@ -314,12 +319,24 @@ def main():
         sys.exit("⛔ 경기 특화 카드가 없다 — 이 경기만의 이야기(결정적 선수·장면·상대 특성·이적 신입 등)를 담은 카드에 "
                  "\"match_special\": true와 \"special_why\": \"왜 이 경기에 필요한가\"를 붙여 1장 이상 넣는다")
 
+    # ⭐ 인터뷰 카드(2026-12-08 사용자 지시 「인터뷰 전문 내용들을 실제 감독 얼굴등을 일러스트처럼 넣어서 좀더 몰입」)
+    #    인물 = scripts/social/people.json(자체 일러스트 사양 — 사진 없음) · 인용 = 번역 + 원문(불변규칙 11)
+    people = json.loads(PEOPLE.read_text())
+    qs = [c for c in content["cards"] if c["type"] == "quote"]
+    if not qs:
+        sys.exit("⛔ 인터뷰 카드(type quote)가 없다 — 경기 전·후 회견에서 감독(양 팀) 발언을 1장 이상 넣는다")
+    for c in qs:
+        if c.get("person") not in people:
+            sys.exit(f"⛔ 인터뷰 카드 인물 {c.get('person')!r}가 scripts/social/people.json에 없다 — 머리·수염·안경·옷 색을 넣어 등록한다")
+        if not c.get("quotes") or not all(q.get("ko") and q.get("orig") for q in c["quotes"]):
+            sys.exit(f"⛔ 인터뷰 카드({c.get('person')}) — 인용마다 ko(번역)와 orig(원문)가 둘 다 있어야 한다(불변규칙 11)")
+
     s = db["setup"]
     vs, os_ = (db["result"] or "-").split("-")[:2] if db["venue"] == "H" else list(reversed((db["result"] or "-").split("-")[:2]))
     opp_short = db["opp"].split()[-1].upper()
     data = dict(header=f"<b>VILLA {vs}–{os_} {opp_short}</b> · {db['comp']} · {db['date'][5:].replace('-', '.')}",
                 brand=content.get("brand"), source=content.get("source", "데이터 WhoScored(Opta) · FotMob · SofaScore"),
-                shapes=content.get("shapes"), morph=content.get("morph"))
+                shapes=content.get("shapes"), morph=content.get("morph"), people=people)
     if db["segs"]:
         data["chart"] = dict(chart_from_segs(db["segs"], content.get("chart_events", {})), title=content.get("chart_title", ""))
     data["cards"] = expand(content, db)
@@ -351,7 +368,7 @@ def main():
             if c["type"] == "chart" and (out / "anim-flow.mp4").exists():
                 parts.append(["-i", str(out / "anim-flow.mp4")])
                 continue
-            parts.append(["-loop", "1", "-t", "3.2", "-i", str(out / f"slide-{k:02d}.png")])
+            parts.append(["-loop", "1", "-t", "5" if c["type"] == "quote" else "3.2", "-i", str(out / f"slide-{k:02d}.png")])   # 인터뷰는 읽을 시간
         lst = tmp / "list.txt"
         with lst.open("w") as fh:
             for p in parts:

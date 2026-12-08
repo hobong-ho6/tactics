@@ -438,6 +438,24 @@
    "src": "데이터 WhoScored(Opta) 이벤트 · FotMob xG"
   },
   {
+   "type": "quote",
+   "person": "emery",
+   "kicker": "인터뷰 · 0–3, 그 순간",
+   "when": "경기 후 회견",
+   "quotes": [
+    {
+     "ko": "0–3은 4년 동안 이 팀과 보낸<br>최악의 순간이었다.",
+     "orig": "「3-0 is the worst moment I have had here with this team in four years」"
+    },
+    {
+     "ko": "전반엔 나 자신에게 몹시 실망했다.",
+     "orig": "「I was so disappointed in the first half with myself」"
+    }
+   ],
+   "ctx": "화살은 선수도 판정도 아닌 <b>자기 자신</b>에게 향했다. 세 골의 xG 합은 0.42 — 많이 내준 게 아니라 <b>싸게 내줬다</b>.",
+   "src": "에메리 경기 후 회견 · The Athletic Tanswell 현장 전사(X)"
+  },
+  {
    "type": "heat_auto",
    "team": "v",
    "kicker": "3 · 빌라 히트맵 — 어디서 공을 만졌나",
@@ -504,6 +522,24 @@
      "body": "백패스와 걷어내기만 남았다. 연결망이 사라졌으니 빌라가 압박만 하면 공이 돌아왔다(60–75′ PPDA 3.5)."
     }
    ]
+  },
+  {
+   "type": "quote",
+   "person": "mbaye",
+   "kicker": "인터뷰 · 하프타임 라커룸",
+   "when": "경기 후 Sky·BBC",
+   "quotes": [
+    {
+     "ko": "감독님은 「계속 가라, 별것 아니다」라고 했다.",
+     "orig": "「He said keep going, it's nothing.」"
+    },
+    {
+     "ko": "이게 우리의 멘털리티다. 함께니까 계속 간다.",
+     "orig": "「It's the mentality we have. We are together, so we keep going.」"
+    }
+   ],
+   "ctx": "회견의 「최악의 순간」과 라커룸의 「별것 아니다」. 겉으로는 담담하게, 안에서는 <b>윙어 두 명</b>으로 판을 바꿨다.",
+   "src": "음바예 경기 후 인터뷰 · Sky Sports · BBC"
   },
   {
    "type": "shape",
@@ -680,6 +716,40 @@
    ],
    "note": "장면 도식 · 빌라가 위로 공격",
    "src": "데이터 WhoScored(Opta) 이벤트 · FotMob xG · SofaScore 평점"
+  },
+  {
+   "type": "quote",
+   "person": "emery",
+   "kicker": "인터뷰 · 후반의 대답",
+   "when": "VillaTV 경기 후",
+   "auto_caption": true,
+   "quotes": [
+    {
+     "ko": "우리는 여러 방식으로 틀렸다. 하지만 선수들은 환상적인 후반으로 응답했다.",
+     "orig": "「we were being wrong in different ways. But the players responded fantastic second half」"
+    }
+   ],
+   "ctx": "「여러 방식으로 틀렸다」는 말 뒤에 <b>선발·교체 이유</b>는 끝내 나오지 않았다. 답은 숫자에 있다 — 후반 세 골 모두 <b>교체 선수</b>.",
+   "src": "VillaTV 에메리 인터뷰 · 자동 자막(오인식 가능)"
+  },
+  {
+   "type": "quote",
+   "person": "frank",
+   "kicker": "인터뷰 · 상대 감독의 눈",
+   "when": "경기 후 회견",
+   "auto_caption": true,
+   "quotes": [
+    {
+     "ko": "전반은 아마 이번 시즌 최고의 전반이었다.",
+     "orig": "「first half was exceptional, um probably the best first half of the season」"
+    },
+    {
+     "ko": "3–1 골이 우리를 조금 긴장하게 했다. 지키고 싶어졌다.",
+     "orig": "「made us a little bit to say nervous we want to hang on to it」"
+    }
+   ],
+   "ctx": "팰리스가 스스로 <b>물러섰다</b>고 인정한 대목. 77·78′ 마테타·피노·칠웰 동시 교체 뒤 3실점 — 빌라 후반 압박이 먹힌 이유의 절반은 상대 쪽에 있다.",
+   "src": "프랑크 경기 후 회견 · FOOTBALL REACTION · 자동 자막(오인식 가능)"
   },
   {
    "type": "list",
