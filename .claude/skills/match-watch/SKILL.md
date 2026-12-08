@@ -273,7 +273,7 @@ G12가 누락·원문 경로·UI 연결을 검사한다(초안도 선수 행이 
 | ① 뼈대 | `python3 scripts/social_cards.py --report <id> --scaffold` → `reports/match-watch/social/<리포트 파일명>/content.json` |
 | ② 채우기 | TODO 전부 — 해설 문장은 §2-2 경기 해설 최종본에서 줄여 쓴다(숫자는 리포트·DB와 같아야 한다) |
 | ③ 렌더 | `python3 scripts/social_cards.py --report <id>` → 카드 PNG · 형태/흐름 애니(GIF·MP4) · 릴스 · gallery.html · caption.md |
-| ④ 확인 | 카드를 한 장씩 열어 넘침·겹침을 본다(미리보기: launch.json `social-preview` → `/<리포트 파일명>/gallery.html`) |
+| ④ 확인 | 카드를 한 장씩 넘기며 넘침·겹침을 본다 — 사이트 경기 분석 화면 「경기 해설 캐러셀」(launch.json `site-nocache` · 인스타식 뷰어 `site/assets/ig-carousel.js`) |
 
 - **숫자는 스크립트가 채운다**: 선수 역할(경기 처방 ↔ 시즌 슬롯 정본 · 판정 같음/무결정/다름) · 흐름 그래프(구간 수비 높이) · 팀 히트맵·패스맵(전반/후반 · WhoScored JSON → `core.whoscored.team_touch_cells`·`pass_network`).
 - **세션이 쓰는 것**: 모든 카드의 제목·해설 · 선수별 「왜」(경기 처방에 있는 선수 **전원** — 정본 근거 + 이 경기 장면·숫자) · 히트맵/패스맵 해설 notes · 팀 설정 rows(무엇을 왜 · 근거 등급) · 교체/전환 프리셋.

@@ -59,6 +59,7 @@ import { roleLabel, mountRawToggle } from './assets/labels.js';
 import { renderMatchViz, renderMomentum, playerRows } from './assets/matchviz.js?v=20261026-say';
 import { prose } from './assets/prose.js';
 import { renderVideoList } from './assets/videos.js?v=20261028';
+import { mountIgCarousel } from './assets/ig-carousel.js?v=20261208c';
 
 const { team, regime } = await mountHeader('match-report.html');
 /* 영상 인덱스 — match_videos export(2026-09-15). 없으면 패널을 숨긴다(구버전 데이터 호환). */
@@ -319,19 +320,20 @@ function renderCarries(r){
     CARRY_P90 = btn.dataset.carryp90 === 'p90'; renderCarries(r); }));
 }
 let CARRY_P90 = false;   // 운반 차트 기준(경기 전체 · 90분당)
-/* ── 경기 해설 캐러셀(2026-12-08 사용자 지시 · scripts/social_cards.py) — 카드·릴스·애니는 미러의 social/<리포트>/에 있다 */
+/* ── 경기 해설 캐러셀(2026-12-08 사용자 지시 · scripts/social_cards.py) — 인스타식 뷰어(assets/ig-carousel.js) · 파일은 미러의 social/<리포트>/ */
 function renderSocial(r){
   const el = document.getElementById('socialPanel'), s = r.social;
   el.hidden = !s;
   if (!s) return;
-  const cards = Array.from({length: s.n}, (_, i) => `${s.dir}slide-${String(i + 1).padStart(2, '0')}.png`);
-  el.innerHTML = `<h2>경기 해설 캐러셀 <small class="dim">— 인스타 피드형 ${s.n}장 · 카드를 누르면 원본</small></h2>
-    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:8px">
-      ${cards.map((c, i) => `<a href="${c}" target="_blank" rel="noopener" title="${i + 1}/${s.n}"><img src="${c}" loading="lazy" style="width:100%;border-radius:8px;display:block"></a>`).join('')}</div>
-    ${s.reel || s.anims.length ? `<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin-top:12px">
-      ${s.reel ? `<div><video src="${s.dir}reel-4x5.mp4" controls muted playsinline style="width:100%;border-radius:8px"></video><div class="dim" style="font-size:12px">릴스</div></div>` : ''}
-      ${s.anims.map(a => `<div><img src="${s.dir}${a}.gif" style="width:100%;border-radius:8px"><div class="dim" style="font-size:12px">${a === 'anim-shape' ? '형태 변화' : a === 'anim-flow' ? '흐름 그래프' : esc(a)}</div></div>`).join('')}</div>` : ''}
-    <p class="dim" style="font-size:12px;margin-top:8px"><a href="${s.dir}gallery.html" target="_blank" rel="noopener">갤러리로 크게 보기</a> · 캡션 <code>${esc(s.dir)}caption.md</code></p>`;
+  el.innerHTML = `<h2>경기 해설 캐러셀 <small class="dim">— ${s.n}장 · 옆으로 넘기기(스와이프 · ‹ › · ←/→) · 카드를 누르면 크게</small></h2><div id="igMount"></div>
+    <p class="dim" style="font-size:12px;margin-top:8px;text-align:center"><a href="${s.dir}gallery.html" target="_blank" rel="noopener">새 창 갤러리</a> · 캡션 원문 <code>${esc(s.dir)}caption.md</code></p>`;
+  const ANIM = {'anim-shape': '형태 변화', 'anim-flow': '흐름 그래프'};
+  mountIgCarousel(document.getElementById('igMount'), {
+    slides: Array.from({length: s.n}, (_, i) => `${s.dir}slide-${String(i + 1).padStart(2, '0')}.png`),
+    title: 'tactics 매치 해설', sub: esc(`${r.date || ''} · ${r.opponent || ''}`.replace(/^ · | · $/g, '')),
+    caption: s.caption, reel: s.reel ? `${s.dir}reel-4x5.mp4` : null,
+    anims: s.anims.map(a => ({src: `${s.dir}${a}.gif`, label: ANIM[a] || esc(a)})),
+  });
 }
 
 function renderGamePreset(r){

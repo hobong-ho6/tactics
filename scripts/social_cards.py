@@ -15,7 +15,7 @@
     python3 scripts/social_cards.py --report 75 --scaffold   # content.json 뼈대(채울 칸은 "TODO")
     python3 scripts/social_cards.py --report 75              # 렌더 → slide-NN.png · anim-*.gif/mp4 · reel-4x5.mp4 · gallery.html · caption.md
     python3 scripts/social_cards.py --report 75 --no-anim    # 정지 카드만(빠름)
-산출: reports/match-watch/social/<리포트 파일명>/ · 미리보기 미러 /private/tmp/tactics-social/<같은 이름>/ (launch.json 「social-preview」)
+산출: reports/match-watch/social/<리포트 파일명>/ · 확인은 사이트 경기 분석 화면 「경기 해설 캐러셀」(site-nocache · 미러 site/social/)
 카드 종류는 scripts/social/template.html의 R 표가 정본이다. 자동 카드: roles_auto · heat_auto · pass_auto · chart(데이터 자동).
 """
 import argparse
@@ -36,7 +36,7 @@ from core.whoscored import pass_network, team_touch_cells  # noqa: E402  집계 
 
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 TEMPLATE = ROOT / "scripts/social/template.html"
-MIRROR = Path("/private/tmp/tactics-social")
+SITE_MIRROR = Path("/private/tmp/tactics-preview/site/social")
 FPS = 12
 
 POS_XY = {"GK": (50, 6), "RB": (86, 28), "RCB": (64, 18), "CB": (50, 18), "LCB": (36, 18), "LB": (14, 28),
@@ -362,25 +362,26 @@ def main():
         ff("-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(out / "reel-4x5.mp4"))
         print(f"✅ 애니 {len(vids)} · 릴스 reel-4x5.mp4")
 
-    gal = ["<!doctype html><html lang='ko'><head><meta charset='utf-8'><title>" + slug + "</title><style>body{margin:0;background:#0b0d17;color:#eee;"
-           "font-family:'Apple SD Gothic Neo',sans-serif;padding:32px}h2{color:#ffd166;font-size:18px;margin:32px 0 12px}"
-           ".g{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}.g img,.g video{width:100%;border-radius:12px}"
-           ".c{font-size:13px;color:#9aa0b4;margin-top:6px}</style></head><body><h1 style='font-size:22px'>" + slug + f"</h1><p>카드 {n}장</p>"]
-    if (out / "reel-4x5.mp4").exists():
-        gal.append("<h2>릴스 · 움직이는 그림</h2><div class='g'><div><video src='reel-4x5.mp4' controls muted playsinline></video><div class='c'>릴스</div></div>"
-                   + "".join(f"<div><img src='{v}.gif'><div class='c'>{t}</div></div>" for v, t in vids) + "</div>")
-    gal.append("<h2>캐러셀</h2><div class='g'>" + "".join(f"<div><img src='slide-{k:02d}.png'><div class='c'>{k}/{n}</div></div>" for k in range(1, n + 1)) + "</div></body></html>")
-    (out / "gallery.html").write_text("".join(gal))
+    # 갤러리 = 인스타식 뷰어(site/assets/ig-carousel.js — 경기 분석 화면과 같은 모듈). 사이트 미러의 site/social/<slug>/에서 열린다.
+    LBL = {"anim-shape": "형태 변화", "anim-flow": "흐름 그래프"}
+    anims = [dict(src=p.name, label=LBL.get(p.stem, p.stem)) for p in sorted(out.glob("anim-*.gif"))]   # --no-anim이어도 있는 파일은 싣는다
+    opts = dict(slides=[f"slide-{k:02d}.png" for k in range(1, n + 1)], title=content.get("brand") or "tactics 매치 해설",
+                sub=f"{db['date']} · {db['opp']}", caption=content.get("caption"),
+                reel="reel-4x5.mp4" if (out / "reel-4x5.mp4").exists() else None, anims=anims)
+    (out / "gallery.html").write_text(
+        "<!doctype html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"
+        f"<title>{slug}</title></head><body style='margin:0;background:#fafafa;padding:16px'><div id='m'></div>"
+        "<script type='module'>import { mountIgCarousel } from '../../assets/ig-carousel.js?v=20261208c';"
+        f"mountIgCarousel(document.getElementById('m'), {json.dumps(opts, ensure_ascii=False)});</script></body></html>")
     (out / "caption.md").write_text(f"# 인스타 캡션 — {slug}\n\n{content['caption']}\n\n"
                                     f"> 카드 {n}장(1080×1350) · 릴스 reel-4x5.mp4 · 그림은 전부 자체 도식(중계 화면·로고·사진 없음)\n")
 
-    dst = MIRROR / slug
-    shutil.rmtree(dst, ignore_errors=True)
-    shutil.copytree(out, dst)
-    idx = sorted(p.name for p in MIRROR.iterdir() if p.is_dir())
-    (MIRROR / "index.html").write_text("<!doctype html><meta charset='utf-8'><body style='background:#0b0d17;color:#eee;font-family:sans-serif;padding:32px'>"
-                                       + "".join(f"<p><a style='color:#ffd166' href='{s}/gallery.html'>{s}</a></p>" for s in idx))
-    print(f"✅ 미리보기 미러 → {dst} (launch.json social-preview · /{slug}/gallery.html)")
+    # 사이트 미러(site-nocache 서버)에 바로 얹는다 — 경기 분석 화면 「경기 해설 캐러셀」이 social/<slug>/를 읽는다(export.py·serve.py도 같은 복사)
+    if SITE_MIRROR.parent.is_dir():
+        dst = SITE_MIRROR / slug
+        shutil.rmtree(dst, ignore_errors=True)
+        shutil.copytree(out, dst)
+        print(f"✅ 사이트 미러 → {dst} · 확인: 경기 분석 화면(site-nocache) 또는 /social/{slug}/gallery.html")
 
 
 if __name__ == "__main__":

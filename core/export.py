@@ -1079,7 +1079,9 @@ def export_all(db_path=None, window="2026-summer"):
             sd = ROOT / "reports/match-watch/social" / Path(report["report_path"] or "").stem
             n_slides = len(list(sd.glob("slide-*.png"))) if sd.is_dir() else 0
             report["social"] = ({"dir": f"social/{sd.name}/", "n": n_slides, "reel": (sd / "reel-4x5.mp4").is_file(),
-                                 "anims": [p.stem for p in sorted(sd.glob("anim-*.gif"))]} if n_slides else None)
+                                 "anims": [p.stem for p in sorted(sd.glob("anim-*.gif"))],
+                                 "caption": (json.loads((sd / "content.json").read_text()).get("caption")
+                                             if (sd / "content.json").is_file() else None)} if n_slides else None)
             report["report_markdown"] = (
                 report_file.read_text(encoding="utf-8") if report_file.is_file() else None)
         departed = [r["label"] for r in _rows(con, """SELECT COALESCE(p.name_kr,p.name) label
