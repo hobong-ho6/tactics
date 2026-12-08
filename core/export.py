@@ -986,6 +986,16 @@ def export_all(db_path=None, window="2026-summer"):
                 WHERE mpr.report_id=?
                 ORDER BY COALESCE(pm.lineup_order,99), p.id""",
                 (report["event_id"], report["id"]))
+            # 매체 기자 평점(migration 144 · 2026-12-08 사용자 「기자 평점 사이트 화면에도 보여줘」) — 선수마다 매체별 행을 붙인다.
+            #   평균·SofaScore 대비 차이는 화면이 계산한다(10점 만점 환산 · scale이 10이 아니면 환산).
+            media = _rows(con, """SELECT player_id, outlet, outlet_name, score, scale, published, url, note
+                                  FROM match_media_ratings WHERE match_id=? ORDER BY player_id, outlet""",
+                          (report["match_id"],)) if report.get("match_id") else []
+            by_pid = {}
+            for m in media:
+                by_pid.setdefault(m["player_id"], []).append(m)
+            for pl in report["players"]:
+                pl["media"] = by_pid.get(pl["player_id"], [])
             setup = _rows(con, """
                 SELECT report_id,game_version,formation,build_up_style,
                        defensive_approach,line_height,tactic_code,match_only,

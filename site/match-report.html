@@ -35,6 +35,7 @@
   <!-- ⭐ 2026-10-20 사용자 지시 「관전 메모 가설 판정·부상 … 경기 분석에서 항상 제공」(migration 109) -->
   <div class="panel" id="hypPanel"></div>
   <div class="panel" id="injPanel"></div>
+  <div class="panel" id="mediaPanel" hidden></div>
   <div class="panel" id="overall" hidden></div>
   <div class="panel" id="gamePreset"></div>
   <div class="panel" id="carryPanel"></div>
@@ -407,6 +408,37 @@ function renderHypotheses(r){
     renderHypotheses(r);
   }));
 }
+/* ── 기자 평점 vs SofaScore(migration 144 · 2026-12-08 사용자 「기자 평점 사이트 화면에도 보여줘」).
+   ⛔ 새 판정을 만들지 않는다 — 매체 점수(10점 환산)의 단순 평균과 SofaScore 평점의 차이만 보인다.
+   차이가 −1.0 이하이면 「기자가 더 박하게 봤다」 — 대개 실점 책임 같은 장면 평가가 행동 집계와 갈린 선수다. */
+const media10 = m => m.scale && m.scale !== 10 ? m.score * 10 / m.scale : m.score;
+const mediaAvg = p => { const xs = (p.media || []).map(media10); return xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null; };
+function renderMedia(r){
+  const el = document.getElementById('mediaPanel');
+  const rows = (r.players || []).filter(p => (p.media || []).length)
+    .map(p => ({ p, avg: mediaAvg(p), sofa: p.rating != null ? Number(p.rating) : null }))
+    .sort((a, b) => b.avg - a.avg);
+  if (!rows.length){ el.hidden = true; el.innerHTML = ''; return; }
+  el.hidden = false;
+  const outlets = [...new Map(rows.flatMap(x => x.p.media).map(m => [m.outlet, m])).values()];
+  const f1 = v => v == null ? '—' : (Math.round(v * 10) / 10).toFixed(1);
+  const gapCls = g => g == null ? 'dim' : (g <= -1 ? 'gap-neg' : (g >= 1 ? 'gap-pos' : 'dim'));
+  const big = rows.filter(x => x.sofa != null && x.avg - x.sofa <= -1).sort((a, b) => (a.avg - a.sofa) - (b.avg - b.sofa));
+  el.innerHTML = `<h2>기자 평점 vs SofaScore <small class="dim">— 매체 ${outlets.length}곳 · ${rows.length}명 · 10점 만점</small></h2>
+    <div class="media-sum">
+      <div class="ms-card"><div class="dim">기자 평균 1위</div><b>${esc(rows[0].p.label)}</b> <span class="ms-n">${f1(rows[0].avg)}</span></div>
+      ${big.slice(0, 3).map(x => `<div class="ms-card"><div class="dim">기자가 더 박하게</div><b>${esc(x.p.label)}</b> <span class="ms-n gap-neg">${f1(x.avg - x.sofa)}</span><div class="dim" style="font-size:11px">기자 ${f1(x.avg)} · SofaScore ${f1(x.sofa)}</div></div>`).join('')}
+    </div>
+    <div class="scrollx"><table class="hyptable media-table"><thead><tr><th>선수</th><th>자리</th><th>분</th>
+      ${outlets.map(o => `<th title="${esc(o.outlet_name)}">${esc(o.outlet_name.replace(/\s*\(.*\)$/, ''))}</th>`).join('')}
+      <th>기자 평균</th><th>SofaScore</th><th>차이</th></tr></thead><tbody>${rows.map(x => {
+        const by = Object.fromEntries(x.p.media.map(m => [m.outlet, m]));
+        const g = x.sofa != null ? x.avg - x.sofa : null;
+        return `<tr><td><b>${esc(x.p.label)}</b></td><td class="dim">${esc(x.p.position || '')}</td><td class="dim">${esc(x.p.minutes ?? '—')}</td>
+          ${outlets.map(o => { const m = by[o.outlet]; return `<td>${m ? `<a href="${esc(m.url)}" target="_blank" rel="noopener" title="${esc(m.note || '')}">${f1(media10(m))}</a>` : '<span class="dim">—</span>'}</td>`; }).join('')}
+          <td><b>${f1(x.avg)}</b></td><td>${f1(x.sofa)}</td><td class="${gapCls(g)}"><b>${g == null ? '—' : (g > 0 ? '+' : '') + f1(g)}</b></td></tr>`; }).join('')}</tbody></table></div>
+    <p class="dim" style="font-size:11.5px;margin:6px 0 0">점수를 누르면 그 매체 기사로 간다 · 점수에 마우스를 올리면 한 줄 평(원문+번역)이 보인다 · 「—」 = 그 매체가 평가하지 않음. 차이 −1.0 이하(빨강)는 기자가 SofaScore보다 박하게 본 선수다 — 대개 실점 책임처럼 장면으로 매긴 평가가 행동 수 집계와 갈린 경우.</p>`;
+}
 /* ── 부상 추적 — player_status(FotMob 스냅샷)를 경기일 기준으로 자른 것(export). 리포트 본문의 T3 서술은 원문에 있다. */
 function renderInjuries(r){
   const el = document.getElementById('injPanel'), xs = r.injuries || [];
@@ -534,6 +566,7 @@ function render(r){
   renderMomentum(document.getElementById('mom'), r, regime?.team_kr || team);   // 모멘텀(migration 120)   // 타임라인·흐름·팀 대조·하프 비교(matchviz.js)
   renderHypotheses(r);
   renderInjuries(r);
+  renderMedia(r);
   document.getElementById('teamStats').innerHTML=teamStatRows(r);
   /* 총평 — 전술·선수 분석이 아닌 매체 평가·감독 회견의 비전술 대목·여론·시즌 맥락.
      아직 수집하지 않은 경기가 있어 값이 없으면 패널 자체를 숨긴다. */
@@ -590,14 +623,15 @@ function render(r){
   const gist = p => firstSentence(p.characteristics) || firstSentence(p.performance);
   const pcard = p=>`<details class="player-report" data-pid="${p.player_id ?? ''}">
     <summary><span class="badge ${p.started?'hi':'mid'}">${p.started?'선발':'교체'}</span> <b>${esc(p.position)}</b> ${esc(p.label)} · ${annotate(esc(p.tactical_role))}
-      <span class="dim">${esc(p.minutes ?? '—')}분 / ${esc(p.rating ?? '—')}</span>
+      <span class="dim">${esc(p.minutes ?? '—')}분 / ${esc(p.rating ?? '—')}</span>${mediaAvg(p) != null ? ` <span class="dim" title="매체 ${p.media.length}곳 평균 · 10점 만점">기자 ${(Math.round(mediaAvg(p)*10)/10).toFixed(1)}</span>` : ''}
       ${gist(p) ? `<i class="gist">${esc(gist(p))}</i>` : ''}</summary>
     <div class="player-report-body pr2">
       <div class="prl">${phaseMaps(p)}
         <div class="kv" style="margin-top:8px"><b>경기 스탯</b> <small class="dim">— ${GLABEL[POSG(p.position)]} 기준</small></div>${statTiles(p, POSG(p.position), r.players)}</div>
       <div class="prr"><div class="kv"><b>특성</b></div>${prose(p.characteristics)}
         <div class="kv"><b>경기 평가</b></div>${prose(p.performance)}
-        <div class="kv"><b>FC 구현</b></div>${prose(p.game_implication)}</div>
+        <div class="kv"><b>FC 구현</b></div>${prose(p.game_implication)}
+        ${(p.media || []).length ? `<div class="kv"><b>기자 평점</b> <small class="dim">— 평균 ${(Math.round(mediaAvg(p)*10)/10).toFixed(1)} · SofaScore ${esc(p.rating ?? '—')}</small></div><ul class="media-notes">${p.media.map(m => `<li><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.outlet_name)}</a> <b>${esc(m.score)}</b>${m.note ? ` — ${esc(m.note)}` : ''}</li>`).join('')}</ul>` : ''}</div>
       <div class="prf"><details class="refs"><summary>원천값 전체</summary>${statsTable(p)}</details>
         <details class="refs"><summary>출처 · 신뢰도</summary>${prose(p.source)}${prose(p.confidence)}</details></div></div></details>`;
   const sorted = r.players.slice().sort((a,b)=>(b.started||0)-(a.started||0));
@@ -670,7 +704,7 @@ function renderVerdict(r){
     </div></div>`;
 }
 /* 목차 — 보이는 패널(숨김·빈 패널 제외)의 제목으로 만든다. 제목이 경기 이름인 요약 패널 등은 고정 라벨을 쓴다. */
-const TOC_LABEL = { verdict:'결론', summary:'경기 요약', viz:'경기 차트', momPanel:'모멘텀', carryPanel:'운반', hypPanel:'관전 메모 판정', injPanel:'부상', overall:'총평',
+const TOC_LABEL = { verdict:'결론', summary:'경기 요약', viz:'경기 차트', momPanel:'모멘텀', carryPanel:'운반', hypPanel:'관전 메모 판정', injPanel:'부상', mediaPanel:'기자 평점', overall:'총평',
                     gamePreset:'재현 프리셋', videoPanel:'영상 분석' };
 const TOC_SHORT = { '실제 경기 히트맵':'히트맵', '팀 전체 스탯':'팀 스탯', '선수별 히트맵·역할·전체 스탯':'선수', '전체 분석 원문·레퍼런스 펼치기':'원문' };
 function buildToc(){

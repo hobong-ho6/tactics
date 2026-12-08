@@ -317,3 +317,11 @@ html[data-theme="light"] .futcard-img,html[data-theme="light"] .futcard-patch{fi
 .carry-table th .badge{font-size:11px;padding:0 6px;margin-left:2px}
 .carry-table td:first-child,.carry-table th:first-child{position:sticky;left:0;background:var(--panel);z-index:1}
 #mom .vz{min-height:0}
+/* 기자 평점 vs SofaScore 패널(match-report · 2026-12-08) */
+.media-sum{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 12px}
+.media-sum .ms-card{background:rgba(127,127,127,.08);border-radius:10px;padding:8px 12px;min-width:150px}
+.media-sum .ms-n{font-size:20px;font-weight:700;margin-left:4px}
+.gap-neg{color:#e5534b} .gap-pos{color:#3fb950}
+.media-table td,.media-table th{text-align:center} .media-table td:first-child,.media-table th:first-child{text-align:left}
+.media-table a{text-decoration:none;border-bottom:1px dotted currentColor}
+.media-notes{margin:4px 0 0;padding-left:18px;font-size:12.5px;line-height:1.55}
