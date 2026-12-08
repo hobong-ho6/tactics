@@ -35,15 +35,15 @@
 - 2026-12-08 · 오나나 ← La Pausa 1단계 · OVR 81→86 · 진행 중
 - 2026-12-08 · 알리송 ← Get It in the Mixer 5단계 · OVR 73→87 · 완료 2026-12-08
 - 2026-12-08 · Josh King ← Proper Glow Up 1단계 · OVR 74→82 · 진행 중
-- 2026-12-08 · Josh King ← Zero to Sixty 1단계 · OVR 74→74 · 완료 2026-12-08
-- 2026-12-08 · 맥긴 ← CAM Roles++ 1단계 · OVR 87→87 · 완료 2026-12-08
-- 2026-12-08 · Hemmings ← CDM Roles++ 1단계 · OVR 86→86 · 완료 2026-12-08
-- 2026-12-08 · Hemmings ← CAM Roles++ 1단계 · OVR 86→86 · 완료 2026-12-08
-- 2026-12-08 · Ruben Loftus-Cheek ← Field General 1단계 · OVR 86→86 · 완료 2026-12-08
 - 2026-12-07 · Maatsen ← Grafter 5단계 · OVR 83→87 · 완료 2026-12-08
 - 2026-12-07 · 밍스 ← Kop Captain 3단계 · OVR 77→82 · 완료 2026-12-07
-- 2026-12-06 · Ruben Loftus-Cheek ← Lightning in a Bottle 1단계 · OVR 79→86 · 완료 2026-12-08
+- 2026-12-06 · Josh King ← Zero to Sixty 1단계 · OVR 74→74 · 완료 2026-12-06
+- 2026-12-06 · Ruben Loftus-Cheek ← Field General 1단계 · OVR 86→86 · 완료 2026-12-06
+- 2026-12-06 · Ruben Loftus-Cheek ← Lightning in a Bottle 1단계 · OVR 79→86 · 완료 2026-12-06
 - 2026-12-06 · 곤살루 하무스 ← Studge Shuffle 1단계 · OVR 80→85 · 진행 중
+- 2026-12-05 · 맥긴 ← CAM Roles++ 1단계 · OVR 87→87 · 완료 2026-12-05
+- 2026-12-05 · Hemmings ← CDM Roles++ 1단계 · OVR 86→86 · 완료 2026-12-05
+- 2026-12-05 · Hemmings ← CAM Roles++ 1단계 · OVR 86→86 · 완료 2026-12-05
 - 2026-12-05 · 하우드-벨리스 ← Cold Tuesday Night 5단계 · OVR 83→87 · 완료 2026-12-07
 - 2026-12-02 · Hemmings ← Ground Wire 5단계 · OVR 82→86 · 완료 2026-12-02
 - 2026-12-02 · 잭슨 ← Shock & Awe 5단계 · OVR 81→86 · 완료 2026-12-02
