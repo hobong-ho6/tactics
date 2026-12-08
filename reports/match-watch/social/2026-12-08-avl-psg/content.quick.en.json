@@ -1,0 +1,516 @@
+{
+  "_how": "빠른판(경기 다음 날 · 수집 회차) — 8장 이하 · python3 scripts/social_cards.py --report 76 --quick",
+  "brand": "@astonvillainfc27",
+  "ws_json": "reports/match-watch/data/2026-12-08-avl-ws-2029161.json",
+  "source": "Data: WhoScored (Opta) · FotMob · SofaScore",
+  "chart_events": {
+    "against": [
+      88
+    ],
+    "for": [
+      35
+    ]
+  },
+  "chart_title": "Deep before the goal, <span class=\"y\">high</span> at the end",
+  "shapes": {
+    "villa": [
+      [
+        "Suzuki",
+        50,
+        5,
+        50,
+        5,
+        null,
+        "right"
+      ],
+      [
+        "Torres",
+        35,
+        22,
+        36,
+        17
+      ],
+      [
+        "Lindelöf",
+        65,
+        24,
+        64,
+        17
+      ],
+      [
+        "Harwood-Bellis",
+        90,
+        38,
+        88,
+        19
+      ],
+      [
+        "Maatsen",
+        13,
+        38,
+        12,
+        19
+      ],
+      [
+        "Kamara",
+        57,
+        42,
+        60,
+        42
+      ],
+      [
+        "Goretzka",
+        40,
+        46,
+        40,
+        42
+      ],
+      [
+        "Mbaye",
+        88,
+        66,
+        82,
+        44
+      ],
+      [
+        "McGinn",
+        56,
+        62,
+        60,
+        58
+      ],
+      [
+        "Manzambi",
+        30,
+        60,
+        18,
+        44
+      ],
+      [
+        "Jackson",
+        40,
+        70,
+        40,
+        58
+      ]
+    ],
+    "opp": [
+      [
+        "",
+        50,
+        98,
+        50,
+        98
+      ],
+      [
+        "Hakimi",
+        12,
+        78,
+        6,
+        27
+      ],
+      [
+        "Zabarnyi",
+        36,
+        85,
+        28,
+        82
+      ],
+      [
+        "Pacho",
+        62,
+        85,
+        54,
+        85
+      ],
+      [
+        "Zaïre-Emery",
+        88,
+        78,
+        74,
+        78
+      ],
+      [
+        "Neves",
+        40,
+        64,
+        20,
+        68
+      ],
+      [
+        "Vitinha",
+        58,
+        64,
+        54,
+        68
+      ],
+      [
+        "Akliouche",
+        18,
+        50,
+        28,
+        26
+      ],
+      [
+        "Mayulu",
+        50,
+        48,
+        50,
+        27
+      ],
+      [
+        "Mendes",
+        84,
+        50,
+        94,
+        27
+      ],
+      [
+        "Dembélé",
+        50,
+        36,
+        72,
+        26
+      ]
+    ],
+    "villa_hl": [
+      "McGinn",
+      "Goretzka",
+      "Harwood-Bellis"
+    ],
+    "opp_hl": [
+      "Zaïre-Emery",
+      "Hakimi",
+      "Mendes"
+    ],
+    "opp_back": [
+      "Hakimi",
+      "Zabarnyi",
+      "Pacho",
+      "Zaïre-Emery"
+    ]
+  },
+  "morph": {
+    "kicker": "Two shapes, one plan",
+    "a": "Villa on the ball <span class=\"v\">4-2-3-1</span> vs <span class=\"p\">PSG press</span>",
+    "b": "PSG on the ball <span class=\"p\">3-2-5</span> vs <span class=\"v\">Villa 4-4-2 block</span>",
+    "note": "Shape diagram · highlight = McGinn steps up next to Jackson · Zaïre-Emery tucks in from left-back"
+  },
+  "caption": "1-0 for 53 minutes. Then one short free-kick. 😤\n\nVilla sat in a deep 4-4-2 and held PSG to zero shots on target until the 88th minute. Goretzka scored an 11-second counter — tackle, 30m carry, one-two with Manzambi, past Vitinha, finish.\nThen: a lost touch, a foul, a free-kick played short, Vitinha's cross, Pacho's header. 1-1.\n\nHow to set it up in EA FC27 👉 last cards: team setup, player roles and a protect-the-lead preset.\nFull breakdown later this week.\n\nData: WhoScored (Opta) · FotMob · SofaScore\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #FC27Tactics #PSG",
+  "reels": {
+    "a": [
+      1,
+      "anim-shape",
+      "anim-flow"
+    ],
+    "b": [
+      5,
+      "anim-flow"
+    ]
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "kicker": "Match analysis · Champions League",
+      "title": "PSG's first shot<br>on target came<br>in the <span class=\"y\">88th</span> minute",
+      "sub": "Villa's <span class=\"v\">deep 4-4-2</span> did the job — one <span class=\"p\">short free-kick</span> undid it.",
+      "tiles": [
+        {
+          "l": "Final",
+          "n": "<span class=\"v\">1</span> – <span class=\"p\">1</span>",
+          "d": "35′ Goretzka · 88′ Pacho"
+        },
+        {
+          "l": "Shots on target",
+          "n": "<span class=\"v\">7</span> : <span class=\"p\">1</span>",
+          "d": "Safonov 6 saves"
+        }
+      ],
+      "next": "Swipe → <span class=\"y\">the equaliser · two shapes · the 11-second goal · how to build it in FC27</span>"
+    },
+    {
+      "type": "facts",
+      "kicker": "At a glance",
+      "title": "PSG had the ball,<br>Villa had the chances",
+      "tiles": [
+        {
+          "l": "Possession",
+          "n": "<span class=\"v\">37</span> : <span class=\"p\">63</span>"
+        },
+        {
+          "l": "xG",
+          "n": "<span class=\"v\">1.82</span> : <span class=\"p\">1.72</span>",
+          "d": "PSG 1st half only <b class=\"r\">0.34</b>"
+        }
+      ],
+      "items": [
+        {
+          "min": "15–35′",
+          "cls": "v",
+          "t": "Deep 4-4-2",
+          "s": "Villa defending height 25–27 · PSG 0 shots on target"
+        },
+        {
+          "min": "35′",
+          "cls": "g",
+          "t": "11-second counter",
+          "s": "Kamara tackle → Goretzka carry → Manzambi → goal (xG 0.48)"
+        },
+        {
+          "min": "88′",
+          "cls": "r",
+          "t": "Short free-kick, back-post header",
+          "s": "Vitinha cross → Pacho · PSG's only shot on target"
+        }
+      ]
+    },
+    {
+      "type": "events",
+      "kicker": "Goal conceded · 88′",
+      "title": "Lost touch → foul →<br><span class=\"p\">free-kick played short</span>",
+      "arrows": [
+        {
+          "pts": [
+            [
+              12.6,
+              39.4
+            ],
+            [
+              3.5,
+              22.0
+            ],
+            [
+              18.1,
+              32.8
+            ],
+            [
+              52.4,
+              7.6
+            ]
+          ],
+          "color": "#ff6b6b",
+          "tag": "88′",
+          "tagAt": [
+            26,
+            44
+          ]
+        },
+        {
+          "pts": [
+            [
+              75.1,
+              22.2
+            ],
+            [
+              60.0,
+              28.7
+            ],
+            [
+              43.9,
+              26.7
+            ],
+            [
+              45.2,
+              7.9
+            ]
+          ],
+          "color": "#ffb36b",
+          "dash": true,
+          "tag": "81′",
+          "tagAt": [
+            76,
+            30
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "pill": "87′",
+          "color": "#ffd166",
+          "head": "Hemmings' touch → Torres foul",
+          "body": "Ball lost on the left touchline, PSG win it back, free-kick on halfway"
+        },
+        {
+          "pill": "88′",
+          "color": "#ff6b6b",
+          "head": "Short FK → Vitinha cross → Pacho",
+          "body": "Five PSG passes, deep cross, header (xG 0.28) — no Villa aerial duel"
+        },
+        {
+          "pill": "81′",
+          "color": "#ffb36b",
+          "head": "The warning",
+          "body": "Ndjantou → Ferran Torres, big chance missed (xG 0.50)"
+        }
+      ],
+      "note": "Scene diagram · Villa's goal at the bottom",
+      "src": "Data: WhoScored (Opta) events · SofaScore xG"
+    },
+    {
+      "type": "shape",
+      "kicker": "The plan without the ball",
+      "title": "<span class=\"v\">4-4-2</span> block —<br>McGinn steps up",
+      "t": 1,
+      "cards": [
+        {
+          "who": "Villa",
+          "cls": "v",
+          "head": "McGinn joins Jackson up front",
+          "body": "Same defending height: 53 and 51"
+        },
+        {
+          "who": "PSG",
+          "cls": "p",
+          "head": "Zaïre-Emery tucks in · back three",
+          "body": "Hakimi and Mendes high and wide"
+        },
+        {
+          "who": "Result",
+          "cls": "y",
+          "head": "1st half: PSG 0 on target",
+          "body": "Only 2 box shots before the break"
+        }
+      ],
+      "note": "Shape diagram (phase shape, not tracked positions)"
+    },
+    {
+      "type": "events",
+      "kicker": "Goal scored · 35′",
+      "title": "Tackle to goal<br>in <span class=\"y\">11 seconds</span>",
+      "arrows": [
+        {
+          "pts": [
+            [
+              31.7,
+              32.4
+            ],
+            [
+              30.6,
+              40.6
+            ],
+            [
+              38.0,
+              69.0
+            ],
+            [
+              15.9,
+              72.3
+            ],
+            [
+              33.9,
+              88.5
+            ],
+            [
+              41.4,
+              89.0
+            ],
+            [
+              39.5,
+              90.7
+            ]
+          ],
+          "color": "#5fd38a",
+          "tag": "35′",
+          "tagAt": [
+            20,
+            30
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "pill": "34:46",
+          "color": "#95bfe5",
+          "head": "Kamara tackle in his own half",
+          "body": "PSG had just lost a dribble on the right"
+        },
+        {
+          "pill": "34:48",
+          "color": "#ffd166",
+          "head": "Goretzka carries ~30m in 3 seconds",
+          "body": "Then a one-two with Manzambi on the left"
+        },
+        {
+          "pill": "34:57",
+          "color": "#5fd38a",
+          "head": "Past Vitinha, right-foot finish",
+          "body": "xG 0.48 · Goretzka rated 8.1"
+        }
+      ],
+      "note": "Scene diagram · Villa attacking upwards",
+      "src": "Data: WhoScored (Opta) events · SofaScore xG · ratings"
+    },
+    {
+      "type": "rows",
+      "kicker": "FC27 team setup — what and why",
+      "title": "Counter, balanced,<br><span class=\"y\">line 52</span>",
+      "rows": [
+        {
+          "k": "Formation",
+          "v": "4-2-3-1 Wide",
+          "why": "4-2-3-1 on the ball, 4-4-2 without it — McGinn steps up next to Jackson."
+        },
+        {
+          "k": "Build-up",
+          "v": "Counter",
+          "why": "37% possession, long-ball share 15%, the goal was an 11-second counter."
+        },
+        {
+          "k": "Defensive approach",
+          "v": "Balanced",
+          "why": "Deep at 15–35′ (PPDA 45), high after 79′ (PPDA 6.8) — the average sits in the middle."
+        },
+        {
+          "k": "Line height",
+          "v": "52",
+          "why": "Average defending height 42 across two very different phases. How the slider moves the block in FC27 is not EA-confirmed (grade D)."
+        },
+        {
+          "k": "Watch out",
+          "v": "Set-piece crosses",
+          "why": "The equaliser came from a free-kick played short, not from sitting deep — third late lead lost this season."
+        }
+      ],
+      "src": "Grade D = community wisdom / our own mapping · not EA official"
+    },
+    {
+      "type": "roles_auto",
+      "pitch_only": true,
+      "kicker": "FC27 player roles",
+      "title": "How to set up<br>each player"
+    },
+    {
+      "type": "rows",
+      "kicker": "FC27 · Protect-the-lead preset (to test)",
+      "title": "Leading late:<br><span class=\"y\">keep the press, fix the box</span>",
+      "rows": [
+        {
+          "k": "LDM",
+          "v": "Box Crasher / Balanced <span class=\"m\" style=\"font-size:24px\">← plan: Deep-Lying Playmaker</span>",
+          "why": "Goretzka's tackle-carry-run goal. Top fit by a hair (0.045 gap) — a test, not a switch."
+        },
+        {
+          "k": "RB",
+          "v": "Attacking Wingback / Support",
+          "why": "Harwood-Bellis held the right touchline and won 5 of 7 duels."
+        },
+        {
+          "k": "CAM",
+          "v": "Half Winger / Balanced",
+          "why": "McGinn's job without the ball was to be a second striker in the 4-4-2."
+        },
+        {
+          "k": "Line height",
+          "v": "Keep 52 after 80′",
+          "why": "Villa were high (defending height 55) when they conceded — dropping deep wasn't the problem."
+        },
+        {
+          "k": "Last 10 min",
+          "v": "No cheap fouls near halfway",
+          "why": "The equaliser started with a foul 60m from goal — every set piece is a cross into the box."
+        }
+      ],
+      "note": "⚠️ One match · a test candidate, not a new plan"
+    }
+  ]
+}
