@@ -1,0 +1,569 @@
+{
+  "_how": "빠른판(경기 다음 날) — 심층 영문판(content.en.json)에서 8장 이하로 추림 · python3 scripts/social_cards.py --report <id> --quick",
+  "brand": "@astonvillainfc27",
+  "ws_json": "reports/match-watch/data/2026-12-05-avl-ws-1983857.json",
+  "source": "Data: WhoScored (Opta) · FotMob · SofaScore",
+  "chart_events": {
+    "against": [
+      13,
+      35,
+      42
+    ],
+    "for": [
+      79,
+      84,
+      95
+    ]
+  },
+  "chart_title": "At 46′ the two lines <span class=\"y\">crossed</span>",
+  "shapes": {
+    "villa": [
+      [
+        "Suzuki",
+        50,
+        5,
+        50,
+        5,
+        null,
+        "right"
+      ],
+      [
+        "Torres",
+        36,
+        22,
+        38,
+        22
+      ],
+      [
+        "Lindelöf",
+        64,
+        22,
+        62,
+        22
+      ],
+      [
+        "Cash",
+        88,
+        40,
+        93,
+        76,
+        "Alysson"
+      ],
+      [
+        "Harwood-Bellis",
+        62,
+        37,
+        76,
+        42
+      ],
+      [
+        "Gomes",
+        38,
+        37,
+        38,
+        40
+      ],
+      [
+        "Maatsen",
+        12,
+        40,
+        29,
+        76
+      ],
+      [
+        "McGinn",
+        84,
+        74,
+        57,
+        40
+      ],
+      [
+        "Manzambi",
+        64,
+        74,
+        7,
+        76,
+        "Mbaye"
+      ],
+      [
+        "Jackson",
+        36,
+        74,
+        50,
+        76
+      ],
+      [
+        "Buendía",
+        16,
+        74,
+        71,
+        76
+      ]
+    ],
+    "opp": [
+      [
+        "",
+        50,
+        98,
+        50,
+        98
+      ],
+      [
+        "Richards",
+        30,
+        86,
+        30,
+        91
+      ],
+      [
+        "Disasi",
+        50,
+        87,
+        50,
+        92
+      ],
+      [
+        "Canvot",
+        70,
+        86,
+        70,
+        91
+      ],
+      [
+        "Mingueza",
+        8,
+        80,
+        10,
+        91
+      ],
+      [
+        "Chilwell",
+        92,
+        80,
+        90,
+        91
+      ],
+      [
+        "Wharton",
+        44,
+        60,
+        42,
+        64
+      ],
+      [
+        "Kamada",
+        56,
+        60,
+        58,
+        64
+      ],
+      [
+        "Osorio",
+        25,
+        50,
+        22,
+        64
+      ],
+      [
+        "Pino",
+        75,
+        50,
+        78,
+        64
+      ],
+      [
+        "Mateta",
+        50,
+        44,
+        50,
+        52
+      ]
+    ],
+    "opp_hl": [
+      "Mateta",
+      "Pino",
+      "Osorio"
+    ],
+    "villa_hl": [
+      "Harwood-Bellis",
+      "McGinn",
+      "Buendía"
+    ],
+    "opp_back": [
+      "Richards",
+      "Disasi",
+      "Canvot",
+      "Mingueza",
+      "Chilwell"
+    ]
+  },
+  "morph": {
+    "kicker": "The half-time switch",
+    "a": "1st half <span class=\"v\">2-4-4</span> vs <span class=\"p\">3-4-2-1 high block</span>",
+    "b": "2nd half <span class=\"v\">2-3-5</span> vs <span class=\"p\">5-4-1 low block</span>",
+    "note": "Shape diagram · yellow ring = 46′ subs (Mbaye · Alysson)"
+  },
+  "caption": "0-3 at half-time → 3-3. How Villa turned it 🔄\n\n1st half: Villa had the ball, Palace had the chances.\nHalf-time: Emery threw on two wingers (Mbaye · Alysson) for a 2-3-5. Palace dropped into a 5-4-1 — and all three goals came from substitutes.\n\nHow to set it up in EA FC27 👉 last cards: player roles and a chasing-the-game preset.\nFull breakdown (heatmaps, pass maps, interviews) later this week.\n\nData: WhoScored (Opta) · FotMob · SofaScore\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #UTV #CrystalPalace #PremierLeague #Emery #FootballTactics #EAFC27 #FC27 #FUT",
+  "cards": [
+    {
+      "type": "cover",
+      "kicker": "Match analysis",
+      "title": "0–3 to 3–3.<br>What turned<br>the game?",
+      "sub": "1st half: <span class=\"p\">Palace's trap</span>. 2nd half: <span class=\"v\">Emery's move</span>.<br>All three goals came from <span class=\"y\">substitutes</span>.",
+      "tiles": [
+        {
+          "l": "1st half",
+          "n": "<span class=\"v\">0</span> – <span class=\"p\">3</span>",
+          "d": "2 build-up errors · 1 cross"
+        },
+        {
+          "l": "2nd half",
+          "n": "<span class=\"v\">3</span> – <span class=\"p\">0</span>",
+          "d": "79′ · 84′ · 90+5′"
+        }
+      ],
+      "next": "Swipe → <span class=\"y\">goals conceded · half-time switch · goals · how to build it in FC27</span> · full breakdown later this week"
+    },
+    {
+      "type": "facts",
+      "kicker": "At a glance",
+      "title": "Villa had the ball,<br>Palace had the chances",
+      "tiles": [
+        {
+          "l": "Possession",
+          "n": "<span class=\"v\">68</span> : <span class=\"p\">32</span>"
+        },
+        {
+          "l": "Villa 1st-half xG",
+          "n": "<span class=\"y\">0.68</span>",
+          "d": "open play only <b class=\"r\">0.05</b>"
+        }
+      ],
+      "items": [
+        {
+          "min": "13′",
+          "cls": "r",
+          "t": "Pass cut out in the wide corner",
+          "s": "Palace high block → Cash pass intercepted → Mateta"
+        },
+        {
+          "min": "46′",
+          "cls": "y",
+          "t": "Two wingers on at once",
+          "s": "Mbaye · Alysson on, 2-4-4 → 2-3-5"
+        },
+        {
+          "min": "60–75′",
+          "cls": "g",
+          "t": "Palace pinned in their half",
+          "s": "Villa PPDA 3.5 · Palace defending height 20 → 3 goals in the last 15"
+        }
+      ]
+    },
+    {
+      "type": "events",
+      "kicker": "Three goals conceded (1st half)",
+      "title": "Three goals, only <span class=\"y\">0.42 xG</span>.<br>Palace won it on <span class=\"p\">ball recoveries</span>",
+      "arrows": [
+        {
+          "pts": [
+            [
+              88,
+              22
+            ],
+            [
+              62,
+              14
+            ],
+            [
+              52,
+              3
+            ]
+          ],
+          "color": "#ff6b6b",
+          "tag": "13′",
+          "tagAt": [
+            88,
+            30
+          ]
+        },
+        {
+          "pts": [
+            [
+              40,
+              46
+            ],
+            [
+              20,
+              24
+            ],
+            [
+              50,
+              12
+            ],
+            [
+              48,
+              3
+            ]
+          ],
+          "color": "#ffb36b",
+          "dash": true,
+          "tag": "35′",
+          "tagAt": [
+            40,
+            54
+          ]
+        },
+        {
+          "pts": [
+            [
+              20,
+              52
+            ],
+            [
+              82,
+              40
+            ],
+            [
+              78,
+              24
+            ],
+            [
+              50,
+              8
+            ]
+          ],
+          "color": "#ffd166",
+          "tag": "42′",
+          "tagAt": [
+            20,
+            60
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "pill": "13′",
+          "color": "#ff6b6b",
+          "head": "Wide-corner pass cut out",
+          "body": "Cash → Disasi interception → Mateta (xG 0.03)"
+        },
+        {
+          "pill": "35′",
+          "color": "#ffb36b",
+          "head": "Space beside the pivot after a turnover",
+          "body": "Torres chip fails → Osorio cut-back → Pino (0.04)"
+        },
+        {
+          "pill": "42′",
+          "color": "#ffd166",
+          "head": "Switch behind a high line",
+          "body": "Switch of play → Pino chipped cross → Mateta header (0.35)"
+        }
+      ],
+      "note": "Scene diagram · Villa's goal at the bottom",
+      "src": "Data: WhoScored (Opta) events · FotMob xG"
+    },
+    {
+      "type": "shape",
+      "kicker": "The half-time switch",
+      "title": "<span class=\"v\">2-3-5</span> for width —<br><span class=\"p\">5-4-1</span> dropped deep",
+      "t": 1,
+      "cards": [
+        {
+          "who": "46′ double sub",
+          "cls": "y",
+          "head": "Cash → <span class=\"y\">Alysson</span> RW<br>Manzambi → <span class=\"y\">Mbaye</span> LW"
+        },
+        {
+          "who": "Positions moved",
+          "cls": "v",
+          "head": "Harwood-Bellis to RB<br>McGinn to the pivot · Buendía to 10"
+        },
+        {
+          "who": "Frank's answer",
+          "cls": "p",
+          "head": "“hang on”",
+          "body": "— protect 0-3 with a 5-4-1"
+        }
+      ],
+      "note": "Shape diagram · yellow ring = sub · highlight = moved position"
+    },
+    {
+      "type": "events",
+      "kicker": "Three goals scored (2nd half)",
+      "title": "All three from <span class=\"y\">substitutes</span>",
+      "arrows": [
+        {
+          "pts": [
+            [
+              84,
+              70
+            ],
+            [
+              64,
+              84
+            ],
+            [
+              52,
+              97
+            ]
+          ],
+          "color": "#5fd38a",
+          "tag": "79′",
+          "tagAt": [
+            88,
+            62
+          ]
+        },
+        {
+          "pts": [
+            [
+              55,
+              60
+            ],
+            [
+              36,
+              66
+            ],
+            [
+              14,
+              82
+            ],
+            [
+              48,
+              92
+            ]
+          ],
+          "color": "#95bfe5",
+          "dash": true,
+          "tag": "84′",
+          "tagAt": [
+            56,
+            52
+          ]
+        },
+        {
+          "pts": [
+            [
+              98,
+              99
+            ],
+            [
+              56,
+              90
+            ],
+            [
+              40,
+              86
+            ],
+            [
+              48,
+              98
+            ]
+          ],
+          "color": "#ffd166",
+          "tag": "90+5′",
+          "tagAt": [
+            30,
+            80
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "pill": "79′ Alysson",
+          "color": "#5fd38a",
+          "head": "1v1 on the right → inside → shot",
+          "body": "A 1v1 created by a winger holding the width. Rating 7.8"
+        },
+        {
+          "pill": "84′ Madjo",
+          "color": "#95bfe5",
+          "head": "Barkley wins it → Mbaye cross → header",
+          "body": "High-line press + left-side width. xG 0.41"
+        },
+        {
+          "pill": "90+5′ Mbaye",
+          "color": "#ffd166",
+          "head": "Finishes the corner second ball",
+          "body": "Corners 12 : 0 finally told. Rating 8.7"
+        }
+      ],
+      "note": "Scene diagram · Villa attacking upwards",
+      "src": "Data: WhoScored (Opta) events · FotMob xG · SofaScore ratings"
+    },
+    {
+      "type": "rows",
+      "kicker": "FC27 team setup — what and why",
+      "title": "Keep the base plan,<br><span class=\"y\">watch these</span>",
+      "rows": [
+        {
+          "k": "Formation",
+          "v": "4-2-3-1 Wide",
+          "why": "2-3-5 in possession, 4-4-1-1 without it. Wide midfielders hold the touchline — right for a game decided by width."
+        },
+        {
+          "k": "Build-up",
+          "v": "Balanced <span class=\"m\" style=\"font-size:24px\">(this match's numbers say Short Passing)</span>",
+          "why": "The numbers say Short Passing, but the 13′ and 35′ goals were short build-up caught by a high block. Against a high press, Balanced is safer (grade D · community wisdom)."
+        },
+        {
+          "k": "Defensive approach",
+          "v": "Balanced",
+          "why": "PPDA 14.3 → 5.3. The 1st-half problem was line height, not approach."
+        },
+        {
+          "k": "Line height",
+          "v": "52 <span class=\"m\" style=\"font-size:24px\">(56 in this match)</span>",
+          "why": "Pressing worked at defending height 67. Team press does nothing in your own third (EA official · grade A) — push the line up to press."
+        },
+        {
+          "k": "Watch out",
+          "v": "Switching tactics mid-game",
+          "why": "EA-confirmed positioning bug (grade A) — after a half-time preset swap, check positions."
+        }
+      ],
+      "src": "Game evidence: EA pitch notes · Q&A · grade A = EA official · D = community wisdom"
+    },
+    {
+      "type": "roles_auto",
+      "pitch_only": true,
+      "kicker": "FC27 player roles",
+      "title": "How to set up<br>each player"
+    },
+    {
+      "type": "rows",
+      "kicker": "FC27 · Chasing-the-game preset (to test)",
+      "title": "When they sit deep:<br><span class=\"y\">two wingers + one stays</span>",
+      "rows": [
+        {
+          "k": "LM",
+          "v": "Winger / Attack <span class=\"m\" style=\"font-size:24px\">← plan: Inside Forward</span>",
+          "why": "When behind, go to the touchline. Mbaye fit 0.86 · 17 links from Maatsen · 84′ assist."
+        },
+        {
+          "k": "RM",
+          "v": "Winger / Attack <span class=\"m\" style=\"font-size:24px\">(same role · new player)</span>",
+          "why": "Same role, a real winger (Alysson) — the 79′ 1v1 goal."
+        },
+        {
+          "k": "RB",
+          "v": "Attacking Wingback / Support <span class=\"m\" style=\"font-size:24px\">← plan: Wingback / Balanced</span>",
+          "why": "Top fit after Harwood-Bellis moved to RB (0.80) — the right-side outlet."
+        },
+        {
+          "k": "RDM",
+          "v": "Holding / Defend — keep",
+          "why": "If both full-backs go, one pivot stays — the lesson of the 35′ goal."
+        },
+        {
+          "k": "Line height",
+          "v": "52 → 60s",
+          "why": "Defending height 67 · PPDA 3.5 at 60–75′. Only vs a low block — else risk a 42′-style goal in behind."
+        }
+      ],
+      "note": "⚠️ One match · opponent in a low block — a test candidate, not a new plan"
+    }
+  ]
+}

@@ -275,6 +275,7 @@ G12가 누락·원문 경로·UI 연결을 검사한다(초안도 선수 행이 
 | ③ 렌더 | `python3 scripts/social_cards.py --report <id>` → 카드 PNG · 형태/흐름 애니(GIF·MP4) · 릴스 · gallery.html · caption.md |
 | ④ 확인 | 카드를 한 장씩 넘기며 넘침·겹침을 본다 — 사이트 경기 분석 화면 「경기 해설 캐러셀」(launch.json `site-nocache` · 인스타식 뷰어 `site/assets/ig-carousel.js`) |
 | ⑤ 영문판 | `content.en.json`을 한국어판에서 추려 쓰고 `python3 scripts/social_cards.py --report <id> --lang en` → `<리포트 파일명>/en/`(카드 PNG · 릴스 · caption.md) — 아래 「영문판」 |
+| ⓪ 빠른판(D+1) | ⭐ **경기 다음 날 수집 회차가 먼저 만든다**(2026-12-08 사용자 「계정 키우기 1번 진행」 — 관심은 경기 뒤 하루이틀이 가장 높다). `content.quick.en.json`(영문 **8장 이하** · 표지 · 한눈에 · 실점 · 전술 변화(형태) · 득점 · FC27 설정 · 선수 역할 그림(`pitch_only`) · 프리셋) → `python3 scripts/social_cards.py --report <id> --quick` → `<리포트 파일명>/quick/`(카드 · 릴스 · caption.md). 인터뷰·경기 특화·선수 「왜」는 요구하지 않는다(D+4 심층판 몫). 카드 머리에 심층판 번호(「6 ·」)를 붙이지 않고 표지 「Swipe →」는 빠른판 카드만 · 캡션 끝에 「Full breakdown later this week」. 예시: 팰리스전 `content.quick.en.json` |
 | ⑥ 게시 | ⛔ 예약 회차는 올리지 않는다 — 렌더까지만 하고 종료 보고에 「인스타 게시 대기」로 올린다. 게시는 사용자 승인 뒤 대화 세션이 한다 |
 
 - **숫자는 스크립트가 채운다**: 선수 역할(경기 처방 ↔ 시즌 슬롯 정본 · 판정 같음/무결정/다름) · 흐름 그래프(구간 수비 높이) · 팀 히트맵·패스맵(전반/후반 · WhoScored JSON → `core.whoscored.team_touch_cells`·`pass_network`).

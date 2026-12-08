@@ -39,6 +39,7 @@ CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 TEMPLATE = ROOT / "scripts/social/template.html"
 LANG = "ko"   # --lang en = 인스타용 영문판(content.en.json → <slug>/en/) · 2026-12-08 사용자 「컨텐츠는 2벌 — 내가 보는 한국어와 인스타용 영문」
 EN_MAX_CARDS = 20   # 인스타 캐러셀 한 게시물 상한 — 영문판은 게시물 하나로 올린다
+QUICK_MAX_CARDS = 8   # --quick = 경기 다음 날 빠른판(영문 · content.quick.en.json → <slug>/quick/) — 관심이 가장 높을 때 먼저 올린다(2026-12-08 사용자 「1번 진행」)
 PEOPLE = ROOT / "scripts/social/people.json"   # 인터뷰 카드 인물 일러스트 사양
 SITE_MIRROR = Path("/private/tmp/tactics-preview/site/social")
 FPS = 12
@@ -302,9 +303,10 @@ def main():
     ap.add_argument("--scaffold", action="store_true")
     ap.add_argument("--no-anim", action="store_true")
     ap.add_argument("--lang", choices=("ko", "en"), default="ko", help="en = 인스타용 영문판(content.en.json → <slug>/en/ · 카드 20장 이하)")
+    ap.add_argument("--quick", action="store_true", help="경기 다음 날 빠른판(영문 · content.quick.en.json → <slug>/quick/ · 카드 8장 이하 · 인터뷰·특화·「왜」 요구 없음)")
     a = ap.parse_args()
     global LANG
-    LANG = a.lang
+    LANG = "en" if a.quick else a.lang
 
     con = connect_db(DB)
     db = load_db(con, a.report)
@@ -315,7 +317,13 @@ def main():
     if a.scaffold:
         return scaffold(db, out, a.report)
 
-    if LANG == "en":
+    if a.quick:
+        src = out / "content.quick.en.json"
+        if not src.exists():
+            sys.exit(f"⛔ {src.relative_to(ROOT)} 없음 — 경기 다음 날 빠른판(영문 {QUICK_MAX_CARDS}장 이하: 표지 · 한눈에 · 형태/흐름 · 득점/실점 · FC27 설정 · 선수 역할 그림)을 쓴다")
+        out = out / "quick"
+        out.mkdir(exist_ok=True)
+    elif LANG == "en":
         src = out / "content.en.json"
         if not src.exists():
             sys.exit(f"⛔ {src.relative_to(ROOT)} 없음 — 한국어판 content.json을 바탕으로 인스타용 영문판을 쓴다(카드 {EN_MAX_CARDS}장 이하 · 인용은 orig만)")
@@ -330,12 +338,14 @@ def main():
     if left or miss:
         sys.exit("⛔ 렌더 거부 — " + (f"TODO {len(left)}칸: {', '.join(left[:8])} " if left else "")
                  + (f"· 역할 「왜」 없는 선수 {len(miss)}명: {', '.join(miss)}" if miss else ""))
+    if a.quick and len(content["cards"]) > QUICK_MAX_CARDS:
+        sys.exit(f"⛔ 빠른판 카드 {len(content['cards'])}장 — {QUICK_MAX_CARDS}장 이하로(심층은 D+4 영문판이 맡는다)")
     if not any(c["type"] == "roles_auto" for c in content["cards"]):
         sys.exit("⛔ roles_auto 카드가 없다 — 선수 역할·이유 카드는 빠질 수 없다(2026-12-08 사용자 지시)")
     # ⭐ 경기 특화 카드(2026-12-08 사용자 지시 「기본적인 템플릿이나 구성은 가져가더라도 해당 경기마다 좀 더 보완하거나
     #    제공할 컨텐츠가 있다면 경기에 맞게 제공」) — 기본 구성만 복사한 캐러셀은 렌더하지 않는다.
     sp = [c for c in content["cards"] if c.get("match_special")]
-    if not sp or not all(c.get("special_why") for c in sp):
+    if not a.quick and not sp or not all(c.get("special_why") for c in sp):
         sys.exit("⛔ 경기 특화 카드가 없다 — 이 경기만의 이야기(결정적 선수·장면·상대 특성·이적 신입 등)를 담은 카드에 "
                  "\"match_special\": true와 \"special_why\": \"왜 이 경기에 필요한가\"를 붙여 1장 이상 넣는다")
 
@@ -349,7 +359,7 @@ def main():
                 sys.exit(f"⛔ {ph.name} — 사진에는 photo_credit(촬영자 · 라이선스)이 있어야 한다")
             p["photo_uri"] = "data:image/jpeg;base64," + base64.b64encode(ph.read_bytes()).decode()
     qs = [c for c in content["cards"] if c["type"] == "quote"]
-    if not qs:
+    if not qs and not a.quick:   # 빠른판은 회견이 아직 덜 모였을 수 있다 — 있으면 같은 검사
         sys.exit("⛔ 인터뷰 카드(type quote)가 없다 — 경기 전·후 회견에서 감독(양 팀) 발언을 1장 이상 넣는다")
     for c in qs:
         if c.get("person") not in people:
@@ -380,7 +390,7 @@ def main():
 
     vids = []
     if not a.no_anim:
-        tmp = Path("/private/tmp/tactics-social-frames") / (slug + ("-en" if LANG == "en" else ""))
+        tmp = Path("/private/tmp/tactics-social-frames") / (slug + ("-quick" if a.quick else "-en" if LANG == "en" else ""))
         shutil.rmtree(tmp, ignore_errors=True)
         if data.get("shapes") and data.get("morph"):
             anim(html, out, "anim-shape", "morph", tmp)
@@ -423,7 +433,7 @@ def main():
 
     # 사이트 미러(site-nocache 서버)에 바로 얹는다 — 경기 분석 화면 「경기 해설 캐러셀」이 social/<slug>/를 읽는다(export.py·serve.py도 같은 복사)
     if SITE_MIRROR.parent.is_dir():
-        dst = SITE_MIRROR / slug / ("en" if LANG == "en" else "")
+        dst = SITE_MIRROR / slug / ("quick" if a.quick else "en" if LANG == "en" else "")
         shutil.rmtree(dst, ignore_errors=True)
         shutil.copytree(out, dst)
         print(f"✅ 사이트 미러 → {dst} · 확인: 경기 분석 화면(site-nocache) 또는 /social/{slug}/gallery.html")
