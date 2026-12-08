@@ -364,14 +364,15 @@ def main():
 
     # 갤러리 = 인스타식 뷰어(site/assets/ig-carousel.js — 경기 분석 화면과 같은 모듈). 사이트 미러의 site/social/<slug>/에서 열린다.
     LBL = {"anim-shape": "형태 변화", "anim-flow": "흐름 그래프"}
-    anims = [dict(src=p.name, label=LBL.get(p.stem, p.stem)) for p in sorted(out.glob("anim-*.gif"))]   # --no-anim이어도 있는 파일은 싣는다
+    anims = [dict(src=(p.with_suffix(".mp4") if p.with_suffix(".mp4").exists() else p).name, label=LBL.get(p.stem, p.stem))
+             for p in sorted(out.glob("anim-*.gif"))]   # --no-anim이어도 있는 파일은 싣는다 · MP4가 있으면 영상으로(크게 보기 자동 재생)
     opts = dict(slides=[f"slide-{k:02d}.png" for k in range(1, n + 1)], title=content.get("brand") or "tactics 매치 해설",
                 sub=f"{db['date']} · {db['opp']}", caption=content.get("caption"),
                 reel="reel-4x5.mp4" if (out / "reel-4x5.mp4").exists() else None, anims=anims)
     (out / "gallery.html").write_text(
         "<!doctype html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"
         f"<title>{slug}</title></head><body style='margin:0;background:#fafafa;padding:16px'><div id='m'></div>"
-        "<script type='module'>import { mountIgCarousel } from '../../assets/ig-carousel.js?v=20261208c';"
+        "<script type='module'>import { mountIgCarousel } from '../../assets/ig-carousel.js?v=20261208d';"
         f"mountIgCarousel(document.getElementById('m'), {json.dumps(opts, ensure_ascii=False)});</script></body></html>")
     (out / "caption.md").write_text(f"# 인스타 캡션 — {slug}\n\n{content['caption']}\n\n"
                                     f"> 카드 {n}장(1080×1350) · 릴스 reel-4x5.mp4 · 그림은 전부 자체 도식(중계 화면·로고·사진 없음)\n")

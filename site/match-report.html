@@ -59,7 +59,7 @@ import { roleLabel, mountRawToggle } from './assets/labels.js';
 import { renderMatchViz, renderMomentum, playerRows } from './assets/matchviz.js?v=20261026-say';
 import { prose } from './assets/prose.js';
 import { renderVideoList } from './assets/videos.js?v=20261028';
-import { mountIgCarousel } from './assets/ig-carousel.js?v=20261208c';
+import { mountIgCarousel } from './assets/ig-carousel.js?v=20261208d';
 
 const { team, regime } = await mountHeader('match-report.html');
 /* 영상 인덱스 — match_videos export(2026-09-15). 없으면 패널을 숨긴다(구버전 데이터 호환). */
@@ -325,14 +325,14 @@ function renderSocial(r){
   const el = document.getElementById('socialPanel'), s = r.social;
   el.hidden = !s;
   if (!s) return;
-  el.innerHTML = `<h2>경기 해설 캐러셀 <small class="dim">— ${s.n}장 · 옆으로 넘기기(스와이프 · ‹ › · ←/→) · 카드를 누르면 크게</small></h2><div id="igMount"></div>
+  el.innerHTML = `<h2>경기 해설 캐러셀 <small class="dim">— ${s.n}장 · 옆으로 넘기기(스와이프 · ‹ › · ←/→) · 카드를 누르면 크게 · 위 영상 3개를 먼저</small></h2><div id="igMount"></div>
     <p class="dim" style="font-size:12px;margin-top:8px;text-align:center"><a href="${s.dir}gallery.html" target="_blank" rel="noopener">새 창 갤러리</a> · 캡션 원문 <code>${esc(s.dir)}caption.md</code></p>`;
   const ANIM = {'anim-shape': '형태 변화', 'anim-flow': '흐름 그래프'};
   mountIgCarousel(document.getElementById('igMount'), {
     slides: Array.from({length: s.n}, (_, i) => `${s.dir}slide-${String(i + 1).padStart(2, '0')}.png`),
     title: 'tactics 매치 해설', sub: esc(`${r.date || ''} · ${r.opponent || ''}`.replace(/^ · | · $/g, '')),
     caption: s.caption, reel: s.reel ? `${s.dir}reel-4x5.mp4` : null,
-    anims: s.anims.map(a => ({src: `${s.dir}${a}.gif`, label: ANIM[a] || esc(a)})),
+    anims: s.anims.map(a => ({src: `${s.dir}${a}`, label: ANIM[a.replace(/\.\w+$/, '')] || esc(a)})),
   });
 }
 

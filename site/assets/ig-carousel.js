@@ -2,7 +2,10 @@
    쓰는 곳: 경기 분석 화면 「경기 해설 캐러셀」(match-report.html) · 캐러셀 갤러리(scripts/social_cards.py가 만드는 gallery.html).
    mountIgCarousel(el, {slides:[url…], caption, title, sub, reel, anims:[{src,label}]})
    - 피드: 가로 스와이프(scroll-snap) · ‹ › 버튼 · 점 · n/N · 키보드 ←/→(포커스 시) · 썸네일 줄로 바로 이동
-   - 크게 보기: 카드를 누르면 화면 가득 — 스와이프 · ‹ › · ←/→ · Esc/배경 클릭으로 닫기 */
+   - 크게 보기: 카드를 누르면 화면 가득 — 스와이프 · ‹ › · ←/→ · Esc/배경 클릭으로 닫기
+   - 영상(릴스 · 흐름 그래프 · 형태 변화)은 캐러셀 **위**에 먼저 — 누르면 화면 가득 자동 재생 · ‹ ›로 다음 영상
+     (2026-12-08 사용자 「릴스를 위쪽으로 … 눌렀을 때 화면이 커지면서 자동 재생 … 이 3개를 먼저보고 캐러셀을 보는게」)
+   src가 .mp4면 영상, 아니면 그림(GIF)으로 띄운다. */
 const CSS = `
 .igc{max-width:540px;margin:6px auto 0;background:#fff;border:1px solid #dbdbdb;border-radius:10px;overflow:hidden;color:#111;font-family:-apple-system,"Apple SD Gothic Neo",sans-serif}
 .igc-h{display:flex;align-items:center;gap:10px;padding:10px 12px}
@@ -22,8 +25,14 @@ const CSS = `
 .igc-th{display:flex;gap:6px;overflow-x:auto;padding:8px 12px 12px;border-top:1px solid #efefef}
 .igc-th img{height:72px;aspect-ratio:4/5;object-fit:cover;border-radius:4px;opacity:.55;cursor:pointer;border:2px solid transparent}
 .igc-th img.on{opacity:1;border-color:#0095f6}
-.igc-m{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px;padding:0 12px 12px}
-.igc-m video,.igc-m img{width:100%;border-radius:6px;display:block}.igc-m div{font-size:12px;color:#737373}
+.igc-m{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:0 12px 12px}
+.igc-mt{position:relative;cursor:zoom-in;border-radius:8px;overflow:hidden;background:#0f1220;aspect-ratio:4/5}
+.igc-mt video,.igc-mt img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.igc-mt b{position:absolute;left:0;right:0;bottom:0;padding:16px 8px 6px;background:linear-gradient(transparent,rgba(0,0,0,.75));color:#fff;font-size:12px;font-weight:600}
+.igc-mt i{position:absolute;top:6px;right:8px;color:#fff;font-style:normal;font-size:14px;text-shadow:0 1px 3px #000}
+.igc-mh{padding:0 12px 6px;font-size:12px;color:#737373}
+.igc-lb video,.igc-lb .igc-one{height:min(90vh,calc(92vw*1.25));aspect-ratio:4/5;max-width:92vw;object-fit:contain;background:#000;border-radius:6px}
+.igc-lbl{position:fixed;top:18px;left:0;right:0;text-align:center;color:#fff;font-size:14px}
 .igc-lb{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.92);display:flex;align-items:center;justify-content:center}
 .igc-lb .igc-w{height:min(94vh,calc(96vw*1.25));aspect-ratio:4/5;background:transparent}
 .igc-lb .igc-t img{cursor:default}
@@ -67,10 +76,50 @@ function lightbox(slides, start, onClose) {
   document.body.append(lb);
 }
 
+const isVid = src => /\.mp4($|\?)/.test(src);
+function mediaBox(items, start) {
+  const lb = h('div', 'igc-lb'), close = h('button', 'igc-close', '×'), lbl = h('div', 'igc-lbl');
+  const prev = h('button', 'igc-b igc-p', '‹'), next = h('button', 'igc-b igc-x', '›');
+  prev.style.position = next.style.position = 'fixed'; prev.style.left = '16px'; next.style.right = '16px';
+  close.setAttribute('aria-label', '닫기'); prev.setAttribute('aria-label', '이전 영상'); next.setAttribute('aria-label', '다음 영상');
+  let cur = 0, media = null;
+  const show = i => {
+    cur = (i + items.length) % items.length; const it = items[cur];
+    const m = isVid(it.src) ? Object.assign(h('video'), { src: it.src, autoplay: true, muted: true, loop: true, playsInline: true, controls: true })
+                            : Object.assign(h('img', 'igc-one'), { src: it.src, alt: it.label });
+    if (media) media.replaceWith(m); else lb.append(m);
+    media = m; if (m.play) m.play().catch(() => {});
+    lbl.textContent = `${it.label} · ${cur + 1}/${items.length}`;
+    prev.hidden = next.hidden = items.length < 2;
+  };
+  const done = () => { document.removeEventListener('keydown', key); lb.remove(); document.body.style.overflow = ''; };
+  const key = e => { if (e.key === 'Escape') done(); if (e.key === 'ArrowRight') show(cur + 1); if (e.key === 'ArrowLeft') show(cur - 1); };
+  close.onclick = done; lb.onclick = e => { if (e.target === lb) done(); };
+  prev.onclick = e => { e.stopPropagation(); show(cur - 1); }; next.onclick = e => { e.stopPropagation(); show(cur + 1); };
+  lb.append(lbl, prev, next, close);
+  document.addEventListener('keydown', key);
+  document.body.style.overflow = 'hidden';
+  document.body.append(lb);
+  show(start);
+}
+
 export function mountIgCarousel(el, o) {
   if (!styled) { document.head.append(h('style', null, CSS)); styled = true; }
   const box = h('div', 'igc'), slides = o.slides;
   box.append(h('div', 'igc-h', `<div class="igc-av">TL</div><div><div class="igc-n">${o.title || 'tactics 매치 해설'}</div><div class="igc-s">${o.sub || ''}</div></div>`));
+  const media = [...(o.reel ? [{ src: o.reel, label: '릴스' }] : []), ...(o.anims || [])];
+  if (media.length) {                       // 영상 먼저 — 캐러셀보다 위
+    box.append(h('div', 'igc-mh', '먼저 보기 · 누르면 크게 자동 재생'));
+    const m = h('div', 'igc-m');
+    media.forEach((it, i) => {
+      const t = h('div', 'igc-mt');
+      t.append(isVid(it.src) ? Object.assign(h('video'), { src: it.src, autoplay: true, muted: true, loop: true, playsInline: true, preload: 'metadata' })
+                             : Object.assign(h('img'), { src: it.src, alt: it.label }), h('i', null, '▶'), h('b', null, it.label));
+      t.onclick = () => mediaBox(media, i);
+      m.append(t);
+    });
+    box.append(m);
+  }
   const dots = h('div', 'igc-d'), thumbs = h('div', 'igc-th');
   const sync = i => {
     dots.querySelectorAll('i').forEach((d, k) => d.classList.toggle('on', k === i));
@@ -90,12 +139,6 @@ export function mountIgCarousel(el, o) {
     box.append(cap);
   }
   box.append(thumbs);
-  if (o.reel || (o.anims || []).length) {
-    const m = h('div', 'igc-m');
-    if (o.reel) m.append(h('div', null, `<video src="${o.reel}" controls muted playsinline></video><div>릴스</div>`));
-    (o.anims || []).forEach(a => m.append(h('div', null, `<img src="${a.src}" alt="${a.label}"><div>${a.label}</div></div>`)));
-    box.append(m);
-  }
   el.replaceChildren(box);
   return tr;
 }
