@@ -574,3 +574,212 @@
 - 시도한 검색어: 유튜브(업로드 = 이번 주) 「aston villa crystal palace 3-3」 · 「aston villa crystal palace tactical analysis」 · 「crystal palace aston villa reaction」 · 「emery crystal palace press conference」 · 「thomas frank aston villa press conference」 · 「aston villa palace player ratings」 · 「aston villa PSG press conference emery」 / 웹 「Aston Villa Crystal Palace 3-3 Emery Harwood-Bellis midfield analysis」 · 「Emery press conference PSG … Kamara Mings」 · 「Goretzka Aston Villa Crystal Palace 3:3 Emery Mittelfeld」 · 「鈴木彩艶 パレス 3-3 失点 アストン・ヴィラ 評価」 · 「Tanswell The Athletic Emery … subdued」.
 
 출처(D+2): YouTube VtBDl5cLkzw · jVFnxq0VwdA · G6FlC1HYRfs · Y5pdQUy1P7k · vvDh4wFGeSU · _5Imn1t4qEA · 9BN9rgDFGNg · 8f7Qkj7M6AE · fnPpx1Mszeg · NP-ZK3MPogg(reports/transcripts/ · 9BN9rgDFGNg·NP-ZK3MPogg 외 auto-caption) · Football Insider https://www.footballinsider247.com/aston-villa/23-line-breaking-passes-harwood-bellis-has-just-changed-the-conversation-at-aston-villa · Talk Villa https://talkvilla.substack.com/p/villa-fight-back-to-snatch-draw-in · Aston Villa News and Views https://www.astonvillanewsandviews.co.uk/aston-villa-3-3-crystal-palace-remarkable-comeback-and-a-case-for-3-5-2/ · SPORT1 https://www.sport1.de/news/internationaler-fussball/premier-league/2026/12/leon-goretzka-treibt-aston-villa-nach-spaetem-33-an · FOOTBALL ZONE https://www.football-zone.net/archives/689163 · AVillaFan https://www.avillafan.com/41501/how-aston-villa-pushed-it-in-crystal-palace-draw/ · WS 1983857 events(reports/match-watch/data/2026-12-05-avl-ws-1983857.json)
+
+## D+3 추적 (2026-12-08)
+
+### 결론 먼저
+
+- **뒤집힌 판정 0 · 잠정 판정 5건 새 행(D3)** — H6 윙어 활용 **부분**(「점진 투입 설계」 쪽 근거 증가) · H17 RB 하우드-벨리스 vs 캐시 **부분**(이 경기 지표는 하우드-벨리스, 단 조건 차이) · H5 맥긴 · H6a 알리송-캐시 · H12 고레츠카는 **판정 불가 유지**(다음 조건 명기). 최종은 D+4.
+- **매체 평점 5곳 × 16명 = 78행 적재**(새 표 · migration 144) — 페이지 재열람 값이 대화 수집값과 **전부 일치**. 기자 평점 ↔ SofaScore 괴리가 큰 셋은 캐시(−1.7) · 만잠비(−1.8) · 하우드-벨리스(−1.4) — 기자는 「실점 책임」, SofaScore는 「행동 집계」를 매겼다.
+- **상대 팀 수집을 빌라 수준으로 채웠다** — 팰리스 16명 FotMob 스탯 + 역할 + 분석 · 프랑크 전술 5칸 · 상대 크로스·경합 빈칸 · 팰리스 쪽 필수 3채널 전사.
+- **「하우드-벨리스가 소유 시 3백으로 내려갔다」(The Villaverse) 서술은 WS로 기각** — 전반 자기 진영 깊은 터치 3/39. 에버턴전 후반 구조를 옮겨 적은 것으로 보인다.
+- **상대 쪽 절반**: 빌라의 후반 3골은 빌라 변화(윙어·템포)와 **팰리스 77~78′ 3명 동시 교체**(피노·마테타·칠웰 아웃)가 겹친 결과 — 칼릴리 투입 2분 뒤 79′ 알리송 골이 그의 구역에서 시작.
+- **PSG전 사전 회견(12-07)에 팰리스전 직접 언급 없음** — 음바예 「50%」 발언만 H6 근거로 썼다.
+
+### 영상 전수 확인
+
+**빌라 필수 3채널(12-05 이후 · 동영상·쇼츠·라이브 탭 · 제목으로 거르지 않음)**
+
+| 채널 | D+2 이후 새 영상 | 판정 |
+|---|---|---|
+| UTV | **ZP-Iw8e7zcg**(12-07 · PSG 프리뷰 45분) | 전사 · **관련** — 앞 16분 팰리스전 회고 |
+| The Villans | 없음(최신 G6FlC1HYRfs · D+2 전사) · 쇼츠 최신 BTp1ufQOV-I = 11-26 | 확인 · 새 영상 없음 |
+| 1874 | **oZo9RAr86n0**(12-07 · PSG 프리뷰 23분) · 14iZWLN0kIY(PSG전 반응 라이브 — **예정 · 아직 미방송**) | oZo9 전사 · 관련 대목 3 / 14iZ는 D+4에서 확인(PSG전 반응이라 팰리스 대목 있을 때만) |
+
+- UTV 쇼츠 최신은 jVFnxq0VwdA(D+2 전사) · UTV 라이브 탭 최신은 11-29 — 새 것 없음.
+
+**팰리스 쪽 필수 3채널(런북 §2-3 · 이번 경기에서 고름)**
+
+| 채널 | 고른 이유 | 12-05 이후 | 판정 |
+|---|---|---|---|
+| Back of The Nest(팬) | 팰리스 팬 채널 중 구독자 최대 · 경기마다 반응+평점 두 편 | 8f7Qkj7M6AE(D+2 전사) · **F8KrLZK4ggU**(경기 반응 59분) · 쇼츠 최신 11-29 | 전사 · **핵심**(아래) |
+| Palace to the Core(팬) | 경기 반응을 매 경기 올리는 팬 팟캐스트 | **tvDkT1HQke8**(9분) · 쇼츠·라이브 대상 없음 | 전사 · 관련 |
+| EVERY TOUCH(전술 분석 대체) | 팰리스 전담 전술 채널이 없다 → **상대 선수(가마다) 모국어권 전체 터치 해설** 채널로 대체 | **jDlN5lyJkLE**(12-05 · 가마다·스즈키 전 터치) | 전사(영어 내레이션 auto-caption) · 13′ 서술 1건 기각 |
+
+- 목록만 확인(전사 안 함): Let's Talk Palace wLq8iByqnYg(12-07 「A HORRIBLE Week」 33분 — 팬 감상 · 필수 채널 아님) · The Holy Trinity X6ELCMj8vVA · The Terrace View mJp_9aWDwz8 · Match Intelligence yumYRdnavW8.
+- 이번 경기 영상 행 전부에 관점(side)을 채웠다 — 빌라 채널 v 14 · 팰리스 o 7 · 방송·중립 n 3(프랑크 회견을 올린 FOOTBALL REACTION은 중립 채널이라 n).
+- 자막 경로: 앱 브라우저(뮤트 · 자막 켠 뒤 즉시 정지)에서 자막 응답을 받아 전사 · 끝나고 탭 닫음.
+
+### 새 자료
+
+| 자료 | 언어 · 날짜 | 핵심(원문 → 번역) | 쓰인 곳 |
+|---|---|---|---|
+| UTV ZP-Iw8e7zcg | 영어 · 12-07 · auto-caption | 「I think he did that because Kamara had pain」(카마라가 통증이 있어서 그렇게 한 것) · 「before Everton Harwood-Bellis had never played in midfield in his career」(에버턴전 전까지 하우드-벨리스는 커리어에서 미드필드를 뛴 적이 없다) · 「The whole first half he was sat down」(전반 내내 그는 앉아 있었다) | H2 · H20 · 쟁점 #86 |
+| 1874 oZo9RAr86n0 | 영어 · 12-07 · auto-caption | 「He was rested for this game in mind, I'm sure.」(이 경기를 염두에 두고 쉬었을 거라고 확신한다 — 카마라) · 「Villa didn't give away a corner against Crystal Palace」(빌라는 팰리스에 코너를 하나도 안 줬다) | H3 · 쟁점 #29 |
+| Back of The Nest F8KrLZK4ggU | 영어 · 12-06 · auto-caption | 「the triple substitution it was too much」(3명 동시 교체는 너무 과했다) · 「Back five seemed more comfortable.」(백5가 더 편해 보였다) · 「Wharton next to Kamada is a good combination」(워튼 옆 가마다는 좋은 조합) | H10 · H19 · 상대 전술 |
+| Palace to the Core tvDkT1HQke8 | 영어 · 12-06 · auto-caption | 「be compact, absorb pressure and then counter」(촘촘하게, 압박 흡수 후 역습) · 「We were quite narrow at times」(우리는 때때로 꽤 좁았다) · 「They were also harrying us on the ball a little bit more in the second half」(후반엔 공을 가진 우리를 더 몰아붙였다) | H6 · H7 · 쟁점 #59 |
+| EVERY TOUCH jDlN5lyJkLE | 영어 내레이션 · 12-05 · auto-caption | 가마다 = 「defensive midfielder alongside Wharton」(워튼 옆 수비형 미드필더) · 「Kamada stops Gomez's dribble with a tackle.」(가마다가 태클로 고메스 드리블을 막았다) | 상대 선수 · H3 |
+| The Villaverse(Substack) | 영어 · 12-07 | 「he dropped in and formed a back 3」(내려가 3백을 만들었다) → **WS 기각**(obs#1206) | H2 |
+| Sonny Kelland(Substack) | 영어 · 12-07 | 「Taylor Harwood-Bellis shifted out to right-back, John McGinn replaced him in the middle of midfield」(하우드-벨리스는 RB로, 맥긴이 중원 가운데로) — WS 일치 · 「A last-gasp corner kick made its way to Ibrahim Mbaye who was left in space at the back post.」(마지막 코너가 반대편 포스트에 비어 있던 음바예에게 갔다) | H5 · H17 · 세트피스 |
+| Bardell(Roundtable · Yahoo) 2편 | 영어 · 12-07 | 「Villa's midfield actually looks less convincing」(빌라 중원은 오히려 덜 믿음직해 보인다) · 「genuine wide players available to him gives Villa something different」(진짜 측면 자원이 빌라에 다른 무언가를 준다) | H3 · H6 |
+| 빌라 공식 PSG 사전 회견 | 영어 · 12-07 | 「He has huge speed, and he can play in both sides – right side, left side.」(엄청난 스피드, 오른쪽·왼쪽 양쪽 가능) · 「how we can get the best of him, is 50% now」(그의 최대치를 끌어낸 정도는 지금 50%) — 음바예 · 팰리스전 직접 언급 없음 | H6 |
+| Playmaker Brasil | 포르투갈어 · 12-07 | 「Insatisfeito com o desempenho, Emery colocou Alysson e Ibrahim Mbaye em campo na volta do intervalo.」(경기력에 불만족한 에메리는 하프타임 뒤 알리송과 음바예를 투입했다) · 「Mbaye avançou pelo lado esquerdo e cruzou para Brian Madjo」(음바예가 왼쪽으로 전진해 마조에게 크로스했다) | H7 · H16b |
+| southlondon.co.uk | 영어 · 12-07 | 프랑크 회견 재인용뿐 — 「Did you like the spirit for the first 94 minutes?」(94분까지의 정신력은 마음에 들었나?) | 상대 감독 |
+| Aston Villa News(템플릿형 의심) | 영어 · 12-07 | 고레츠카 「took two shots and made four line-breaking passes」(슈팅 2 · 라인 브레이킹 패스 4) | H12(보조) |
+
+### 매체 선수 평점 (10점 만점 · 페이지 재열람 검산 · 새 표 `match_media_ratings`)
+
+| 선수 | Yahoo/4th | MOMS | False9 | Dave | SNA | **평균** | SofaScore | 괴리 |
+|---|---|---|---|---|---|---|---|---|
+| 음바예 | 8.5 | 8 | 8 | 9 | 7.5 | **8.2** | 8.7 | −0.5 |
+| 알리송 | 7.5 | 7.5 | 8 | 8 | 6.5 | **7.5** | 7.8 | −0.3 |
+| 마조 | 7 | 7 | 7 | 8 | 6.5 | **7.1** | 7.4 | −0.3 |
+| 부엔디아 | 7 | 6.5 | 7 | 7 | 4.5 | **6.4** | 6.3 | +0.1 |
+| 맥긴 | 6.5 | 6 | 6 | 7 | 5 | **6.1** | 6.9 | −0.8 |
+| 바클리 | — | 6 | 6 | 6 | — | **6.0** | 6.9 | −0.9 |
+| 하우드-벨리스 | 6.5 | 6 | 5 | 7 | 5 | **5.9** | 7.3 | **−1.4** |
+| 고레츠카 | 6.5 | 6 | 6 | 6 | 4.5 | **5.8** | 6.7 | −0.9 |
+| 토레스 | 6 | 5 | 5 | 6 | 5 | **5.4** | 6.2 | −0.8 |
+| 린델뢰프 | 6 | 6 | 5 | 5 | 4.5 | **5.3** | 6.3 | −1.0 |
+| 스즈키 | 5.5 | 5 | 6 | 5 | 4.5 | **5.2** | 5.4 | −0.2 |
+| 마트센 | 6.5 | 5 | 5 | 5 | 4 | **5.1** | 5.7 | −0.6 |
+| 잭슨 | 5.5 | 5 | 5 | 5 | 5 | **5.1** | 6.5 | −1.4 |
+| 캐시 | 6 | 5 | 4 | 5 | 4.5 | **4.9** | 6.6 | **−1.7** |
+| 만잠비 | 6 | 4 | 4 | 6 | 4.5 | **4.9** | 6.7 | **−1.8** |
+| 고메스 | 5.5 | 4 | 5 | 5 | 4.5 | **4.8** | 5.8 | −1.0 |
+
+- **검산 결과**: 16명 × 5곳 전부 대화 수집값과 같다(차이 0). 바클리는 Yahoo·SNA 미평가(SNA: 20분 미만). Tips.gg는 여전히 403 — 검색 요약(음바예 8.83 · 알리송 7.82)만 있어 적재하지 않음. 페이지 표기는 「Brian Madjo」(마조) — 우리 DB 이름과 같다.
+- **괴리 큰 셋 해석**:
+  - **만잠비(−1.8)** — SofaScore는 경합 승리(SNA 「won seven of nine duels」(경합 9번 중 7번 승리))를 셌고, 기자는 관여 부족을 매겼다: False9 「Barely involved for 45 minutes and the first one Emery changed」(45분 동안 거의 관여 못 했고 에메리가 가장 먼저 바꾼 선수).
+  - **캐시(−1.7)** — 13′ 실책이 갈랐다: MOMS 「his sloppiness led to Palace's first goal」(그의 엉성함이 팰리스 첫 골로 이어졌다) vs Yahoo 「made two key chances going forward」(전진해 기회 두 번을 만들었다).
+  - **하우드-벨리스(−1.4)** — 패스 지표(SofaScore 7.3)와 스크리닝 평가가 갈렸다: False9 「Kept his place after Everton, didn't screen the back four」(에버턴전에 이어 자리를 지켰지만 포백 앞을 가려 주지 못했다) — H2 의문과 같은 방향.
+- ⚠️ Dave.sport 「Credited with the assist for Alysson’s goal that started the comeback.」(추격을 시작한 알리송 골의 도움으로 기록됐다)는 **D+2가 WS로 기각한 서술**이다(79′는 팀버 블록 뒤 루즈볼 · 다른 4곳도 도움 없음). 평점 값(7)은 그대로 적재하고 이 사실을 그 행의 note에 함께 적었다.
+- 동점골 시각 표기가 매체마다 다르다(False9 95′ · MOMS 96′ · SNA 90+5′) — 우리 기준은 SofaScore 90+5′.
+
+### 빌라 vs 팰리스 — 나란히
+
+**팀 합계**
+
+| 지표 | 빌라 | 팰리스 | 출처 |
+|---|---|---|---|
+| 점유 | 68% | 32% | SofaScore |
+| xG(오픈플레이) | 1.96 (1.11) | 0.62 (0.62) | FotMob |
+| 슈팅(유효) | 22 (7) | 5 (4) | SofaScore |
+| 크로스(성공) | 30 (7) | **4 (1)** ← 이번 회차 채움 | SofaScore |
+| 경합 승률 | 51% | **49%** ← 이번 회차 채움 | SofaScore |
+| 공중볼 | 7/16 | 9/16 | SofaScore |
+| 클리어 | 7 | 38 | SofaScore |
+| 수비 액션 평균 높이 | 48.1 | 28.3 | WhoScored |
+| PPDA(전반 · 후반) | 14.33 · 5.26 | 25.71 · 20.75 | WhoScored |
+| 활동량 | 115.9km | 119.2km | SofaScore |
+| 스프린트 | 71 | 87 | SofaScore |
+
+**구간별 — 누가 공을 가졌고 누가 내려앉았나**
+
+| 구간 | 빌라 수비 높이 | 팰리스 수비 높이 | 팰리스 자기 진영 패스 성공 | 흐름 |
+|---|---|---|---|---|
+| 0–30′ | 36.8~42.8 | 39.6~40.5 | 80~86% | 팰리스 3백+GK가 빌라 1차 압박을 쉽게 넘음 · 13′ 실점 |
+| 30–45′ | 26.8~51.7 | 38~42 | 40~57% | 팰리스 전환 2골(35′·42′) |
+| 46–60′ | 46.6 | **26.2** | 75% | 빌라 윙어 2명 · 팰리스 5-4-1로 내려앉음 |
+| 60–75′ | **67.2** | **20.1** | 53% | 빌라 PPDA 3.5 · 팰리스 걷어내기(롱볼 성공 27%) |
+| 75′~ | 52.5~63.1 | 20.6~22.9 | 39~88% | 팰리스 77~78′ 3명 교체 → 79′·84′·90+5′ 실점 |
+
+**핵심 맞대결**
+
+| 맞대결 | 빌라 | 팰리스 | 결과 |
+|---|---|---|---|
+| 빌라 왼쪽 음바예(후반) vs 팰리스 RWB 밍게사 | 드리블 3/5 · 지상 경합 7/11 · 박스 터치 4 · 84′ 마조 골 크로스(WS) | 지상 경합 5/11 · **제쳐짐 4** · WS 경합 실패 4(팀 최다) | **음바예 승** — 후반 왼쪽 폭에서 1대1 |
+| 빌라 오른쪽 알리송(후반) vs 팰리스 LWB 칠웰 → 칼릴리(77′) | 박스 터치 **8** · 드리블 2/3 · 79′ 골 | 칠웰 경합 1/2 · 칼릴리 경합 2/6 · 제쳐짐 2 | **알리송 승** — 칼릴리 투입 2분 뒤 골 |
+| 팰리스 10번 피노(전반) vs 빌라 RB 캐시·RDM 하우드-벨리스 구역 | 캐시 13′ 실책 · 하우드-벨리스 세 실점 마지막 동작 관여 없음 | 피노 1골 1도움 · WS 전반 (56, 72) · 42′ 크로스 지점 = 빌라 오른쪽 하프스페이스 | **피노 승** — H2 「스크리닝」 의문의 상대 쪽 근거 |
+| 중원 고메스 vs 가마다·워튼 | 고메스 지상 경합 **3/13** · 제쳐짐 4 · 13′·35′ 마지막 경합 실패 | 가마다 6/9 · 패스 35/41 · 워튼 5/10(볼 뺏김 4) | **팰리스 승(전반)** — 후반엔 워튼이 압박 표적 |
+
+### 팰리스 선수(상대 16명 · 이번 회차 채움)
+
+| 선수 | 역할(실제) | 한 줄 |
+|---|---|---|
+| 헨더슨 | GK | 선방 4 · 막은 골 −1.06 · 26′·62′·63′ 큰 선방(H11) · 롱볼 6/24 |
+| 캉보 | LCB | 패스 47/51(팀 최다) · 후반 12 내려앉음 · 90+5′ 헤더 클리어 → 세컨볼 실점 |
+| 디사시 | CCB | 13′ 전진 가로채기 → 첫 골 도움 · 블록 4 · 84′ 마조 마크 지적(상대 팬) |
+| 리처즈 | RCB | 클리어 8 · 후반 음바예 쪽으로 끌려감 |
+| 밍게사 | RWB | 35′ 침투 전개 · 후반 음바예에게 제쳐짐 4 |
+| 칠웰 | LWB | 42′ 전환 연결 · 후반 알리송 담당 · 77′ 아웃 |
+| 가마다 | LCM | 활동량 12.1km(양 팀 최다) · 라인 브레이킹 8 · 경합 6/9 |
+| 워튼 | RCM | 패스 15/25 · 볼 뺏김 4 · 88′ 아웃 |
+| 피노 | LAM | **1골 1도움** · SofaScore 8.4 · 빌라 RB-RDM 사이 공략 |
+| 오소리오 | RAM | 리그 첫 선발 · 35′ 컷백 도움 · 스프린트 15 |
+| 마테타 | ST | **2골** · xGOT 1.08 > xG 0.52 · 터치 17 |
+| 맥닐(69′) · 칼릴리(77′) · 팀버(77′) · 스트란 라르센(78′) · 레르마(88′) | 교체 | 칼릴리 = 79′ 실점 구역 · 스트란 라르센 패스 0/2 → 공 지키기 실패 |
+
+- 프랑크 설계(전술 5칸)·선수별 분석 전문은 DB(리포트 #75 상대 칸 · 상대 선수 16행)에 적재.
+
+### 가설 재판정(D+3 · 잠정 — 최종 D+4)
+
+| 가설 | D+2 | **D+3** | 근거 · 다음 조건 |
+|---|---|---|---|
+| H2 하우드-벨리스 RDM | 부분 | 부분(행 없음) | 3백 하강 서술 기각(obs#1206) · False9 「didn't screen the back four」(포백 앞을 가려 주지 못했다) · 피노 전반 위치가 RB-RDM 사이 |
+| H5 맥긴 오른쪽 | 판정 불가 | **판정 불가**(새 행) | 시즌 선발 평점 RAM 6.93(n=15) vs 중앙 7.40(n=4) — 중앙 쪽이지만 표본 4 · D+4에서 역할 합산 점수로 비교 |
+| H6 에메리 윙어 활용 | 대기 | **부분**(새 행) | 에메리 「50% now」 · 음바예 교체 13/17 · 팰리스 전반 오픈 xG 0.05 → 후반 1.28 · obs#1207 |
+| H6a 알리송 RW 때 캐시 오버랩 | 판정 불가 | **판정 불가**(새 행) | 이 경기엔 두 선수가 함께 뛴 시간이 없다 → 동시 선발 경기에서 재판정 |
+| H12 고레츠카 | 대기 | **판정 불가**(새 행) | 30분 패스 16/16 · 최고 속도 31.2km/h — 하락 징후 없음 · 교체 위주라 구분 불가 → 선발 2경기 추가 시 피지컬 대조 |
+| H17 RB 하우드-벨리스 vs 캐시 | 대기 | **부분**(새 행) | 45분 대 45분: 하우드-벨리스 터치 55 · 패스 45/50 vs 캐시 40 · 27/33 + 13′ 실책 — 단 후반 저블록 조건 · obs#1208 |
+| H10 팰리스 저블록 | 일치 | 일치(행 없음) | 상대 팬 「Back five seemed more comfortable.」(백5가 더 편해 보였다) · 「absorb pressure and then counter」(압박 흡수 후 역습) |
+| H19 교체 3명 3골 | 일치 | 일치(행 없음) | 상대 쪽 절반 추가 — 팰리스 77~78′ 3명 교체 비판(obs#1210) |
+| H11 헨더슨 vs 결정력 | 부분 | 부분(행 없음) | 헨더슨 막은 골 −1.06(xGOT 1.94 받고 3실점) — 「선방」만으로 설명 안 됨 · 빌라 큰 기회 4번 중 3번 선방 |
+| H20 에메리 불만 | 일치 | 일치(행 없음) | UTV 「The whole first half he was sat down」(전반 내내 앉아 있었다) |
+
+- **당일 판정 정정 없음**(뒤집힌 판정 0).
+- **쟁점 #29(코너 블로커)**: 이 경기 팰리스 코너 **0** → 수비 표본 없음(1874 「Villa didn't give away a corner」(코너를 하나도 안 줬다)로 재확인). 재판정 구간(11-30 이후 3경기)은 에버턴·팰리스로 2/3 진행, 코너 수비 장면은 에버턴전에서만.
+
+### 선수 보강(H18 · 앞 회차가 못 닫은 몫)
+
+- **전원 공통**: 매체 평점 5곳(위 표)으로 16명 모두 외부 평가 1축이 생겼다.
+- **바클리(12분)**: 84′ 마조 골 전개의 출발점 — (72, 69) 볼 회수(WS). 매체 6.0 · SofaScore 6.9. 막판 RDM(H13 일치).
+- **잭슨(60분)**: 매체 5곳 모두 5~5.5(평균 5.1) — 가장 고르게 낮은 평가. SofaScore 6.5와 −1.4.
+- **토레스(90분)**: 35′ 칩 롱볼 실패(2실점 시작) · 84′ (72, 76)까지 올라가 득점 전개(WS) — 매체 평균 5.4.
+- **린델뢰프**: 매체 평균 5.3 · 62′ 헤더(헨더슨 선방).
+- **마트센(90분)**: 매체 평균 5.1(SNA 4) — 35′ 실점이 그의 뒤 공간 · 후반 음바예와 패스 28회 콤비(H16b).
+- **스즈키**: 매체 평균 5.2 · 막아야 할 골 대비 −1.48 · EVERY TOUCH의 13′ 「Suzuki's pass to Lindelof is intercepted by Cash」(스즈키의 린델뢰프 패스를 캐시가 가로챘다)는 WS와 다르다(캐시 패스 실패 → 디사시) — 서술 기각.
+- **고레츠카**: H12 위 표 · 「waved to his teammates to get back to the halfway line」(동료들에게 하프라인으로 돌아가라고 손짓했다 — 템플릿형 기사).
+
+### 다국어(불변규칙 10)
+
+| 언어 | 대상 | 결과 |
+|---|---|---|
+| 포르투갈어 | 알리송 | Playmaker Brasil(12-07) — 위 표 |
+| 덴마크어 | 프랑크 | 12-07 이후 0건 — 「Thomas Frank Crystal Palace Aston Villa 3-3 uafgjort」 · 「Thomas Frank … dommer tillægstid Villa」 · 「… Ekstra Bladet OR BT OR DR」 · 「… pressemøde december 2026」 · 걸린 것은 12-05~06 bold.dk·Tipsbladet(본문 미열람) |
+| 스페인어 | 에메리 PSG 회견 | 0건 — 「Emery rueda de prensa PSG Aston Villa Crystal Palace remontada」 · 「Emery PSG 'Crystal Palace' rueda de prensa Villa Park 7 diciembre」 |
+| 프랑스어 | 음바예 · 마테타 | 12-07 이후 0건 — 「Ibrahim Mbaye égalisation Crystal Palace」 · 「Mateta doublé Frank L'Équipe」(Foot Africa 403) |
+| 일본어 | 스즈키 · 가마다 | EVERY TOUCH 전사 · 기사는 12-06 것뿐(「鈴木彩艶 パレス 3-3 アストン・ヴィラ」) |
+| 스웨덴어 · 독일어 | 린델뢰프 · 고레츠카 | 0건 — 「Lindelöf Aston Villa Crystal Palace Expressen OR Aftonbladet」 · 「Goretzka Kritik Mittelfeld Emery」 |
+| 스페인어(토레스) · 영어(마조) | — | 이번 회차 별도 검색 안 함(D+4) |
+
+### 정형 축 · 적재
+
+| 무엇 | 어디 | 몇 |
+|---|---|---|
+| 매체 기자 평점(새 표) | `match_media_ratings` · **migration 144**(142는 이미 다른 용도로 쓰여 144) | 78행 |
+| 상대 크로스·경합 빈칸 | 팀 경기 스탯(event 16363695) | 3칸(4 · 1 · 49%) |
+| 상대 선수 FotMob 스탯 + 역할 + 분석 | 상대 선수 16행 | 16/16 |
+| 상대 전술 5칸 | 리포트 #75 | 5칸 |
+| 영상 | match_videos 5편 신규(요약 5 · 구현 주장 5행 — #86·#47·#59 HELD 3 · 주장 없음 2) · 이번 경기 행 side 전부 채움 | 24편 |
+| 가설 재판정 | D3 새 행 | 5행 |
+| 관찰 | observations | #1206~#1210 |
+
+### 사용자 판단 대기(구현 함의 · 정본은 바꾸지 않았다)
+
+- **하우드-벨리스를 RDM에 둘 때 역할** — 감독 의도 「홀딩」(본인 전달) = 현행 정본 RDM 홀딩/수비와 같은 방향. 다만 기자·상대 실측 3건이 「포백 앞을 비웠다」 쪽(False9 · 피노 전반 위치 · D+1 13′ 구역 부재). 쟁점 #86 표본 2건(에버턴 후반 · 팰리스 전반) — **정본 변경 근거 아님**, 쟁점 트리거(5경기)에서 판정.
+- **2선 배치(이전 구조 vs 윙어 선발)** — 이 경기는 「이전 구조」 전반이 오픈플레이 xG 0.05, 윙어 후반이 1.28. 하지만 상대가 0-3 리드 뒤 내려앉은 조건이라 같은 효과를 선발에서 기대할 근거는 아직 없다. 에메리 자신은 음바예를 「50%」로 본다. → **백5·저블록 상대 경기 전용 프리셋(윙어 2명 폭 고정)** 후보로만 남긴다(쟁점 #2·#47 표본).
+- **RB 선택(캐시 vs 하우드-벨리스)** — 이 경기 지표는 하우드-벨리스 우세지만 조건 차이. 정본 RB는 그대로.
+- **매체 평점 화면 노출** — 표만 만들었고 사이트 화면에는 아직 내보내지 않는다(export 코드 미변경). 경기 분석 화면에 「기자 평점 vs SofaScore」 열을 붙일지 결정 필요.
+
+### D+4로 넘김(12-09 20:00 `mw-avl-palace-d4`)
+
+1. **최종 판정표** + status complete 판정 — H5(역할 합산 점수 RAM vs 중앙) · H6 · H17 최종 · H6a·H12는 다음 조건 명기 후 종결.
+2. 1874 **14iZWLN0kIY**(PSG전 반응 라이브) — 팰리스 대목 있으면만 기록.
+3. 빌라 필수 3채널 · 팰리스 3채널 12-08 이후 업로드 전수.
+4. PSG전 선발 ↔ H9(60′ 고메스·잭슨 아웃이 PSG 대비였나) 대조 — **PSG전 선발이 나온 뒤**.
+5. 덴마크어 bold.dk·Tipsbladet 본문 열람 재시도 · 토레스(스페인어) · 마조 검색.
+6. 하이라이트 장면 확인 중 남은 것: H7a 왼쪽 교대(음바예-마트센 폭 교대 장면 서술 대조).
+7. Tips.gg 재시도(열리면 6번째 매체로 추가).
+
+출처(D+3): YouTube ZP-Iw8e7zcg · oZo9RAr86n0 · F8KrLZK4ggU · tvDkT1HQke8 · jDlN5lyJkLE(reports/transcripts/ · 모두 auto-caption) · 매체 평점 https://sports.yahoo.com/soccer/articles/buendia-gets-7-suzuki-5-172000590.html · https://myoldmansaid.com/aston-villa-3-3-crystal-palace-player-ratings/ · https://thefalse9.com/2026/12/aston-villa-player-ratings-vs-crystal-palace-3-3-mbaye-5-december.html · https://dave.sport/news/aston-villa-vs-crystal-palace-player-ratings-december-2026/ · https://sportnewsafrica.com/en/news/mbayes-late-strike-earns-aston-villa-a-3-3-draw-with-crystal-palace/ · 기사 https://thevillaverse.substack.com/p/on-chaos-theory-comebacks-and-the · https://sonnyav.substack.com/p/the-unbeaten-run-somehow-continues · https://sports.yahoo.com/soccer/articles/aston-villas-remarkable-comeback-cannot-115626643.html · https://sports.yahoo.com/soccer/articles/alysson-ibrahim-mbaye-george-madjo-153700441.html · https://www.avfc.co.uk/news/2026/december/07/prematch-emery-looks-ahead-to-european-encounter/ · https://playmakerbrasil.com.br/aston-villa-unai-emery-rei-substituicoes/ · https://southlondon.co.uk/sport/football/crystal-palace/from-heroes-to-villans-crystal-palace-collapse-again-in-stoppage-time-as-frank-bats-back-question-about-spirit/ · https://www.astonvillanews.co.uk/match/how-unseen-leon-goretzka-moment-vs-crystal-palace-proves-exactly-why-aston-villa-need-him · 데이터 SofaScore 16363695 statistics · FotMob 5795546 matchDetails(12-08) · WS 1983857 events

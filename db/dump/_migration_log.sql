@@ -66,3 +66,4 @@ INSERT INTO _migration_log VALUES('2026-11-20','139-fut-club-sm-wf','fut_club_pl
 INSERT INTO _migration_log VALUES('2026-11-26','140-fut-club-positions','fut_club_players.current_positions · fut_evolution_log.positions_after 신설 — 진화 보상 alternative_positions(포지션 추가)를 저장 · 기준 카드 positions는 그대로');
 INSERT INTO _migration_log VALUES('2026-12-08','141-opponent-symmetry','match_opp_players 신설 · match_reports opp_tac_* 5칸 · team_match_stats cross_att_o/cross_acc_o/duelpct_o · match_videos.side — 상대 팀 동일 수준 수집(2026-12-08 사용자 지시)');
 INSERT INTO _migration_log VALUES('2026-12-08','142-fut-evo-verify-ack','fut_evo_verify_ack 신설 — 진화 사슬 검산 어긋남 중 사용자가 EA 실측을 정본으로 확인한 속성(마조·라피키 사이드 4속성씩)');
+INSERT INTO _migration_log VALUES('2026-12-08','144-match-media-ratings','match_media_ratings 신설 — 매체 기자 평점(경기×선수×매체) · 첫 적재 팰리스전(matches #139) 5곳 × 16명 = 78행');

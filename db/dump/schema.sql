@@ -1560,3 +1560,18 @@ CREATE TABLE fut_evo_verify_ack (
   source TEXT NOT NULL,
   UNIQUE (club_player_id, attrs)
 );
+CREATE TABLE match_media_ratings(
+  id INTEGER PRIMARY KEY,
+  match_id INTEGER NOT NULL REFERENCES matches(id),
+  player_id INTEGER NOT NULL REFERENCES players(id),
+  outlet TEXT NOT NULL,          -- 매체 키(소문자 · 같은 매체는 같은 키)
+  outlet_name TEXT NOT NULL,     -- 표시명(필자)
+  score REAL NOT NULL,
+  scale REAL NOT NULL DEFAULT 10,
+  published TEXT,
+  url TEXT NOT NULL,
+  note TEXT,                     -- 한 줄 평 원문 「…」(번역)
+  source TEXT NOT NULL, confidence TEXT NOT NULL,
+  UNIQUE(match_id, player_id, outlet)
+);
+CREATE INDEX ix_media_ratings_player ON match_media_ratings(player_id, match_id);
