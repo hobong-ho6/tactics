@@ -367,14 +367,13 @@ def main():
         if data.get("chart"):
             anim(html, out, "anim-flow", "chart", tmp)
             vids.append(("anim-flow", "흐름 그래프"))
-        # 릴스: 카드 3.2초씩 · 형태 카드(t=1) 앞에 형태 애니 · 흐름 카드 자리에 흐름 애니
+        # 릴스: 카드 전부(3.2초 · 인터뷰 5초) · 형태 카드(t=1) 앞에 형태 애니 · 흐름 카드 앞에 흐름 애니
         parts, i = [], 0
         for k, c in enumerate(data["cards"], 1):
             if c["type"] == "shape" and c.get("t") and (out / "anim-shape.mp4").exists():
                 parts.append(["-i", str(out / "anim-shape.mp4")])
             if c["type"] == "chart" and (out / "anim-flow.mp4").exists():
-                parts.append(["-i", str(out / "anim-flow.mp4")])
-                continue
+                parts.append(["-i", str(out / "anim-flow.mp4")])   # 그려지는 애니 뒤에 카드(숫자 칸 포함)도 이어서 — 영상에 빠지는 카드가 없게(2026-12-08)
             parts.append(["-loop", "1", "-t", "5" if c["type"] == "quote" else "3.2", "-i", str(out / f"slide-{k:02d}.png")])   # 인터뷰는 읽을 시간
         lst = tmp / "list.txt"
         with lst.open("w") as fh:
