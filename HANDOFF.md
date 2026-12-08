@@ -32,9 +32,15 @@
 <!-- evo-ledger:start -->
 **진화 원장 (자동 · 최근 14일 + 진행 중 · 정본 DB `fut_evolution_log` · `ship.py`가 갱신)**
 
-- 2026-12-07 · Maatsen ← Grafter 1단계 · OVR 83→87 · 진행 중
+- 2026-12-08 · Josh King ← Proper Glow Up 1단계 · OVR 74→82 · 진행 중
+- 2026-12-08 · Josh King ← Zero to Sixty 1단계 · OVR 74→74 · 완료 2026-12-08
+- 2026-12-08 · 맥긴 ← CAM Roles++ 1단계 · OVR 87→87 · 완료 2026-12-08
+- 2026-12-08 · Hemmings ← CDM Roles++ 1단계 · OVR 86→86 · 완료 2026-12-08
+- 2026-12-08 · Hemmings ← CAM Roles++ 1단계 · OVR 86→86 · 완료 2026-12-08
+- 2026-12-08 · Ruben Loftus-Cheek ← Field General 1단계 · OVR 86→86 · 완료 2026-12-08
+- 2026-12-07 · Maatsen ← Grafter 2단계 · OVR 83→87 · 완료 2026-12-08
 - 2026-12-07 · 밍스 ← Kop Captain 3단계 · OVR 77→82 · 완료 2026-12-07
-- 2026-12-06 · Ruben Loftus-Cheek ← Lightning in a Bottle 1단계 · OVR 79→86 · 진행 중
+- 2026-12-06 · Ruben Loftus-Cheek ← Lightning in a Bottle 1단계 · OVR 79→86 · 완료 2026-12-08
 - 2026-12-06 · 곤살루 하무스 ← Studge Shuffle 1단계 · OVR 80→85 · 진행 중
 - 2026-12-05 · 하우드-벨리스 ← Cold Tuesday Night 5단계 · OVR 83→87 · 완료 2026-12-07
 - 2026-12-02 · Hemmings ← Ground Wire 5단계 · OVR 82→86 · 완료 2026-12-02
