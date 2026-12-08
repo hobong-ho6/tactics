@@ -2230,6 +2230,35 @@ def run(db_path=None, verbose=True):
     if g44:
         fails.append("G44")
 
+    # G45 — ⛔ **상대 팀도 빌라와 같은 수준으로 수집한다**(2026-12-08 사용자 지시 「빌라것만 보니 경기 분석이 반쪽」 · migration 141).
+    #   AVL 리포트(report_date ≥ 2026-12-08 = PSG전부터 · 팰리스전은 D+3·D+4 예약이 채운다 · 소급 없음)는
+    #   ⑴ 상대 출전 선수 ≥11행(load_opp_players.py) ⑵ 상대 전술 3칸(점유·비점유·전환) ⑶ 팀 합계 상대 크로스·경합 승률
+    #   ⑷ complete면 상대 쪽 영상(match_videos.side='o') ≥1이 있어야 한다.
+    g45 = []
+    for rid, rdate, st, op_pos, op_def, op_tr in con.execute("""
+            SELECT id, report_date, status, opp_tac_possession, opp_tac_defense, opp_tac_transition
+              FROM match_reports WHERE team_code='AVL' AND report_date >= '2026-12-08'"""):
+        miss = []
+        n_op = con.execute("SELECT COUNT(*) FROM match_opp_players WHERE report_id=?", (rid,)).fetchone()[0]
+        if n_op < 11:
+            miss.append(f"상대 선수 {n_op}명")
+        if not (op_pos and op_def and op_tr):
+            miss.append("상대 전술 3칸")
+        ts = con.execute("""SELECT t.cross_att_o, t.duelpct_o FROM team_match_stats t JOIN match_reports r
+                              ON r.event_id=t.event_id AND t.team_code='AVL' WHERE r.id=?""", (rid,)).fetchone()
+        if not ts or ts[0] is None or ts[1] is None:
+            miss.append("팀 합계 상대 크로스·경합%")
+        if st == "complete" and not con.execute(
+                "SELECT 1 FROM match_videos WHERE report_id=? AND side='o'", (rid,)).fetchone():
+            miss.append("상대 쪽 영상 0편")
+        if miss:
+            g45.append(f"#{rid}({rdate}) " + "·".join(miss))
+    if verbose:
+        print(f"G45 상대 팀 동일 수준 수집(AVL ≥12-08): 위반 {len(g45)} "
+              + ("✅" if not g45 else "❌ match-watch §2-3 — load_opp_players.py · load_match_extras.py opp_tactics · " + " · ".join(g45[:4])))
+    if g45:
+        fails.append("G45")
+
     con.close()
     if verbose:
         print("✅ 게이트 전항 통과" if not fails else f"⛔ 실패: {fails}")

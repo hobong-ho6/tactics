@@ -91,7 +91,7 @@ CREATE TABLE team_match_stats(      -- v1 그대로 (team → team_code만 정�
   cross_att_v INT, cross_acc_v INT, corners_v INT, corners_o INT,
   duelpct_v REAL, fouls_v INT, fouls_o INT,
   formation_v TEXT, formation_o TEXT,
-  source TEXT, confidence TEXT, ppda_v REAL, ppda_o REAL, ppda_num_v INTEGER, ppda_den_v INTEGER, ppda_num_o INTEGER, ppda_den_o INTEGER, ppda_method TEXT, aerial_won_v INTEGER, aerial_att_v INTEGER, aerial_won_o INTEGER, aerial_att_o INTEGER, dribble_succ_v INTEGER, dribble_att_v INTEGER, dribble_succ_o INTEGER, dribble_att_o INTEGER, tackles_v INTEGER, tackles_o INTEGER, interceptions_v INTEGER, interceptions_o INTEGER, clearances_v INTEGER, clearances_o INTEGER, xg_op_v REAL, xg_op_o REAL, blocked_v INTEGER, blocked_o INTEGER, xg_source TEXT, def_x_v REAL, def_x_o REAL, def_x_method TEXT,
+  source TEXT, confidence TEXT, ppda_v REAL, ppda_o REAL, ppda_num_v INTEGER, ppda_den_v INTEGER, ppda_num_o INTEGER, ppda_den_o INTEGER, ppda_method TEXT, aerial_won_v INTEGER, aerial_att_v INTEGER, aerial_won_o INTEGER, aerial_att_o INTEGER, dribble_succ_v INTEGER, dribble_att_v INTEGER, dribble_succ_o INTEGER, dribble_att_o INTEGER, tackles_v INTEGER, tackles_o INTEGER, interceptions_v INTEGER, interceptions_o INTEGER, clearances_v INTEGER, clearances_o INTEGER, xg_op_v REAL, xg_op_o REAL, blocked_v INTEGER, blocked_o INTEGER, xg_source TEXT, def_x_v REAL, def_x_o REAL, def_x_method TEXT, cross_att_o INTEGER, cross_acc_o INTEGER, duelpct_o REAL,
   PRIMARY KEY(event_id, team_code)
 );
 CREATE TABLE player_shot_profile(   -- v1 그대로
@@ -325,7 +325,7 @@ CREATE TABLE match_reports(
   source TEXT NOT NULL,
   confidence TEXT NOT NULL,
   created_at TEXT NOT NULL,
-  updated_at TEXT NOT NULL, overall_assessment TEXT, key_points TEXT, tac_possession TEXT, tac_defense TEXT, tac_transition TEXT, strengths TEXT, weaknesses TEXT, opp_disruption TEXT, impl_verdict TEXT CHECK (impl_verdict IS NULL OR impl_verdict IN ('유지','추가 관찰','시험 프리셋','정본 변경')), recheck_items TEXT,
+  updated_at TEXT NOT NULL, overall_assessment TEXT, key_points TEXT, tac_possession TEXT, tac_defense TEXT, tac_transition TEXT, strengths TEXT, weaknesses TEXT, opp_disruption TEXT, impl_verdict TEXT CHECK (impl_verdict IS NULL OR impl_verdict IN ('유지','추가 관찰','시험 프리셋','정본 변경')), recheck_items TEXT, opp_tac_possession TEXT, opp_tac_defense TEXT, opp_tac_transition TEXT, opp_strengths TEXT, opp_weaknesses TEXT,
   UNIQUE(team_code,event_id)
 );
 CREATE TABLE match_player_reports(
@@ -503,7 +503,7 @@ CREATE TABLE match_videos(
   summary TEXT,                     -- ⑶ 사람이 쓴 핵심 요약 (NULL = 아직 안 씀)
   key_points TEXT,                  -- ⑶ 줄바꿈 구분 핵심 포인트
   obs_refs TEXT,                    -- ⑵ 이 전사를 인용한 observations id 목록(CSV) — 자동 산출
-  source TEXT, confidence TEXT,
+  source TEXT, confidence TEXT, side TEXT CHECK(side IN ('v','o','n')),
   UNIQUE(video_id, lang)
 );
 CREATE TABLE video_impl_claims(
@@ -1534,3 +1534,20 @@ CREATE TABLE fut_club_activity(
   confidence TEXT NOT NULL
 );
 CREATE INDEX ix_fut_club_activity_type ON fut_club_activity(type, occurred_at);
+CREATE TABLE match_opp_players(
+  id INTEGER PRIMARY KEY,
+  report_id INTEGER NOT NULL REFERENCES match_reports(id),
+  event_id INTEGER NOT NULL,           -- SofaScore event id
+  team_name TEXT NOT NULL,             -- 상대 팀 이름(SofaScore 표기)
+  sofascore_id INTEGER NOT NULL,       -- 상대 선수 SofaScore id(조인 키 — 이름으로 잇지 않는다)
+  name TEXT NOT NULL, shirt INTEGER,
+  started INTEGER, minutes INTEGER, rating REAL,
+  lineup_pos TEXT, avg_x REAL, avg_y REAL,   -- SofaScore 규약(x 공격 방향 · y 낮음=오른쪽) — player_matches와 같다
+  hit_points INTEGER, cells TEXT,            -- 5×5 원자료 카운트 CSV(player_matches.cells와 같은 형식)
+  stats_json TEXT,                           -- core.sofascore.STAT_FIELDS 어휘(키 생략 = 0 확정)
+  fotmob_json TEXT,                          -- FotMob 경기별 선수 스탯(있으면)
+  tactical_role TEXT,                        -- 실제 역할(서술) — 빌라 match_player_reports.tactical_role 대응
+  analysis TEXT,                             -- 잘된 점·제약·빌라와의 맞대결
+  source TEXT, confidence TEXT,
+  UNIQUE(event_id, sofascore_id)
+);

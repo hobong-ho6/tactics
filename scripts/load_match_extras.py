@@ -15,7 +15,10 @@ JSON 형식:
                "opp_disruption", "impl_verdict": "유지|추가 관찰|시험 프리셋|정본 변경", "recheck_items": [..]},
    "changes": [{"seq", "minute", "minute_to", "title", "detail"}],          # 경기 중 변화 단계(분 축)
    "prescriptions": [{"pos_label", "fit_delta", "alt_role"}],               # 선발 처방의 1·2위 격차(무결정 Δ 막대)
-   "shapes": {"in": "3-2-5", "out": "4-4-2"}}                                  # 보유/비보유 실축 형태(migration 116 · 숫자 형태 어휘 · G37 AVL 필수)
+   "shapes": {"in": "3-2-5", "out": "4-4-2"},                                 # 보유/비보유 실축 형태(migration 116 · 숫자 형태 어휘 · G37 AVL 필수)
+   ⭐ migration 141(상대 팀 동일 수준 · 2026-12-08 · G45):
+   "opp_tactics": {"opp_tac_possession", "opp_tac_defense", "opp_tac_transition" (markdown 불릿), "opp_strengths": [..], "opp_weaknesses": [..]},
+   "opp_players": [{"sofascore_id", "tactical_role", "analysis", "fotmob": {..}}]}   # 수치 행은 load_opp_players.py가 먼저 만든다
   verdict ∈ match · partial · mismatch · undecided · pending.  metric ⊆ core.whoscored.PHASE_METRICS.
 
 ⛔ 추가만(불변규칙 2): 정정은 원래 행을 고치지 않는다 — 같은 seq의 **최신 행**을 supersedes_id로 가리키는
@@ -101,6 +104,26 @@ def main():
                 con.execute(f"UPDATE match_reports SET {k}=? WHERE id=?",
                             (json.dumps(v, ensure_ascii=False) if isinstance(v, list) else v, rid))
         n_t = sum(1 for k in TCOLS if k in t)
+        # ⭐ 상대 팀 전술 4칸·상대 선수 분석(migration 141 · 2026-12-08 사용자 지시 「상대편도 동일한 수준으로」 · G45)
+        ot = d.get("opp_tactics") or {}
+        OCOLS = ["opp_tac_possession", "opp_tac_defense", "opp_tac_transition", "opp_strengths", "opp_weaknesses"]
+        if set(ot) - set(OCOLS):
+            raise ValueError(f"모르는 opp_tactics 키 {sorted(set(ot) - set(OCOLS))}")
+        for k in OCOLS:
+            if k in ot:
+                v = ot[k]
+                con.execute(f"UPDATE match_reports SET {k}=? WHERE id=?",
+                            (json.dumps(v, ensure_ascii=False) if isinstance(v, list) else v, rid))
+        n_t += sum(1 for k in OCOLS if k in ot)
+        for x in d.get("opp_players", []):    # 「현재 판단」 칸 — 수치는 load_opp_players.py가 넣는다
+            n = con.execute("""UPDATE match_opp_players SET tactical_role=COALESCE(?, tactical_role),
+                               analysis=COALESCE(?, analysis), fotmob_json=COALESCE(?, fotmob_json)
+                               WHERE report_id=? AND sofascore_id=?""",
+                            (x.get("tactical_role"), x.get("analysis"),
+                             json.dumps(x["fotmob"], ensure_ascii=False) if x.get("fotmob") else None,
+                             rid, x["sofascore_id"])).rowcount
+            if n != 1:
+                raise ValueError(f"상대 선수 {x['sofascore_id']} 행이 없다 — load_opp_players.py를 먼저 돌릴 것")
         for c in d.get("changes", []):
             con.execute("""INSERT INTO match_tactical_changes(report_id,seq,minute,minute_to,title,detail,source,confidence)
                            VALUES(?,?,?,?,?,?,?,?)""",
