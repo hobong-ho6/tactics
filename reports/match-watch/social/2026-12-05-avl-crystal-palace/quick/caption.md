@@ -11,6 +11,6 @@ Full breakdown (heatmaps, pass maps, interviews) later this week.
 Data: WhoScored (Opta) · FotMob · SofaScore
 Unofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.
 
-#AstonVilla #AVFC #UTV #CrystalPalace #PremierLeague #Emery #FootballTactics #EAFC27 #FC27 #FUT
+#AstonVilla #AVFC #EAFC27 #FC27Tactics #CrystalPalace
 
-> 카드 8장(1080×1350) · 릴스 reel-4x5.mp4 · 그림은 전부 자체 도식(중계 화면·로고·사진 없음)
+> 카드 8장(1080×1350) · 릴스 reel-4x5.mp4 · reel-9x16-a.mp4(9:16) · 그림은 전부 자체 도식(중계 화면·로고·사진 없음)

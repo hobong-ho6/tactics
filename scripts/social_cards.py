@@ -15,6 +15,7 @@
     python3 scripts/social_cards.py --report 75 --scaffold   # content.json 뼈대(채울 칸은 "TODO")
     python3 scripts/social_cards.py --report 75              # 렌더 → slide-NN.png · anim-*.gif/mp4 · reel-4x5.mp4 · gallery.html · caption.md
     python3 scripts/social_cards.py --report 75 --no-anim    # 정지 카드만(빠름)
+    python3 scripts/social_cards.py --report 75 --part story # 인스타 나눠 올리기(quick · story · setup) → <slug>/<part>/ · 9:16 릴스 reel-9x16-<이름>.mp4
 산출: reports/match-watch/social/<리포트 파일명>/ · 확인은 사이트 경기 분석 화면 「경기 해설 캐러셀」(site-nocache · 미러 site/social/)
 카드 종류는 scripts/social/template.html의 R 표가 정본이다. 자동 카드: roles_auto · heat_auto · pass_auto · chart(데이터 자동).
 """
@@ -40,6 +41,15 @@ TEMPLATE = ROOT / "scripts/social/template.html"
 LANG = "ko"   # --lang en = 인스타용 영문판(content.en.json → <slug>/en/) · 2026-12-08 사용자 「컨텐츠는 2벌 — 내가 보는 한국어와 인스타용 영문」
 EN_MAX_CARDS = 20   # 인스타 캐러셀 한 게시물 상한 — 영문판은 게시물 하나로 올린다
 QUICK_MAX_CARDS = 8   # --quick = 경기 다음 날 빠른판(영문 · content.quick.en.json → <slug>/quick/) — 관심이 가장 높을 때 먼저 올린다(2026-12-08 사용자 「1번 진행」)
+# --part = 인스타 나눠 올리기(2026-12-08 사용자 「성장 전략 … 그렇게 고쳐줘」 · 계획 reports/social/growth-plan.md):
+#   경기당 한 게시물(20장)을 quick(FT+2~3시간 · 릴스와 함께) → story(D+1 경기 이야기) → setup(D+2 FC27 세팅 · 저장용)으로 나눈다.
+#   (상한, 경기 특화 카드 필수, 인터뷰 카드 필수, 선수 역할 카드 필수)
+PARTS = {"quick": (QUICK_MAX_CARDS, False, False, True),
+         "story": (10, True, True, False),
+         "setup": (10, False, False, True)}
+IG_MAX_TAGS = 5   # 인스타 해시태그 상한(2025-12 · 6개 이상이면 게시 안 됨) — 영문판 캡션을 렌더 단계에서 막는다
+REEL_DEFAULT = [1, "anim-shape", "anim-flow"]   # 9:16 릴스 기본 = 표지(첫 2초 결론) + 형태·흐름 애니 ≈ 13초
+REEL_MAX_SEC = 30
 PEOPLE = ROOT / "scripts/social/people.json"   # 인터뷰 카드 인물 일러스트 사양
 SITE_MIRROR = Path("/private/tmp/tactics-preview/site/social")
 FPS = 12
@@ -436,10 +446,12 @@ def main():
     ap.add_argument("--scaffold", action="store_true")
     ap.add_argument("--no-anim", action="store_true")
     ap.add_argument("--lang", choices=("ko", "en"), default="ko", help="en = 인스타용 영문판(content.en.json → <slug>/en/ · 카드 20장 이하)")
-    ap.add_argument("--quick", action="store_true", help="경기 다음 날 빠른판(영문 · content.quick.en.json → <slug>/quick/ · 카드 8장 이하 · 인터뷰·특화·「왜」 요구 없음)")
+    ap.add_argument("--quick", action="store_true", help="= --part quick")
+    ap.add_argument("--part", choices=tuple(PARTS), help="인스타 나눠 올리기(영문 · content.<part>.en.json → <slug>/<part>/) — quick 8장 · story 10장(특화+인터뷰) · setup 10장(역할)")
     a = ap.parse_args()
+    part = "quick" if a.quick else a.part
     global LANG
-    LANG = "en" if a.quick else a.lang
+    LANG = "en" if part else a.lang
 
     con = connect_db(DB)
     db = load_db(con, a.report)
@@ -450,11 +462,11 @@ def main():
     if a.scaffold:
         return scaffold(db, out, a.report)
 
-    if a.quick:
-        src = out / "content.quick.en.json"
+    if part:
+        src = out / f"content.{part}.en.json"
         if not src.exists():
-            sys.exit(f"⛔ {src.relative_to(ROOT)} 없음 — 경기 다음 날 빠른판(영문 {QUICK_MAX_CARDS}장 이하: 표지 · 한눈에 · 형태/흐름 · 득점/실점 · FC27 설정 · 선수 역할 그림)을 쓴다")
-        out = out / "quick"
+            sys.exit(f"⛔ {src.relative_to(ROOT)} 없음 — 영문 {PARTS[part][0]}장 이하로 쓴다(구성: match-watch 런북 §2-4 「인스타 나눠 올리기」)")
+        out = out / part
         out.mkdir(exist_ok=True)
     elif LANG == "en":
         src = out / "content.en.json"
@@ -471,14 +483,18 @@ def main():
     if left or miss:
         sys.exit("⛔ 렌더 거부 — " + (f"TODO {len(left)}칸: {', '.join(left[:8])} " if left else "")
                  + (f"· 역할 「왜」 없는 선수 {len(miss)}명: {', '.join(miss)}" if miss else ""))
-    if a.quick and len(content["cards"]) > QUICK_MAX_CARDS:
-        sys.exit(f"⛔ 빠른판 카드 {len(content['cards'])}장 — {QUICK_MAX_CARDS}장 이하로(심층은 D+4 영문판이 맡는다)")
-    if not any(c["type"] == "roles_auto" for c in content["cards"]):
+    cap_max, need_sp, need_q, need_roles = PARTS.get(part, (EN_MAX_CARDS, True, True, True))
+    if part and len(content["cards"]) > cap_max:
+        sys.exit(f"⛔ {part} 카드 {len(content['cards'])}장 — {cap_max}장 이하로")
+    tags = re.findall(r"#\w+", content.get("caption", ""))
+    if LANG == "en" and len(tags) > IG_MAX_TAGS:
+        sys.exit(f"⛔ 캡션 해시태그 {len(tags)}개 — 인스타 상한 {IG_MAX_TAGS}개(넘으면 게시 안 됨) · 예: #AstonVilla #AVFC #EAFC27 #FC27Tactics + 상대 팀")
+    if need_roles and not any(c["type"] == "roles_auto" for c in content["cards"]):
         sys.exit("⛔ roles_auto 카드가 없다 — 선수 역할·이유 카드는 빠질 수 없다(2026-12-08 사용자 지시)")
     # ⭐ 경기 특화 카드(2026-12-08 사용자 지시 「기본적인 템플릿이나 구성은 가져가더라도 해당 경기마다 좀 더 보완하거나
     #    제공할 컨텐츠가 있다면 경기에 맞게 제공」) — 기본 구성만 복사한 캐러셀은 렌더하지 않는다.
     sp = [c for c in content["cards"] if c.get("match_special")]
-    if not a.quick and not sp or not all(c.get("special_why") for c in sp):
+    if need_sp and not sp or not all(c.get("special_why") for c in sp):
         sys.exit("⛔ 경기 특화 카드가 없다 — 이 경기만의 이야기(결정적 선수·장면·상대 특성·이적 신입 등)를 담은 카드에 "
                  "\"match_special\": true와 \"special_why\": \"왜 이 경기에 필요한가\"를 붙여 1장 이상 넣는다")
 
@@ -492,7 +508,7 @@ def main():
                 sys.exit(f"⛔ {ph.name} — 사진에는 photo_credit(촬영자 · 라이선스)이 있어야 한다")
             p["photo_uri"] = "data:image/jpeg;base64," + base64.b64encode(ph.read_bytes()).decode()
     qs = [c for c in content["cards"] if c["type"] == "quote"]
-    if not qs and not a.quick:   # 빠른판은 회견이 아직 덜 모였을 수 있다 — 있으면 같은 검사
+    if not qs and need_q:   # 빠른판·세팅판은 인터뷰를 요구하지 않는다 — 있으면 같은 검사
         sys.exit("⛔ 인터뷰 카드(type quote)가 없다 — 경기 전·후 회견에서 감독(양 팀) 발언을 1장 이상 넣는다")
     for c in qs:
         if c.get("person") not in people:
@@ -529,7 +545,7 @@ def main():
 
     vids = []
     if not a.no_anim:
-        tmp = Path("/private/tmp/tactics-social-frames") / (slug + ("-quick" if a.quick else "-en" if LANG == "en" else ""))
+        tmp = Path("/private/tmp/tactics-social-frames") / (slug + (f"-{part}" if part else "-en" if LANG == "en" else ""))
         shutil.rmtree(tmp, ignore_errors=True)
         if data.get("shapes") and data.get("morph"):
             anim(html, out, "anim-shape", "morph", tmp)
@@ -554,6 +570,30 @@ def main():
                 fh.write(f"file '{seg}'\n")
         ff("-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(out / "reel-4x5.mp4"))
         print(f"✅ 애니 {len(vids)} · 릴스 reel-4x5.mp4")
+        if LANG == "en":   # 인스타 릴스 탭은 9:16 — 4:5 카드를 세로 캔버스 가운데 두고 짧게(첫 2초 = 표지 결론)
+            reels = content.get("reels") or {"a": REEL_DEFAULT}   # a = 정규 릴스 · 그 밖의 이름 = 트라이얼 릴스(첫 장만 바꿔 훅 비교)
+            for name, items in reels.items():
+                segs, sec = [], 0.0
+                for it in items:
+                    if isinstance(it, int):
+                        dur = 5 if data["cards"][it - 1]["type"] == "quote" else 3.5
+                        segs.append(["-loop", "1", "-t", str(dur), "-i", str(out / f"slide-{it:02d}.png")])
+                        sec += dur
+                    elif (out / f"{it}.mp4").exists():
+                        segs.append(["-i", str(out / f"{it}.mp4")])
+                        sec += float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                                     str(out / f"{it}.mp4")], capture_output=True, text=True).stdout)
+                if sec > REEL_MAX_SEC:
+                    sys.exit(f"⛔ 릴스 {name} {sec:.0f}초 — {REEL_MAX_SEC}초 이하로(content.reels 줄이기)")
+                lst = tmp / f"list-916-{name}.txt"
+                with lst.open("w") as fh:
+                    for j, p in enumerate(segs, 1):
+                        seg = tmp / f"v{name}{j:02d}.mp4"
+                        ff(*p, "-c:v", "libx264", "-pix_fmt", "yuv420p", "-r", "30", "-vf",
+                           "scale=1080:1350,setsar=1,pad=1080:1920:0:285:color=0x0f1220", str(seg))
+                        fh.write(f"file '{seg}'\n")
+                ff("-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", "-movflags", "+faststart", str(out / f"reel-9x16-{name}.mp4"))
+                print(f"✅ 릴스 9:16 reel-9x16-{name}.mp4 · {sec:.1f}초")
 
     # 갤러리 = 인스타식 뷰어(site/assets/ig-carousel.js — 경기 분석 화면과 같은 모듈). 사이트 미러의 site/social/<slug>/에서 열린다.
     LBL = {"anim-shape": "Shape change", "anim-flow": "Match flow"} if LANG == "en" else {"anim-shape": "형태 변화", "anim-flow": "흐름 그래프"}
@@ -568,11 +608,13 @@ def main():
         f"<script type='module'>import {{ mountIgCarousel }} from '{'../../../' if LANG == 'en' else '../../'}assets/ig-carousel.js?v=20261208d';"
         f"mountIgCarousel(document.getElementById('m'), {json.dumps(opts, ensure_ascii=False)});</script></body></html>")
     (out / "caption.md").write_text(f"# 인스타 캡션 — {slug}\n\n{content['caption']}\n\n"
-                                    f"> 카드 {n}장(1080×1350) · 릴스 reel-4x5.mp4 · 그림은 전부 자체 도식(중계 화면·로고·사진 없음)\n")
+                                    f"> 카드 {n}장(1080×1350) · 릴스 reel-4x5.mp4"
+                                    + "".join(f" · {r.name}(9:16)" for r in sorted(out.glob("reel-9x16-*.mp4")))
+                                    + " · 그림은 전부 자체 도식(중계 화면·로고·사진 없음)\n")
 
     # 사이트 미러(site-nocache 서버)에 바로 얹는다 — 경기 분석 화면 「경기 해설 캐러셀」이 social/<slug>/를 읽는다(export.py·serve.py도 같은 복사)
     if SITE_MIRROR.parent.is_dir():
-        dst = SITE_MIRROR / slug / ("quick" if a.quick else "en" if LANG == "en" else "")
+        dst = SITE_MIRROR / slug / (part or ("en" if LANG == "en" else ""))
         shutil.rmtree(dst, ignore_errors=True)
         shutil.copytree(out, dst)
         print(f"✅ 사이트 미러 → {dst} · 확인: 경기 분석 화면(site-nocache) 또는 /social/{slug}/gallery.html")
