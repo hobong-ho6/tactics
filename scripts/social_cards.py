@@ -20,6 +20,7 @@
 """
 import argparse
 import glob
+import base64
 import json
 import re
 import shutil
@@ -322,6 +323,12 @@ def main():
     # ⭐ 인터뷰 카드(2026-12-08 사용자 지시 「인터뷰 전문 내용들을 실제 감독 얼굴등을 일러스트처럼 넣어서 좀더 몰입」)
     #    인물 = scripts/social/people.json(자체 일러스트 사양 — 사진 없음) · 인용 = 번역 + 원문(불변규칙 11)
     people = json.loads(PEOPLE.read_text())
+    for p in people.values():   # 실제 얼굴(재사용 허락 사진 · 일러스트풍 가공)은 data URI로 싣는다 — render.html 위치와 무관하게 열린다
+        if isinstance(p, dict) and p.get("photo"):
+            ph = PEOPLE.parent / p["photo"]
+            if not p.get("photo_credit"):
+                sys.exit(f"⛔ {ph.name} — 사진에는 photo_credit(촬영자 · 라이선스)이 있어야 한다")
+            p["photo_uri"] = "data:image/jpeg;base64," + base64.b64encode(ph.read_bytes()).decode()
     qs = [c for c in content["cards"] if c["type"] == "quote"]
     if not qs:
         sys.exit("⛔ 인터뷰 카드(type quote)가 없다 — 경기 전·후 회견에서 감독(양 팀) 발언을 1장 이상 넣는다")

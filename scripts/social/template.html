@@ -108,7 +108,7 @@ function avatar(p,S){const sk=p.skin,hc=p.hair_color||'#333',bc=p.beard_color||h
  <path d="M100 100 Q95 115 102 117" stroke="${dk}" stroke-width="3.5" fill="none" stroke-linecap="round"/>${mouth}${gl}</g></svg>`;}
 const R={
 quote:c=>{const p=DATA.people[c.person];return `<div class="kick">${c.kicker}</div>
- <div class="qhd">${avatar(p,330)}<div><div class="nm">${p.name}</div><div class="rl">${p.role}</div>${c.when?`<div class="wh">${c.when}</div>`:''}${c.auto_caption?` <span class="wh" style="color:#9aa0b4">자동 자막 전사</span>`:''}</div></div>
+ <div class="qhd">${p.photo_uri?`<div style="width:330px;height:330px;flex:none;border-radius:50%;padding:8px;background:${p.ring}"><img src="${p.photo_uri}" style="width:100%;height:100%;border-radius:50%;object-fit:cover;display:block"></div>`:avatar(p,330)}<div><div class="nm">${p.name}</div><div class="rl">${p.role}</div>${c.when?`<div class="wh">${c.when}</div>`:''}${c.auto_caption?` <span class="wh" style="color:#9aa0b4">자동 자막 전사</span>`:''}${p.photo_credit?`<div style="font-size:18px;color:#6f7590;margin-top:12px">${p.photo_credit}</div>`:''}</div></div>
  ${c.quotes.map(q=>`<div class="qt"><div class="ko">${q.ko}</div><div class="or">${q.orig}</div></div>`).join('')}
  ${c.ctx?`<div class="qctx">${c.ctx}</div>`:''}`;},
 cover:c=>`<div class="kick">${c.kicker}</div><h1>${c.title}</h1>${c.sub?`<div class="sub">${c.sub}</div>`:''}${tiles(c.tiles||[])}${c.next?`<div class="card" style="margin-top:28px;font-size:29px;line-height:1.5">${c.next}</div>`:''}`,

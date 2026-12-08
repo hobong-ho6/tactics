@@ -1,6 +1,60 @@
 {
-  "_note": "인터뷰 카드 인물 일러스트 사양(2026-12-08 사용자 지시 「인터뷰 전문 내용들을 실제 감독 얼굴등을 일러스트처럼 넣어서」). 사진·중계 화면을 쓰지 않고 template.html avatar()가 특징(머리·수염·안경·옷 색)만 단순화해 그린다. hair: short|receding|bald|curly · beard: none|stubble|full · mood: stern|neutral|smile. 닮지 않으면 이 파일의 값만 고친다.",
-  "emery":  {"name": "우나이 에메리", "role": "아스톤 빌라 감독", "skin": "#e3b896", "hair": "receding", "hair_color": "#4a3b31", "beard": "stubble", "beard_color": "#5a4a40", "glasses": false, "jacket": "#1b1f3b", "shirt": "#e9e6df", "ring": "#b8336a", "mood": "stern"},
-  "frank":  {"name": "토마스 프랑크", "role": "크리스털 팰리스 감독", "skin": "#eab99a", "hair": "bald", "hair_color": "#9a948d", "beard": "stubble", "beard_color": "#8f8a84", "glasses": true, "jacket": "#1f3f8f", "shirt": "#e9e6df", "ring": "#2f63c9", "mood": "neutral"},
-  "mbaye":  {"name": "이브라힘 음바예", "role": "아스톤 빌라 윙어", "skin": "#6b4532", "hair": "curly", "hair_color": "#161112", "beard": "none", "glasses": false, "jacket": "#7a1f3d", "shirt": "#95bfe5", "ring": "#b8336a", "mood": "smile"}
+  "_note": "인터뷰 카드 인물 일러스트 사양(2026-12-08 사용자 지시 「인터뷰 전문 내용들을 실제 감독 얼굴등을 일러스트처럼 넣어서」). 사진·중계 화면을 쓰지 않고 template.html avatar()가 특징(머리·수염·안경·옷 색)만 단순화해 그린다. hair: short|receding|bald|curly · beard: none|stubble|full · mood: stern|neutral|smile. 닮지 않으면 이 파일의 값만 고친다. ⭐ 실제 얼굴: photo(scripts/social/photos/<id>.jpg — stylize_photo.py로 일러스트풍 가공)가 있으면 그림 대신 쓴다. 재사용 허락된 사진만(Wikimedia Commons CC BY·CC BY-SA) · photo_credit이 카드 하단에 붙는다.",
+  "emery": {
+    "name": "우나이 에메리",
+    "role": "아스톤 빌라 감독",
+    "skin": "#e3b896",
+    "hair": "receding",
+    "hair_color": "#4a3b31",
+    "beard": "stubble",
+    "beard_color": "#5a4a40",
+    "glasses": false,
+    "jacket": "#1b1f3b",
+    "shirt": "#e9e6df",
+    "ring": "#b8336a",
+    "mood": "stern",
+    "photo": "photos/emery.jpg",
+    "photo_credit": "사진 u/reepers_hellcat · CC BY 4.0 · Wikimedia Commons(가공)",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:St._Louis_City_vs_Aston_Villa_(Jul_2025)_04.jpg",
+    "photo_crop": [
+      690,
+      880,
+      560
+    ]
+  },
+  "frank": {
+    "name": "토마스 프랑크",
+    "role": "크리스털 팰리스 감독",
+    "skin": "#eab99a",
+    "hair": "bald",
+    "hair_color": "#9a948d",
+    "beard": "stubble",
+    "beard_color": "#8f8a84",
+    "glasses": true,
+    "jacket": "#1f3f8f",
+    "shirt": "#e9e6df",
+    "ring": "#2f63c9",
+    "mood": "neutral"
+  },
+  "mbaye": {
+    "name": "이브라힘 음바예",
+    "role": "아스톤 빌라 윙어",
+    "skin": "#6b4532",
+    "hair": "curly",
+    "hair_color": "#161112",
+    "beard": "none",
+    "glasses": false,
+    "jacket": "#7a1f3d",
+    "shirt": "#95bfe5",
+    "ring": "#b8336a",
+    "mood": "smile",
+    "photo": "photos/mbaye.jpg",
+    "photo_credit": "사진 Bryan Berlin · CC BY-SA 4.0 · Wikimedia Commons(가공)",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Ibrahim_Mbaye_France_v_Senegal_16_June_2026-256.jpg",
+    "photo_crop": [
+      560,
+      640,
+      1000
+    ]
+  }
 }
