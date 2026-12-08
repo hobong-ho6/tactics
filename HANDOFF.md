@@ -32,7 +32,7 @@
 <!-- evo-ledger:start -->
 **진화 원장 (자동 · 최근 14일 + 진행 중 · 정본 DB `fut_evolution_log` · `ship.py`가 갱신)**
 
-- 2026-12-08 · 알리송 ← Get It in the Mixer 1단계 · OVR 73→87 · 진행 중
+- 2026-12-08 · 알리송 ← Get It in the Mixer 5단계 · OVR 73→87 · 완료 2026-12-08
 - 2026-12-08 · Josh King ← Proper Glow Up 1단계 · OVR 74→82 · 진행 중
 - 2026-12-08 · Josh King ← Zero to Sixty 1단계 · OVR 74→74 · 완료 2026-12-08
 - 2026-12-08 · 맥긴 ← CAM Roles++ 1단계 · OVR 87→87 · 완료 2026-12-08

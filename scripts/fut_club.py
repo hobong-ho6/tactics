@@ -410,8 +410,45 @@ def cmd_evolve(con, a):
                  ", ".join(ps_after) if ps_after is not None else
                  (", ".join(after["playstyles"]) if after and after.get("playstyles") else None),
                  rp_new, rpp_new, pos_after, TODAY, cp["id"]))
+    bump_stars(con, cp, a.evo, a.level or 1, getattr(a, "pick", None))
     print(f"진화 기록: {cp['name']} ← {evo_name} (lv{a.level}) OVR {ovr_before} → {ovr_after} · 적용일 {a.date}"
           + (f" · 포지션 → {pos_after}" if pos_after else ""))
+
+
+def bump_stars(con, cp, evo_id, level, pick=None):
+    """진화 보상의 개인기·약발(+N★ · 상한 maxValue)을 보유 카드 현재값(migration 139)에 올린다.
+    ⭐ 2026-12-08 신설 — `evolve`/`complete`가 29속성·PS·역할만 올리고 **별은 안 올려서** FC Pro 알리송
+       Get It in the Mixer(약발 +2 · 상한 4)가 3★로 남았다. migration 139(싱크가 진화 후 별을 못 받던 구멍)에 이은
+       같은 축 2회차라 기록 경로에도 넣는다(불변규칙 13). 다음 싱크의 EA 실측이 덮어도 값은 같아야 한다."""
+    row = con.execute("SELECT levels FROM fc_evolutions WHERE evo_id=? ORDER BY pulled DESC", (evo_id,)).fetchone()
+    step = next((x for x in json.loads(row["levels"] or "[]") if x.get("idx") == level), None) if row else None
+    if step is None:
+        return
+    opts = step.get("upgradeOptions") or []
+    if len(opts) > 1 and pick is None:
+        if any(u.get("upgrade") in ("skill_moves", "weak_foot")
+               for o in opts for u in (o if isinstance(o, list) else (o.get("upgrades") or []))):
+            print("⚠️ 갈림길 가지를 몰라 개인기·약발 보상을 올리지 못했다 — 다음 싱크가 맞춘다")
+        return
+    src = opts[int(pick or 0)] if opts else step.get("upgrades") or []
+    ups = src if isinstance(src, list) else (src.get("upgrades") or [])
+    card = con.execute("SELECT skill_moves, weak_foot FROM player_card_items WHERE ea_item_id=? ORDER BY game_version DESC",
+                       (cp["ea_item_id"],)).fetchone()
+    cur = con.execute("SELECT current_skill_moves, current_weak_foot FROM fut_club_players WHERE id=?", (cp["id"],)).fetchone()
+    for key, col, base in (("skill_moves", "current_skill_moves", card["skill_moves"] if card else None),
+                           ("weak_foot", "current_weak_foot", card["weak_foot"] if card else None)):
+        for u in ups:
+            if u.get("upgrade") != key:
+                continue
+            now = cur[col] if cur[col] is not None else base
+            if now is None:
+                print(f"⚠️ {key} 현재값을 몰라 올리지 못했다")
+                continue
+            cap = u.get("maxValue")
+            new = min(now + (u.get("value") or 0), cap) if cap is not None else now + (u.get("value") or 0)
+            if new > now:
+                con.execute(f"UPDATE fut_club_players SET {col}=? WHERE id=?", (new, cp["id"]))
+                print(f"⭐ {'개인기' if key == 'skill_moves' else '약발'} {now}★ → {new}★")
 
 
 def cmd_complete(con, a):
@@ -461,6 +498,7 @@ def cmd_complete(con, a):
                 (ovr_new, six_new,
                  ", ".join(json.loads(log["playstyles_after"])) if log["playstyles_after"] else None,
                  log["roles_plus_after"], log["roles_plus_plus_after"], log["positions_after"], TODAY, cp["id"]))
+    bump_stars(con, cp, log["evo_id"], log["level"] or 1)
     print(f"진화 완료: {cp['name']} ← {log['evo_name']} · OVR {log['ovr_before']} → {a.ovr_after or log['ovr_after']} · 완료일 {a.date}")
 
 
