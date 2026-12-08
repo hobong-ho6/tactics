@@ -38,7 +38,7 @@
 - 2026-12-08 · Hemmings ← CDM Roles++ 1단계 · OVR 86→86 · 완료 2026-12-08
 - 2026-12-08 · Hemmings ← CAM Roles++ 1단계 · OVR 86→86 · 완료 2026-12-08
 - 2026-12-08 · Ruben Loftus-Cheek ← Field General 1단계 · OVR 86→86 · 완료 2026-12-08
-- 2026-12-07 · Maatsen ← Grafter 2단계 · OVR 83→87 · 완료 2026-12-08
+- 2026-12-07 · Maatsen ← Grafter 5단계 · OVR 83→87 · 완료 2026-12-08
 - 2026-12-07 · 밍스 ← Kop Captain 3단계 · OVR 77→82 · 완료 2026-12-07
 - 2026-12-06 · Ruben Loftus-Cheek ← Lightning in a Bottle 1단계 · OVR 79→86 · 완료 2026-12-08
 - 2026-12-06 · 곤살루 하무스 ← Studge Shuffle 1단계 · OVR 80→85 · 진행 중
