@@ -985,8 +985,10 @@ def cmd_evo_remove(con, a):
     elif not keep and base and base["attrs"]:
         rows_f = [dict(zip(("abbr", "attr", "weight", "is_gk"), x)) for x in
                   con.execute("SELECT abbr, attr, weight, is_gk FROM fc_face_stats WHERE game_version='FC27'")]
-        at = json.loads(base["attrs"])
-        ovr, attrs = base["ovr"], base["attrs"]
+        # ⭐ GK 기준 카드는 `player_card_items.attrs`에 필드 속성(프리킥 등)이 없다 — 통째로 덮으면 29속성이 비어
+        #    G23이 막는다(2026-12-08 비조). 기준 카드에 있는 키만 되돌리고 나머지는 현재값을 남긴다.
+        at = {**json.loads(cp["current_attrs"] or "{}"), **json.loads(base["attrs"])}
+        ovr, attrs = base["ovr"], json.dumps(at, ensure_ascii=False)
         six = json.dumps(face_of(at, rows_f, is_gk="GK" in (base["positions"] or "")), ensure_ascii=False)
         ps = base["playstyles"]
         basis = "기준 카드(진화 전)"

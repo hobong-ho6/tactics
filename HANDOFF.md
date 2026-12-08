@@ -32,6 +32,7 @@
 <!-- evo-ledger:start -->
 **진화 원장 (자동 · 최근 14일 + 진행 중 · 정본 DB `fut_evolution_log` · `ship.py`가 갱신)**
 
+- 2026-12-08 · 비조 ← Safe as Houses 1단계 · OVR 77→84 · 진행 중
 - 2026-12-08 · 오나나 ← La Pausa 5단계 · OVR 81→86 · 완료 2026-12-08
 - 2026-12-08 · 알리송 ← Get It in the Mixer 5단계 · OVR 73→87 · 완료 2026-12-08
 - 2026-12-08 · Josh King ← Proper Glow Up 1단계 · OVR 74→82 · 진행 중
@@ -48,7 +49,7 @@
 - 2026-12-02 · Hemmings ← Ground Wire 5단계 · OVR 82→86 · 완료 2026-12-02
 - 2026-12-02 · 잭슨 ← Shock & Awe 5단계 · OVR 81→86 · 완료 2026-12-02
 - 2026-12-02 · Marcus Bettinelli ← Line of Sight [SP 7] 2단계 · OVR 72→83 · 완료 2026-12-02
-- 2026-12-01 · 비조 ← Lightning Reflexes 2단계 · OVR 77→83 · 완료 2026-12-01
+- 2026-12-01 · 비조 ← Lightning Reflexes 2단계 · OVR 77→83 · 제거 2026-12-08
 - 2026-11-30 · Amir Bouhamdi ← Struck by Lightning 5단계 · OVR 64→81 · 완료 2026-12-01
 - 2026-11-29 · Alysson ← Final Bolt 4단계 · OVR 83→85 · 완료 2026-11-29
 - 2026-11-29 · Alysson ← Rolling Thunder 3단계 · OVR 82→83 · 완료 2026-11-29
