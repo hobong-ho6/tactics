@@ -20,6 +20,34 @@ CHEM = {"club": [(7, 3), (4, 2), (2, 1)],
         "nation": [(8, 3), (5, 2), (2, 1)]}
 
 
+# ⭐ 「자리만 맞으면 케미 3」 레어리티·진화(2026-12-08 사용자 지시 「케미 계산기 고쳐줘」 · 불변규칙 13 — 2회차).
+#   1회차 Ultimate Scream 한정 변신(game_system_changes #66)은 「후속 과제」로 적고 끝났고,
+#   2회차 「뛰어난 위치 선정」(Positional Excellence · #126)에서 같은 구멍이 다시 났다 —
+#   계산기가 아이콘·히어로만 무조건 3으로 세서 이런 카드의 케미를 낮게 잡는다.
+#   ⇒ 판정을 `full_chem` 한 칸으로 모은다. 데이터를 만드는 쪽(export·sbc_solve)은 `full_chem_sql()`만 쓰고,
+#      계산 쪽(이 파일 · site/assets/chem.js)은 `full_chem` 칸만 본다. 새 레어리티는 아래 표에 이름만 더한다.
+#   ⚠️ 링크 기여는 바꾸지 않는다 — 이 카드들이 팀원 링크에 다르게 기여한다는 근거가 없다(EA 미공개).
+FULL_CHEM_RARITIES = ("Positional Excellence",)   # 카드 레어리티 이름(fut.gg rarity_name · EA 싱크 card_art.rarity)
+FULL_CHEM_EVOS = ("Positional Excellence",)       # 이 진화를 완료한 보유 카드(싱크 전에도 원장으로 안다)
+
+
+def full_chem_sql(f="f", i="i"):
+    """`full_chem`(0/1) SQL 식 — 아이콘·히어로 · 위 레어리티 · 위 진화 완료. f = fut_club_players 별칭(없으면 None),
+       i = player_card_items 별칭."""
+    q = lambda xs: ", ".join("'" + x.replace("'", "''") + "'" for x in xs)   # noqa: E731
+    conds = [f"COALESCE({i}.is_icon,0)=1", f"COALESCE({i}.is_hero,0)=1", f"{i}.rarity_name IN ({q(FULL_CHEM_RARITIES)})"]
+    if f:
+        conds += [f"json_extract({f}.card_art,'$.rarity') IN ({q(FULL_CHEM_RARITIES)})",
+                  f"EXISTS(SELECT 1 FROM v_evo_log_active l WHERE l.club_player_id={f}.id AND l.completed_at IS NOT NULL"
+                  f" AND l.evo_name IN ({q(FULL_CHEM_EVOS)}))"]
+    return "CASE WHEN " + " OR ".join(conds) + " THEN 1 ELSE 0 END"
+
+
+def full_chem(p):
+    """자리만 맞으면 무조건 3인가 — `full_chem` 칸 우선, 없으면 아이콘·히어로 플래그."""
+    return bool(p.get("full_chem") or p.get("is_icon") or p.get("is_hero"))
+
+
 def extra(p, k):
     """아이콘·히어로의 **추가 링크 기여**. ⛔ 규칙을 우리가 쓰지 않고 fut.gg 값(`chem_extra`)을 쓴다
        (migration 044와 같은 방침) — EA가 버전마다 바꾸기 때문이다.
@@ -46,7 +74,7 @@ def counts(xi):
 
 
 def per_player(xi):
-    """선수별 케미(0~3). ⭐ 아이콘·히어로는 자리만 맞으면 **무조건 3**이다.
+    """선수별 케미(0~3). ⭐ 아이콘·히어로·`full_chem` 카드는 자리만 맞으면 **무조건 3**이다.
 
     ⛔ **포지션이 맞아야 카운트에 든다** — 자리 안 맞는 선수는 본인이 0일 뿐 아니라
        **남의 링크에도 기여하지 않는다**(2026-09-25 조사: 「Out of position, they sit at 0
@@ -60,7 +88,7 @@ def per_player(xi):
             if n >= need:
                 return pt
         return 0
-    return [3 if (p.get("is_icon") or p.get("is_hero")) else
+    return [3 if full_chem(p) else
             min(3, sum(tier(cnt[k][p[k]], CHEM[k]) if p[k] else 0 for k in CHEM)) for p in xi]
 
 

@@ -24,6 +24,7 @@ from .kernel import Kernel as _KernelCls
 _KEXP = _KernelCls.EXPECTED
 from .whoscored import PHASE_METRICS, PHASE_GROUPS, phase_verdicts
 from core.db import connect as connect_db
+from core.chem import full_chem_sql
 
 SITE_DATA = ROOT / "site" / "data"
 
@@ -481,6 +482,7 @@ def export_all(db_path=None, window="2026-summer"):
                                 c.ovr AS card_ovr,
                                 COALESCE(f.current_positions, c.positions) AS positions,   -- migration 140 — 현재값 우선
                                 c.nation, c.league, c.club, c.is_icon, c.is_hero,
+                                """ + full_chem_sql("f", "c") + """ AS full_chem,   -- 자리만 맞으면 케미 3(정본 core/chem.py · 2026-12-08)
                                 c.chem_extra, c.card_image_url, c.attrs,
                                 -- ⭐ 판(레어도 틀) 교체용(2026-09-27) — 진화로 OVR이 오르면 화면이
                                 --    브론즈/실버/골드 판을 갈아 끼운다. `card_ovr`(인쇄)과 짝이다.

@@ -1712,13 +1712,17 @@ def run(db_path=None, verbose=True):
             raise RuntimeError(f"보유 카드가 {len(_pl)}장이라 대조 표본을 못 만든다")
         _r = _rnd.Random(27)
         cases = []
-        for n_icon, n_hero in [(0, 0), (1, 0), (0, 2), (3, 0), (2, 2), (11, 0)]:
+        # ⭐ 세 번째 수 = `full_chem` 카드(뛰어난 위치 선정 등 · 2026-12-08) — 보유 0장인 축을 일부러 주입한다.
+        for n_icon, n_hero, n_full in [(0, 0, 0), (1, 0, 0), (0, 2, 0), (3, 0, 0), (2, 2, 0), (11, 0, 0),
+                                       (0, 0, 1), (0, 0, 3), (1, 1, 2)]:
             for _ in range(6):
                 xi = [dict(x) for x in _r.sample(_pl, 11)]
                 for k in range(n_icon):
                     xi[k]["is_icon"] = 1
                 for k in range(n_icon, min(11, n_icon + n_hero)):
                     xi[k]["is_hero"] = 1
+                for k in range(n_icon + n_hero, min(11, n_icon + n_hero + n_full)):
+                    xi[k]["full_chem"] = 1
                 cases.append(xi)
         # ⚠️ node ESM은 절대 경로가 아니라 **file:// URL**을 요구한다.
         _mod = _json.dumps((_root / "site" / "assets" / "chem.js").as_uri())
@@ -1741,7 +1745,8 @@ def run(db_path=None, verbose=True):
             if a_ != b_:
                 n_i = sum(1 for x in cases[k] if x["is_icon"])
                 n_h = sum(1 for x in cases[k] if x["is_hero"])
-                g27.append(f"case{k}(아이콘 {n_i}·히어로 {n_h}) py={a_} js={b_}")
+                n_f = sum(1 for x in cases[k] if x.get("full_chem"))
+                g27.append(f"case{k}(아이콘 {n_i}·히어로 {n_h}·full_chem {n_f}) py={a_} js={b_}")
     except FileNotFoundError:
         g27.append("node를 찾지 못했다 — 두 구현을 대조할 수 없다(설치하거나 사유를 적을 것)")
     except Exception as e:                                   # noqa: BLE001

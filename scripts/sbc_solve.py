@@ -35,7 +35,7 @@ DB = ROOT / "db" / "tactics.db"
 TIER = {"Bronze": 0, "Silver": 1, "Gold": 2}
 # ⭐⭐ 케미 규칙은 `core/chem.py`가 정본이다(2026-09-26) — 여기서 다시 적지 않는다.
 #    종전엔 이 파일과 화면에 두 벌이 있었고 **아이콘·히어로 규칙이 화면에만 빠져** 있었다.
-from core.chem import CHEM, chem_total, per_player, extra as _extra   # noqa: E402,F401
+from core.chem import CHEM, chem_total, per_player, extra as _extra, full_chem_sql   # noqa: E402,F401
 from core.db import connect as connect_db  # noqa: E402  ⭐ DB 연결 정본(대기·작성 중 표시)
 # ⛔⛔ **포메이션은 DB가 정본이다**(migration 070 · fut.gg 번들에서 받은 FC27 29종).
 #    종전엔 4종을 여기 박아 썼다 — SBC는 챌린지마다 포메이션이 고정이라 목록이 모자라면 기록조차 못 한다.
@@ -1045,6 +1045,7 @@ def main():
                i.nation, i.league, i.club, i.positions, i.best_pos, i.card_image_url,
                -- ⭐ 아이콘·히어로 케미(2026-09-25) — 규칙을 박지 않고 fut.gg 값을 그대로 쓴다.
                i.chem_extra, COALESCE(i.is_icon,0) is_icon, COALESCE(i.is_hero,0) is_hero,
+               """ + full_chem_sql("c", "i") + """ full_chem,
                COALESCE(i.is_special,0) is_special,
                c.is_untradeable, c.ea_item_id, i.base_ea_id who, i.league_ea_id, i.rarity_name rarity
           FROM fut_club_players c LEFT JOIN player_card_items i
@@ -1090,6 +1091,7 @@ def main():
     stor = [dict(r) for r in con.execute("""
         SELECT -s.id id, COALESCE(i.name_kr, s.name) name, i.ovr, i.nation, i.league, i.club, i.positions, i.best_pos,
                i.card_image_url, i.chem_extra, COALESCE(i.is_icon,0) is_icon, COALESCE(i.is_hero,0) is_hero,
+               """ + full_chem_sql(None, "i") + """ full_chem,
                COALESCE(i.is_special,0) is_special, 1 is_untradeable, s.ea_item_id, 1 storage, i.base_ea_id who, i.rarity_name rarity
           FROM fut_sbc_storage s JOIN player_card_items i ON i.ea_item_id=s.ea_item_id AND i.game_version=s.game_version
          WHERE s.status='stored' AND s.game_version=? AND i.ovr IS NOT NULL""", (a.game,))]

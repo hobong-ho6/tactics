@@ -34,7 +34,7 @@ export function chemCounts(xi){
 }
 
 /* 선수별 케미(0~3)와 합.
- * ⭐ 아이콘·히어로는 자리만 맞으면 **무조건 3**이다.
+ * ⭐ 아이콘·히어로·`full_chem` 카드(뛰어난 위치 선정 등 · 판정 정본 core/chem.py full_chem_sql)는 자리만 맞으면 **무조건 3**이다.
  * ⛔ **포지션이 맞아야 카운트에 든다** — 자리 안 맞는 선수는 본인이 0일 뿐 아니라 남의 링크에도
  *    기여하지 않는다. ⇒ **자리 맞는 XI만 넘긴다**(호출부가 거른다).
  * ⚠️⚠️ 이 값은 **하한이다 — 감독 케미를 넣지 않았다.** 감독은 국적·리그가 같은 선발에게 +1을 준다.
@@ -42,7 +42,7 @@ export function chemCounts(xi){
 export function chemOf(xi, tiers){
   const cnt = chemCounts(xi);
   const tier = (n, tb) => { for (const [need, pt] of tb || []) if (n >= need) return pt; return 0; };
-  const per = xi.map(p => (p.is_icon || p.is_hero) ? 3
+  const per = xi.map(p => (p.full_chem || p.is_icon || p.is_hero) ? 3
     : Math.min(3, CHEM_KEYS.reduce((s, k) => s + (p[k] ? tier(cnt[k][p[k]], (tiers || {})[k]) : 0), 0)));
   return { per, cnt, total: per.reduce((a, b) => a + b, 0) };
 }
