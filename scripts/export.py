@@ -26,5 +26,9 @@ if __name__ == "__main__":
     mirror = Path("/private/tmp/tactics-preview")
     if mirror.is_dir():
         shutil.copytree(ROOT / "site", mirror / "site", dirs_exist_ok=True)
+        # 경기 해설 캐러셀(reports/match-watch/social/) — site/에 커밋하지 않고 미러에만 얹는다(경기 분석 화면이 social/<리포트>/를 읽는다)
+        social = ROOT / "reports/match-watch/social"
+        if social.is_dir():
+            shutil.copytree(social, mirror / "site" / "social", dirs_exist_ok=True)
         print(f"mirrored → {mirror / 'site'}")
     print(f"✅ {len(written)}개 파일 익스포트 (게이트 통과 후)")

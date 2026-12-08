@@ -101,6 +101,8 @@ def main():
         import shutil
         try:
             shutil.copytree(site, target, dirs_exist_ok=True)
+            if (ROOT / "reports/match-watch/social").is_dir():   # 경기 해설 캐러셀(scripts/export.py와 같은 자리)
+                shutil.copytree(ROOT / "reports/match-watch/social", target / "social", dirs_exist_ok=True)
             print(f"미러 갱신: {site} → {target}", flush=True)
         except OSError as e:          # 권한 등 — 서버는 그대로 띄우고 사유를 남긴다
             print(f"⚠️ 미러 갱신 실패({e}) — python3 scripts/export.py로 다시 만들 것", flush=True)

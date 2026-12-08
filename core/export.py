@@ -1075,6 +1075,11 @@ def export_all(db_path=None, window="2026-summer"):
                 i.update(value_kr=injury_kr(i["value"]), detail_kr=return_kr(i["detail"]),
                          as_of_kr=date_kr(i["as_of"]), now_pulled_kr=date_kr(i["now_pulled"]))
             report_file = ROOT / report["report_path"]
+            # 경기 해설 캐러셀(2026-12-08 · scripts/social_cards.py) — 파일은 미러의 site/social/<리포트 파일명>/에 복사된다(scripts/export.py · serve.py)
+            sd = ROOT / "reports/match-watch/social" / Path(report["report_path"] or "").stem
+            n_slides = len(list(sd.glob("slide-*.png"))) if sd.is_dir() else 0
+            report["social"] = ({"dir": f"social/{sd.name}/", "n": n_slides, "reel": (sd / "reel-4x5.mp4").is_file(),
+                                 "anims": [p.stem for p in sorted(sd.glob("anim-*.gif"))]} if n_slides else None)
             report["report_markdown"] = (
                 report_file.read_text(encoding="utf-8") if report_file.is_file() else None)
         departed = [r["label"] for r in _rows(con, """SELECT COALESCE(p.name_kr,p.name) label
