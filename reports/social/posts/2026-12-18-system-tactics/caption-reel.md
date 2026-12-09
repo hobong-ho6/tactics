@@ -5,6 +5,8 @@ EA FC27 tactics, explained with Aston Villa: Team Press does nothing in your own
 Depth 95 was nerfed in November (defenders drop earlier), roles still decide the runs, and the most-used line in 4-2-3-1 Wide is 60.
 Emery's PSG block sat at 52 and countered — a deep block shouldn't rely on pressing anyway.
 
+Tactic code for our Villa setup: sXEuD?Xkosas
+
 Every claim is graded: A = EA itself · B = community data · D = common belief.
 
 Sources: EA pitch notes · fut.gg tactics usage · WhoScored (Opta)

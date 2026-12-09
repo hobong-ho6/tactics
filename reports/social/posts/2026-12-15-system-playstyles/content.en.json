@@ -1,5 +1,5 @@
 {
- "header": "<b>VILLA TACTICS</b> · EA FC27 · How the game works",
+ "header": "<b>VILLA TACTICS</b> · EA FC27 · System explained",
  "cards": [
   {
    "type": "cover",
@@ -18,11 +18,37 @@
      "d": "was 5"
     }
    ],
-   "next": "Swipe → <span class=\"y\">stats first · what changed · Villa examples</span>"
+   "next": "Swipe → <span class=\"y\">what they are · how strong · what changed · a Villa card · how to read it</span>"
   },
   {
    "type": "rows",
-   "kicker": "Rule 1 · stats come first",
+   "kicker": "What they are",
+   "title": "36 PlayStyles,<br>six groups",
+   "rows": [
+    {
+     "k": "Groups",
+     "v": "Scoring 8 · Passing 6 · Ball control 5 · Defending 6 · Physical 5 · GK 6",
+     "tag": "A",
+     "why": "EA's FC27 list — no PlayStyles added or removed this year."
+    },
+    {
+     "k": "PlayStyle vs PlayStyle+",
+     "v": "+ = the stronger version",
+     "tag": "A",
+     "why": "Same effect, bigger. Shown in gold on the card."
+    },
+    {
+     "k": "Renamed",
+     "v": "Rush Out → 1v1 Close Down",
+     "tag": "A",
+     "why": "The only name change in FC27 (goalkeepers)."
+    }
+   ],
+   "src": "EA 'What are PlayStyles' (Sept 2026)"
+  },
+  {
+   "type": "rows",
+   "kicker": "How strong they are",
    "title": "An 80 with Finesse Shot<br>won't beat a 99",
    "rows": [
     {
@@ -48,7 +74,7 @@
   },
   {
    "type": "rows",
-   "kicker": "Rule 2 · what changed in FC27",
+   "kicker": "What changed in FC27",
    "title": "The passer can't fix<br>the <span class=\"y\">receiver's touch</span> any more",
    "rows": [
     {
@@ -79,8 +105,25 @@
    "src": "EA pitch notes (Sept 2026) · EA 'What are PlayStyles' · EA December Q&A"
   },
   {
+   "type": "clubcard_auto",
+   "cid": 12,
+   "name": "Maatsen",
+   "kicker": "A Villa card, read",
+   "title": "Maatsen 87 —<br>three <span class=\"y\">passing</span> PlayStyles",
+   "notes": [
+    {
+     "head": "Incisive Pass+ · Tiki Taka",
+     "body": "Tiki Taka lost its receiver bonus in FC27 (EA, A); Incisive Pass+ did too per community write-ups (B). The pass is better — the teammate's first touch is not."
+    },
+    {
+     "head": "Rapid",
+     "body": "Smaller dribble-speed bonus in FC27 — his pace stat matters more."
+    }
+   ]
+  },
+  {
    "type": "rows",
-   "kicker": "Villa examples",
+   "kicker": "How to read a card",
    "title": "Read the card<br>like this",
    "rows": [
     {
@@ -110,8 +153,8 @@
  "reels": {
   "a": [
    1,
-   2,
-   3
+   3,
+   4
   ]
  },
  "alt": "Aston Villa tactics account explains EA FC27 PlayStyles: 5 to 10 percent boost, PS+ limit 3, passing PlayStyle changes, with Villa player examples",

@@ -1,5 +1,5 @@
 {
- "header": "<b>VILLA TACTICS</b> · EA FC27 · How the game works",
+ "header": "<b>VILLA TACTICS</b> · EA FC27 · System explained",
  "cards": [
   {
    "type": "cover",
@@ -18,11 +18,39 @@
      "d": "vs PSG"
     }
    ],
-   "next": "Swipe → <span class=\"y\">pressing · line height · roles · what others use</span>"
+   "next": "Swipe → <span class=\"y\">the tactics screen · what EA changed · roles · Villa's setup · checklist</span>"
   },
   {
    "type": "rows",
-   "kicker": "Pressing · line height",
+   "kicker": "What you set",
+   "title": "The tactics screen,<br>in four parts",
+   "rows": [
+    {
+     "k": "Formation",
+     "v": "Shape + player positions",
+     "why": "e.g. 4-2-3-1 (2) — the wide version."
+    },
+    {
+     "k": "Build-up style",
+     "v": "Balanced · Counter · Short passing …",
+     "why": "How your team moves the ball after winning it."
+    },
+    {
+     "k": "Defensive approach",
+     "v": "Style + line height (0–100)",
+     "why": "How high the back line holds and how hard the team presses."
+    },
+    {
+     "k": "Roles + focus",
+     "v": "One per player",
+     "why": "Decides which runs and movements each player makes."
+    }
+   ],
+   "src": "EA FC27 in-game tactics screen · example values: our Villa tactic code sXEuD?Xkosas"
+  },
+  {
+   "type": "rows",
+   "kicker": "What EA changed · pressing & line",
    "title": "What EA changed",
    "rows": [
     {
@@ -54,7 +82,7 @@
   },
   {
    "type": "rows",
-   "kicker": "Roles",
+   "kicker": "What EA changed · roles",
    "title": "Roles still decide<br>the <span class=\"y\">runs</span>",
    "rows": [
     {
@@ -106,6 +134,37 @@
     }
    ],
    "src": "Real: WhoScored (Opta) · FC27 setup: our match analysis"
+  },
+  {
+   "type": "rows",
+   "kicker": "Checklist",
+   "title": "Before kick-off,<br>not <span class=\"y\">during</span>",
+   "rows": [
+    {
+     "k": "Set tactics before the match",
+     "v": "Mid-match switches can misplace players",
+     "tag": "A",
+     "why": "EA acknowledged the bug (FUT Q&A, Oct) — no fix date."
+    },
+    {
+     "k": "Deep block?",
+     "v": "Don't count on Team Press",
+     "tag": "A",
+     "why": "It is off in your own defensive third."
+    },
+    {
+     "k": "Line 95?",
+     "v": "Nerfed, still high",
+     "tag": "A",
+     "why": "Defenders now drop earlier (TU 1.2 live tuning)."
+    },
+    {
+     "k": "Want Emery's version?",
+     "v": "Tactic code sXEuD?Xkosas",
+     "why": "Our Villa base tactic — full breakdown in our PSG setup post."
+    }
+   ],
+   "src": "A = EA itself (pitch notes · Q&A)"
   }
  ],
  "reels": {
@@ -116,7 +175,7 @@
   ]
  },
  "alt": "Aston Villa tactics account explains EA FC27 tactics: Team Press, defensive line depth 95 nerf, player roles and Emery's line 52 block",
- "caption": "EA FC27 tactics, explained with Aston Villa: Team Press does nothing in your own third 🧠\n\nDepth 95 was nerfed in November (defenders drop earlier), roles still decide the runs, and the most-used line in 4-2-3-1 Wide is 60.\nEmery's PSG block sat at 52 and countered — a deep block shouldn't rely on pressing anyway.\n\nEvery claim is graded: A = EA itself · B = community data · D = common belief.\n\nSources: EA pitch notes · fut.gg tactics usage · WhoScored (Opta)\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #FC27Tactics #Emery",
+ "caption": "EA FC27 tactics, explained with Aston Villa: Team Press does nothing in your own third 🧠\n\nDepth 95 was nerfed in November (defenders drop earlier), roles still decide the runs, and the most-used line in 4-2-3-1 Wide is 60.\nEmery's PSG block sat at 52 and countered — a deep block shouldn't rely on pressing anyway.\n\nTactic code for our Villa setup: sXEuD?Xkosas\n\nEvery claim is graded: A = EA itself · B = community data · D = common belief.\n\nSources: EA pitch notes · fut.gg tactics usage · WhoScored (Opta)\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #FC27Tactics #Emery",
  "_how": "python3 scripts/social_cards.py --post reports/social/posts/2026-12-18-system-tactics · 게시 일정 reports/social/posts/README.md",
  "brand": "@astonvillainfc27"
 }

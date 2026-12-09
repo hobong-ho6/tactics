@@ -1,24 +1,163 @@
 {
- "header": "<b>VILLA TACTICS</b> · EA FC27 · Evo path",
+ "header": "<b>VILLA TACTICS</b> · EA FC27 · Player profile",
+ "_how": "python3 scripts/social_cards.py --post reports/social/posts/2026-12-17-evo-hemmings",
  "cards": [
   {
    "type": "cover",
-   "kicker": "Evo path · Aston Villa academy midfielder",
-   "title": "Hemmings:<br><span class=\"y\">65 → 86</span>",
-   "sub": "George Hemmings, born 2007 — the biggest jump in our all-Villa squad.",
+   "kicker": "Player profile · Aston Villa",
+   "title": "Meet <span class=\"y\">George Hemmings</span>,<br>19, midfielder",
+   "sub": "Born 2007 · England · Villa academy — the biggest evo jump in our all-Villa squad.",
    "tiles": [
     {
-     "l": "Base card",
-     "n": "65",
-     "d": "Rare"
+     "l": "Our card",
+     "n": "<span class=\"y\">86</span>",
+     "d": "CDM · from a 65 base"
     },
     {
-     "l": "After evos",
-     "n": "<span class=\"y\">86</span>",
-     "d": "CDM/CAM/CM"
+     "l": "Villa 2026-27",
+     "n": "14",
+     "d": "starts in 20 apps"
     }
    ],
-   "next": "Swipe → <span class=\"y\">the path · the card · real vs game</span>"
+   "next": "Swipe → <span class=\"y\">the card · key stats · PlayStyles · evo path · real Hemmings</span>"
+  },
+  {
+   "type": "clubcard_auto",
+   "cid": 31,
+   "name": "Hemmings",
+   "kicker": "The card",
+   "title": "86 CDM,<br><span class=\"y\">4★ / 4★</span>",
+   "notes": [
+    {
+     "head": "In one line",
+     "body": "A ball-winner who can pass — every outfield stat but shooting is 81 or more."
+    }
+   ]
+  },
+  {
+   "type": "attrs_auto",
+   "cid": 31,
+   "kicker": "Key stats",
+   "title": "Wins it,<br><span class=\"y\">keeps it</span>",
+   "groups": [
+    [
+     "Defending",
+     [
+      [
+       "차단력",
+       "Interceptions"
+      ],
+      [
+       "수비 위치 선정",
+       "Def. awareness"
+      ],
+      [
+       "슬라이딩 태클",
+       "Slide tackle"
+      ]
+     ]
+    ],
+    [
+     "Body",
+     [
+      [
+       "체력",
+       "Stamina"
+      ],
+      [
+       "힘",
+       "Strength"
+      ],
+      [
+       "공격성",
+       "Aggression"
+      ]
+     ]
+    ],
+    [
+     "Passing",
+     [
+      [
+       "짧은 패스",
+       "Short pass"
+      ],
+      [
+       "긴 패스",
+       "Long pass"
+      ],
+      [
+       "시야",
+       "Vision"
+      ]
+     ]
+    ],
+    [
+     "On the ball",
+     [
+      [
+       "볼컨트롤",
+       "Ball control"
+      ],
+      [
+       "침착",
+       "Composure"
+      ],
+      [
+       "균형 감각",
+       "Balance"
+      ]
+     ]
+    ],
+    [
+     "Weak spots",
+     [
+      [
+       "결정력",
+       "Finishing"
+      ],
+      [
+       "발리 슛",
+       "Volleys"
+      ]
+     ]
+    ]
+   ],
+   "why": {
+    "Body": "Stamina, strength and aggression all 86 — he can cover ground for 90 minutes.",
+    "Weak spots": "Not a goal threat — don't play him as a No. 10."
+   }
+  },
+  {
+   "type": "rows",
+   "kicker": "PlayStyles · what they do in FC27",
+   "title": "Four PlayStyles,<br>read <span class=\"y\">honestly</span>",
+   "rows": [
+    {
+     "k": "Intercept",
+     "v": "Longer reach",
+     "tag": "A",
+     "why": "FC27 boosted reach and keeping the ball after an interception — fits his 84 Interceptions."
+    },
+    {
+     "k": "Technical",
+     "v": "Smaller gap to Technical+",
+     "tag": "A",
+     "why": "FC27 narrowed the difference between the normal and + versions."
+    },
+    {
+     "k": "Rapid",
+     "v": "Smaller dribble-speed bonus",
+     "tag": "A",
+     "why": "Trimmed in FC27 — his 81 pace does the work."
+    },
+    {
+     "k": "First Touch",
+     "v": "Cleaner first touch",
+     "tag": "D",
+     "why": "No FC27 change found in EA's notes; effect size not published."
+    }
+   ],
+   "src": "A = EA pitch notes (FC27) · D = common belief · PlayStyles are a ~5–10% boost (EA design target)"
   },
   {
    "type": "evo_auto",
@@ -30,40 +169,19 @@
     "CAM Roles++",
     "CDM Roles++"
    ],
-   "kicker": "The path · step by step",
-   "title": "From holding mid<br>to <span class=\"y\">box-to-box</span>",
-   "why": {
-    "Shadow Striker++": "Role ++ — no face-stat change",
-    "CAM Roles++": "Role ++ for CAM roles",
-    "CDM Roles++": "Role ++ for CDM roles"
-   },
+   "kicker": "Evo path",
+   "title": "65 → 86<br>in <span class=\"y\">four evos</span>",
    "note": "Plus Shadow Striker++, CAM Roles++ and CDM Roles++ (role upgrades, no stat change). Evos rotate weekly — check what's live in-game."
   },
   {
-   "type": "clubcard_auto",
-   "cid": 31,
-   "kicker": "The card now",
-   "title": "DEF 84 · PHY 86<br>with a first touch",
-   "notes": [
-    {
-     "head": "Where we play him",
-     "body": "Defensive midfield — the stats do the defending, Technical and First Touch keep the ball."
-    },
-    {
-     "head": "FC27 caveat (EA, grade A)",
-     "body": "Rapid's dribble-speed bonus was trimmed in FC27 — don't pick him for the PlayStyle alone."
-    }
-   ]
-  },
-  {
    "type": "rows",
-   "kicker": "Real vs game",
+   "kicker": "The real Hemmings",
    "title": "Emery plays him <span class=\"y\">wide</span>,<br>his card says CDM",
    "rows": [
     {
      "k": "Villa 2026-27",
      "v": "20 apps · 14 starts · 1,051 min",
-     "why": "Academy defensive midfielder, in his second first-team season."
+     "why": "16 tackles, 1 assist — academy defensive midfielder in his second first-team season."
     },
     {
      "k": "Real position",
@@ -71,7 +189,7 @@
      "why": "LM in 11 of our match analyses, RM in 3 — not where he grew up."
     },
     {
-     "k": "Our FC27 pick in those games",
+     "k": "Our FC27 role pick",
      "v": "Winger / Wide Midfielder",
      "why": "From his real heat map and stats (our analysis, not EA)."
     },
@@ -81,7 +199,7 @@
      "why": "To copy Emery's use, play him at CAM drifting left — or add a position evo first."
     }
    ],
-   "src": "Real: SofaScore match data in our database · FC27: our club card after evos"
+   "src": "Real: SofaScore match data in our database (Villa 2026-27) · role pick: our match analysis"
   }
  ],
  "reels": {
@@ -91,8 +209,7 @@
    3
   ]
  },
- "alt": "Aston Villa academy midfielder George Hemmings EA FC27 evolution path from 65 to 86 with stats and PlayStyles",
- "caption": "Aston Villa academy midfielder George Hemmings in EA FC27: 65 → 86 📈\n\nZoomaestro → Center Spectre → Strings of Fate → Ground Wire, plus Roles++. DEF 84 and PHY 86 with Technical and First Touch.\nReal twist: Emery plays him wide left (LM in 11 of our match analyses) — his evolved card has no LM.\n\nEvos rotate weekly — check which are still live before you start.\n\nCard numbers: our club (fut.gg) · Real data: SofaScore\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #FC27Evolutions #Hemmings",
- "_how": "python3 scripts/social_cards.py --post reports/social/posts/2026-12-17-evo-hemmings · 게시 일정 reports/social/posts/README.md",
+ "alt": "Aston Villa midfielder George Hemmings player profile in EA FC27: 86 card, key stats, PlayStyles, evolution path from 65 and real 2026-27 stats",
+ "caption": "Meet Aston Villa's George Hemmings — 19, academy midfielder, 65 → 86 in our EA FC27 squad 📈\n\nInterceptions 84, Stamina 86, Strength 86, Short and Long pass 84 — a ball-winner who can pass.\nPlayStyles, read honestly: Intercept got stronger in FC27, Rapid got weaker — his stats do the work.\nThe twist: Emery plays him wide left (LM in 11 of our match analyses) — his evolved card has no LM.\n\nCard: our club (fut.gg) · Real: SofaScore · FC27 changes: EA pitch notes\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #FC27Evolutions #Hemmings",
  "brand": "@astonvillainfc27"
 }
