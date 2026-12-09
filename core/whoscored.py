@@ -17,7 +17,7 @@ from .encode import cells_from_points, encode
 __all__ = ["ppda", "def_x", "phase_cells", "segment_metrics", "set_pieces", "gk_ids_of", "PHASE_METRICS", "PHASE_GROUPS", "phase_verdicts",
            "receptions", "RECV_METHOD",
            "PPDA_METHOD", "DEF_X_METHOD", "carry_est", "CARRY_EST_METHOD",
-           "team_touch_cells", "pass_network", "PASSNET_METHOD"]
+           "team_touch_cells", "pass_network", "PASSNET_METHOD", "segment_player_counts"]
 
 PPDA_DEN = {"Tackle", "Interception", "Challenge", "Foul"}
 DEF_TYPES = PPDA_DEN | {"Clearance", "BlockedPass", "Aerial", "BallRecovery"}
@@ -388,3 +388,38 @@ def segment_positions(events, team_id, cuts):
                 break
     return {p: [(round(sum(a for a, _ in v) / len(v), 1), round(sum(b for _, b in v) / len(v), 1), len(v)) if v else None for v in segs]
             for p, segs in out.items()}
+
+
+def segment_player_counts(events, team_id, cuts):
+    """선수별 구간 이벤트 수 — 출전 선수 개인 분석의 구간별 지표(2026-12-09 · 팰리스전 H18).
+    cuts = 구간 경계 분(예: [0, 45, 60, 78, 130]) → {playerId: [dict(touch, pass_att, pass_ok, prog_pass,
+    takeon_att, takeon_ok, def_act, shot, lost), …구간 수]}. touch = isTouch 이벤트 · prog_pass = 성공 패스 중 x 전진 ≥10 ·
+    def_act = DEF_TYPES · lost = Dispossessed + 실패 TakeOn. 분당 환산(per90)은 부르는 쪽이 출전 분으로 한다."""
+    keys = ("touch", "pass_att", "pass_ok", "prog_pass", "takeon_att", "takeon_ok", "def_act", "shot", "lost")
+    out = {}
+    for e in events:
+        pid = e.get("playerId")
+        if e.get("teamId") != team_id or pid is None:
+            continue
+        m = _clock(e)
+        i = next((k for k in range(len(cuts) - 1) if cuts[k] <= m < cuts[k + 1]), None)
+        if i is None:
+            continue
+        c = out.setdefault(pid, [dict.fromkeys(keys, 0) for _ in range(len(cuts) - 1)])[i]
+        t, ok = _type(e), _successful(e)
+        c["touch"] += bool(e.get("isTouch"))
+        if t == "Pass":
+            c["pass_att"] += 1
+            c["pass_ok"] += ok
+            c["prog_pass"] += ok and (e.get("endX") or 0) - (e.get("x") or 0) >= 10
+        elif t == "TakeOn":
+            c["takeon_att"] += 1
+            c["takeon_ok"] += ok
+            c["lost"] += not ok
+        elif t == "Dispossessed":
+            c["lost"] += 1
+        if t in DEF_TYPES:
+            c["def_act"] += 1
+        if t in SHOT_TYPES:
+            c["shot"] += 1
+    return out

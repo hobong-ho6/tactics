@@ -8,7 +8,7 @@
 JSON 형식:
   {"report_id": 56, "key_points": "<markdown 불릿>", "source": "...", "confidence": "...",
    "hypotheses":  [{"seq", "tag", "round": "D0", "claim", "measured", "evidence", "verdict", "verdict_note", "obs_id"}],
-   "corrections": [{"seq", "round": "D1|D2|D3", "measured", "evidence", "verdict", "verdict_note", "obs_id"}],
+   "corrections": [{"seq", "round": "D1|D2|D3|D4", "measured", "evidence", "verdict", "verdict_note", "obs_id"}],
    "phase_metrics": [{"side": "v|o", "metric", "seg_from", "seg_to", "value", "n", "note"}],
    ⭐ migration 111(전술 분석 4칸 · 2026-10-20):
    "tactics": {"tac_possession", "tac_defense", "tac_transition" (markdown 불릿), "strengths": [..], "weaknesses": [..],

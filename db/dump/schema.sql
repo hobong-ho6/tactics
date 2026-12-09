@@ -1309,24 +1309,6 @@ CREATE TABLE fut_hidden_items (
   source TEXT NOT NULL,
   UNIQUE (game_version, kind, item_id)
 );
-CREATE TABLE match_hypotheses (
-  id INTEGER PRIMARY KEY,
-  report_id INTEGER NOT NULL REFERENCES match_reports(id),
-  seq INTEGER NOT NULL,                 -- 리포트 대조표의 행 번호
-  tag TEXT,                             -- Q1·H1·N1 등 관전 메모의 표지(없으면 NULL)
-  round TEXT NOT NULL CHECK (round IN ('D0','D1','D2','D3')),   -- 판정한 회차(D0 = 경기 당일·첫 수집)
-  claim TEXT NOT NULL,                  -- 사용자 의견(원문 요약)
-  measured TEXT NOT NULL,               -- 실측 결과
-  evidence TEXT,                        -- 근거 원천(WS·SS·FM·K·기사 …)
-  verdict TEXT NOT NULL CHECK (verdict IN ('match','partial','mismatch','undecided','pending')),
-  verdict_note TEXT,                    -- 판정 칸의 단서(「위치는 일치 · 관여는 적음」 등)
-  supersedes_id INTEGER REFERENCES match_hypotheses(id),
-  obs_id INTEGER,
-  source TEXT NOT NULL,
-  confidence TEXT NOT NULL,
-  created_at TEXT NOT NULL,
-  UNIQUE (report_id, seq, round)
-);
 CREATE TABLE match_phase_metrics (
   id INTEGER PRIMARY KEY,
   report_id INTEGER NOT NULL REFERENCES match_reports(id),
@@ -1575,3 +1557,21 @@ CREATE TABLE match_media_ratings(
   UNIQUE(match_id, player_id, outlet)
 );
 CREATE INDEX ix_media_ratings_player ON match_media_ratings(player_id, match_id);
+CREATE TABLE "match_hypotheses" (
+  id INTEGER PRIMARY KEY,
+  report_id INTEGER NOT NULL REFERENCES match_reports(id),
+  seq INTEGER NOT NULL,                 -- 리포트 대조표의 행 번호
+  tag TEXT,                             -- Q1·H1·N1 등 관전 메모의 표지(없으면 NULL)
+  round TEXT NOT NULL CHECK (round IN ('D0','D1','D2','D3','D4')),   -- 판정한 회차(D0 = 경기 당일·첫 수집 · D4 = 연장 종결 회차 · migration 145)
+  claim TEXT NOT NULL,                  -- 사용자 의견(원문 요약)
+  measured TEXT NOT NULL,               -- 실측 결과
+  evidence TEXT,                        -- 근거 원천(WS·SS·FM·K·기사 …)
+  verdict TEXT NOT NULL CHECK (verdict IN ('match','partial','mismatch','undecided','pending')),
+  verdict_note TEXT,                    -- 판정 칸의 단서(「위치는 일치 · 관여는 적음」 등)
+  supersedes_id INTEGER REFERENCES match_hypotheses(id),
+  obs_id INTEGER,
+  source TEXT NOT NULL,
+  confidence TEXT NOT NULL,
+  created_at TEXT NOT NULL,
+  UNIQUE (report_id, seq, round)
+);
