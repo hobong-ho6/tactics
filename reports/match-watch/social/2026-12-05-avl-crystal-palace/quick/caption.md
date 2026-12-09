@@ -6,7 +6,7 @@
 Half-time: Emery threw on two wingers (Mbaye · Alysson) for a 2-3-5. Palace dropped into a 5-4-1 — and all three goals came from substitutes.
 
 How to set it up in EA FC27 👉 last cards: player roles and a chasing-the-game preset.
-Full breakdown (heatmaps, pass maps, interviews) later this week.
+Full breakdown (heatmaps, pass maps, interviews) on our profile.
 
 Data: WhoScored (Opta) · FotMob · SofaScore
 Unofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.

@@ -1,0 +1,98 @@
+{
+ "header": "<b>VILLA TACTICS</b> · EA FC27 · Evo path",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "Evo path · Aston Villa academy midfielder",
+   "title": "Hemmings:<br><span class=\"y\">65 → 86</span>",
+   "sub": "George Hemmings, born 2007 — the biggest jump in our all-Villa squad.",
+   "tiles": [
+    {
+     "l": "Base card",
+     "n": "65",
+     "d": "Rare"
+    },
+    {
+     "l": "After evos",
+     "n": "<span class=\"y\">86</span>",
+     "d": "CDM/CAM/CM"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">the path · the card · real vs game</span>"
+  },
+  {
+   "type": "evo_auto",
+   "cid": 31,
+   "since": "2026-10-13",
+   "skip": [
+    "Future Stars Regular Badge",
+    "Shadow Striker++",
+    "CAM Roles++",
+    "CDM Roles++"
+   ],
+   "kicker": "The path · step by step",
+   "title": "From holding mid<br>to <span class=\"y\">box-to-box</span>",
+   "why": {
+    "Shadow Striker++": "Role ++ — no face-stat change",
+    "CAM Roles++": "Role ++ for CAM roles",
+    "CDM Roles++": "Role ++ for CDM roles"
+   },
+   "note": "Plus Shadow Striker++, CAM Roles++ and CDM Roles++ (role upgrades, no stat change). Evos rotate weekly — check what's live in-game."
+  },
+  {
+   "type": "clubcard_auto",
+   "cid": 31,
+   "kicker": "The card now",
+   "title": "DEF 84 · PHY 86<br>with a first touch",
+   "notes": [
+    {
+     "head": "Where we play him",
+     "body": "Defensive midfield — the stats do the defending, Technical and First Touch keep the ball."
+    },
+    {
+     "head": "FC27 caveat (EA, grade A)",
+     "body": "Rapid's dribble-speed bonus was trimmed in FC27 — don't pick him for the PlayStyle alone."
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Real vs game",
+   "title": "Emery plays him <span class=\"y\">wide</span>,<br>his card says CDM",
+   "rows": [
+    {
+     "k": "Real Villa",
+     "v": "29 apps · 14 starts · 1,463 min",
+     "why": "Academy defensive midfielder, first-team debut season 2025/26."
+    },
+    {
+     "k": "Real position",
+     "v": "Left midfield (LM)",
+     "why": "LM in 11 of our match analyses, RM in 3 — not where he grew up."
+    },
+    {
+     "k": "Our FC27 pick in those games",
+     "v": "Winger / Wide Midfielder",
+     "why": "From his real heat map and stats (our analysis, not EA)."
+    },
+    {
+     "k": "His evolved card",
+     "v": "CDM / CAM / CM — no LM",
+     "why": "To copy Emery's use, play him at CAM drifting left — or add a position evo first."
+    }
+   ],
+   "src": "Real: SofaScore match data in our database · FC27: our club card after evos"
+  }
+ ],
+ "reels": {
+  "a": [
+   1,
+   2,
+   3
+  ]
+ },
+ "alt": "Aston Villa academy midfielder George Hemmings EA FC27 evolution path from 65 to 86 with stats and PlayStyles",
+ "caption": "Aston Villa academy midfielder George Hemmings in EA FC27: 65 → 86 📈\n\nZoomaestro → Center Spectre → Strings of Fate → Ground Wire, plus Roles++. DEF 84 and PHY 86 with Technical and First Touch.\nReal twist: Emery plays him wide left (LM in 11 of our match analyses) — his evolved card has no LM.\n\nEvos rotate weekly — check which are still live before you start.\n\nCard numbers: our club (fut.gg) · Real data: SofaScore\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #FC27Evolutions #Hemmings",
+ "_how": "python3 scripts/social_cards.py --post reports/social/posts/2026-12-17-evo-hemmings · 게시 일정 reports/social/posts/README.md",
+ "brand": "@astonvillainfc27"
+}

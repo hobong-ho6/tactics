@@ -1,0 +1,122 @@
+{
+ "header": "<b>VILLA TACTICS</b> · EA FC27 · How the game works",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "EA FC27 system · tactics",
+   "title": "Team Press does<br><span class=\"y\">nothing</span> in your<br>own third",
+   "sub": "Four FC27 tactics facts — and how Emery's Villa block fits them.",
+   "tiles": [
+    {
+     "l": "Depth 95",
+     "n": "Nerfed",
+     "d": "TU 1.2 · Nov"
+    },
+    {
+     "l": "Our Villa line",
+     "n": "<span class=\"y\">52</span>",
+     "d": "vs PSG"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">pressing · line height · roles · what others use</span>"
+  },
+  {
+   "type": "rows",
+   "kicker": "Pressing · line height",
+   "title": "What EA changed",
+   "rows": [
+    {
+     "k": "Team Press",
+     "v": "Off in your defensive third",
+     "tag": "A",
+     "why": "EA closed-beta update — pressing only works higher up the pitch."
+    },
+    {
+     "k": "Defenders pressing",
+     "v": "Less effective than mids",
+     "tag": "B",
+     "why": "EA statement via second-hand reports."
+    },
+    {
+     "k": "Depth 95",
+     "v": "Defenders drop earlier",
+     "tag": "A",
+     "why": "Live tuning with TU 1.2 (Nov) — still higher than other setups."
+    },
+    {
+     "k": "Is 95 still strong?",
+     "v": "Players say yes",
+     "tag": "D",
+     "why": "Day-one community feedback — small sample, no controlled test."
+    }
+   ],
+   "src": "EA pitch notes · EA closed-beta update · community posts (grade D)"
+  },
+  {
+   "type": "rows",
+   "kicker": "Roles",
+   "title": "Roles still decide<br>the <span class=\"y\">runs</span>",
+   "rows": [
+    {
+     "k": "New in FC27",
+     "v": "Attacking spatial awareness",
+     "tag": "A",
+     "why": "AI attackers bend their runs into space."
+    },
+    {
+     "k": "Roles",
+     "v": "Kept — work together with it",
+     "tag": "B",
+     "why": "EA: roles still decide which runs a player can make from his position (second-hand quote)."
+    },
+    {
+     "k": "Most-used DM pair",
+     "v": "Deep-Lying Playmaker + Holding",
+     "tag": "D",
+     "why": "fut.gg usage for 4-2-3-1 Wide: 33% and 32% — popularity, not proof."
+    },
+    {
+     "k": "Most-used line",
+     "v": "60",
+     "tag": "D",
+     "why": "Same fut.gg page — community and pros."
+    }
+   ],
+   "src": "EA gameplay deep dive · fut.gg tactics usage (Dec 9)"
+  },
+  {
+   "type": "rows",
+   "kicker": "Villa link",
+   "title": "Why Emery's block<br>sits at <span class=\"y\">52</span>, not 60",
+   "rows": [
+    {
+     "k": "Real Villa vs PSG",
+     "v": "Deep 4-4-2 · 37% ball",
+     "why": "Villa defended deep and broke fast — the goal came 11 seconds after a tackle."
+    },
+    {
+     "k": "FC27 match setup",
+     "v": "Counter · Balanced · line 52",
+     "why": "Our setup for that match — lower than the community 60."
+    },
+    {
+     "k": "Why it fits",
+     "v": "Press can't help deep anyway",
+     "why": "Team Press is off in your own third — so a deep block should spend its energy on the counter (our read, grade D)."
+    }
+   ],
+   "src": "Real: WhoScored (Opta) · FC27 setup: our match analysis"
+  }
+ ],
+ "reels": {
+  "a": [
+   1,
+   2,
+   4
+  ]
+ },
+ "alt": "Aston Villa tactics account explains EA FC27 tactics: Team Press, defensive line depth 95 nerf, player roles and Emery's line 52 block",
+ "caption": "EA FC27 tactics, explained with Aston Villa: Team Press does nothing in your own third 🧠\n\nDepth 95 was nerfed in November (defenders drop earlier), roles still decide the runs, and the most-used line in 4-2-3-1 Wide is 60.\nEmery's PSG block sat at 52 and countered — a deep block shouldn't rely on pressing anyway.\n\nEvery claim is graded: A = EA itself · B = community data · D = common belief.\n\nSources: EA pitch notes · fut.gg tactics usage · WhoScored (Opta)\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #FC27Tactics #Emery",
+ "_how": "python3 scripts/social_cards.py --post reports/social/posts/2026-12-18-system-tactics · 게시 일정 reports/social/posts/README.md",
+ "brand": "@astonvillainfc27"
+}

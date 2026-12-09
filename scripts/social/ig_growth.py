@@ -31,9 +31,13 @@ KIND_KO = {"carousel-en": "영문 캐러셀", "quick": "빠른판", "reel": "릴
            "story": "경기 이야기 캐러셀", "setup": "FC27 세팅 캐러셀", "trial-reel": "트라이얼 릴스"}
 ACC = [("followers", "팔로워"), ("following", "팔로잉"), ("posts", "게시물"),
        ("views_30d", "조회(30일)"), ("reached_30d", "조회한 계정(30일)"),
-       ("interactions_30d", "반응(30일)"), ("profile_visits_30d", "프로필 방문(30일)")]
+       ("interactions_30d", "반응(30일)"), ("profile_visits_30d", "프로필 방문(30일)"),
+       ("nonfollower_pct_30d", "비팔로워 조회%(30일)")]
 POST = [("views", "조회"), ("reach", "조회한 계정"), ("likes", "좋아요"), ("comments", "댓글"),
-        ("saves", "저장"), ("shares", "공유"), ("profile_visits", "프로필 방문"), ("follows", "팔로우")]
+        ("saves", "저장"), ("shares", "공유"), ("profile_visits", "프로필 방문"), ("follows", "팔로우"),
+        ("nonfollower_pct", "비팔로워%"), ("share_rate", "공유율%"), ("skip_rate", "건너뛰기율%")]
+# 비율 3종(2026-12-09 알고리즘 분석 — 추천 확장은 개수보다 비율 · reports/social/algorithm-analysis-2026-12-09.md):
+#   인사이트에 보이면 % 숫자로, 없으면 null. 비팔로워% ≈ 0이면 추천 자격 문제 · 낮으면 첫 2초 문제.
 
 
 def cell(cur, prev):
@@ -41,8 +45,8 @@ def cell(cur, prev):
         return "–"
     if prev is None:
         return str(cur)
-    d = cur - prev
-    return f"{cur} ({d:+d})" if d else f"{cur} (±0)"
+    d = round(cur - prev, 1)
+    return f"{cur} ({d:+g})" if d else f"{cur} (±0)"
 
 
 def render():

@@ -1,0 +1,90 @@
+{
+ "header": "<b>VILLA TACTICS</b> · EA FC27 · Evo path",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "Evo path · Aston Villa's 17-year-old striker",
+   "title": "Madjo:<br><span class=\"y\">65 → 84</span><br>in three evos",
+   "sub": "Brian Madjo, born 2009 — from a 65 base card to the striker in our Villa XI.",
+   "tiles": [
+    {
+     "l": "Base card",
+     "n": "65",
+     "d": "Rare"
+    },
+    {
+     "l": "After evos",
+     "n": "<span class=\"y\">84</span>",
+     "d": "ST"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">the path · the card · real vs game</span>"
+  },
+  {
+   "type": "evo_auto",
+   "cid": 30,
+   "since": "2026-11-17",
+   "kicker": "The path · step by step",
+   "title": "Three evos,<br><span class=\"y\">+19 OVR</span>",
+   "why": {
+    "ST Roles++": "Role ++ for striker roles — no face-stat change"
+   },
+   "note": "Evo availability rotates every week — check which ones are still live in-game before you plan."
+  },
+  {
+   "type": "clubcard_auto",
+   "cid": 30,
+   "kicker": "The card now",
+   "title": "Built to run in behind",
+   "notes": [
+    {
+     "head": "What the path bought",
+     "body": "Pace, strength and finishing all jumped — a runner who can hold off a centre-back."
+    },
+    {
+     "head": "FC27 caveat (EA, grade A)",
+     "body": "Quick Step's acceleration bonus was trimmed in FC27 — the PlayStyle is a small boost, not a speed cheat."
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Real vs game",
+   "title": "Why a 17-year-old<br>is <span class=\"y\">worth an evo</span>",
+   "rows": [
+    {
+     "k": "Real Villa",
+     "v": "26 apps · 855 min · 5 goals",
+     "why": "A goal every ~170 minutes in our match data — 5 starts, the rest from the bench."
+    },
+    {
+     "k": "Real role",
+     "v": "Central striker",
+     "why": "Plays on the last line — the same job Quick Step and Low Driven Shot help with in the game."
+    },
+    {
+     "k": "In FC27",
+     "v": "Advanced Forward",
+     "why": "Our match-by-match role pick for him in 4 of 7 analysed games (our analysis, not EA)."
+    },
+    {
+     "k": "Cost",
+     "v": "Base 65 card",
+     "why": "Cheap start — the evos did the work."
+    }
+   ],
+   "src": "Real: SofaScore match data in our database · FC27: our club card after evos"
+  }
+ ],
+ "reels": {
+  "a": [
+   1,
+   2,
+   3
+  ]
+ },
+ "alt": "Aston Villa striker Brian Madjo EA FC27 evolution path from 65 to 84, step by step with stats and PlayStyles",
+ "caption": "Aston Villa's 17-year-old Brian Madjo in EA FC27: 65 → 84 in three evos 📈\n\nStriker School → Top Tier Striker → ST Roles++. Pace, strength and finishing all jumped — Low Driven Shot, Quick Step and Finesse Shot along the way.\nReal Villa: 26 apps, 5 goals in our match data — a cheap base card that earns the evo.\n\nEvos rotate weekly — check which are still live before you start.\n\nCard numbers: our club (fut.gg) · Real data: SofaScore\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #FC27Evolutions #Madjo",
+ "_how": "python3 scripts/social_cards.py --post reports/social/posts/2026-12-14-evo-madjo · 게시 일정 reports/social/posts/README.md",
+ "brand": "@astonvillainfc27"
+}

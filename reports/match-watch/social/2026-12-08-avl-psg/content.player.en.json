@@ -1,0 +1,196 @@
+{
+ "brand": "@astonvillainfc27",
+ "ws_json": "reports/match-watch/data/2026-12-08-avl-ws-2029161.json",
+ "source": "Data: WhoScored (Opta) · FotMob · SofaScore",
+ "chart_events": {
+  "against": [
+   88
+  ],
+  "for": [
+   35
+  ]
+ },
+ "chart_title": "Deep before the goal, <span class=\"y\">high</span> at the end",
+ "_how": "선수 카드 게시물(전술+선수) — python3 scripts/social_cards.py --report 76 --part player · 숫자는 playerheat_auto·fccard_auto가 DB에서",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "Player focus · Aston Villa 1-1 PSG",
+   "title": "Goretzka:<br>the <span class=\"y\">Box Crasher</span><br>from deep",
+   "sub": "His job in Emery's PSG plan — and how to copy it in FC27.",
+   "tiles": [
+    {
+     "l": "Rating",
+     "n": "<span class=\"y\">8.1</span>",
+     "d": "best on the pitch"
+    },
+    {
+     "l": "Tackle → goal",
+     "n": "11s",
+     "d": "35′ · xG 0.48"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">where he played · the goal · his job · FC27 card · setup</span>"
+  },
+  {
+   "type": "playerheat_auto",
+   "player": "Goretzka",
+   "kicker": "Real match · where he played",
+   "title": "LDM in the block,<br><span class=\"y\">a runner</span> on the ball",
+   "notes": [
+    {
+     "head": "Two jobs",
+     "body": "Off the ball: beside Kamara in a deep 4-4-2. On it: 9 carries, 5 box touches."
+    }
+   ]
+  },
+  {
+   "type": "events",
+   "kicker": "The goal · 35′",
+   "title": "Tackle to goal<br>in <span class=\"y\">11 seconds</span>",
+   "arrows": [
+    {
+     "pts": [
+      [
+       31.7,
+       32.4
+      ],
+      [
+       30.6,
+       40.6
+      ],
+      [
+       38.0,
+       69.0
+      ],
+      [
+       15.9,
+       72.3
+      ],
+      [
+       33.9,
+       88.5
+      ],
+      [
+       41.4,
+       89.0
+      ],
+      [
+       39.5,
+       90.7
+      ]
+     ],
+     "color": "#5fd38a",
+     "tag": "35′",
+     "tagAt": [
+      20,
+      30
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "pill": "34:46",
+     "color": "#95bfe5",
+     "head": "Kamara tackle in his own half",
+     "body": "PSG had just lost a dribble on the right"
+    },
+    {
+     "pill": "34:48",
+     "color": "#ffd166",
+     "head": "Goretzka carries ~30m in 3 seconds",
+     "body": "Then a one-two with Manzambi on the left"
+    },
+    {
+     "pill": "34:57",
+     "color": "#5fd38a",
+     "head": "Past Vitinha, right-foot finish",
+     "body": "xG 0.48 · Goretzka rated 8.1"
+    }
+   ],
+   "note": "Scene diagram · Villa attacking upwards",
+   "src": "Data: WhoScored (Opta) events · SofaScore xG · ratings"
+  },
+  {
+   "type": "rows",
+   "kicker": "Tactics · his job in Emery's system",
+   "title": "Screen, carry,<br><span class=\"y\">arrive</span>",
+   "rows": [
+    {
+     "k": "Without the ball",
+     "v": "Second line of the 4-4-2",
+     "why": "Next to Kamara (5 tackles, 9 recoveries) in front of the back four — PSG had 0 shots on target until 88′."
+    },
+    {
+     "k": "When Villa win it",
+     "v": "Carry first",
+     "why": "~30m in 3 seconds from his own half — no pass back to reset."
+    },
+    {
+     "k": "Final third",
+     "v": "Arrive in the box centre",
+     "why": "One-two with Manzambi on the left, past Vitinha, right-foot finish."
+    },
+    {
+     "k": "The trade-off",
+     "v": "Off at 79′",
+     "why": "He and Mbaye went off for Gomes and Alysson. The 88′ equaliser was a header from a set-piece cross — Villa's aerial cover had changed."
+    }
+   ],
+   "src": "WhoScored (Opta) events · SofaScore · our match report"
+  },
+  {
+   "type": "fccard_auto",
+   "player": "Goretzka",
+   "kicker": "FC27 · his card",
+   "title": "The FC27 version",
+   "notes": [
+    {
+     "head": "Role: Box Crasher (CDM)",
+     "body": "EA's description: a defensive midfielder who runs into the box. Only focus: Balanced."
+    },
+    {
+     "head": "Why the PlayStyles fit (our read)",
+     "body": "Power Shot for the late arrival · Bruiser and Aerial Fortress for the duels he had to win in the block."
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "FC27 · how to set it up",
+   "title": "Copy the job,<br>not just the player",
+   "rows": [
+    {
+     "k": "LDM",
+     "v": "Box Crasher / Balanced",
+     "why": "His top role from this match's data — by 0.045 over Holding. A test, not a new plan (season plan: Deep-Lying Playmaker)."
+    },
+    {
+     "k": "RDM partner",
+     "v": "Holding / Roaming",
+     "why": "Kamara's role in this match — someone has to stay when the Box Crasher goes."
+    },
+    {
+     "k": "Team",
+     "v": "Counter · Balanced · line 52",
+     "why": "37% possession — the goal came from an 11-second counter."
+    },
+    {
+     "k": "Leading late",
+     "v": "Swap him for a holding midfielder",
+     "why": "Set-piece crosses are the risk once he is off — fix the box, not just the legs."
+    }
+   ],
+   "src": "Role = EA role name · how it behaves in-game = our mapping (grade D, not EA-confirmed)"
+  }
+ ],
+ "reels": {
+  "a": [
+   1,
+   2,
+   3
+  ]
+ },
+ "alt": "Aston Villa vs PSG tactics: Leon Goretzka as a Box Crasher from defensive midfield, heat map, goal and EA FC27 setup",
+ "caption": "Aston Villa vs PSG tactics: Goretzka, the Box Crasher from deep 🎯\n\nWithout the ball he sat next to Kamara in Emery's deep 4-4-2. When Villa won it, he carried ~30m in 3 seconds and arrived in the box — 11 seconds from tackle to goal. 8.1, best on the pitch.\nThe trade-off: once he went off at 79′, Villa's aerial cover changed — and the equaliser came from a set-piece header.\n\nHow to copy the job in EA FC27 👉 last cards: his card, Box Crasher role and the setup around him.\n\nData: WhoScored (Opta) · FotMob · SofaScore · FC27 card numbers: fut.gg\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #FC27Tactics #Goretzka"
+}

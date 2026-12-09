@@ -46,10 +46,16 @@ QUICK_MAX_CARDS = 8   # --quick = 경기 다음 날 빠른판(영문 · content.
 #   (상한, 경기 특화 카드 필수, 인터뷰 카드 필수, 선수 역할 카드 필수)
 PARTS = {"quick": (QUICK_MAX_CARDS, False, False, True),
          "story": (10, True, True, False),
-         "setup": (10, False, False, True)}
+         "setup": (10, False, False, True),
+         "player": (8, False, False, False),
+         "post": (10, False, False, False)}   # 경기 없는 날 게시물(--post · 2026-12-09 「미리 컨텐츠들 만들어두고 일자별로」) — 시리즈 C 스쿼드 · D 진화 · E 시스템   # 선수 카드 게시물(2026-12-09 「전술과 선수에 포커스」) — playerheat_auto · fccard_auto 필수(아래)
 IG_MAX_TAGS = 5   # 인스타 해시태그 상한(2025-12 · 6개 이상이면 게시 안 됨) — 영문판 캡션을 렌더 단계에서 막는다
 REEL_DEFAULT = [1, "anim-shape", "anim-flow"]   # 9:16 릴스 기본 = 표지(첫 2초 결론) + 형태·흐름 애니 ≈ 13초
 REEL_MAX_SEC = 30
+# 알고리즘 분석(2026-12-09 · reports/social/algorithm-analysis-2026-12-09.md) — 해시태그 대신 「문장 속 검색어」가 발견 경로다:
+#   인스타 검색·구글 색인은 캡션 문장과 대체 텍스트를 읽는다 ⇒ 영문 캡션 첫 줄에 SEARCH_KW · 대체 텍스트(content.alt) 필수.
+SEARCH_KW = "Aston Villa"
+POST_HINT = "올리기: 사용자가 휴대폰 앱으로 직접 · 하루 1개 · 한국 16~21시(영국 오전~점심) · 고급 설정 → 대체 텍스트에 아래 alt"
 PEOPLE = ROOT / "scripts/social/people.json"   # 인터뷰 카드 인물 일러스트 사양
 SITE_MIRROR = Path("/private/tmp/tactics-preview/site/social")
 FPS = 12
@@ -131,8 +137,106 @@ def load_db(con, rid):
     segs = con.execute("""SELECT side, seg_from, seg_to, value FROM match_phase_metrics
                            WHERE report_id=? AND metric='def_x' ORDER BY seg_from""", (rid,)).fetchall()
     names_kr = {_plain(n.split()[-1]): k for n, k in con.execute("SELECT name, name_kr FROM players WHERE name_kr IS NOT NULL")}
+    # 선수 카드 게시물 재료 — 이 경기 선수 실측(player_matches) · FC27 카드(player_card_items · 숫자만 · EA 카드 그림은 쓰지 않는다)
+    pm = {r[0]: dict(zip(("pid", "minutes", "rating", "goals", "assists", "xg", "xa", "key_passes", "touches", "tackles",
+                          "interceptions", "recoveries", "duels_won", "duels_lost", "cells_poss"), r))
+          for r in con.execute("""SELECT player_id, minutes, rating, goals, assists, xg, xa, key_passes, touches, tackles,
+                                         interceptions, recoveries, duels_won, duels_lost, cells_poss FROM player_matches WHERE match_id=?""", (mid,))}
+    cards = {}
+    for r in con.execute("""SELECT player_id, ea_item_id, is_base, rarity_name, ovr, best_pos, positions, playstyles, skill_moves, weak_foot,
+                                   pac, sho, pas, dri, def, phy, acquisition FROM player_card_items
+                             WHERE game_version=? AND player_id IS NOT NULL ORDER BY ovr DESC""", (gv,)):
+        cards.setdefault(r[0], []).append(dict(zip(("pid", "ea_item_id", "is_base", "rarity", "ovr", "best_pos", "positions", "playstyles",
+                                                     "sm", "wf", "pac", "sho", "pas", "dri", "def", "phy", "acq"), r)))
     return dict(path=path, team=team, date=date, opp=opp, comp=comp, venue=venue, result=result, setup=setup,
-                players=players, segs=segs, names_kr=names_kr, shots=shots, evs=evs, mom=mom)
+                players=players, segs=segs, names_kr=names_kr, shots=shots, evs=evs, mom=mom, pm=pm, cards=cards)
+
+
+def find_player(db, q):
+    hit = [p for p in db["players"] if _plain(q) in _plain(p["key"])]
+    if len(hit) != 1:
+        sys.exit(f"⛔ 선수 {q!r} — 이 경기 처방 선수 중 {len(hit)}명 일치(성 일부로 하나만 맞게)")
+    return hit[0]
+
+
+def player_card(c, db):
+    """playerheat_auto / fccard_auto → 템플릿 pheat / fccard. 숫자는 DB에서만(손으로 옮기지 않는다)."""
+    p = find_player(db, c["player"])
+    en = LANG == "en"
+    if c["type"] == "playerheat_auto":
+        m = db["pm"].get(p["pid"])
+        if not m or not m["cells_poss"]:
+            sys.exit(f"⛔ {p['key']} — 이 경기 player_matches 터치 그리드(cells_poss)가 없다")
+        f = lambda v, d=0: "–" if v is None else (f"{v:.{d}f}" if d else str(v))
+        stats = [("Rating" if en else "평점", f(m["rating"], 1)), ("Goals · Assists" if en else "골 · 도움", f"{m['goals'] or 0} · {m['assists'] or 0}"),
+                 ("xG", f(m["xg"], 2)), ("Key passes" if en else "키패스", f(m["key_passes"])),
+                 ("Tackles + Int." if en else "태클+가로채기", f((m["tackles"] or 0) + (m["interceptions"] or 0))),
+                 ("Duels won" if en else "경합 승", f"{m['duels_won'] or 0}/{(m['duels_won'] or 0) + (m['duels_lost'] or 0)}")]
+        return dict(type="pheat", kicker=c.get("kicker", ""), title=c.get("title", ""), name=p["name"], pos=p["pos"], minutes=m["minutes"],
+                    role=f"FC27: {p['match_role']}" + (f" · {p['match_focus']}" if p["match_focus"] else ""), fit=p["fit"],
+                    cells=[int(x) for x in m["cells_poss"].split(",")], stats=[dict(l=a, n=b) for a, b in stats], notes=c.get("notes"),
+                    src=c.get("src", "SofaScore heatmap & stats · role fit = heatmap + match stats" if en else "SofaScore 히트맵·스탯 · 역할 적합도 = 히트맵 + 경기 스탯"))
+    cs = db["cards"].get(p["pid"]) or sys.exit(f"⛔ {p['key']} — FC27 카드(player_card_items)가 없다")
+    k = next((x for x in cs if x["ea_item_id"] == c.get("ea_item_id")), None) or next((x for x in cs if x["acq"] == "Pack/Market"), cs[0])
+    others = [x for x in cs if x is not k]
+    return dict(type="fccard", kicker=c.get("kicker", ""), title=c.get("title", ""), name=p["name"], ovr=k["ovr"], pos=k["best_pos"],
+                positions=k["positions"], rarity=k["rarity"], sm=k["sm"], wf=k["wf"],
+                face=[[a, k[b]] for a, b in (("PAC", "pac"), ("SHO", "sho"), ("PAS", "pas"), ("DRI", "dri"), ("DEF", "def"), ("PHY", "phy")) if k[b] is not None],
+                playstyles=[x.strip() for x in (k["playstyles"] or "").split(",") if x.strip()],
+                others=" · ".join(f"{x['rarity']} {x['ovr']}" for x in others[:4]) or None, notes=c.get("notes"),
+                src=c.get("src", "FC27 card numbers: fut.gg · card drawn by us" if en else "FC27 카드 수치: fut.gg · 카드 그림은 자체 도식"))
+
+
+def post_card(c):
+    """--post 자동 카드(숫자는 DB에서만): clubcard_auto(내 클럽 카드 현재 상태) · evo_auto(진화 경로) · squad_auto(내 스쿼드 세대표)."""
+    con = connect_db(DB)
+    six = lambda j: json.loads(j) if j else {}
+    if c["type"] == "clubcard_auto":
+        r = con.execute("""SELECT c.name, p.name, c.current_ovr, c.current_positions, c.current_six, c.current_playstyles, c.current_skill_moves,
+                                  c.current_weak_foot, i.ovr, i.rarity_name FROM fut_club_players c LEFT JOIN players p ON p.id=c.player_id
+                             LEFT JOIN player_card_items i ON i.ea_item_id=c.ea_item_id WHERE c.id=?""", (c["cid"],)).fetchone() or sys.exit(f"⛔ 클럽 카드 {c['cid']} 없음")
+        f = six(r[4])
+        return dict(type="fccard", kicker=c.get("kicker", ""), title=c.get("title", ""), name=c.get("name") or (r[1] or r[0]).split()[-1], ovr=r[2],
+                    pos=r[3].split("/")[0], positions=r[3], rarity=f"{r[9]} · evolved", sm=r[6], wf=r[7],
+                    face=[[k, f[k]] for k in ("PAC", "SHO", "PAS", "DRI", "DEF", "PHY") if k in f],
+                    playstyles=[x.strip() for x in (r[5] or "").split(",") if x.strip()], others=f"Base card {r[8]} ({r[9]})", notes=c.get("notes"),
+                    src=c.get("src", "Our club card after evos (fut.gg GG Club sync) · card drawn by us"))
+    if c["type"] == "evo_auto":
+        base = con.execute("""SELECT i.pac, i.sho, i.pas, i.dri, i.def, i.phy FROM fut_club_players c JOIN player_card_items i ON i.ea_item_id=c.ea_item_id
+                               WHERE c.id=?""", (c["cid"],)).fetchone()
+        prev_six, prev_ps, evos = dict(zip(("PAC", "SHO", "PAS", "DRI", "DEF", "PHY"), base)), set(), []
+        for name, ob, oa, sx, ps in con.execute("""SELECT evo_name, ovr_before, ovr_after, six_after, playstyles_after FROM v_evo_log
+                                                    WHERE club_player_id=? AND applied_at>=? ORDER BY applied_at, id""",
+                                                 (c["cid"], c.get("since", ""))):
+            if not evos or evos[-1]["name"] != name:
+                evos.append(dict(name=name, ob=ob, oa=oa, six0=dict(prev_six), six=dict(prev_six), ps0=set(prev_ps), ps=set(prev_ps)))
+            e = evos[-1]
+            e["oa"] = oa
+            if sx:
+                e["six"] = prev_six = six(sx)
+            if ps:
+                e["ps"] = prev_ps = set(json.loads(ps))
+        rows = []
+        for e in (e for e in evos if e["name"] not in c.get("skip", [])):
+            d = [f"{k} +{e['six'][k] - e['six0'].get(k, 0)}" for k in ("PAC", "SHO", "PAS", "DRI", "DEF", "PHY") if e["six"].get(k, 0) - e["six0"].get(k, 0) > 0]
+            new = sorted(e["ps"] - e["ps0"])
+            why = " · ".join(d) + (f" · new PlayStyles: {', '.join(new)}" if new else "")
+            rows.append(dict(k=e["name"], v=f"{e['ob']} → {e['oa']}", why=c.get("why", {}).get(e["name"]) or why or "no face-stat change"))
+        return dict(type="rows", kicker=c.get("kicker", ""), title=c.get("title", ""), rows=rows, note=c.get("note"))
+    if c["type"] == "squad_auto":
+        rows = [dict(k=f"{(pn or n).split()[-1]} <span style='opacity:.6'>· born {yob}</span>", v=f"{b} → {o}", why=f"{pos} · {ev} evo steps" if ev else f"{pos} · no evos")
+                for n, pn, yob, o, pos, ev, b in con.execute(
+                    """SELECT c.name, p.name, p.birth_year, c.current_ovr, c.current_positions, c.evo_count, i.ovr
+                         FROM fut_squad_slots s JOIN fut_club_players c ON c.account_id=s.account_id AND c.ea_item_id=s.ea_item_id
+                         JOIN players p ON p.id=c.player_id LEFT JOIN player_card_items i ON i.ea_item_id=c.ea_item_id
+                        WHERE s.account_id=? AND p.birth_year>=? ORDER BY p.birth_year DESC, c.current_ovr DESC""",
+                    (c.get("account", 1), c.get("born_from", 2000)))]
+        a, b = c.get("slice", [0, len(rows)])
+        return dict(type="rows", kicker=c.get("kicker", ""), title=c.get("title", ""), rows=rows[a:b], note=c.get("note"))
+    sys.exit(f"⛔ 알 수 없는 자동 카드 {c['type']}")
+
+
+POST_AUTO = ("clubcard_auto", "evo_auto", "squad_auto")
 
 
 def chart_from_segs(segs, events):
@@ -298,6 +402,12 @@ def expand(content, db):
     cards = []
     for c in content["cards"]:
         t = c["type"]
+        if t in POST_AUTO:
+            cards.append(post_card(c))
+            continue
+        if t in ("playerheat_auto", "fccard_auto"):
+            cards.append(player_card(c, db))
+            continue
         if t in NEW_AUTO:
             cards.append(dict(auto_card(c, t, db, d, events, vid if ws else None, oid if ws else None, ko), **{k: c[k] for k in ("match_special", "special_why") if k in c}))
             continue
@@ -442,27 +552,40 @@ def anim(html, out, name, kind, tmp):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--report", type=int, required=True)
+    ap.add_argument("--report", type=int)
+    ap.add_argument("--post", help="경기 없는 날 게시물 폴더(reports/social/posts/<게시일>-<이름>/content.en.json → 같은 폴더) — 시리즈 C·D·E · 게시 일정 reports/social/posts/README.md")
     ap.add_argument("--scaffold", action="store_true")
     ap.add_argument("--no-anim", action="store_true")
     ap.add_argument("--lang", choices=("ko", "en"), default="ko", help="en = 인스타용 영문판(content.en.json → <slug>/en/ · 카드 20장 이하)")
     ap.add_argument("--quick", action="store_true", help="= --part quick")
     ap.add_argument("--part", choices=tuple(PARTS), help="인스타 나눠 올리기(영문 · content.<part>.en.json → <slug>/<part>/) — quick 8장 · story 10장(특화+인터뷰) · setup 10장(역할)")
     a = ap.parse_args()
-    part = "quick" if a.quick else a.part
+    part = "post" if a.post else "quick" if a.quick else a.part
     global LANG
     LANG = "en" if part else a.lang
+    if not a.post and a.report is None:
+        ap.error("--report 또는 --post")
 
-    con = connect_db(DB)
-    db = load_db(con, a.report)
-    con.close()
-    slug = Path(db["path"]).stem if db["path"] else f"report-{a.report}"
-    out = ROOT / "reports/match-watch/social" / slug
-    out.mkdir(parents=True, exist_ok=True)
+    if a.post:   # 경기 없는 날 게시물 — 경기 재료 없이 같은 게이트·렌더·릴스·캡션을 탄다
+        out = (ROOT / a.post).resolve()
+        slug = out.name
+        db = dict(path=None, players=[], segs=[], result="-", venue="H", opp="", comp="", date=slug[:10], setup=None)
+        src = out / "content.en.json"
+        if not src.exists():
+            sys.exit(f"⛔ {src} 없음")
+    else:
+        con = connect_db(DB)
+        db = load_db(con, a.report)
+        con.close()
+        slug = Path(db["path"]).stem if db["path"] else f"report-{a.report}"
+        out = ROOT / "reports/match-watch/social" / slug
+        out.mkdir(parents=True, exist_ok=True)
     if a.scaffold:
         return scaffold(db, out, a.report)
 
-    if part:
+    if a.post:
+        pass
+    elif part:
         src = out / f"content.{part}.en.json"
         if not src.exists():
             sys.exit(f"⛔ {src.relative_to(ROOT)} 없음 — 영문 {PARTS[part][0]}장 이하로 쓴다(구성: match-watch 런북 §2-4 「인스타 나눠 올리기」)")
@@ -489,6 +612,20 @@ def main():
     tags = re.findall(r"#\w+", content.get("caption", ""))
     if LANG == "en" and len(tags) > IG_MAX_TAGS:
         sys.exit(f"⛔ 캡션 해시태그 {len(tags)}개 — 인스타 상한 {IG_MAX_TAGS}개(넘으면 게시 안 됨) · 예: #AstonVilla #AVFC #EAFC27 #FC27Tactics + 상대 팀")
+    if LANG == "en":
+        first = content.get("caption", "").strip().split("\n")[0]
+        if SEARCH_KW.lower() not in first.lower():
+            sys.exit(f"⛔ 캡션 첫 줄에 「{SEARCH_KW}」가 없다 — 검색은 해시태그가 아니라 문장을 읽는다 · 예: 「Aston Villa vs PSG tactics: …」(첫 줄: {first[:60]!r})")
+        if not content.get("alt") or SEARCH_KW.lower() not in content["alt"].lower():
+            sys.exit(f"⛔ content.alt(대체 텍스트 한 줄 · 「{SEARCH_KW}」 포함)가 없다 — 예: 「Aston Villa vs PSG tactics: deep 4-4-2 block, EA FC27 setup」")
+        if part == "setup":
+            code = content.get("tactic_code")
+            if not code:
+                print("⚠️ FC27 전술 공유 코드(content.tactic_code) 없음 — 저장·공유를 부르는 가장 강한 카드다. 사용자에게 게임에서 저장한 코드를 요청하고 종료 보고에 적는다")
+            elif code not in content.get("caption", "") or not any(code in json.dumps(c, ensure_ascii=False) for c in content["cards"]):
+                sys.exit(f"⛔ 전술 코드 {code}가 캡션과 카드 양쪽에 있어야 한다(표지나 첫 세팅 카드 · 캡션 첫 단락)")
+    if part == "player" and not {"playerheat_auto", "fccard_auto"} <= {c["type"] for c in content["cards"]}:
+        sys.exit("⛔ 선수 카드 게시물은 playerheat_auto(실경기 터치·숫자·역할)와 fccard_auto(FC27 카드)가 둘 다 있어야 한다 — 전술과 선수를 잇는 게시물")
     if need_roles and not any(c["type"] == "roles_auto" for c in content["cards"]):
         sys.exit("⛔ roles_auto 카드가 없다 — 선수 역할·이유 카드는 빠질 수 없다(2026-12-08 사용자 지시)")
     # ⭐ 경기 특화 카드(2026-12-08 사용자 지시 「기본적인 템플릿이나 구성은 가져가더라도 해당 경기마다 좀 더 보완하거나
@@ -516,7 +653,19 @@ def main():
         if not c.get("quotes") or not all((LANG == "en" or q.get("ko")) and q.get("orig") for q in c["quotes"]):
             sys.exit(f"⛔ 인터뷰 카드({c.get('person')}) — 인용마다 ko(번역)와 orig(원문)가 둘 다 있어야 한다(불변규칙 11)")
 
-    s = db["setup"]
+    if a.post:
+        data = dict(header=content["header"], brand=content.get("brand"), source=content.get("source", ""), people=people, lang=LANG)
+    else:
+        data = match_header(db, content, people)
+    data["cards"] = expand(content, db)
+    if LANG == "en" and len(data["cards"]) > EN_MAX_CARDS:
+        sys.exit(f"⛔ 영문판 카드 {len(data['cards'])}장 — 인스타 한 게시물 상한 {EN_MAX_CARDS}장을 넘는다(roles_auto에 pitch_only · 카드 줄이기)")
+    html = out / "render.html"
+    html.write_text(TEMPLATE.read_text().replace("/*__DATA__*/null", json.dumps(data, ensure_ascii=False)))
+    render_rest(a, part, slug, out, html, data, content, db)
+
+
+def match_header(db, content, people):
     vs, os_ = (db["result"] or "-").split("-")[:2] if db["venue"] == "H" else list(reversed((db["result"] or "-").split("-")[:2]))
     # 카드 머리 상대 약칭 — 마지막 단어만 쓰면 「Ipswich Town → TOWN」이 된다(2026-12-08 입스위치전 발견)
     SHORT = {"Manchester United": "MAN UTD", "Manchester City": "MAN CITY", "Paris Saint-Germain": "PSG",
@@ -530,12 +679,10 @@ def main():
                 shapes=content.get("shapes"), morph=content.get("morph"), people=people, lang=LANG)
     if db["segs"]:
         data["chart"] = dict(chart_from_segs(db["segs"], content.get("chart_events", {})), title=content.get("chart_title", ""))
-    data["cards"] = expand(content, db)
-    if LANG == "en" and len(data["cards"]) > EN_MAX_CARDS:
-        sys.exit(f"⛔ 영문판 카드 {len(data['cards'])}장 — 인스타 한 게시물 상한 {EN_MAX_CARDS}장을 넘는다(roles_auto에 pitch_only · 카드 줄이기)")
-    html = out / "render.html"
-    html.write_text(TEMPLATE.read_text().replace("/*__DATA__*/null", json.dumps(data, ensure_ascii=False)))
+    return data
 
+
+def render_rest(a, part, slug, out, html, data, content, db):
     for old in out.glob("slide-*.png"):
         old.unlink()
     n = len(data["cards"])
@@ -547,6 +694,7 @@ def main():
     if not a.no_anim:
         tmp = Path("/private/tmp/tactics-social-frames") / (slug + (f"-{part}" if part else "-en" if LANG == "en" else ""))
         shutil.rmtree(tmp, ignore_errors=True)
+        tmp.mkdir(parents=True, exist_ok=True)
         if data.get("shapes") and data.get("morph"):
             anim(html, out, "anim-shape", "morph", tmp)
             vids.append(("anim-shape", "형태 변화"))
@@ -610,10 +758,15 @@ def main():
     (out / "caption.md").write_text(f"# 인스타 캡션 — {slug}\n\n{content['caption']}\n\n"
                                     f"> 카드 {n}장(1080×1350) · 릴스 reel-4x5.mp4"
                                     + "".join(f" · {r.name}(9:16)" for r in sorted(out.glob("reel-9x16-*.mp4")))
-                                    + " · 그림은 전부 자체 도식(중계 화면·로고·사진 없음)\n")
+                                    + " · 그림은 전부 자체 도식(중계 화면·로고·사진 없음)\n"
+                                    + (f"> {POST_HINT}\n> 대체 텍스트: {content['alt']}\n" if LANG == "en" else ""))
+    if LANG == "en" and any(out.glob("reel-9x16-*.mp4")):   # 릴스엔 넘길 카드가 없다 — 「last cards」 줄을 캐러셀 안내로(12-09 PSG 릴스에서 손으로 고친 것을 구조로)
+        rc = "\n".join("How to set it up in EA FC27 👉 full cards in the carousel post." if "last card" in ln.lower() else ln
+                       for ln in content["caption"].split("\n"))
+        (out / "caption-reel.md").write_text(f"# 릴스 캡션 — {slug}\n\n{rc}\n\n> {POST_HINT}\n> 대체 텍스트: {content['alt']}\n")
 
     # 사이트 미러(site-nocache 서버)에 바로 얹는다 — 경기 분석 화면 「경기 해설 캐러셀」이 social/<slug>/를 읽는다(export.py·serve.py도 같은 복사)
-    if SITE_MIRROR.parent.is_dir():
+    if SITE_MIRROR.parent.is_dir() and not a.post:
         dst = SITE_MIRROR / slug / (part or ("en" if LANG == "en" else ""))
         shutil.rmtree(dst, ignore_errors=True)
         shutil.copytree(out, dst)

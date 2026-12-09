@@ -1,0 +1,121 @@
+{
+ "header": "<b>VILLA TACTICS</b> · EA FC27 · How the game works",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "EA FC27 system · PlayStyles",
+   "title": "PlayStyles are a<br><span class=\"y\">5–10% boost</span>,<br>not a cheat code",
+   "sub": "What EA actually said about FC27 PlayStyles — with how sure we are about each claim.",
+   "tiles": [
+    {
+     "l": "PlayStyles",
+     "n": "36",
+     "d": "EA list"
+    },
+    {
+     "l": "PS+ per card",
+     "n": "<span class=\"y\">3</span>",
+     "d": "was 5"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">stats first · what changed · Villa examples</span>"
+  },
+  {
+   "type": "rows",
+   "kicker": "Rule 1 · stats come first",
+   "title": "An 80 with Finesse Shot<br>won't beat a 99",
+   "rows": [
+    {
+     "k": "Design target",
+     "v": "About 5–10% bonus",
+     "tag": "A−",
+     "why": "EA gameplay lead Sam Rivera, quoted in an interview — a design target, not a measured number."
+    },
+    {
+     "k": "What it means",
+     "v": "Base stats decide",
+     "tag": "A−",
+     "why": "The PlayStyle is a modifier on top of the stat, not a replacement."
+    },
+    {
+     "k": "PS+ per card",
+     "v": "Max 3 (was 5)",
+     "tag": "A",
+     "why": "EA pitch notes — fewer gold PlayStyles on any one card."
+    }
+   ],
+   "src": "Grades: A = EA itself · B = community data · C = controlled test · D = common belief"
+  },
+  {
+   "type": "rows",
+   "kicker": "Rule 2 · what changed in FC27",
+   "title": "The passer can't fix<br>the <span class=\"y\">receiver's touch</span> any more",
+   "rows": [
+    {
+     "k": "Pinged Pass · Tiki Taka",
+     "v": "Receiver bonus removed",
+     "tag": "A",
+     "why": "These used to shrink the receiver's trap error. Gone in FC27 (EA pitch notes)."
+    },
+    {
+     "k": "Incisive Pass",
+     "v": "Same — removed",
+     "tag": "B",
+     "why": "Community write-ups; EA's own description no longer mentions the receiver."
+    },
+    {
+     "k": "Quick Step · Rapid",
+     "v": "Speed bonuses trimmed",
+     "tag": "A",
+     "why": "Still useful, just smaller."
+    },
+    {
+     "k": "Press Proven",
+     "v": "Always on at jogging dribble",
+     "tag": "A",
+     "why": "EA's December Q&A: not only when the icon flashes."
+    }
+   ],
+   "src": "EA pitch notes (Sept 2026) · EA 'What are PlayStyles' · EA December Q&A"
+  },
+  {
+   "type": "rows",
+   "kicker": "Villa examples",
+   "title": "Read the card<br>like this",
+   "rows": [
+    {
+     "k": "Goretzka (82 CDM)",
+     "v": "Power Shot · Bruiser",
+     "why": "Arrives late in the box and wins duels — matches his job vs PSG."
+    },
+    {
+     "k": "Hemmings (evo 86)",
+     "v": "Technical · Intercept",
+     "why": "A midfielder who wins it and keeps it — DEF 84 does the main work, the PlayStyles add a little."
+    },
+    {
+     "k": "Madjo (evo 84)",
+     "v": "Quick Step · Low Driven Shot",
+     "why": "A runner in behind — but Quick Step is a smaller boost in FC27."
+    },
+    {
+     "k": "How to pick",
+     "v": "Stat first, PlayStyle second",
+     "why": "Our rule of thumb from the 5–10% target (grade D for the rule)."
+    }
+   ],
+   "src": "Cards: fut.gg / our club · fit = our read (grade D)"
+  }
+ ],
+ "reels": {
+  "a": [
+   1,
+   2,
+   3
+  ]
+ },
+ "alt": "Aston Villa tactics account explains EA FC27 PlayStyles: 5 to 10 percent boost, PS+ limit 3, passing PlayStyle changes, with Villa player examples",
+ "caption": "EA FC27 PlayStyles, explained with Aston Villa cards: a 5–10% boost, not a cheat code 🧠\n\nEA's gameplay lead put the design target at about 5–10% — an 80 with Finesse Shot won't beat a 99. Base stats decide.\nWhat changed: max 3 PlayStyle+ per card, and passing PlayStyles no longer fix the receiver's first touch.\n\nEvery claim is graded: A = EA itself · B = community data · D = common belief.\n\nSources: EA pitch notes · EA 'What are PlayStyles' · EA Q&A\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #FC27Tips #PlayStyles",
+ "_how": "python3 scripts/social_cards.py --post reports/social/posts/2026-12-15-system-playstyles · 게시 일정 reports/social/posts/README.md",
+ "brand": "@astonvillainfc27"
+}
