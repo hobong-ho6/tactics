@@ -67,3 +67,4 @@ INSERT INTO _migration_log VALUES('2026-11-26','140-fut-club-positions','fut_clu
 INSERT INTO _migration_log VALUES('2026-12-08','141-opponent-symmetry','match_opp_players 신설 · match_reports opp_tac_* 5칸 · team_match_stats cross_att_o/cross_acc_o/duelpct_o · match_videos.side — 상대 팀 동일 수준 수집(2026-12-08 사용자 지시)');
 INSERT INTO _migration_log VALUES('2026-12-08','142-fut-evo-verify-ack','fut_evo_verify_ack 신설 — 진화 사슬 검산 어긋남 중 사용자가 EA 실측을 정본으로 확인한 속성(마조·라피키 사이드 4속성씩)');
 INSERT INTO _migration_log VALUES('2026-12-08','144-match-media-ratings','match_media_ratings 신설 — 매체 기자 평점(경기×선수×매체) · 첫 적재 팰리스전(matches #139) 5곳 × 16명 = 78행');
+INSERT INTO _migration_log VALUES('2026-12-09','148-prescriptions-fit-delta','prescriptions.fit_delta·alt_role 신설 — 시즌 실측 처방의 역할 2위·합산 격차(core.role_stats.rank_slot)를 정형으로');

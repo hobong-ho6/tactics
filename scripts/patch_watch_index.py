@@ -38,6 +38,9 @@ REVIEWED = {
     "hall-of-fut-unleashed": "FUT 프로모(Hall of FUT: Unleashed 카드·진화·SBC 안내) · 2026-11-17",
     "fc-27-bf-thunderstruck": "FUT 프로모(Black Friday: Thunderstruck 토큰·업그레이드 조건·진화 안내) · 2026-11-21",
     "fc-27-john-motson-tribute": "중계 음성(존 모트슨 AI 해설) · 2026-11-26",
+    "fc-27-season-3-pl-barclaysmen": "시즌 3 안내(FUT 이벤트 포인트·티어 목표·토큰 상점 · The Grounds 마스터리) — 게임플레이 변경 없음 · 2026-12-09",
+    "fc-27-barclaysmen": "FUT 프로모(Barclaysmen 히어로·SBC·진화 안내) · 2026-12-09",
+    "ea-sports-fc-tribute-to-diogo-jota": "추모 콘텐츠 — 시스템 변경 없음 · 2026-12-09",
 }
 # ⭐ 2026-11-04: EA 개발자 Q&A 정리는 뉴스 색인이 아니라 Steam 포럼 고정글에만 올라온다 — 1차 게임플레이 Q&A(10-09)는 10-31에,
 # FUT Q&A(10-14)는 11-04에야 발견됐다(2회차 → 불변규칙 13 · 색인에 넣어 구조로 막는다). 고정글 + 「All Developer Q&A」 정리글의 링크를 함께 대조한다.
@@ -46,6 +49,7 @@ STEAM_OFF_TOPIC = re.compile(r"Price Range|Frequently Asked|Forum Now Supports|C
 STEAM_REVIEWED = {
     "588439600674183359": "커리어 모드 Q&A · 2026-11-04",
     "588440114694199316": "The Grounds·Clubs Q&A · 2026-11-04",
+    "565927365042199515": "러시아어 핑 문제 수집 글(네트워크) — 시스템 변경 없음 · 2026-12-09",
 }
 
 

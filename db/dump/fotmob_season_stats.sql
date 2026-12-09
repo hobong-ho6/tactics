@@ -4028,3 +4028,11 @@ INSERT INTO fotmob_season_stats VALUES(4035,86,'2026-12-09','Premier League','20
 INSERT INTO fotmob_season_stats VALUES(4036,86,'2026-12-09','Premier League','2026/2027','Rating','평점','6.76','fotmob.com/api/data (player 1593857, scripts/collect_fotmob_players.py, 2026-12-09 수집)');
 INSERT INTO fotmob_season_stats VALUES(4037,86,'2026-12-09','Premier League','2026/2027','Yellow cards','경고','0','fotmob.com/api/data (player 1593857, scripts/collect_fotmob_players.py, 2026-12-09 수집)');
 INSERT INTO fotmob_season_stats VALUES(4038,86,'2026-12-09','Premier League','2026/2027','Red cards','퇴장','0','fotmob.com/api/data (player 1593857, scripts/collect_fotmob_players.py, 2026-12-09 수집)');
+INSERT INTO fotmob_season_stats VALUES(4039,4,'2026-12-09','Premier League','2026/2027','Goals','골','0','fotmob.com/api/data (player 792645, scripts/collect_fotmob_players.py, 2026-12-09 수집)');
+INSERT INTO fotmob_season_stats VALUES(4040,4,'2026-12-09','Premier League','2026/2027','Assists','어시스트','1','fotmob.com/api/data (player 792645, scripts/collect_fotmob_players.py, 2026-12-09 수집)');
+INSERT INTO fotmob_season_stats VALUES(4041,4,'2026-12-09','Premier League','2026/2027','Started','선발','10','fotmob.com/api/data (player 792645, scripts/collect_fotmob_players.py, 2026-12-09 수집)');
+INSERT INTO fotmob_season_stats VALUES(4042,4,'2026-12-09','Premier League','2026/2027','Matches','경기','11','fotmob.com/api/data (player 792645, scripts/collect_fotmob_players.py, 2026-12-09 수집)');
+INSERT INTO fotmob_season_stats VALUES(4043,4,'2026-12-09','Premier League','2026/2027','Minutes played','출전 시간','832','fotmob.com/api/data (player 792645, scripts/collect_fotmob_players.py, 2026-12-09 수집)');
+INSERT INTO fotmob_season_stats VALUES(4044,4,'2026-12-09','Premier League','2026/2027','Rating','평점','6.44','fotmob.com/api/data (player 792645, scripts/collect_fotmob_players.py, 2026-12-09 수집)');
+INSERT INTO fotmob_season_stats VALUES(4045,4,'2026-12-09','Premier League','2026/2027','Yellow cards','경고','1','fotmob.com/api/data (player 792645, scripts/collect_fotmob_players.py, 2026-12-09 수집)');
+INSERT INTO fotmob_season_stats VALUES(4046,4,'2026-12-09','Premier League','2026/2027','Red cards','퇴장','0','fotmob.com/api/data (player 792645, scripts/collect_fotmob_players.py, 2026-12-09 수집)');
