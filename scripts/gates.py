@@ -131,7 +131,9 @@ G14_HAN = re.compile(r"[가-힣]")
 #       16421055(= matches.event_id 정본)로 **병합**했다(player_matches 16 + team_match_stats 1
 #       + match_reports 1 = 18행, 3테이블 동시). 맞지 않는 예외를 남기면 baseline이 썩는다(obs#832).
 G20_BASELINE_STALE = {(16284994, 82), (16311585, 70), (16489297, 72)}
-G20_BASELINE_FOTMOB = {5795369, 5795371, 5795372, 5795426, 5795440}
+#    ✅ 2026-12-09 해소: AVL 브라이턴·아스널·헐 3경기 `5795369·5795426·5795440` 제거 — 사용자 지시로 SofaScore id
+#       16363236·16363245·16363262로 교체(matches 3 + player_matches 47 + team_match_stats 3 + match_reports 3 · obs#1220).
+G20_BASELINE_FOTMOB = {5795371, 5795372}
 G20_FOTMOB_RE = re.compile(r"FotMob[^/]*?matchId=(\d+)")
 
 

@@ -76,7 +76,7 @@ INSERT INTO matches VALUES(82,16494875,'AVL','2026-27','2026-08-01','Indonesia X
 INSERT INTO matches VALUES(83,16284986,'LIV','2026-27','2026-08-16','Como','Club Friendly','H','0-0',1,'비공개 더블헤더 1차전 AXA 트레이닝센터 (⚠️음수 FotMob matchId 5973785 · 2차전은 안필드 17:00 UTC로 미포함)',NULL);
 INSERT INTO matches VALUES(84,16846122,'LIV','2026-27','2026-08-16','Como','Club Friendly Games','H','2-0',1,NULL,42.0);
 INSERT INTO matches VALUES(85,16421055,'ATM','2026-27','2026-08-19','Malaga','LaLiga','H','2-0 W',1,'라운드 1',53.0);
-INSERT INTO matches VALUES(86,5795369,'AVL','2026-27','2026-08-23','Brighton & Hove Albion','Premier League','A','0-4',1,'Round 1',27.0);
+INSERT INTO matches VALUES(86,16363236,'AVL','2026-27','2026-08-23','Brighton & Hove Albion','Premier League','A','0-4',1,'Round 1',27.0);
 INSERT INTO matches VALUES(87,5795371,'LIV','2026-27','2026-08-23','Newcastle United','Premier League','A','2-2',1,'Round 1',61.0);
 INSERT INTO matches VALUES(88,16416302,'ATM','2026-27','2026-08-23','Villarreal','LaLiga','H','2-2 D',1,'라운드 2',52.0);
 INSERT INTO matches VALUES(89,5795372,'CHE','2026-27','2026-08-24','Fulham','Premier League','A','3-2',1,'Premier League',38.0);
@@ -84,8 +84,8 @@ INSERT INTO matches VALUES(90,16363249,'CHE','2026-27','2026-08-30','Brighton & 
 INSERT INTO matches VALUES(91,16798240,'CHE','2026-27','2026-08-27','Luton Town','EFL Cup','H','2-0',1,'EFL Cup 2R',66.0);
 INSERT INTO matches VALUES(92,16363254,'LIV','2026-27','2026-08-29','Nottingham Forest','Premier League','H','2-2 D',1,'Premier League',69.0);
 INSERT INTO matches VALUES(93,16416316,'ATM','2026-27','2026-08-29','Sevilla','LaLiga','A','3-1',1,'라운드 3',58.0);
-INSERT INTO matches VALUES(94,5795426,'AVL','2026-27','2026-08-31','Arsenal','Premier League','H','0-1',1,NULL,39.0);
-INSERT INTO matches VALUES(95,5795440,'AVL','2026-27','2026-09-05','Hull City','Premier League','A','0-0',1,'R3',74.0);
+INSERT INTO matches VALUES(94,16363245,'AVL','2026-27','2026-08-31','Arsenal','Premier League','H','0-1',1,NULL,39.0);
+INSERT INTO matches VALUES(95,16363262,'AVL','2026-27','2026-09-05','Hull City','Premier League','A','0-0',1,'R3',74.0);
 INSERT INTO matches VALUES(96,16363261,'LIV','2026-27','2026-09-04','Ipswich Town','Premier League','A','2-0',1,'Round 3',55.0);
 INSERT INTO matches VALUES(97,16416317,'ATM','2026-27','2026-09-05','Athletic Club','LaLiga','A','0-3',1,'라운드 4',62.0);
 INSERT INTO matches VALUES(98,16363257,'CHE','2026-27','2026-09-06','Arsenal','Premier League','A','1-2',1,'Premier League',45.0);
