@@ -1,0 +1,133 @@
+{
+ "brand": "@astonvillainfc27",
+ "ws_json": "reports/match-watch/data/2026-12-08-avl-ws-2029161.json",
+ "source": "Data: WhoScored (Opta) · FotMob · SofaScore",
+ "_how": "FC27 세팅 캐러셀 — python3 scripts/social_cards.py --report 76 --part setup · 코드 = 사용자 인게임 전술(fut_tactics 2026-12-09 21:13 · AVL 2000) · 경기 처방(match_game_setups·match_player_prescriptions)과 다른 칸은 「vs PSG 변경」 카드에",
+ "tactic_code": "sXEuD?Xkosas",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "EA FC27 tactic code · Aston Villa",
+   "title": "Emery's Villa<br>in one code:<br><span class=\"y\">sXEuD?Xkosas</span>",
+   "sub": "Our base Villa tactic — plus the changes Emery made to hold PSG.",
+   "tiles": [
+    {
+     "l": "Formation",
+     "n": "4-2-3-1",
+     "d": "(2) · wide"
+    },
+    {
+     "l": "Line height",
+     "n": "<span class=\"y\">52</span>",
+     "d": "not the usual 60"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">what's in the code · vs PSG changes · who plays where</span>"
+  },
+  {
+   "type": "rows",
+   "kicker": "What's in the code · team",
+   "title": "Tactic code<br><span class=\"y\">sXEuD?Xkosas</span>",
+   "rows": [
+    {
+     "k": "Formation",
+     "v": "4-2-3-1 (2)",
+     "why": "Two holding midfielders, three behind the striker."
+    },
+    {
+     "k": "Build-up",
+     "v": "Balanced",
+     "why": "Our everyday setting — switch to Counter against stronger teams (next cards)."
+    },
+    {
+     "k": "Defence",
+     "v": "Balanced · line 52",
+     "why": "Lower than the community's 60 — Villa defend in a block, then break."
+    },
+    {
+     "k": "How to load",
+     "v": "Tactics → Import code",
+     "why": "Paste the code, then put your players in the slots below."
+    }
+   ],
+   "src": "Our in-game tactic (saved Dec 9) · line 60 = fut.gg usage for 4-2-3-1 Wide"
+  },
+  {
+   "type": "rows",
+   "kicker": "What's in the code · roles",
+   "title": "Who does what",
+   "rows": [
+    {
+     "k": "Back four",
+     "v": "Wingback · BPD Aggressive · BPD Build-Up · Inverted Wingback",
+     "why": "Right-back overlaps, left-back steps inside to make a back three on the ball."
+    },
+    {
+     "k": "Double pivot",
+     "v": "Holding (Roaming) + Deep-Lying Playmaker (Roaming)",
+     "why": "One screens, one starts attacks — the most-used DM pair in FC27."
+    },
+    {
+     "k": "Front four",
+     "v": "Inside Forward · Playmaker · Winger · Advanced Forward",
+     "why": "Right winger cuts in, left winger stays wide, striker runs in behind."
+    },
+    {
+     "k": "Goalkeeper",
+     "v": "Ball-Playing Keeper (Build-Up)",
+     "why": "Plays short to the centre-backs."
+    }
+   ],
+   "src": "Roles = EA role names · what they do in-game = our reading (grade D)"
+  },
+  {
+   "type": "rows",
+   "kicker": "vs PSG · what Emery changed",
+   "title": "Big opponent?<br>Change <span class=\"y\">these</span>",
+   "rows": [
+    {
+     "k": "Build-up",
+     "v": "Balanced → Counter",
+     "tag": "D",
+     "why": "Villa had 37% of the ball and scored 11 seconds after a tackle."
+    },
+    {
+     "k": "Left DM",
+     "v": "Deep-Lying Playmaker → Box Crasher",
+     "tag": "D",
+     "why": "Goretzka carried the ball and arrived in the box — he scored."
+    },
+    {
+     "k": "Striker",
+     "v": "Advanced Forward → False 9 (Build-Up)",
+     "tag": "D",
+     "why": "Jackson dropped short to link the counter instead of running in behind."
+    },
+    {
+     "k": "Change it before kick-off",
+     "v": "Not mid-match",
+     "tag": "A",
+     "why": "EA confirmed a bug: switching custom tactics during a match can move players out of position."
+    }
+   ],
+   "src": "D = our match analysis (real data → FC27 roles) · A = EA FUT Q&A (Oct)",
+   "note": "Every player's vs-PSG role is on the next card."
+  },
+  {
+   "type": "roles_auto",
+   "pitch_only": true,
+   "kicker": "vs PSG · every role",
+   "title": "Emery's XI vs PSG<br>in FC27 roles",
+   "roles": "match"
+  }
+ ],
+ "reels": {
+  "a": [
+   1,
+   2,
+   4
+  ]
+ },
+ "alt": "Aston Villa vs PSG tactics: EA FC27 tactic code sXEuD?Xkosas, 4-2-3-1 with line 52, player roles and the changes Emery made against PSG",
+ "caption": "Aston Villa vs PSG tactics: Emery's Villa in one EA FC27 tactic code — sXEuD?Xkosas 📋\n\n4-2-3-1 (2), Balanced build-up, line 52 — our base Villa tactic.\nAgainst a big team, change three things before kick-off, like Emery did vs PSG: build-up to Counter, left DM to Box Crasher, striker to False 9.\n\nTactic code: sXEuD?Xkosas\nData: WhoScored (Opta) · SofaScore · roles = our match analysis\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #FC27Tactics #PSG"
+}

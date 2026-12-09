@@ -416,8 +416,9 @@ def expand(content, db):
             pts = []
             for p in st:
                 x, y = POS_XY.get(p["pos"], (50, 50))
-                pts.append(dict(x=x, y=y, short=p["name"], role=p["canon_role"] or p["match_role"],
-                                focus=p["canon_focus"] or p["match_focus"], verdict=p["verdict"]))
+                m = c.get("roles") == "match"   # "match" = 이 경기 처방 역할(세팅 캐러셀 「vs 상대」) · 기본 = 시즌 정본
+                pts.append(dict(x=x, y=y, short=p["name"], role=p["match_role"] if m else p["canon_role"] or p["match_role"],
+                                focus=p["match_focus"] if m else p["canon_focus"] or p["match_focus"], verdict=p["verdict"]))
             counts = {}
             for p in st:
                 counts[p["verdict"]] = counts.get(p["verdict"], 0) + 1
