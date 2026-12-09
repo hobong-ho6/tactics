@@ -11,9 +11,9 @@
 | 12-11 (금) | A 경기 | PSG전 9:16 릴스 | 릴스 | `reports/match-watch/social/2026-12-08-avl-psg/quick/` | 준비됨 |
 | 12-12 (토) | A 경기 | PSG전 FC27 세팅 캐러셀 · 전술 코드 sXEuD?Xkosas | 캐러셀 5장 | `…/2026-12-08-avl-psg/setup/` | ✅ 준비됨 |
 | 12-13 (일) | B 선수 | 고레츠카: 수비형 미드필더 자리에서 박스까지 침투(Box Crasher) | 캐러셀 6장 | `…/2026-12-08-avl-psg/player/` | ✅ 준비됨 |
-| 12-14 (월) | D 진화 | 마조 65 → 84 (17세 스트라이커) | 캐러셀 4장 | `posts/2026-12-14-evo-madjo/` | ✅ 준비됨 |
+| 12-14 (월) | 선수 한 명 | 마조 프로필 — 카드 · 세부 스탯 · PlayStyle · 진화 65→84 · 실제 시즌 | 캐러셀 6장 | `posts/2026-12-14-evo-madjo/` | ✅ 준비됨 |
 | 12-15 (화) | E 시스템 | PlayStyle은 5~10% 보정일 뿐이다 | 캐러셀 4장 | `posts/2026-12-15-system-playstyles/` | ✅ 준비됨 |
-| 12-16 (수) | C 스쿼드 | 빌라 다음 세대 — 2000년 이후 출생 13명 | 캐러셀 5장 | `posts/2026-12-16-squad-next-gen/` | ✅ 준비됨 |
+| 12-16 (수) | 스쿼드 | 빌라만으로 만든 스쿼드 소개 — 선발 11명 피치 · 포지션별 선수 소개 · 벤치 | 캐러셀 5장 | `posts/2026-12-16-squad-next-gen/` | ✅ 준비됨 |
 | 12-17 (목) | D 진화 | 헤밍스 65 → 86 · 「에메리는 측면, 카드는 CDM」 | 캐러셀 4장 | `posts/2026-12-17-evo-hemmings/` | ✅ 준비됨 |
 | 12-18 (금) | E 시스템 | 팀 압박은 자기 진영 3분의 1에서 꺼진다 · 라인 52 vs 60 | 캐러셀 4장 | `posts/2026-12-18-system-tactics/` | ✅ 준비됨 |
 
@@ -34,4 +34,6 @@
 python3 scripts/social_cards.py --post reports/social/posts/<폴더>
 ```
 
-자동 카드: `evo_auto`(진화 경로) · `clubcard_auto`(내 클럽 카드 현재 상태) · `squad_auto`(스쿼드 세대표). 시리즈 설명은 [../viral-patterns-2026-12-09.md](../viral-patterns-2026-12-09.md) §3.
+자동 카드: `evo_auto`(진화 경로) · `clubcard_auto`(내 클럽 카드 현재 상태) · `attrs_auto`(세부 능력치) · `squadpitch_auto`(선발 11명 피치) · `squad_auto`(스쿼드 세대표).
+
+구성 원칙(2026-12-09 사용자): **스쿼드 게시물 = 스쿼드 구성·선수 소개**(전술 아님) · **선수 한 명 게시물 = 특징·스탯·진화 경로**. 시리즈 설명은 [../viral-patterns-2026-12-09.md](../viral-patterns-2026-12-09.md) §3.

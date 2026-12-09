@@ -1,16 +1,15 @@
 # 릴스 캡션 — 2026-12-16-squad-next-gen
 
-Aston Villa's next generation in EA FC27 — 13 players born 2000+ in our all-Villa squad 🟣🔵
+Meet our all-Aston Villa EA FC27 squad 🟣🔵 — 23 Villa players, no outsiders
 
-Youngest: Brian Madjo (2009). Biggest jump: George Hemmings, 65 → 86.
-The pattern: cheap young base cards + long evo paths beat buying them ready-made.
+Starting XI average 85.5, youngest starter Brian Madjo (17). The twist: Villa's top scorer this season, Nicolas Jackson, waits on our bench.
 
-Which young Villa card should get the next evo path post?
+Who would you start up front — Madjo or Jackson?
 
-Card numbers: our club (fut.gg)
+Cards: our club (fut.gg) · Real stats: SofaScore, Villa 2026-27
 Unofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.
 
-#AstonVilla #AVFC #EAFC27 #UltimateTeam #FC27Evolutions
+#AstonVilla #AVFC #EAFC27 #UltimateTeam #FUT
 
 > 올리기: 사용자가 휴대폰 앱으로 직접 · 하루 1개 · 한국 16~21시(영국 오전~점심) · 고급 설정 → 대체 텍스트에 아래 alt
-> 대체 텍스트: Aston Villa next generation players in EA FC27 Ultimate Team: base card versus evolved rating for 13 players born 2000 or later
+> 대체 텍스트: Aston Villa only EA FC27 Ultimate Team squad: starting XI on a pitch, player introductions with card ratings, PlayStyles and real 2026-27 stats

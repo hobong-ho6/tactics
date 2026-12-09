@@ -233,10 +233,38 @@ def post_card(c):
                     (c.get("account", 1), c.get("born_from", 2000)))]
         a, b = c.get("slice", [0, len(rows)])
         return dict(type="rows", kicker=c.get("kicker", ""), title=c.get("title", ""), rows=rows[a:b], note=c.get("note"))
+    if c["type"] == "squadpitch_auto":   # 내 스쿼드 선발 11명 — 슬롯 순서 = 인게임 전술 포지션 순서(fut_tactic_roles 최신)
+        acc = c.get("account", 1)
+        names = [r[0] for r in con.execute("""SELECT position_name FROM fut_tactic_roles WHERE account_id=? AND pulled=
+                                               (SELECT MAX(pulled) FROM fut_tactic_roles WHERE account_id=?) ORDER BY rowid""", (acc, acc))]
+        pos, seen = [], {}
+        for n in names:   # 같은 이름이 둘이면 먼저 나온 쪽 = 오른쪽(EA 슬롯 순서: RB → CB → CB → LB)
+            seen[n] = seen.get(n, 0) + 1
+            pos.append({"CB": ("RCB", "LCB"), "CDM": ("RDM", "LDM"), "CM": ("RCM", "LCM"), "ST": ("ST", "LS")}.get(n, (n, n))[seen[n] - 1] if names.count(n) > 1 else n)
+        pts = []
+        for idx, nm, pn, o, ps in con.execute("""SELECT s.idx, c.name, p.name, c.current_ovr, c.current_playstyles FROM fut_squad_slots s
+                                                   JOIN fut_club_players c ON c.account_id=s.account_id AND c.ea_item_id=s.ea_item_id
+                                                   LEFT JOIN players p ON p.id=c.player_id WHERE s.account_id=? AND s.grp='XI' ORDER BY s.idx""", (acc,)):
+            x, y = POS_XY.get(pos[idx], (50, 50))
+            pls = [q.strip() for q in (ps or "").split(",") if q.strip()]
+            pts.append(dict(x=x, y=y, short=(pn or nm).split()[-1], role=f"{o} · {pos[idx]}", focus=next((q for q in pls if q.endswith("+")), pls[0] if pls else "")))
+        return dict(type="rolepitch", kicker=c.get("kicker", ""), title=c.get("title", ""), players=pts, counts={}, legend={},
+                    note=c.get("note", "Under each name = OVR · position / signature PlayStyle (+ = PlayStyle+)"),
+                    src=c.get("src", "Our club (fut.gg GG Club sync) · drawn by us"))
+    if c["type"] == "attrs_auto":   # 세부 능력치(current_attrs — 한국어 키) 묶음 · 라벨은 content가 영어로
+        a = six(con.execute("SELECT current_attrs FROM fut_club_players WHERE id=?", (c["cid"],)).fetchone()[0])
+        rows = []
+        for head, keys in c["groups"]:
+            miss = [k for k, _ in keys if k not in a]
+            if miss:
+                sys.exit(f"⛔ 클럽 카드 {c['cid']} 세부 능력치에 {miss} 없음")
+            rows.append(dict(k=head, v=" · ".join(f"{en} {a[k]}" for k, en in keys), why=c.get("why", {}).get(head, "")))
+        return dict(type="rows", kicker=c.get("kicker", ""), title=c.get("title", ""), rows=rows, note=c.get("note"),
+                    src=c.get("src", "Our club card's in-game attributes (fut.gg GG Club sync)"))
     sys.exit(f"⛔ 알 수 없는 자동 카드 {c['type']}")
 
 
-POST_AUTO = ("clubcard_auto", "evo_auto", "squad_auto")
+POST_AUTO = ("clubcard_auto", "evo_auto", "squad_auto", "squadpitch_auto", "attrs_auto")
 
 
 def chart_from_segs(segs, events):

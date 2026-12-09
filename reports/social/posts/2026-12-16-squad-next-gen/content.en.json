@@ -4,90 +4,141 @@
   {
    "type": "cover",
    "kicker": "Our Ultimate Team · Aston Villa only",
-   "title": "Villa's <span class=\"y\">next generation</span><br>in EA FC27",
-   "sub": "13 players born 2000 or later in our all-Villa squad — and how far evos took them.",
+   "title": "Meet our<br><span class=\"y\">all-Villa</span><br>EA FC27 squad",
+   "sub": "23 Villa players, no outsiders — who starts, who waits, and what each card brings.",
    "tiles": [
     {
-     "l": "Youngest",
-     "n": "<span class=\"y\">2009</span>",
-     "d": "Madjo · ST"
+     "l": "Starting XI",
+     "n": "<span class=\"y\">85.5</span>",
+     "d": "average OVR"
     },
     {
-     "l": "Biggest jump",
-     "n": "+21",
-     "d": "Hemmings 65 → 86"
+     "l": "Youngest starter",
+     "n": "17",
+     "d": "Madjo · born 2009"
     }
    ],
-   "next": "Swipe → <span class=\"y\">base card → now · who to evo first</span>"
+   "next": "Swipe → <span class=\"y\">the XI · defence · midfield & attack · the bench</span>"
   },
   {
-   "type": "squad_auto",
-   "born_from": 2000,
-   "slice": [
-    0,
-    6
-   ],
-   "kicker": "Base card → after evos (1)",
-   "title": "Born 2005–2009"
-  },
-  {
-   "type": "squad_auto",
-   "born_from": 2000,
-   "slice": [
-    6,
-    10
-   ],
-   "kicker": "Base card → after evos (2)",
-   "title": "Born 2002"
-  },
-  {
-   "type": "squad_auto",
-   "born_from": 2000,
-   "slice": [
-    10,
-    13
-   ],
-   "kicker": "Base card → after evos (3)",
-   "title": "Born 2001"
+   "type": "squadpitch_auto",
+   "kicker": "The starting XI",
+   "title": "4-2-3-1,<br>Villa only"
   },
   {
    "type": "rows",
-   "kicker": "What we learned",
-   "title": "Cheap base,<br><span class=\"y\">long evo path</span>",
+   "kicker": "Meet the defence",
+   "title": "Back five",
    "rows": [
     {
-     "k": "Biggest jumps",
-     "v": "Hemmings · Madjo · Cissé",
-     "why": "+21, +19, +18 — all started at 65–68. The lowest young base cards gained the most."
+     "k": "GK · Bizot · born 1991",
+     "v": "77 · Footwork",
+     "why": "Villa 2026-27: 10 starts."
     },
     {
-     "k": "Already good",
-     "v": "Onana · Jackson",
-     "why": "Base 81 — only a few evos needed."
+     "k": "RB · Wan-Bissaka · born 1997",
+     "v": "78 · Slide Tackle+ · Block · Intercept",
+     "why": "Villa 2026-27: 11 apps, 7 starts — a tackler first."
     },
     {
-     "k": "Real Villa link",
-     "v": "Manzambi",
-     "why": "77 apps, 15 goals in our match data — the young player with the most real minutes."
+     "k": "CB · Lindelöf · born 1994",
+     "v": "86 · Long Ball Pass+ · Jockey",
+     "why": "Villa 2026-27: 24 starts, every game he played."
     },
     {
-     "k": "Next up",
-     "v": "You tell us",
-     "why": "Which young Villa card should get the next evo path post?"
+     "k": "CB · Mings · born 1993",
+     "v": "84 · Aerial Fortress · Bruiser",
+     "why": "Villa 2026-27: 17 apps, 1 goal (2025-26 included: 56 apps)."
+    },
+    {
+     "k": "LB · Maatsen · born 2002",
+     "v": "87 · Incisive Pass+ · Technical · Tiki Taka",
+     "why": "Villa 2026-27: 23 apps, 21 starts — the highest OVR in our XI."
     }
    ],
-   "src": "Our club (fut.gg GG Club sync) · real data: SofaScore in our database"
+   "src": "Card: our club after evos · real: SofaScore (Villa 2026-27)"
+  },
+  {
+   "type": "rows",
+   "kicker": "Meet the midfield & attack",
+   "title": "Middle and front six",
+   "rows": [
+    {
+     "k": "CDM · Onana · born 2001",
+     "v": "86 · Pinged Pass+ · Enforcer · Press Proven",
+     "why": "No Villa minutes in our 2026-27 data yet — a card pick."
+    },
+    {
+     "k": "CDM · Barkley · born 1993",
+     "v": "85 · Power Shot · Incisive Pass",
+     "why": "Villa 2026-27: 27 apps, 5 goals, 2 assists."
+    },
+    {
+     "k": "RM · Alysson · born 2006",
+     "v": "85 · Technical · First Touch · Quick Step",
+     "why": "Villa 2026-27: 26 apps, 4 goals — 37 evo steps, the most in the squad."
+    },
+    {
+     "k": "LM · Mbaye · born 2008",
+     "v": "85 · Finesse Shot+ · Relentless",
+     "why": "Villa 2026-27: 18 apps, 1 goal, 5 assists."
+    },
+    {
+     "k": "CAM · Buendía · born 1996",
+     "v": "84 · Finesse Shot · Whipped Pass",
+     "why": "Villa 2026-27: 27 apps, 20 starts, 3 goals."
+    },
+    {
+     "k": "ST · Madjo · born 2009",
+     "v": "84 · Low Driven Shot · Quick Step",
+     "why": "Villa 2026-27: 14 apps, 3 goals at 17."
+    }
+   ],
+   "src": "Card: our club after evos · real: SofaScore (Villa 2026-27)"
+  },
+  {
+   "type": "rows",
+   "kicker": "Meet the bench",
+   "title": "Twelve more —<br>the <span class=\"y\">big names</span> wait",
+   "rows": [
+    {
+     "k": "ST · Jackson · born 2001",
+     "v": "86 · Enforcer+",
+     "why": "Villa 2026-27: 9 goals — Villa's top scorer in our data, on our bench."
+    },
+    {
+     "k": "CM · Manzambi · born 2005",
+     "v": "85 · Technical · Power Shot",
+     "why": "Villa 2026-27: 3 goals, 5 assists, 7.11 average rating."
+    },
+    {
+     "k": "CAM · McGinn · born 1994",
+     "v": "84 · Press Proven+ · Relentless",
+     "why": "Villa 2026-27: 26 apps, 3 goals, 5 assists — the captain."
+    },
+    {
+     "k": "CB · Harwood-Bellis · born 2002",
+     "v": "87 · Intercept+ · Aerial Fortress",
+     "why": "Joint-highest OVR on the bench (87, with Ruggeri)."
+    },
+    {
+     "k": "Also",
+     "v": "Suzuki · Kamara · Goretzka · Gomes · Hemmings · Cissé · Ruggeri · Cash",
+     "why": "Eight more Villa cards, 83–87."
+    }
+   ],
+   "src": "Card: our club after evos · real: SofaScore (Villa 2026-27)"
   }
  ],
  "reels": {
   "a": [
    1,
    2,
-   3
+   5
   ]
  },
- "alt": "Aston Villa next generation players in EA FC27 Ultimate Team: base card versus evolved rating for 13 players born 2000 or later",
- "caption": "Aston Villa's next generation in EA FC27 — 13 players born 2000+ in our all-Villa squad 🟣🔵\n\nYoungest: Brian Madjo (2009). Biggest jump: George Hemmings, 65 → 86.\nThe pattern: cheap young base cards + long evo paths beat buying them ready-made.\n\nWhich young Villa card should get the next evo path post?\n\nCard numbers: our club (fut.gg)\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #UltimateTeam #FC27Evolutions",
- "_how": "python3 scripts/social_cards.py --post reports/social/posts/2026-12-16-squad-next-gen · 게시 일정 reports/social/posts/README.md",
- "brand": "@astonvillainfc27"
+ "alt": "Aston Villa only EA FC27 Ultimate Team squad: starting XI on a pitch, player introductions with card ratings, PlayStyles and real 2026-27 stats",
+ "caption": "Meet our all-Aston Villa EA FC27 squad 🟣🔵 — 23 Villa players, no outsiders\n\nStarting XI average 85.5, youngest starter Brian Madjo (17). The twist: Villa's top scorer this season, Nicolas Jackson, waits on our bench.\n\nWho would you start up front — Madjo or Jackson?\n\nCards: our club (fut.gg) · Real stats: SofaScore, Villa 2026-27\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #UltimateTeam #FUT",
+ "brand": "@astonvillainfc27",
+ "_how": "python3 scripts/social_cards.py --post reports/social/posts/2026-12-16-squad-next-gen · 게시 일정 reports/social/posts/README.md"
 }
