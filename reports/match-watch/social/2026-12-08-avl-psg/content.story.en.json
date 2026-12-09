@@ -1,0 +1,621 @@
+{
+ "brand": "@astonvillainfc27",
+ "ws_json": "reports/match-watch/data/2026-12-08-avl-ws-2029161.json",
+ "source": "Data: WhoScored (Opta) · FotMob · SofaScore",
+ "chart_events": {
+  "against": [
+   88
+  ],
+  "for": [
+   35
+  ]
+ },
+ "chart_title": "Deep before the goal, <span class=\"y\">high</span> at the end",
+ "shapes": {
+  "villa": [
+   [
+    "Suzuki",
+    50,
+    5,
+    50,
+    5,
+    null,
+    "right"
+   ],
+   [
+    "Torres",
+    35,
+    22,
+    36,
+    17
+   ],
+   [
+    "Lindelöf",
+    65,
+    24,
+    64,
+    17
+   ],
+   [
+    "Harwood-Bellis",
+    90,
+    38,
+    88,
+    19
+   ],
+   [
+    "Maatsen",
+    13,
+    38,
+    12,
+    19
+   ],
+   [
+    "Kamara",
+    57,
+    42,
+    60,
+    42
+   ],
+   [
+    "Goretzka",
+    40,
+    46,
+    40,
+    42
+   ],
+   [
+    "Mbaye",
+    88,
+    66,
+    82,
+    44
+   ],
+   [
+    "McGinn",
+    56,
+    62,
+    60,
+    58
+   ],
+   [
+    "Manzambi",
+    30,
+    60,
+    18,
+    44
+   ],
+   [
+    "Jackson",
+    40,
+    70,
+    40,
+    58
+   ]
+  ],
+  "opp": [
+   [
+    "",
+    50,
+    98,
+    50,
+    98
+   ],
+   [
+    "Hakimi",
+    12,
+    78,
+    6,
+    27
+   ],
+   [
+    "Zabarnyi",
+    36,
+    85,
+    28,
+    82
+   ],
+   [
+    "Pacho",
+    62,
+    85,
+    54,
+    85
+   ],
+   [
+    "Zaire-Emery",
+    88,
+    78,
+    74,
+    78
+   ],
+   [
+    "Neves",
+    40,
+    64,
+    20,
+    68
+   ],
+   [
+    "Vitinha",
+    58,
+    64,
+    54,
+    68
+   ],
+   [
+    "Akliouche",
+    18,
+    50,
+    28,
+    26
+   ],
+   [
+    "Mayulu",
+    50,
+    48,
+    50,
+    27
+   ],
+   [
+    "Mendes",
+    84,
+    50,
+    94,
+    27
+   ],
+   [
+    "Dembélé",
+    50,
+    36,
+    72,
+    26
+   ]
+  ],
+  "villa_hl": [
+   "McGinn",
+   "Goretzka",
+   "Harwood-Bellis"
+  ],
+  "opp_hl": [
+   "Zaire-Emery",
+   "Hakimi",
+   "Mendes"
+  ],
+  "opp_back": [
+   "Hakimi",
+   "Zabarnyi",
+   "Pacho",
+   "Zaire-Emery"
+  ]
+ },
+ "morph": {
+  "kicker": "Two shapes, one plan",
+  "a": "Villa on the ball <span class=\"v\">4-2-3-1</span> vs <span class=\"p\">PSG press</span>",
+  "b": "PSG on the ball <span class=\"p\">3-2-5</span> vs <span class=\"v\">Villa 4-4-2 block</span>",
+  "note": "Shape diagram · highlight = McGinn steps up next to Jackson · Zaire-Emery tucks in from left-back"
+ },
+ "_how": "경기 이야기(story · 사용자 요청 2026-12-09 「고레츠카 골 상황 컨텐츠」) — 10장 이하 · python3 scripts/social_cards.py --report 76 --part story",
+ "caption": "Why did nobody follow Goretzka? 🧠\n\nPSG's right-back Hakimi pushes high. When they lose the ball, Neves drops in to cover him. That leaves Vitinha alone in midfield, and Villa's midfielders just run straight through.\n35′: Kamara tackle → Goretzka carries 30m → one-two with Manzambi → past Vitinha → goal. 11 seconds.\n\nh/t Jacob Tanswell (The Athletic), who spotted it live.\nHow to build it in FC27 → next post.\n\nData: WhoScored (Opta) · SofaScore\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #Goretzka #UCL #PSG",
+ "reels": {
+  "a": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "Goal breakdown · Villa 1–1 PSG · 35′",
+   "title": "Why nobody<br>tracked <span class=\"y\">Goretzka</span>",
+   "sub": "PSG's own shape left a lane open. Villa's midfielders ran straight into it.",
+   "tiles": [
+    {
+     "l": "Tackle → goal",
+     "n": "<span class=\"y\">11</span> sec",
+     "d": "34:46 → 34:57"
+    },
+    {
+     "l": "Goretzka carry",
+     "n": "~30m",
+     "d": "in 3 seconds"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">3 steps</span> · the goal · Goretzka's night"
+  },
+  {
+   "type": "events",
+   "match_special": true,
+   "special_why": "결정 장면의 구조 ① — PSG 전환 수비(네베스가 하키미 뒤를 메움) · Tanswell 경기 중 설명",
+   "kicker": "Step 1 · PSG's shape",
+   "title": "Hakimi pushes on,<br><span class=\"p\">Neves covers</span> behind",
+   "arrows": [
+    {
+     "pts": [
+      [
+       12,
+       74
+      ],
+      [
+       9,
+       36
+      ]
+     ],
+     "color": "#7fa6f0",
+     "tag": "Hakimi",
+     "tagAt": [
+      20,
+      52
+     ]
+    },
+    {
+     "pts": [
+      [
+       38,
+       62
+      ],
+      [
+       14,
+       78
+      ]
+     ],
+     "color": "#a9c4f5",
+     "dash": true,
+     "tag": "Neves",
+     "tagAt": [
+      34,
+      74
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "pill": "PSG on the ball",
+     "color": "#7fa6f0",
+     "head": "Hakimi goes high on PSG's right",
+     "body": "Right-back playing like a winger"
+    },
+    {
+     "pill": "Ball lost",
+     "color": "#a9c4f5",
+     "head": "Neves drops into right-back",
+     "body": "A midfielder fills Hakimi's spot"
+    },
+    {
+     "pill": "Spotted live",
+     "color": "#ffd166",
+     "head": "Tanswell (The Athletic)",
+     "body": "Called it during the game: Goretzka had a <i>“license to run forward”</i>"
+    }
+   ],
+   "note": "Shape diagram · Villa attacking upwards · positions illustrative",
+   "src": "Data: WhoScored (Opta) events · read: Jacob Tanswell (The Athletic, live on X)"
+  },
+  {
+   "type": "events",
+   "match_special": true,
+   "special_why": "결정 장면의 구조 ② — 네베스가 빠진 뒤 PSG 중원 공백(비티냐 혼자)",
+   "kicker": "Step 2 · the gap",
+   "title": "Vitinha left<br><span class=\"y\">alone</span> in midfield",
+   "arrows": [
+    {
+     "pts": [
+      [
+       38,
+       62
+      ],
+      [
+       14,
+       78
+      ]
+     ],
+     "color": "#a9c4f5",
+     "dash": true,
+     "tag": "Neves",
+     "tagAt": [
+      34,
+      74
+     ]
+    },
+    {
+     "pts": [
+      [
+       60,
+       62
+      ],
+      [
+       44,
+       62
+      ]
+     ],
+     "color": "#7fa6f0",
+     "dash": true,
+     "tag": "Vitinha",
+     "tagAt": [
+      60,
+      54
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "pill": "Neves gone",
+     "color": "#a9c4f5",
+     "head": "One PSG midfielder left",
+     "body": "Neves is now out wide covering Hakimi"
+    },
+    {
+     "pill": "Middle",
+     "color": "#7fa6f0",
+     "head": "Vitinha has to cover two lanes",
+     "body": "PSG fan channel L'immigré parisien: <i>“Vitinha tout seul au milieu”</i> (Vitinha alone in midfield)"
+    },
+    {
+     "pill": "Result",
+     "color": "#5fd38a",
+     "head": "Nobody to follow a runner",
+     "body": "A run from deep goes unmarked"
+    }
+   ],
+   "note": "Shape diagram · Villa attacking upwards · positions illustrative",
+   "src": "Data: WhoScored (Opta) events · read: Jacob Tanswell (The Athletic, live on X)"
+  },
+  {
+   "type": "events",
+   "match_special": true,
+   "special_why": "결정 장면의 구조 ③ — 빌라 3선(카마라·고레츠카)의 직선 침투가 따라붙는 선수 없이 통함",
+   "kicker": "Step 3 · Villa's answer",
+   "title": "Win it, then<br><span class=\"v\">run straight</span>",
+   "arrows": [
+    {
+     "pts": [
+      [
+       38,
+       40
+      ],
+      [
+       38,
+       66
+      ],
+      [
+       40,
+       88
+      ]
+     ],
+     "color": "#5fd38a",
+     "tag": "Goretzka",
+     "tagAt": [
+      22,
+      58
+     ]
+    },
+    {
+     "pts": [
+      [
+       60,
+       40
+      ],
+      [
+       59,
+       76
+      ]
+     ],
+     "color": "#e07aa4",
+     "dash": true,
+     "tag": "Kamara",
+     "tagAt": [
+      74,
+      58
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "pill": "Villa DMs",
+     "color": "#5fd38a",
+     "head": "Kamara or Goretzka break forward",
+     "body": "Straight runs from deep, the moment Villa win it"
+    },
+    {
+     "pill": "Why it works",
+     "color": "#ffd166",
+     "head": "No PSG midfielder tracks them",
+     "body": "Neves is out wide, Vitinha can't cover both"
+    },
+    {
+     "pill": "Payoff",
+     "color": "#ffd166",
+     "head": "35′: it happens",
+     "body": "Next card →"
+    }
+   ],
+   "note": "Shape diagram · Villa attacking upwards · positions illustrative",
+   "src": "Data: WhoScored (Opta) events · read: Jacob Tanswell (The Athletic, live on X)"
+  },
+  {
+   "type": "events",
+   "kicker": "Goal · 35′",
+   "title": "All three steps<br>in <span class=\"y\">11 seconds</span>",
+   "arrows": [
+    {
+     "pts": [
+      [
+       31.7,
+       32.4
+      ],
+      [
+       30.6,
+       40.6
+      ],
+      [
+       38.0,
+       69.0
+      ],
+      [
+       15.9,
+       72.3
+      ],
+      [
+       33.9,
+       88.5
+      ],
+      [
+       41.4,
+       89.0
+      ],
+      [
+       39.5,
+       90.7
+      ]
+     ],
+     "color": "#5fd38a",
+     "tag": "35′",
+     "tagAt": [
+      20,
+      30
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "pill": "34:46",
+     "color": "#e07aa4",
+     "head": "Kamara tackles",
+     "body": "Akliouche's dribble on PSG's right fails"
+    },
+    {
+     "pill": "34:48–54",
+     "color": "#ffd166",
+     "head": "Goretzka carries ~30m, then a one-two",
+     "body": "3 seconds unpressed · out to Manzambi, back into the box"
+    },
+    {
+     "pill": "34:57",
+     "color": "#5fd38a",
+     "head": "Past Vitinha, right foot",
+     "body": "xG 0.48 · big chance"
+    }
+   ],
+   "note": "Scene diagram · Villa attacking upwards",
+   "src": "Data: WhoScored (Opta) events · SofaScore xG"
+  },
+  {
+   "type": "facts",
+   "kicker": "Goretzka's night",
+   "title": "Best-rated player<br>on the pitch",
+   "tiles": [
+    {
+     "l": "Rating",
+     "n": "<span class=\"y\">8.1</span>",
+     "d": "Villa's highest"
+    },
+    {
+     "l": "Goal",
+     "n": "1",
+     "d": "xG 0.48"
+    }
+   ],
+   "items": [
+    {
+     "min": "9",
+     "cls": "v",
+     "t": "Carries",
+     "s": "3 progressive · 68m forward in total"
+    },
+    {
+     "min": "5",
+     "cls": "y",
+     "t": "Touches in PSG's box",
+     "s": "From a defensive-midfield start"
+    },
+    {
+     "min": "1/1",
+     "cls": "v",
+     "t": "Aerial duels won",
+     "s": "Plus 3 clearances at the other end"
+    },
+    {
+     "min": "79′",
+     "cls": "g",
+     "t": "Off for João Gomes",
+     "s": "Standing ovation from Villa Park"
+    }
+   ],
+   "src": "Data: SofaScore · Eurosport.de (ovation)"
+  },
+  {
+   "type": "quote",
+   "person": "goretzka",
+   "kicker": "After the match",
+   "when": "TNT Sports flash interview",
+   "auto_caption": false,
+   "quotes": [
+    {
+     "ko": "오늘 경합에서 정말 잘해야 한다는 걸 알았다",
+     "orig": "“We knew we had to be really good today in the duels…”"
+    },
+    {
+     "ko": "솔직히 오늘은 우리가 더 나은 팀이었다",
+     "orig": "“We were the better team today to be honest.”"
+    }
+   ],
+   "ctx": "Villa won 51% of duels. Goretzka won his only header and made 3 clearances before going off.",
+   "src": "TNT Sports via Sky Sports live · Data: SofaScore"
+  },
+  {
+   "type": "rows",
+   "match_special": true,
+   "special_why": "선발 기용 맥락 — 팰리스전 대비 고메스→고레츠카 · 감독 기용 의도 발언 없음을 사실대로",
+   "kicker": "Why did he start?",
+   "title": "Emery didn't say —<br>the <span class=\"y\">team sheet</span> did",
+   "rows": [
+    {
+     "k": "Change from Palace",
+     "v": "Gomes → Goretzka",
+     "why": "One of four changes. Gomes stayed on the bench until 79′."
+    },
+    {
+     "k": "Emery before & after",
+     "v": "“The game plan”",
+     "why": "He praised the plan, but never explained Goretzka's role in it."
+    },
+    {
+     "k": "What the pitch showed",
+     "v": "Runner vs a one-man midfield",
+     "why": "Carries + late box runs, exactly where PSG had no cover."
+    }
+   ],
+   "note": "Reading = analysis, not a quote from Emery",
+   "src": "Pressers: avfc.co.uk · TNT Sports · Data: SofaScore"
+  },
+  {
+   "type": "list",
+   "kicker": "Can Villa repeat it?",
+   "title": "A PSG trap —<br><span class=\"y\">or a new Goretzka role?</span>",
+   "items": [
+    {
+     "min": "PSG",
+     "cls": "p",
+     "t": "Built for this opponent",
+     "s": "The lane came from PSG covering Hakimi with a midfielder"
+    },
+    {
+     "min": "Next",
+     "cls": "y",
+     "t": "Does he keep running?",
+     "s": "Watch his box runs against Premier League blocks"
+    },
+    {
+     "min": "FC27",
+     "cls": "v",
+     "t": "How to set it up",
+     "s": "Roles & tactics → next post"
+    }
+   ],
+   "src": "tactics match analysis"
+  }
+ ]
+}
