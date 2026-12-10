@@ -1,0 +1,176 @@
+{
+ "header": "<b>VILLA TACTICS</b> · EA FC27 · Player profile",
+ "brand": "@astonvillainfc27",
+ "_how": "python3 scripts/social/player_profiles.py Wan-Bissaka → python3 scripts/social_cards.py --post reports/social/posts/profiles/<폴더>",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "Player profile · Aston Villa",
+   "title": "Meet <span class=\"y\">Aaron Wan-Bissaka</span>",
+   "sub": "Born 1997 · DR Congo · full-back in our all-Villa EA FC27 squad.",
+   "tiles": [
+    {
+     "l": "Our card",
+     "n": "<span class=\"y\">78</span>",
+     "d": "RB · Rare"
+    },
+    {
+     "l": "Villa 2026-27",
+     "n": "7",
+     "d": "starts in 11 apps"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">the card · key stats · PlayStyles · real Wan-Bissaka</span>"
+  },
+  {
+   "type": "clubcard_auto",
+   "cid": 48,
+   "name": "Wan-Bissaka",
+   "kicker": "The card",
+   "title": "78 RB,<br><span class=\"y\">3★ / 2★</span>",
+   "notes": [
+    {
+     "head": "Best stats",
+     "body": "Sprint 79 · Acceleration 79 · Interceptions 78"
+    }
+   ]
+  },
+  {
+   "type": "attrs_auto",
+   "cid": 48,
+   "kicker": "Key stats",
+   "title": "What Wan-Bissaka<br><span class=\"y\">does best</span>",
+   "groups": [
+    [
+     "Pace",
+     [
+      [
+       "가속",
+       "Acceleration"
+      ],
+      [
+       "질주 속도",
+       "Sprint"
+      ],
+      [
+       "민첩성",
+       "Agility"
+      ]
+     ]
+    ],
+    [
+     "Defending",
+     [
+      [
+       "차단력",
+       "Interceptions"
+      ],
+      [
+       "수비 위치 선정",
+       "Def. awareness"
+      ],
+      [
+       "스탠딩 태클",
+       "Stand tackle"
+      ]
+     ]
+    ],
+    [
+     "Going forward",
+     [
+      [
+       "크로스",
+       "Crossing"
+      ],
+      [
+       "짧은 패스",
+       "Short pass"
+      ],
+      [
+       "드리블",
+       "Dribbling"
+      ]
+     ]
+    ],
+    [
+     "Engine",
+     [
+      [
+       "체력",
+       "Stamina"
+      ],
+      [
+       "힘",
+       "Strength"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "PlayStyles · what they do in FC27",
+   "title": "5 PlayStyles,<br>read <span class=\"y\">honestly</span>",
+   "rows": [
+    {
+     "k": "Slide Tackle+",
+     "v": "No FC27 change found",
+     "tag": "D",
+     "why": "Not in EA's FC27 notes; effect size not published."
+    },
+    {
+     "k": "Rapid",
+     "v": "Smaller dribble-speed bonus",
+     "tag": "A",
+     "why": "Trimmed in FC27 — the pace stat does more of the work."
+    },
+    {
+     "k": "Intercept",
+     "v": "Longer reach",
+     "tag": "A",
+     "why": "FC27 boosted reach and keeping the ball after an interception."
+    },
+    {
+     "k": "Block",
+     "v": "No FC27 change found",
+     "tag": "D",
+     "why": "Not in EA's FC27 notes; effect size not published."
+    }
+   ],
+   "note": "Also: Anticipate",
+   "src": "A = EA pitch notes / Q&A (FC27) · B = game data / community · D = no FC27 source found · PlayStyles are a ~5–10% boost (EA design target)"
+  },
+  {
+   "type": "rows",
+   "kicker": "The real Wan-Bissaka",
+   "title": "Wan-Bissaka at Villa,<br><span class=\"y\">2026-27</span>",
+   "rows": [
+    {
+     "k": "Villa 2026-27",
+     "v": "11 apps · 7 starts · 657 min",
+     "why": "0 goals, 0 assists, 20 tackles · average rating 6.93."
+    },
+    {
+     "k": "Our FC27 role pick",
+     "v": "Attacking Wingback / Support",
+     "why": "His top role in 6 of 10 analysed games — our analysis from real data, not EA."
+    },
+    {
+     "k": "Real position",
+     "v": "RB",
+     "why": "RB in 7 of our match analyses — matches his card."
+    }
+   ],
+   "src": "Real: SofaScore match data in our database · role pick: our match analysis"
+  }
+ ],
+ "reels": {
+  "a": [
+   1,
+   2,
+   3
+  ]
+ },
+ "alt": "Aston Villa full-back Aaron Wan-Bissaka player profile in EA FC27: 78 card, key stats, PlayStyles and real 2026-27 stats",
+ "caption": "Meet Aston Villa's Aaron Wan-Bissaka in EA FC27 — 78 RB\n\nBest stats: Sprint 79, Acceleration 79, Interceptions 78.\nPlayStyles: Slide Tackle+, Rapid, Intercept, Block — each read against EA's FC27 changes.\nReal Villa 2026-27: 11 apps, 0 goals, 0 assists.\n\nCard: our club (fut.gg) · Real: SofaScore · FC27 changes: EA pitch notes\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #UltimateTeam #WanBissaka"
+}

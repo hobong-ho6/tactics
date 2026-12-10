@@ -16,6 +16,27 @@
 | 12-16 (수) | 스쿼드 | 빌라만으로 만든 스쿼드 소개 — 선발 11명 피치 · 포지션별 선수 소개 · 벤치 | 캐러셀 5장 | `posts/2026-12-16-squad-next-gen/` | ✅ 준비됨 |
 | 12-17 (목) | 선수 한 명 | 헤밍스 프로필 — 카드 · 세부 스탯 · PlayStyle · 진화 65→86 · 실제 시즌(에메리는 측면, 카드는 CDM) | 캐러셀 6장 | `posts/2026-12-17-evo-hemmings/` | ✅ 준비됨 |
 | 12-18 (금) | 시스템 해설 | 전술 — 전술 화면 4요소 · FC27 변경(압박·라인·역할) · 빌라 라인 52 · 체크리스트(전술 코드) | 캐러셀 6장 | `posts/2026-12-18-system-tactics/` | ✅ 준비됨 |
+| 12-19 (토) | 선수 프로필 | 잭슨 — 86 ST · from a 81 base | 캐러셀 6장 | `posts/2026-12-19-profile-jackson/` | ✅ 준비됨 |
+| 12-20 (일) | 선수 프로필 | 음바예 — 85 RW · from a 76 base | 캐러셀 6장 | `posts/2026-12-20-profile-mbaye/` | ✅ 준비됨 |
+| 12-21 (월) | 선수 프로필 | 마트센 — 87 LB · from a 79 base | 캐러셀 6장 | `posts/2026-12-21-profile-maatsen/` | ✅ 준비됨 |
+| 12-22 (화) | 선수 프로필 | 알리송 — 85 RM · from a 70 base | 캐러셀 5장 (진화 경로 없음) | `posts/2026-12-22-profile-alysson/` | ✅ 준비됨 |
+| 12-23 (수) | 선수 프로필 | 맥긴 — 84 CAM · from a 84 base | 캐러셀 5장 (진화 경로 없음) | `posts/2026-12-23-profile-mcginn/` | ✅ 준비됨 |
+| 12-24 (목) | 선수 프로필 | 만잠비 — 85 CM · from a 80 base | 캐러셀 6장 | `posts/2026-12-24-profile-manzambi/` | ✅ 준비됨 |
+| 12-25 (금) | 선수 프로필 | 오나나 — 86 CDM · from a 81 base | 캐러셀 6장 | `posts/2026-12-25-profile-onana/` | ✅ 준비됨 |
+| 12-26 (토) | 선수 프로필 | 하우드-벨리스 — 87 CB · from a 75 base | 캐러셀 6장 | `posts/2026-12-26-profile-harwood-bellis/` | ✅ 준비됨 |
+| 12-27 (일) | 선수 프로필 | 린델뢰프 — 86 CB · from a 82 base | 캐러셀 6장 | `posts/2026-12-27-profile-lindelof/` | ✅ 준비됨 |
+| 12-28 (월) | 선수 프로필 | 고레츠카 — 86 CDM · FC Heritage | 캐러셀 5장 (진화 경로 없음) | `posts/2026-12-28-profile-goretzka/` | ✅ 준비됨 |
+| 12-29 (화) | 선수 프로필 | 부엔디아 — 84 CAM · UEFA Champions League RTTK | 캐러셀 5장 (진화 경로 없음) | `posts/2026-12-29-profile-buendia/` | ✅ 준비됨 |
+| 12-30 (수) | 선수 프로필 | 카마라 — 84 CDM · from a 84 base | 캐러셀 5장 (진화 경로 없음) | `posts/2026-12-30-profile-kamara/` | ✅ 준비됨 |
+| 12-31 (목) | 선수 프로필 | 바클리 — 85 CM · from a 77 base | 캐러셀 6장 | `posts/2026-12-31-profile-barkley/` | ✅ 준비됨 |
+| 01-01 (금) | 선수 프로필 | 시세 — 86 CB · from a 68 base | 캐러셀 5장 (진화 경로 없음) | `posts/2027-01-01-profile-ciss/` | ✅ 준비됨 |
+| 01-02 (토) | 선수 프로필 | 스즈키 — 83 GK · from a 76 base | 캐러셀 5장 (진화 경로 없음) | `posts/2027-01-02-profile-suzuki/` | ✅ 준비됨 |
+| 01-03 (일) | 선수 프로필 | 고메스 — 85 CDM · from a 78 base | 캐러셀 6장 | `posts/2027-01-03-profile-gomes/` | ✅ 준비됨 |
+| 01-04 (월) | 선수 프로필 | 캐시 — 85 RB · from a 81 base | 캐러셀 6장 | `posts/2027-01-04-profile-cash/` | ✅ 준비됨 |
+| 01-05 (화) | 선수 프로필 | 루제리 — 87 LB · from a 78 base | 캐러셀 5장 (진화 경로 없음) | `posts/2027-01-05-profile-ruggeri/` | ✅ 준비됨 |
+| 01-06 (수) | 선수 프로필 | 밍스 — 84 CB · from a 77 base | 캐러셀 5장 (진화 경로 없음) | `posts/2027-01-06-profile-mings/` | ✅ 준비됨 |
+| 01-07 (목) | 선수 프로필 | 완비사카 — 78 RB · from a 78 base | 캐러셀 5장 (진화 경로 없음) | `posts/2027-01-07-profile-wan-bissaka/` | ✅ 준비됨 |
+| 01-08 (금) | 선수 프로필 | 비조 — 77 GK · from a 77 base | 캐러셀 5장 (진화 경로 없음) | `posts/2027-01-08-profile-bizot/` | ✅ 준비됨 |
 
 릴스: 캐러셀 대신 릴스로 올리고 싶은 날은 같은 폴더의 `reel-9x16-a.mp4` + `caption-reel.md`를 쓴다. 같은 날 둘 다 올리지 않는다(하루 1개).
 
@@ -25,6 +46,12 @@
 2. 캡션은 `caption.md` 본문 그대로 — 첫 줄에 「Aston Villa」, 해시태그 5개.
 3. 고급 설정 → **대체 텍스트**에 `caption.md` 맨 아래 「대체 텍스트」 줄.
 4. 진화 게시물(12-14 · 12-17): 진화는 매주 바뀐다 — 올리는 날 그 진화가 아직 열려 있는지 앱에서 한 번 본다(카드 문구에 이미 「check what's live」를 적어 두었다).
+
+## 선수 프로필 (12-19 ~ 01-08)
+
+- 순서 = 관심이 클 선수부터(잭슨: 이번 시즌 빌라 최다 득점인데 우리 벤치 · 음바예 2008년생 · 마트센 선발 최고 OVR …).
+- 진화 경로 카드는 **기본 카드 OVR에서 시작해 지금 카드 OVR로 끝나는 사슬만** 싣는다 — 진화 기록이 리셋됐거나 카드와 안 맞는 선수(알리송 · 시세 · 스즈키 · 루제리 · 밍스 · 비조)와 역할 업그레이드만 한 선수(카마라 · 맥긴 · 완비사카), 진화 없는 특수 카드(고레츠카 · 부엔디아)는 5장.
+- 다시 만들기: `python3 scripts/social/player_profiles.py <성>` → `python3 scripts/social_cards.py --post reports/social/posts/<폴더>` (날짜 폴더를 그대로 갱신한다).
 
 ## 다시 만들기
 

@@ -1,0 +1,174 @@
+{
+ "header": "<b>VILLA TACTICS</b> · EA FC27 · Player profile",
+ "brand": "@astonvillainfc27",
+ "_how": "python3 scripts/social/player_profiles.py McGinn → python3 scripts/social_cards.py --post reports/social/posts/profiles/<폴더>",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "Player profile · Aston Villa",
+   "title": "Meet <span class=\"y\">John McGinn</span>",
+   "sub": "Born 1994 · Scotland · attacking midfielder in our all-Villa EA FC27 squad.",
+   "tiles": [
+    {
+     "l": "Our card",
+     "n": "<span class=\"y\">84</span>",
+     "d": "CAM · Team of the week"
+    },
+    {
+     "l": "Villa 2026-27",
+     "n": "3",
+     "d": "goals in 26 apps"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">the card · key stats · PlayStyles · real McGinn</span>"
+  },
+  {
+   "type": "clubcard_auto",
+   "cid": 1069,
+   "name": "McGinn",
+   "kicker": "The card",
+   "title": "84 CAM,<br><span class=\"y\">3★ / 3★</span>",
+   "notes": [
+    {
+     "head": "Best stats",
+     "body": "Composure 85 · Ball control 84 · Vision 83"
+    }
+   ]
+  },
+  {
+   "type": "attrs_auto",
+   "cid": 1069,
+   "kicker": "Key stats",
+   "title": "What McGinn<br><span class=\"y\">does best</span>",
+   "groups": [
+    [
+     "Pace",
+     [
+      [
+       "가속",
+       "Acceleration"
+      ],
+      [
+       "질주 속도",
+       "Sprint"
+      ],
+      [
+       "민첩성",
+       "Agility"
+      ]
+     ]
+    ],
+    [
+     "On the ball",
+     [
+      [
+       "드리블",
+       "Dribbling"
+      ],
+      [
+       "볼컨트롤",
+       "Ball control"
+      ],
+      [
+       "침착",
+       "Composure"
+      ]
+     ]
+    ],
+    [
+     "Creating",
+     [
+      [
+       "시야",
+       "Vision"
+      ],
+      [
+       "짧은 패스",
+       "Short pass"
+      ],
+      [
+       "크로스",
+       "Crossing"
+      ]
+     ]
+    ],
+    [
+     "Shooting",
+     [
+      [
+       "결정력",
+       "Finishing"
+      ],
+      [
+       "중거리슛",
+       "Long shots"
+      ],
+      [
+       "커브",
+       "Curve"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "PlayStyles · what they do in FC27",
+   "title": "3 PlayStyles,<br>read <span class=\"y\">honestly</span>",
+   "rows": [
+    {
+     "k": "Press Proven+",
+     "v": "Always on at jogging dribble",
+     "tag": "A",
+     "why": "EA December Q&A — not only when the icon flashes."
+    },
+    {
+     "k": "Pinged Pass",
+     "v": "Receiver bonus removed",
+     "tag": "A",
+     "why": "No longer cleans up the teammate's first touch."
+    },
+    {
+     "k": "Relentless",
+     "v": "No FC27 change found",
+     "tag": "D",
+     "why": "Not in EA's FC27 notes; effect size not published."
+    }
+   ],
+   "note": null,
+   "src": "A = EA pitch notes / Q&A (FC27) · B = game data / community · D = no FC27 source found · PlayStyles are a ~5–10% boost (EA design target)"
+  },
+  {
+   "type": "rows",
+   "kicker": "The real McGinn",
+   "title": "McGinn at Villa,<br><span class=\"y\">2026-27</span>",
+   "rows": [
+    {
+     "k": "Villa 2026-27",
+     "v": "26 apps · 21 starts · 1,811 min",
+     "why": "3 goals, 5 assists · average rating 7.05."
+    },
+    {
+     "k": "Our FC27 role pick",
+     "v": "Winger / Attack",
+     "why": "His top role in 6 of 23 analysed games — our analysis from real data, not EA."
+    },
+    {
+     "k": "Real position",
+     "v": "RM",
+     "why": "RM in 12 of our match analyses — matches his card."
+    }
+   ],
+   "src": "Real: SofaScore match data in our database · role pick: our match analysis"
+  }
+ ],
+ "reels": {
+  "a": [
+   1,
+   2,
+   3
+  ]
+ },
+ "alt": "Aston Villa attacking midfielder John McGinn player profile in EA FC27: 84 card, key stats, PlayStyles and real 2026-27 stats",
+ "caption": "Meet Aston Villa's John McGinn in EA FC27 — 84 CAM\n\nBest stats: Composure 85, Ball control 84, Vision 83.\nPlayStyles: Press Proven+, Pinged Pass, Relentless — each read against EA's FC27 changes.\nReal Villa 2026-27: 26 apps, 3 goals, 5 assists.\n\nCard: our club (fut.gg) · Real: SofaScore · FC27 changes: EA pitch notes\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #UltimateTeam #McGinn"
+}

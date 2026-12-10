@@ -1,0 +1,166 @@
+{
+ "header": "<b>VILLA TACTICS</b> · EA FC27 · Player profile",
+ "brand": "@astonvillainfc27",
+ "_how": "python3 scripts/social/player_profiles.py Cissé → python3 scripts/social_cards.py --post reports/social/posts/profiles/<폴더>",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "Player profile · Aston Villa",
+   "title": "Meet <span class=\"y\">Modou Kéba Cissé</span>",
+   "sub": "Born 2005 · Senegal · centre-back in our all-Villa EA FC27 squad.",
+   "tiles": [
+    {
+     "l": "Our card",
+     "n": "<span class=\"y\">86</span>",
+     "d": "CB · from a 68 base"
+    },
+    {
+     "l": "Villa 2026-27",
+     "n": "4",
+     "d": "starts in 4 apps"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">the card · key stats · PlayStyles · real Cissé</span>"
+  },
+  {
+   "type": "clubcard_auto",
+   "cid": 27,
+   "name": "Cissé",
+   "kicker": "The card",
+   "title": "86 CB,<br><span class=\"y\">2★ / 3★</span>",
+   "notes": [
+    {
+     "head": "Best stats",
+     "body": "Jumping 88 · Interceptions 87 · Strength 86"
+    }
+   ]
+  },
+  {
+   "type": "attrs_auto",
+   "cid": 27,
+   "kicker": "Key stats",
+   "title": "What Cissé<br><span class=\"y\">does best</span>",
+   "groups": [
+    [
+     "Defending",
+     [
+      [
+       "차단력",
+       "Interceptions"
+      ],
+      [
+       "수비 위치 선정",
+       "Def. awareness"
+      ],
+      [
+       "스탠딩 태클",
+       "Stand tackle"
+      ]
+     ]
+    ],
+    [
+     "In the air",
+     [
+      [
+       "헤딩 정확도",
+       "Heading"
+      ],
+      [
+       "점프",
+       "Jumping"
+      ],
+      [
+       "힘",
+       "Strength"
+      ]
+     ]
+    ],
+    [
+     "Pace",
+     [
+      [
+       "가속",
+       "Acceleration"
+      ],
+      [
+       "질주 속도",
+       "Sprint"
+      ]
+     ]
+    ],
+    [
+     "On the ball",
+     [
+      [
+       "짧은 패스",
+       "Short pass"
+      ],
+      [
+       "긴 패스",
+       "Long pass"
+      ],
+      [
+       "침착",
+       "Composure"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "PlayStyles · what they do in FC27",
+   "title": "4 PlayStyles,<br>read <span class=\"y\">honestly</span>",
+   "rows": [
+    {
+     "k": "Anticipate+",
+     "v": "No FC27 change found",
+     "tag": "D",
+     "why": "Not in EA's FC27 notes; effect size not published."
+    },
+    {
+     "k": "Aerial Fortress",
+     "v": "Defensive aerial duels",
+     "tag": "A",
+     "why": "EA's text covers defending in the air — not scoring headers."
+    },
+    {
+     "k": "Intercept",
+     "v": "Longer reach",
+     "tag": "A",
+     "why": "FC27 boosted reach and keeping the ball after an interception."
+    },
+    {
+     "k": "Block",
+     "v": "No FC27 change found",
+     "tag": "D",
+     "why": "Not in EA's FC27 notes; effect size not published."
+    }
+   ],
+   "note": null,
+   "src": "A = EA pitch notes / Q&A (FC27) · B = game data / community · D = no FC27 source found · PlayStyles are a ~5–10% boost (EA design target)"
+  },
+  {
+   "type": "rows",
+   "kicker": "The real Cissé",
+   "title": "Cissé at Villa,<br><span class=\"y\">2026-27</span>",
+   "rows": [
+    {
+     "k": "Villa 2026-27",
+     "v": "4 apps · 4 starts · 130 min",
+     "why": "0 goals, 0 assists, 0 tackles."
+    }
+   ],
+   "src": "Real: SofaScore match data in our database · role pick: our match analysis"
+  }
+ ],
+ "reels": {
+  "a": [
+   1,
+   2,
+   3
+  ]
+ },
+ "alt": "Aston Villa centre-back Modou Kéba Cissé player profile in EA FC27: 86 card, key stats, PlayStyles and real 2026-27 stats",
+ "caption": "Meet Aston Villa's Modou Kéba Cissé in EA FC27 — 86 CB\n\nBest stats: Jumping 88, Interceptions 87, Strength 86.\nPlayStyles: Anticipate+, Aerial Fortress, Intercept, Block — each read against EA's FC27 changes.\nReal Villa 2026-27: 4 apps, 0 goals, 0 assists.\n\nCard: our club (fut.gg) · Real: SofaScore · FC27 changes: EA pitch notes\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #UltimateTeam #Ciss"
+}

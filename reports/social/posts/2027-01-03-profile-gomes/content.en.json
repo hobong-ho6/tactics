@@ -1,0 +1,196 @@
+{
+ "header": "<b>VILLA TACTICS</b> · EA FC27 · Player profile",
+ "brand": "@astonvillainfc27",
+ "_how": "python3 scripts/social/player_profiles.py Gomes → python3 scripts/social_cards.py --post reports/social/posts/profiles/<폴더>",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "Player profile · Aston Villa",
+   "title": "Meet <span class=\"y\">João Gomes</span>",
+   "sub": "Born 2001 · Brazil · midfielder in our all-Villa EA FC27 squad.",
+   "tiles": [
+    {
+     "l": "Our card",
+     "n": "<span class=\"y\">85</span>",
+     "d": "CDM · from a 78 base"
+    },
+    {
+     "l": "Villa 2026-27",
+     "n": "18",
+     "d": "starts in 24 apps"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">the card · key stats · PlayStyles · evo path · real Gomes</span>"
+  },
+  {
+   "type": "clubcard_auto",
+   "cid": 14,
+   "name": "Gomes",
+   "kicker": "The card",
+   "title": "85 CDM,<br><span class=\"y\">3★ / 3★</span>",
+   "notes": [
+    {
+     "head": "Best stats",
+     "body": "Aggression 88 · Strength 85 · Stamina 84"
+    }
+   ]
+  },
+  {
+   "type": "attrs_auto",
+   "cid": 14,
+   "kicker": "Key stats",
+   "title": "What Gomes<br><span class=\"y\">does best</span>",
+   "groups": [
+    [
+     "Defending",
+     [
+      [
+       "차단력",
+       "Interceptions"
+      ],
+      [
+       "수비 위치 선정",
+       "Def. awareness"
+      ],
+      [
+       "스탠딩 태클",
+       "Stand tackle"
+      ]
+     ]
+    ],
+    [
+     "Passing",
+     [
+      [
+       "짧은 패스",
+       "Short pass"
+      ],
+      [
+       "긴 패스",
+       "Long pass"
+      ],
+      [
+       "시야",
+       "Vision"
+      ]
+     ]
+    ],
+    [
+     "Engine",
+     [
+      [
+       "체력",
+       "Stamina"
+      ],
+      [
+       "힘",
+       "Strength"
+      ],
+      [
+       "공격성",
+       "Aggression"
+      ]
+     ]
+    ],
+    [
+     "On the ball",
+     [
+      [
+       "볼컨트롤",
+       "Ball control"
+      ],
+      [
+       "침착",
+       "Composure"
+      ],
+      [
+       "드리블",
+       "Dribbling"
+      ]
+     ]
+    ],
+    [
+     "Shooting",
+     [
+      [
+       "중거리슛",
+       "Long shots"
+      ],
+      [
+       "슈팅력",
+       "Shot power"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "PlayStyles · what they do in FC27",
+   "title": "3 PlayStyles,<br>read <span class=\"y\">honestly</span>",
+   "rows": [
+    {
+     "k": "Tiki Taka",
+     "v": "Receiver & speed bonus removed",
+     "tag": "A",
+     "why": "Lost its receiver bonus and animation speed boost in FC27."
+    },
+    {
+     "k": "Jockey",
+     "v": "Retuned",
+     "tag": "A",
+     "why": "Faster jockey movement, smaller bonus."
+    },
+    {
+     "k": "Inventive",
+     "v": "Fancy & trivela pass accuracy",
+     "tag": "A",
+     "why": "Accuracy only."
+    }
+   ],
+   "note": null,
+   "src": "A = EA pitch notes / Q&A (FC27) · B = game data / community · D = no FC27 source found · PlayStyles are a ~5–10% boost (EA design target)"
+  },
+  {
+   "type": "evo_auto",
+   "cid": 14,
+   "since": "2026-09-27",
+   "skip": [],
+   "kicker": "Evo path",
+   "title": "78 → 85<br>in <span class=\"y\">4 evos</span>",
+   "note": "Evos rotate weekly — check what's live in-game."
+  },
+  {
+   "type": "rows",
+   "kicker": "The real Gomes",
+   "title": "Gomes at Villa,<br><span class=\"y\">2026-27</span>",
+   "rows": [
+    {
+     "k": "Villa 2026-27",
+     "v": "24 apps · 18 starts · 1,435 min",
+     "why": "3 goals, 2 assists, 44 tackles · average rating 6.81."
+    },
+    {
+     "k": "Our FC27 role pick",
+     "v": "Deep-Lying Playmaker / Roaming",
+     "why": "His top role in 11 of 19 analysed games — our analysis from real data, not EA."
+    },
+    {
+     "k": "Real position",
+     "v": "LDM",
+     "why": "LDM in 15 of our match analyses — matches his card."
+    }
+   ],
+   "src": "Real: SofaScore match data in our database · role pick: our match analysis"
+  }
+ ],
+ "reels": {
+  "a": [
+   1,
+   2,
+   3
+  ]
+ },
+ "alt": "Aston Villa midfielder João Gomes player profile in EA FC27: 85 card, key stats, PlayStyles, evolution path and real 2026-27 stats",
+ "caption": "Meet Aston Villa's João Gomes in EA FC27 — 85 CDM, 78 → 85 through evos\n\nBest stats: Aggression 88, Strength 85, Stamina 84.\nPlayStyles: Tiki Taka, Jockey, Inventive — each read against EA's FC27 changes.\nReal Villa 2026-27: 24 apps, 3 goals, 2 assists.\n\nCard: our club (fut.gg) · Real: SofaScore · FC27 changes: EA pitch notes\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #UltimateTeam #Gomes"
+}

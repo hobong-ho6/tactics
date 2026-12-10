@@ -1,0 +1,137 @@
+{
+ "header": "<b>VILLA TACTICS</b> · EA FC27 · Player profile",
+ "brand": "@astonvillainfc27",
+ "_how": "python3 scripts/social/player_profiles.py Bizot → python3 scripts/social_cards.py --post reports/social/posts/profiles/<폴더>",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "Player profile · Aston Villa",
+   "title": "Meet <span class=\"y\">Marco Bizot</span>",
+   "sub": "Born 1991 · Netherlands · goalkeeper in our all-Villa EA FC27 squad.",
+   "tiles": [
+    {
+     "l": "Our card",
+     "n": "<span class=\"y\">77</span>",
+     "d": "GK · Rare"
+    },
+    {
+     "l": "Villa 2026-27",
+     "n": "10",
+     "d": "starts in 10 apps"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">the card · key stats · PlayStyles · real Bizot</span>"
+  },
+  {
+   "type": "clubcard_auto",
+   "cid": 1296,
+   "name": "Bizot",
+   "kicker": "The card",
+   "title": "77 GK,<br><span class=\"y\">1★ / 2★</span>",
+   "notes": [
+    {
+     "head": "Best stats",
+     "body": "Positioning 78 · Reflexes 77 · Diving 77"
+    }
+   ]
+  },
+  {
+   "type": "attrs_auto",
+   "cid": 1296,
+   "kicker": "Key stats",
+   "title": "What Bizot<br><span class=\"y\">does best</span>",
+   "groups": [
+    [
+     "Shot stopping",
+     [
+      [
+       "반사신경",
+       "Reflexes"
+      ],
+      [
+       "다이빙",
+       "Diving"
+      ],
+      [
+       "포지셔닝",
+       "Positioning"
+      ]
+     ]
+    ],
+    [
+     "Hands & feet",
+     [
+      [
+       "핸들링",
+       "Handling"
+      ],
+      [
+       "킥",
+       "Kicking"
+      ]
+     ]
+    ],
+    [
+     "Reactions",
+     [
+      [
+       "반응력",
+       "Reactions"
+      ],
+      [
+       "침착",
+       "Composure"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "PlayStyles · what they do in FC27",
+   "title": "1 PlayStyles,<br>read <span class=\"y\">honestly</span>",
+   "rows": [
+    {
+     "k": "Footwork",
+     "v": "Low shots",
+     "tag": "B",
+     "why": "Game text: better against low-trajectory shots."
+    }
+   ],
+   "note": null,
+   "src": "A = EA pitch notes / Q&A (FC27) · B = game data / community · D = no FC27 source found · PlayStyles are a ~5–10% boost (EA design target)"
+  },
+  {
+   "type": "rows",
+   "kicker": "The real Bizot",
+   "title": "Bizot at Villa,<br><span class=\"y\">2026-27</span>",
+   "rows": [
+    {
+     "k": "Villa 2026-27",
+     "v": "10 apps · 10 starts · 722 min",
+     "why": "0 goals, 0 assists · average rating 6.54."
+    },
+    {
+     "k": "Our FC27 role pick",
+     "v": "Goalkeeper / Defend",
+     "why": "His top role in 5 of 5 analysed games — our analysis from real data, not EA."
+    },
+    {
+     "k": "Real position",
+     "v": "GK",
+     "why": "GK in 5 of our match analyses — matches his card."
+    }
+   ],
+   "src": "Real: SofaScore match data in our database · role pick: our match analysis"
+  }
+ ],
+ "reels": {
+  "a": [
+   1,
+   2,
+   3
+  ]
+ },
+ "alt": "Aston Villa goalkeeper Marco Bizot player profile in EA FC27: 77 card, key stats, PlayStyles and real 2026-27 stats",
+ "caption": "Meet Aston Villa's Marco Bizot in EA FC27 — 77 GK\n\nBest stats: Positioning 78, Reflexes 77, Diving 77.\nPlayStyles: Footwork — each read against EA's FC27 changes.\nReal Villa 2026-27: 10 apps, 0 goals, 0 assists.\n\nCard: our club (fut.gg) · Real: SofaScore · FC27 changes: EA pitch notes\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #UltimateTeam #Bizot"
+}

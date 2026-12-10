@@ -1,0 +1,149 @@
+{
+ "header": "<b>VILLA TACTICS</b> · EA FC27 · Player profile",
+ "brand": "@astonvillainfc27",
+ "_how": "python3 scripts/social/player_profiles.py Suzuki → python3 scripts/social_cards.py --post reports/social/posts/profiles/<폴더>",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "Player profile · Aston Villa",
+   "title": "Meet <span class=\"y\">Zion Suzuki</span>",
+   "sub": "Born 2002 · Japan · goalkeeper in our all-Villa EA FC27 squad.",
+   "tiles": [
+    {
+     "l": "Our card",
+     "n": "<span class=\"y\">83</span>",
+     "d": "GK · from a 76 base"
+    },
+    {
+     "l": "Villa 2026-27",
+     "n": "19",
+     "d": "starts in 20 apps"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">the card · key stats · PlayStyles · real Suzuki</span>"
+  },
+  {
+   "type": "clubcard_auto",
+   "cid": 18,
+   "name": "Suzuki",
+   "kicker": "The card",
+   "title": "83 GK,<br><span class=\"y\">1★ / 3★</span>",
+   "notes": [
+    {
+     "head": "Best stats",
+     "body": "Reflexes 85 · Positioning 84 · Handling 82"
+    }
+   ]
+  },
+  {
+   "type": "attrs_auto",
+   "cid": 18,
+   "kicker": "Key stats",
+   "title": "What Suzuki<br><span class=\"y\">does best</span>",
+   "groups": [
+    [
+     "Shot stopping",
+     [
+      [
+       "반사신경",
+       "Reflexes"
+      ],
+      [
+       "다이빙",
+       "Diving"
+      ],
+      [
+       "포지셔닝",
+       "Positioning"
+      ]
+     ]
+    ],
+    [
+     "Hands & feet",
+     [
+      [
+       "핸들링",
+       "Handling"
+      ],
+      [
+       "킥",
+       "Kicking"
+      ]
+     ]
+    ],
+    [
+     "Reactions",
+     [
+      [
+       "반응력",
+       "Reactions"
+      ],
+      [
+       "침착",
+       "Composure"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "PlayStyles · what they do in FC27",
+   "title": "3 PlayStyles,<br>read <span class=\"y\">honestly</span>",
+   "rows": [
+    {
+     "k": "Pinged Pass",
+     "v": "Receiver bonus removed",
+     "tag": "A",
+     "why": "No longer cleans up the teammate's first touch."
+    },
+    {
+     "k": "Deflector",
+     "v": "Safer parries",
+     "tag": "B",
+     "why": "Game text: parries shots into safer areas."
+    },
+    {
+     "k": "Cross Claimer",
+     "v": "Comes for crosses",
+     "tag": "B",
+     "why": "Game text: faster off the line for crosses, punches in contested balls."
+    }
+   ],
+   "note": null,
+   "src": "A = EA pitch notes / Q&A (FC27) · B = game data / community · D = no FC27 source found · PlayStyles are a ~5–10% boost (EA design target)"
+  },
+  {
+   "type": "rows",
+   "kicker": "The real Suzuki",
+   "title": "Suzuki at Villa,<br><span class=\"y\">2026-27</span>",
+   "rows": [
+    {
+     "k": "Villa 2026-27",
+     "v": "20 apps · 19 starts · 1,755 min",
+     "why": "0 goals, 0 assists · average rating 7.07."
+    },
+    {
+     "k": "Our FC27 role pick",
+     "v": "Goalkeeper / Balanced",
+     "why": "His top role in 18 of 20 analysed games — our analysis from real data, not EA."
+    },
+    {
+     "k": "Real position",
+     "v": "GK",
+     "why": "GK in 20 of our match analyses — matches his card."
+    }
+   ],
+   "src": "Real: SofaScore match data in our database · role pick: our match analysis"
+  }
+ ],
+ "reels": {
+  "a": [
+   1,
+   2,
+   3
+  ]
+ },
+ "alt": "Aston Villa goalkeeper Zion Suzuki player profile in EA FC27: 83 card, key stats, PlayStyles and real 2026-27 stats",
+ "caption": "Meet Aston Villa's Zion Suzuki in EA FC27 — 83 GK\n\nBest stats: Reflexes 85, Positioning 84, Handling 82.\nPlayStyles: Pinged Pass, Deflector, Cross Claimer — each read against EA's FC27 changes.\nReal Villa 2026-27: 20 apps, 0 goals, 0 assists.\n\nCard: our club (fut.gg) · Real: SofaScore · FC27 changes: EA pitch notes\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #UltimateTeam #Suzuki"
+}

@@ -1,0 +1,185 @@
+{
+ "header": "<b>VILLA TACTICS</b> · EA FC27 · Player profile",
+ "brand": "@astonvillainfc27",
+ "_how": "python3 scripts/social/player_profiles.py Harwood-Bellis → python3 scripts/social_cards.py --post reports/social/posts/profiles/<폴더>",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "Player profile · Aston Villa",
+   "title": "Meet <span class=\"y\">Taylor Harwood-Bellis</span>",
+   "sub": "Born 2002 · England · centre-back in our all-Villa EA FC27 squad.",
+   "tiles": [
+    {
+     "l": "Our card",
+     "n": "<span class=\"y\">87</span>",
+     "d": "CB · from a 75 base"
+    },
+    {
+     "l": "Villa 2026-27",
+     "n": "9",
+     "d": "starts in 10 apps"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">the card · key stats · PlayStyles · evo path · real Harwood-Bellis</span>"
+  },
+  {
+   "type": "clubcard_auto",
+   "cid": 143,
+   "name": "Harwood-Bellis",
+   "kicker": "The card",
+   "title": "87 CB,<br><span class=\"y\">4★ / 4★</span>",
+   "notes": [
+    {
+     "head": "Best stats",
+     "body": "Stand tackle 87 · Def. awareness 87 · Strength 86"
+    }
+   ]
+  },
+  {
+   "type": "attrs_auto",
+   "cid": 143,
+   "kicker": "Key stats",
+   "title": "What Harwood-Bellis<br><span class=\"y\">does best</span>",
+   "groups": [
+    [
+     "Defending",
+     [
+      [
+       "차단력",
+       "Interceptions"
+      ],
+      [
+       "수비 위치 선정",
+       "Def. awareness"
+      ],
+      [
+       "스탠딩 태클",
+       "Stand tackle"
+      ]
+     ]
+    ],
+    [
+     "In the air",
+     [
+      [
+       "헤딩 정확도",
+       "Heading"
+      ],
+      [
+       "점프",
+       "Jumping"
+      ],
+      [
+       "힘",
+       "Strength"
+      ]
+     ]
+    ],
+    [
+     "Pace",
+     [
+      [
+       "가속",
+       "Acceleration"
+      ],
+      [
+       "질주 속도",
+       "Sprint"
+      ]
+     ]
+    ],
+    [
+     "On the ball",
+     [
+      [
+       "짧은 패스",
+       "Short pass"
+      ],
+      [
+       "긴 패스",
+       "Long pass"
+      ],
+      [
+       "침착",
+       "Composure"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "PlayStyles · what they do in FC27",
+   "title": "5 PlayStyles,<br>read <span class=\"y\">honestly</span>",
+   "rows": [
+    {
+     "k": "Intercept+",
+     "v": "Longer reach",
+     "tag": "A",
+     "why": "FC27 boosted reach and keeping the ball after an interception."
+    },
+    {
+     "k": "Aerial Fortress",
+     "v": "Defensive aerial duels",
+     "tag": "A",
+     "why": "EA's text covers defending in the air — not scoring headers."
+    },
+    {
+     "k": "Precision Header",
+     "v": "Headers: accuracy & power",
+     "tag": "A",
+     "why": "EA: 'greatly increased accuracy and power' — bonus retuned in FC27."
+    },
+    {
+     "k": "Quick Step",
+     "v": "Smaller burst",
+     "tag": "A",
+     "why": "FC27 trimmed the acceleration bonus."
+    }
+   ],
+   "note": "Also: Long Ball Pass",
+   "src": "A = EA pitch notes / Q&A (FC27) · B = game data / community · D = no FC27 source found · PlayStyles are a ~5–10% boost (EA design target)"
+  },
+  {
+   "type": "evo_auto",
+   "cid": 143,
+   "since": "2026-10-03",
+   "skip": [],
+   "kicker": "Evo path",
+   "title": "75 → 87<br>in <span class=\"y\">4 evos</span>",
+   "note": "Evos rotate weekly — check what's live in-game."
+  },
+  {
+   "type": "rows",
+   "kicker": "The real Harwood-Bellis",
+   "title": "Harwood-Bellis at Villa,<br><span class=\"y\">2026-27</span>",
+   "rows": [
+    {
+     "k": "Villa 2026-27",
+     "v": "10 apps · 9 starts · 833 min",
+     "why": "0 goals, 0 assists, 12 tackles · average rating 6.9."
+    },
+    {
+     "k": "Our FC27 role pick",
+     "v": "Ball-Playing Defender / Aggressive",
+     "why": "His top role in 3 of 9 analysed games — our analysis from real data, not EA."
+    },
+    {
+     "k": "Real position",
+     "v": "RB",
+     "why": "RB in 4 of our match analyses — his card (CB) has no RB."
+    }
+   ],
+   "src": "Real: SofaScore match data in our database · role pick: our match analysis"
+  }
+ ],
+ "reels": {
+  "a": [
+   1,
+   2,
+   3
+  ]
+ },
+ "alt": "Aston Villa centre-back Taylor Harwood-Bellis player profile in EA FC27: 87 card, key stats, PlayStyles, evolution path and real 2026-27 stats",
+ "caption": "Meet Aston Villa's Taylor Harwood-Bellis in EA FC27 — 87 CB, 75 → 87 through evos\n\nBest stats: Stand tackle 87, Def. awareness 87, Strength 86.\nPlayStyles: Intercept+, Aerial Fortress, Precision Header, Quick Step — each read against EA's FC27 changes.\nReal Villa 2026-27: 10 apps, 0 goals, 0 assists.\n\nCard: our club (fut.gg) · Real: SofaScore · FC27 changes: EA pitch notes\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #UltimateTeam #HarwoodBellis"
+}

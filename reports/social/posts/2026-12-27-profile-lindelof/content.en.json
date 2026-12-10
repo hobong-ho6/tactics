@@ -1,0 +1,185 @@
+{
+ "header": "<b>VILLA TACTICS</b> · EA FC27 · Player profile",
+ "brand": "@astonvillainfc27",
+ "_how": "python3 scripts/social/player_profiles.py Lindelof → python3 scripts/social_cards.py --post reports/social/posts/profiles/<폴더>",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "Player profile · Aston Villa",
+   "title": "Meet <span class=\"y\">Victor Lindelof</span>",
+   "sub": "Born 1994 · Sweden · centre-back in our all-Villa EA FC27 squad.",
+   "tiles": [
+    {
+     "l": "Our card",
+     "n": "<span class=\"y\">86</span>",
+     "d": "CB · from an 82 base"
+    },
+    {
+     "l": "Villa 2026-27",
+     "n": "24",
+     "d": "starts in 24 apps"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">the card · key stats · PlayStyles · evo path · real Lindelof</span>"
+  },
+  {
+   "type": "clubcard_auto",
+   "cid": 79,
+   "name": "Lindelof",
+   "kicker": "The card",
+   "title": "86 CB,<br><span class=\"y\">2★ / 4★</span>",
+   "notes": [
+    {
+     "head": "Best stats",
+     "body": "Jumping 90 · Interceptions 86 · Composure 86"
+    }
+   ]
+  },
+  {
+   "type": "attrs_auto",
+   "cid": 79,
+   "kicker": "Key stats",
+   "title": "What Lindelof<br><span class=\"y\">does best</span>",
+   "groups": [
+    [
+     "Defending",
+     [
+      [
+       "차단력",
+       "Interceptions"
+      ],
+      [
+       "수비 위치 선정",
+       "Def. awareness"
+      ],
+      [
+       "스탠딩 태클",
+       "Stand tackle"
+      ]
+     ]
+    ],
+    [
+     "In the air",
+     [
+      [
+       "헤딩 정확도",
+       "Heading"
+      ],
+      [
+       "점프",
+       "Jumping"
+      ],
+      [
+       "힘",
+       "Strength"
+      ]
+     ]
+    ],
+    [
+     "Pace",
+     [
+      [
+       "가속",
+       "Acceleration"
+      ],
+      [
+       "질주 속도",
+       "Sprint"
+      ]
+     ]
+    ],
+    [
+     "On the ball",
+     [
+      [
+       "짧은 패스",
+       "Short pass"
+      ],
+      [
+       "긴 패스",
+       "Long pass"
+      ],
+      [
+       "침착",
+       "Composure"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "PlayStyles · what they do in FC27",
+   "title": "4 PlayStyles,<br>read <span class=\"y\">honestly</span>",
+   "rows": [
+    {
+     "k": "Long Ball Pass+",
+     "v": "No FC27 change found",
+     "tag": "D",
+     "why": "Not in EA's FC27 notes; effect size not published."
+    },
+    {
+     "k": "Rapid",
+     "v": "Smaller dribble-speed bonus",
+     "tag": "A",
+     "why": "Trimmed in FC27 — the pace stat does more of the work."
+    },
+    {
+     "k": "Jockey",
+     "v": "Retuned",
+     "tag": "A",
+     "why": "Faster jockey movement, smaller bonus."
+    },
+    {
+     "k": "Intercept",
+     "v": "Longer reach",
+     "tag": "A",
+     "why": "FC27 boosted reach and keeping the ball after an interception."
+    }
+   ],
+   "note": null,
+   "src": "A = EA pitch notes / Q&A (FC27) · B = game data / community · D = no FC27 source found · PlayStyles are a ~5–10% boost (EA design target)"
+  },
+  {
+   "type": "evo_auto",
+   "cid": 79,
+   "since": "2026-10-04",
+   "skip": [],
+   "kicker": "Evo path",
+   "title": "82 → 86<br>in <span class=\"y\">3 evos</span>",
+   "note": "Evos rotate weekly — check what's live in-game."
+  },
+  {
+   "type": "rows",
+   "kicker": "The real Lindelof",
+   "title": "Lindelof at Villa,<br><span class=\"y\">2026-27</span>",
+   "rows": [
+    {
+     "k": "Villa 2026-27",
+     "v": "24 apps · 24 starts · 1,989 min",
+     "why": "0 goals, 0 assists, 5 tackles · average rating 6.76."
+    },
+    {
+     "k": "Our FC27 role pick",
+     "v": "Ball-Playing Defender / Aggressive",
+     "why": "His top role in 20 of 21 analysed games — our analysis from real data, not EA."
+    },
+    {
+     "k": "Real position",
+     "v": "RCB",
+     "why": "RCB in 21 of our match analyses — matches his card."
+    }
+   ],
+   "src": "Real: SofaScore match data in our database · role pick: our match analysis"
+  }
+ ],
+ "reels": {
+  "a": [
+   1,
+   2,
+   3
+  ]
+ },
+ "alt": "Aston Villa centre-back Victor Lindelof player profile in EA FC27: 86 card, key stats, PlayStyles, evolution path and real 2026-27 stats",
+ "caption": "Meet Aston Villa's Victor Lindelof in EA FC27 — 86 CB, 82 → 86 through evos\n\nBest stats: Jumping 90, Interceptions 86, Composure 86.\nPlayStyles: Long Ball Pass+, Rapid, Jockey, Intercept — each read against EA's FC27 changes.\nReal Villa 2026-27: 24 apps, 0 goals, 0 assists.\n\nCard: our club (fut.gg) · Real: SofaScore · FC27 changes: EA pitch notes\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #UltimateTeam #Lindelof"
+}

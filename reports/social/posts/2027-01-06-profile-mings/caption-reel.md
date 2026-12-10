@@ -1,0 +1,15 @@
+# 릴스 캡션 — 2027-01-06-profile-mings
+
+Meet Aston Villa's Tyrone Mings in EA FC27 — 84 CB
+
+Best stats: Heading 86, Strength 85, Stand tackle 84.
+PlayStyles: Aerial Fortress, Bruiser, Anticipate — each read against EA's FC27 changes.
+Real Villa 2026-27: 17 apps, 0 goals, 0 assists.
+
+Card: our club (fut.gg) · Real: SofaScore · FC27 changes: EA pitch notes
+Unofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.
+
+#AstonVilla #AVFC #EAFC27 #UltimateTeam #Mings
+
+> 올리기: 사용자가 휴대폰 앱으로 직접 · 하루 1개 · 한국 16~21시(영국 오전~점심) · 고급 설정 → 대체 텍스트에 아래 alt
+> 대체 텍스트: Aston Villa centre-back Tyrone Mings player profile in EA FC27: 84 card, key stats, PlayStyles and real 2026-27 stats

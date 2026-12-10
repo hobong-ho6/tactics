@@ -193,13 +193,13 @@ def post_card(c):
     six = lambda j: json.loads(j) if j else {}
     if c["type"] == "clubcard_auto":
         r = con.execute("""SELECT c.name, p.name, c.current_ovr, c.current_positions, c.current_six, c.current_playstyles, c.current_skill_moves,
-                                  c.current_weak_foot, i.ovr, i.rarity_name FROM fut_club_players c LEFT JOIN players p ON p.id=c.player_id
+                                  c.current_weak_foot, i.ovr, i.rarity_name, c.evo_count FROM fut_club_players c LEFT JOIN players p ON p.id=c.player_id
                              LEFT JOIN player_card_items i ON i.ea_item_id=c.ea_item_id WHERE c.id=?""", (c["cid"],)).fetchone() or sys.exit(f"⛔ 클럽 카드 {c['cid']} 없음")
         f = six(r[4])
         return dict(type="fccard", kicker=c.get("kicker", ""), title=c.get("title", ""), name=c.get("name") or (r[1] or r[0]).split()[-1], ovr=r[2],
-                    pos=r[3].split("/")[0], positions=r[3], rarity=f"{r[9]} · evolved", sm=r[6], wf=r[7],
+                    pos=r[3].split("/")[0], positions=r[3], rarity=f"{r[9]} · evolved" if r[10] else r[9], sm=r[6], wf=r[7],
                     face=[[k, f[k]] for k in ("PAC", "SHO", "PAS", "DRI", "DEF", "PHY") if k in f],
-                    playstyles=[x.strip() for x in (r[5] or "").split(",") if x.strip()], others=f"Base card {r[8]} ({r[9]})", notes=c.get("notes"),
+                    playstyles=[x.strip() for x in (r[5] or "").split(",") if x.strip()], others=f"Base card {r[8]} ({r[9]})" if r[10] else None, notes=c.get("notes"),
                     src=c.get("src", "Our club card after evos (fut.gg GG Club sync) · card drawn by us"))
     if c["type"] == "evo_auto":
         base = con.execute("""SELECT i.pac, i.sho, i.pas, i.dri, i.def, i.phy FROM fut_club_players c JOIN player_card_items i ON i.ea_item_id=c.ea_item_id
