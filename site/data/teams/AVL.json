@@ -67457,7 +67457,7 @@
     },
     {
      "claim": "측면 미드필더가 포백까지 내려와 5~6명 한 줄 수비",
-     "evidence": "match_videos #609~614 요약 · WS 측면 미드필더 x<25 수비 액션 음바예 2/12 · 만잠비 2/10",
+     "evidence": "Bains Analysis 06:06 「the two wide players following the two fullbacks of PSG」(두 측면 선수가 PSG 두 풀백을 따라간다) · 01:02 자이르-에메리 추적 서술 / 프랑스어 3편·빌라 팬 3편 하강 서술 0",
      "history": [
       {
        "claim": "측면 미드필더가 포백까지 내려와 5~6명 한 줄 수비",
@@ -67471,17 +67471,30 @@
        "tag": "H3",
        "verdict": "pending",
        "verdict_note": "이벤트 좌표로는 하강이 보이지 않는다(불일치 쪽) · 오프더볼 한 줄은 영상 장면으로만 판정 가능 — D+1~D+3 팬·전술 영상 대기"
+      },
+      {
+       "claim": "측면 미드필더가 포백까지 내려와 5~6명 한 줄 수비",
+       "evidence": "match_videos #609~614 요약 · WS 측면 미드필더 x<25 수비 액션 음바예 2/12 · 만잠비 2/10",
+       "id": 290,
+       "measured": "영상 6편(UTV·1874·L'immigré parisien 2·PARIS CENTRAL 2) 중 측면 미드필더가 내려와 5~6명 한 줄을 만들었다는 서술 0 · PSG 채널 2곳은 「존으로 기다리는 4-4-2」로 서술 · 1874는 반대로 「65′ 뒤 만잠비가 못 내려와 마트센 고립」",
+       "obs_id": 1211,
+       "round": "D1",
+       "seq": 3,
+       "supersedes_id": 286,
+       "tag": "H3",
+       "verdict": "mismatch",
+       "verdict_note": "이벤트·영상 모두 측면 하강 한 줄을 받치지 않는다 — 단 영상은 팬 채널 auto-caption이고 오프더볼 장면을 직접 본 것이 아니다(전술 분석 채널 업로드 시 재확인)"
       }
      ],
-     "id": 290,
-     "measured": "영상 6편(UTV·1874·L'immigré parisien 2·PARIS CENTRAL 2) 중 측면 미드필더가 내려와 5~6명 한 줄을 만들었다는 서술 0 · PSG 채널 2곳은 「존으로 기다리는 4-4-2」로 서술 · 1874는 반대로 「65′ 뒤 만잠비가 못 내려와 마트센 고립」",
-     "obs_id": 1211,
-     "round": "D1",
+     "id": 296,
+     "measured": "음바예 수비 액션 11개 중 6개가 PSG 진영(x≥61) 오른쪽 터치라인 부근 · 측면 미드 x<25 비율 음바예 2/12 · 만잠비 2/10(D0와 같음)",
+     "obs_id": 1222,
+     "round": "D2",
      "seq": 3,
-     "supersedes_id": 286,
+     "supersedes_id": 290,
      "tag": "H3",
      "verdict": "mismatch",
-     "verdict_note": "이벤트·영상 모두 측면 하강 한 줄을 받치지 않는다 — 단 영상은 팬 채널 auto-caption이고 오프더볼 장면을 직접 본 것이 아니다(전술 분석 채널 업로드 시 재확인)"
+     "verdict_note": "불일치 유지 · 근거 격상 — 「서술 0편」에서 「전술 채널이 반대 메커니즘(측면 미드가 상대 풀백을 사람 기준으로 추적)을 서술 + 수비 액션 좌표 일치」로. 오프더볼 장면을 직접 본 것은 아니다"
     },
     {
      "claim": "리드를 끝까지 못 지킨 1-1 · 시즌 반복 패턴",
@@ -67513,7 +67526,7 @@
     },
     {
      "claim": "경기 후 인터뷰 전수(요약 아닌 전문)",
-     "evidence": "리포트 §D+1 보강(09:30·13:30)",
+     "evidence": "검색어 「Emery rueda de prensa Aston Villa PSG empate」(에메리 기자회견 빌라 PSG 무승부) · 「Willian Pacho gol Aston Villa PSG declaraciones」(파초 골 빌라 PSG 발언) · 「Vitinha Aston Villa PSG declarações」(비티냐 빌라 PSG 발언) · 「Goretzka Tor Aston Villa PSG Interview」(고레츠카 골 빌라 PSG 인터뷰)",
      "history": [
       {
        "claim": "경기 후 인터뷰 전수(요약 아닌 전문)",
@@ -67527,17 +67540,30 @@
        "tag": "H5",
        "verdict": "pending",
        "verdict_note": "13:30 회차·D+2에서 에메리·루이스 엔리케 전문"
+      },
+      {
+       "claim": "경기 후 인터뷰 전수(요약 아닌 전문)",
+       "evidence": "리포트 §D+1 보강(09:30·13:30)",
+       "id": 292,
+       "measured": "에메리 정식 회견(DPA·ESPN·PA 요약) · 엔리케 회견(Canal+·befoot·AFP) · 고레츠카·하키미·사포노프·맥긴 플래시 확보 · 스페인어 원 육성(에메리·엔리케)·파초·비티냐·멘데스 사후 발언 미확보",
+       "obs_id": 1211,
+       "round": "D1",
+       "seq": 5,
+       "supersedes_id": 288,
+       "tag": "H5",
+       "verdict": "partial",
+       "verdict_note": "양 감독 사후 회견 본문은 확보 · 모국어(스페인어) 원 육성과 PSG 선수 모국어 발언은 검색 0건 — D+2에서 다시 훑는다"
       }
      ],
-     "id": 292,
-     "measured": "에메리 정식 회견(DPA·ESPN·PA 요약) · 엔리케 회견(Canal+·befoot·AFP) · 고레츠카·하키미·사포노프·맥긴 플래시 확보 · 스페인어 원 육성(에메리·엔리케)·파초·비티냐·멘데스 사후 발언 미확보",
-     "obs_id": 1211,
-     "round": "D1",
+     "id": 297,
+     "measured": "양 감독 회견 영어·프랑스어 본문 확보(D1) · D+2 재검색: 스페인어(에메리·파초) · 포르투갈어(비티냐) · 독일어(고레츠카) 사후 발언 0건 · 에콰도르 매체 9곳은 골 서술만",
+     "obs_id": 1222,
+     "round": "D2",
      "seq": 5,
-     "supersedes_id": 288,
+     "supersedes_id": 292,
      "tag": "H5",
      "verdict": "partial",
-     "verdict_note": "양 감독 사후 회견 본문은 확보 · 모국어(스페인어) 원 육성과 PSG 선수 모국어 발언은 검색 0건 — D+2에서 다시 훑는다"
+     "verdict_note": "부분 유지 — 영어·프랑스어 전문은 있고 모국어 원 육성은 여전히 0. D+4에서 한 번 더 훑고 닫는다"
     }
    ],
    "id": 76,
@@ -69398,7 +69424,7 @@
    "ppda_v": 12.94,
    "recheck_items": "[\"하우드-벨리스 RB 선발 지속 여부 · 쟁점 #86(RDM 대체 서열 — 이 경기는 카마라 선발)\", \"고레츠카 LDM 박스크래셔 경향(무결정 Δ0.045) — 다음 선발에서 운반·박스 터치\", \"리드 중 75′ 뒤 세트피스·크로스 실점(시즌 3번째)\", \"H3 측면 미드필더 하강 — 영상 장면으로 판정\", \"맥긴 UCL 경고 누적 출장정지(도르트문트전) — 비보유 4-4-2 1선 대체자\"]",
    "report_date": "2026-12-08",
-   "report_markdown": "# 2026-12-08 AVL vs Paris Saint-Germain — 1-1\n\n> 수집일 2026-12-09(경기 종료 약 1시간 뒤 · 예약 회차가 이르게 실행됨) · SofaScore event `16938850` · UEFA 챔피언스리그 리그 페이즈 6라운드 · 홈(빌라 파크) · 킥오프 2026-12-08 20:00 UTC(한국 12-09 05:00) · 포메이션 빌라 4-2-3-1 / PSG 4-2-3-1(SofaScore 표기)\n> FotMob matchId `6106282` · WhoScored matchId `2029161`(scope=full · 1,593건 · `reports/match-watch/data/2026-12-08-avl-ws-2029161.json`) · 게임 버전 FC27(`core.game_version.live_on`) · 감독 우나이 에메리 / 루이스 엔리케\n> matches #140 · 리포트 #76(draft) · 관전 메모 `reports/match-watch/notes/2026-12-08-avl-psg-user-live.md`(H1~H5)\n\n## 0. 한눈에\n\n- **이 경기를 한 문장으로**: 전반엔 깊고 좁은 4-4-2로 PSG를 슈팅 6개·xG 0.34·유효 슈팅 0으로 묶고 11초 역습 한 방(고레츠카)으로 앞섰지만, 후반 PSG가 오른쪽(하키미)과 교체 공격수로 기회를 늘렸고 88′ **짧게 돌린 프리킥 → 비티냐 크로스 → 파초 헤더** 한 번에 승점 2를 잃었다.\n- **결정적 장면 3개**\n  1. **34:46~34:57 — 11초 역습 골**: 카마라 자기 진영 태클 → 고레츠카 회수·운반(약 30m) → 만잠비 왼쪽 → 고레츠카 박스 중앙 침투·마무리(xG 0.48).\n  2. **73:50 — 음바예 빅찬스 선방**: 사포노프가 막은 6개 중 가장 큰 기회(빌라 유효 슈팅 7 · 유효 슈팅 xG(xGOT) 1.47 → 1골 · 사포노프 막은 골 +0.47).\n  3. **87:18~88:00 — 동점 사슬**: 헤밍스 왼쪽 터치 실수 → PSG 회수 → 토레스 파울 → 비티냐 짧은 FK → 하키미·은장투 → 비티냐 크로스 → 파초 헤더(빌라 공중 경합 이벤트 0).\n- **게임 구현 결론 한 줄**: 이 경기 전용 설정은 **Counter / Balanced / 라인 52 · 비보유 4-4-2(맥긴이 잭슨 옆)** — 규칙과 같다(RULE). 시즌 정본은 그대로 두고(**추가 관찰**), 고레츠카 LDM 박스크래셔(무결정 Δ0.045)·리드 막판 세트피스 수비는 사용자 판단 대기로 넘긴다.\n\n## 1. 두 감독의 의도 — 계획\n\n| | 빌라 (에메리) | PSG (루이스 엔리케) |\n|---|---|---|\n| 사전 회견에서 밝힌 것 | 선발은 숨겼고 음바예만 열어 둠 — 「Tomorrow is a very good opportunity as well for him – starting 11, or being [an] impact.」(내일은 그에게도 아주 좋은 기회다 — 선발이든, 교체로 흐름을 바꾸든) · PSG 진단 「tomorrow they will push so much for the win」(내일 그들은 승리를 위해 강하게 밀어붙일 것) | 엔리케는 직답 대신 다재다능을 강조 — 「quand tu as une équipe comme nous, avec des joueurs versatiles, je peux utiliser les mêmes joueurs dans différentes positions.」(우리처럼 다재다능한 선수들이 있으면 같은 선수를 다른 위치에 쓸 수 있다) · 빌라 진단 「Il y a toujours une surprise, un détail.」(늘 하나의 기습, 하나의 디테일이 있다) |\n| 선발·형태로 드러난 계획 | 팰리스전에서 네 자리 변경 — **카마라 복귀(RDM) · 하우드-벨리스 3선 → RB(캐시 벤치) · 고메스 → 고레츠카 · 부엔디아 자리에 음바예**. 잭슨·맥긴·만잠비는 그대로. 공을 내주고(점유 37%) 4-4-2 블록 → 역습 | 자이르-에메리를 **왼쪽 풀백**으로 두고 보유 시 안으로 좁혀 3백(파초·자바르니와) · 누누 멘데스는 풀백이 아니라 **왼쪽 윙** · 네베스는 오른쪽 측면으로 치우치고 마율루가 중앙 자유 · 뎀벨레 가짜 9번(Foot Mercato·Madeinfoot 배치 서술) |\n| 상대를 어떻게 공략하려 했나 | 깊게 막고(15–35′ 수비 액션 평균 높이(def_x) 25~27) 회수 즉시 측면·전방으로(GK 롱패스 비중 0–15′ 70%) | 점유 63% · 패스 590 · 자기 진영 패스 성공 95%(15–30′)로 빌라를 끌어내고 오른쪽(하키미 xG 0.50)으로 마무리 |\n| 예고 ↔ 실제 | 음바예 「선발이든 교체든」 → **선발(일치)** · 밍스 출전 불투명 보도 → 벤치·미출전 · 고레츠카·카마라는 예고 없음 | 위치 변환 예고 → **일치**(자이르-에메리 LB · 멘데스 LW · 마율루 중앙 자유 · 뎀벨레 가짜 9번). 프랑스 언론 예고(4-3-3 · 마르키뉴스 · 마율루 9번)와는 세 곳 불일치(자바르니 선발 · 마율루 미드 · 멘데스 LW) |\n\n**팰리스전 H9(교체 원인 = 스코어 vs PSG 로테이션) 대조** — 팰리스전에 일찍 빠진 다섯 명의 이 경기 선발 여부:\n\n| 선수 | 팰리스전(12-05) | PSG전(12-08) | 읽기 |\n|---|---|---|---|\n| 잭슨 | 60′ 아웃 | **선발 90분** | 로테이션 보호였다면 선발 = 맞음, 스코어 교체였어도 = 맞음 → 중립 |\n| 만잠비 | 선발 | **선발 73분**(도움) | 중립 |\n| 맥긴 | 78′ 아웃 | **선발 73분** | 중립 |\n| 고메스 | 60′ 아웃 | **벤치 → 79′ 교체 11분** | 고레츠카에게 자리를 줬다 — 로테이션·상대 맞춤 쪽 |\n| 캐시 | 선발 | **벤치 미출전** | 하우드-벨리스 RB 선발 — 상대 맞춤 쪽 |\n\n⇒ 팰리스전 H9는 **부분 유지**: 공격진 교체(잭슨·맥긴)는 PSG전 선발로 돌아왔으니 「체력 보호 로테이션」만으로 설명되지 않고 스코어 교정 쪽이 여전히 우세하다. 다만 고메스·캐시 두 자리는 PSG전에서 실제로 다른 선수가 섰다 — 상대 맞춤 선발 변화가 섞였다(D3 행으로 남긴다).\n\n## 2. 두 팀의 구조 — 무엇을 하는 팀이었나\n\n| 국면 | 빌라 | PSG | 맞물림 — 누가 이겼나 |\n|---|---|---|---|\n| 점유·빌드업 | 짧게 시작하다 막히면 스즈키 롱킥(GK 롱패스 비중 0–15′ 70% · 79′ 뒤 100%). 하우드-벨리스는 오른쪽에 넓게 남는 RB(팰리스전 RDM 아님). 잭슨이 내려와(평균 높이 58.9 — 2선보다 낮다) 받고 만잠비가 안으로 좁힌다 | 자이르-에메리가 안으로 들어와 3백 · 비티냐(패스 95/106)·네베스(69/72)가 받치고 하키미·멘데스가 폭. 2선 셋(아클리우슈·마율루·뎀벨레)은 안쪽 | **PSG** — 점유 63% · 파이널서드 진입 61 대 44. 그러나 빌라 박스까지는 적게 왔다(박스 터치 21 대 빌라 41) |\n| 비점유·압박 | **4-4-2**: 맥긴이 잭슨 옆으로 올라 두 번째 1선(WS 수비 액션 평균 위치(앞뒤, 좌우 · 0~100 · 좌우 0 = 빌라 오른쪽) 맥긴 (53.4, 45.1) · 잭슨 (51.0, 49.0)). 전반 중반은 깊게(15–35′ 수비 액션 평균 높이(def_x) 25~27 · PPDA 45) · 79′ 뒤 높게(수비 액션 평균 높이(def_x) 55.1 · PPDA 6.83) | 공을 잃으면 바로 압박(PPDA 7.69 — 빌라 12.94보다 강함 · 후반 6.27). 빌라가 롱킥으로 넘기면 자기 진영에서 받음(수비 액션 평균 높이(def_x) 35.5) | **전반 빌라 · 후반 PSG** — 전반 PSG xG 0.34 · 유효 슈팅 0 → 후반 xG 1.38 · 빅찬스 2 |\n| 전환·rest-defense | 회수 즉시 전진 — 득점이 11초 역습 · 빌라 「fast-break」 슈팅 2(골 포함) | PSG 볼 손실 뒤 실책이 슈팅으로 3번(errors led to shot 3 · 빌라 0) · 72′ 하키미 역습 슈팅 2개(xG 0.14 + 0.28) | **반반** — 빌라는 역습 한 방을 넣었고, PSG는 72′ 역습을 못 넣었다 |\n| 세트피스 | 코너 6 · FK 6 → 슈팅 6 · 골 0 · 세트피스 xG 0.10 | 코너 5 · FK 4 → 골 1(88′) · 세트피스 xG 0.32 | **PSG** — 결과를 가른 국면 |\n\n- **형태(보유/비보유)**: 빌라 **4-2-3-1 / 4-4-2** · PSG **3-2-5(자이르-에메리 안쪽) / 4-2-3-1 압박**.\n- **나란히 숫자**(SofaScore · FotMob 같은 응답 · WS 같은 이벤트):\n\n| 지표 | 빌라 | PSG |\n|---|---|---|\n| 점유 | 37% | 63% |\n| xG(오픈플레이 / 세트피스) | 1.82(1.73 / 0.10) | 1.72(1.40 / 0.32) |\n| 슈팅 · 유효 · 빅찬스 | 20 · 7 · 3 | 13 · 1 · 2 |\n| 유효 슈팅 xG(xGOT) | 1.47 | 0.76 |\n| GK 선방 · 막은 골 | 스즈키 0 · −0.24 | 사포노프 6 · +0.47 |\n| 박스 터치 · 파이널서드 진입 | 41 · 44 | 21 · 61 |\n| 수비 액션 평균 높이(def_x) | 42.3 | 35.5 |\n| PPDA(전반 · 후반) | 12.94(17.62 · 9.90) | 7.69(9.21 · 6.27) |\n| 크로스 성공 | 2/14 | 1/12 |\n| 롱볼 성공 | 29/52 | 29/50 |\n| 경합 승률 | 51% | 49% |\n\n## 3. 경기 흐름 — 구간별 이야기\n\n| 구간 | 무슨 일이 있었나 | 빌라 지표 | PSG 지표 |\n|---|---|---|---|\n| 0–15′ | 빌라가 먼저 높게 나갔다 — 0:32 마트센 빅찬스(선방) · 4′ 잭슨 역습 · 10′ 맥긴 선방 | 수비 액션 평균 높이(def_x) 43.1 · PPDA 9.0 · xG 0.23(4) | 수비 액션 평균 높이(def_x) 44.2 · xG 0.09(2) |\n| 15–35′ | PSG가 공을 쥐고(자기 진영 패스 성공 95%) 빌라는 깊은 4-4-2로 내려앉았다. PSG 슈팅은 먼 거리·블록뿐 | 수비 액션 평균 높이(def_x) 26.5 → 25.5 · PPDA 45.0(압박 거의 없음) · xG 0.24 | xG 0.25(4) · 유효 0 |\n| 35′ 골 | 깊은 블록에서 나온 11초 역습(§4) | — | — |\n| 35–46′ | 앞선 빌라가 PSG를 자기 진영에 묶었다 — 44′ 린델뢰프·고레츠카 연속 슈팅 | xG 0.70(4 · 골 0.48 포함) | xG 0 · 자기 진영 패스 53 |\n| 46–61′ | PSG 하프타임 페란 토레스 투입 · 압박 강화(PPDA 3.83). 빌라도 중간 높이(36.4)로 버텼다 | xG 0.24(3) | PPDA 3.83 · xG 0.10 |\n| 61–73′ | 고츠 투입(61′) 뒤 PSG 왼쪽·오른쪽 모두 폭 · 72′ 하키미 역습 연속 슈팅 2 | 수비 액션 평균 높이(def_x) 46.9 · xG 0.24 | xG 0.50(3) |\n| 73–79′ | 양 팀 이중 교체(빌라 헤밍스·부엔디아 · PSG 에르난데스·은장투) | 74′ 음바예 선방 | — |\n| 79–88′ | 고메스·알리송 투입 뒤 빌라는 **내려앉지 않고 더 높게 압박**했다(수비 액션 평균 높이(def_x) 55.1 · PPDA 6.83). 81:49 페란 토레스 빅찬스 빗나감(xG 0.50) | xG 0.03 | xG 0.50(1) |\n| 88′~ | 87:18 헤밍스 터치 실수 → 토레스 파울 → 짧은 FK → 파초 헤더 1-1 | 수비 액션 평균 높이(def_x) 50.7 | 세트피스 xG 0.28 |\n\n- **흐름이 꺾인 순간**: ⑴ 전반 15′ 뒤 PSG가 공을 쥐면서 빌라가 내려앉았지만 PSG는 박스 안 슈팅이 2개뿐이었다(전반 박스 안 슈팅 8 대 2). ⑵ 후반 PSG 교체(46′·61′)로 슈팅 질이 올랐다(후반 xG 1.38 · 빅찬스 2). ⑶ 79′ 이후 빌라는 높이를 올렸다 — 동점은 「내려앉은 블록이 뚫린」 것이 아니라 **볼 손실 → 파울 → 세트피스**였다.\n- SofaScore 모멘텀(`match_momentum` 91점) 제안 경계 10′·21′ — 21–35′이 PSG 우세 묶음(−27.2 · −20.8), 44–48′·54–64′·66–70′·75–81′은 빌라 우세.\n\n## 4. 득점 장면 해설 (빌라)\n\n**35′ 고레츠카 (도움 만잠비) · 1-0 · xG 0.48 · 오른발 · 박스 중앙 · Opta 「FastBreak」**\n\n| 시각 | 이벤트(WS · 빌라 공격 방향 좌표) |\n|---|---|\n| 34:42~34:46 | PSG 네베스 회수 → 하키미 → 아클리우슈 돌파 시도 실패 |\n| 34:46 | **카마라 태클** — 자기 진영 WS 좌표 (32.4, 68.3) |\n| 34:48 | **고레츠카 회수** WS 좌표 (40.6, 69.4) |\n| 34:48→34:51 | 고레츠카 **직접 운반** → WS 좌표 (69.0, 62.0) — 약 28(피치 길이 %) ≈ 30m 전진, 3초 |\n| 34:51 | 고레츠카 → 만잠비 왼쪽 WS 좌표 (72.3, 84.1) |\n| 34:54 | 만잠비 → 박스 중앙 WS 좌표 (88.5, 66.1) — 키패스 · 도움 |\n| 34:55 | 고레츠카 **비티냐를 제치고**(TakeOn 성공 WS 좌표 (89.0, 58.6)) |\n| 34:57 | 고레츠카 슈팅 골 WS 좌표 (90.7, 60.5) — 빅찬스 |\n\n- **왜 들어갔나 — 설계 + 상대 전환 수비 공백**: 빌라 깊은 블록(15–35′ 수비 액션 평균 높이(def_x) 25~27)이 만든 회수 지점에서 3선 미드필더가 공을 끌고 올라갔고, PSG는 하키미·아클리우슈가 공격에 올라가 있던 오른쪽(빌라 왼쪽)이 비어 있었다. 고레츠카는 패스 후 멈추지 않고 박스로 뛰어 들어갔다 — **회수 → 운반 → 침투**가 한 선수 안에서 이어졌다.\n- **관전 메모 H1(「볼을 끌고 올라간 것부터 슛 순간의 침착함까지」) → 일치**: 운반 30m(3초) · 박스 안 터치 직전 1대1 돌파 성공 · 슈팅은 돌파 2초 뒤. 경기 전체로도 SS 실측 운반 9(전진 3 · 전진 거리 68m) · 박스 터치 5 · 평점 8.1(팀 최고). 역할 함의는 §9.\n\n## 5. 실점 장면 해설\n\n**88′ 파초 (도움 비티냐) · 1-1 · 헤더 · 박스 중앙 · xG 0.28 · Opta 「SetPiece」**\n\n| 시각 | 이벤트 |\n|---|---|\n| 87:13 | 부엔디아 회수 WS 좌표 (43.0, 71.2) → 87:14 왼쪽 헤밍스에게 |\n| 87:18 | **헤밍스 볼 터치 실패**(41.9, 95.6 — 왼쪽 터치라인) → PSG 은장투 회수 |\n| 87:21 | **파우 토레스 파울**(빌라 좌표 37.6, 80.8) — PSG 오른쪽 하프라인 근처 FK |\n| 87:50 | 비티냐 **짧은 FK** → 하키미 → 87:55 은장투 컷백 → 비티냐 |\n| 87:57 | 비티냐 **오른쪽 하프스페이스 WS 좌표 (67.2, 18.1)에서 박스 중앙으로 크로스** |\n| 88:00 | 파초 헤더 골 WS 좌표 (92.4, 52.4) — 빌라 공중 경합·클리어 이벤트 0 |\n\n- **PSG가 노린 것**: 바로 차지 않고 짧게 돌려 빌라 수비 라인을 한 번 흔든 뒤(29초 정지 → 7초 재순환) 깊은 위치에서 높은 크로스 — 정지 상태 FK보다 마크가 흩어진다.\n- **어디서 끊겼나**: 끊기지 않았다 — FK 뒤 PSG 5개 패스가 모두 성공했고, 빌라는 크로스를 올린 비티냐를 막지 못했다.\n- **무엇이 빠졌나**: 파초(센터백)에게 붙은 경합이 없다(Opta 이벤트상 그 순간 빌라 Aerial·Clearance 0). 그 직전 교체로 빌라 공중 자원이 바뀌었다(79′ 고레츠카 공중 1/1 · 클리어 3 아웃).\n- **구조인가 개인인가**: 사슬의 첫 고리는 **개인 실수(헤밍스 터치) + 불필요한 파울(토레스)**, 마지막 고리는 **세트피스 재순환 수비(구조)**. 블록 높이 문제는 아니다 — 79–88′ 빌라 수비 액션 평균 높이(def_x) 55.1(경기 최고 구간)·PPDA 6.83이었다.\n- **관전 메모 H4(「또 마지막까지 못 버티고」) → 부분 일치**: 이번 시즌 리드 중 75′ 이후 실점으로 승점을 잃은 경기는 **브렌트퍼드 2-2(79′) · 맨유 4-4(92′·96′) · PSG 1-1(88′)** 3경기다(동점에서 진 노팅엄 1-2(88′)·갈라타사라이 0-1(77′)까지 넣으면 5경기). 「또」는 표본상 실제 경향이다. 다만 원인을 「내려앉음」으로 보면 이 경기는 맞지 않는다 — 실점은 높이 올라선 구간의 **볼 손실 → 세트피스**였다.\n\n## 6. 전술 변화 — 수와 응수\n\n| 분 | 누가 무엇을 바꿨나 | 의도(발언·정황) | 상대의 응수 | 효과(전후 지표) |\n|---|---|---|---|---|\n| 15′~ | 빌라 블록 하강(4-4-2 깊게) | PSG 점유를 받아들임 | PSG 자기 진영 패스 성공 95% | 빌라 수비 액션 평균 높이(def_x) 43.1 → 26.5 · PSG 전반 xG 0.34 · 유효 0 |\n| 46′ | PSG 아클리우슈 → **페란 토레스** 최전방 · 뎀벨레 오른쪽 이동(Foot Mercato) | 엔리케 육성 미확보 | 빌라 그대로 | PSG PPDA 9.21 → 3.83(46–61′) · 후반 xG 1.38 |\n| 61′ | PSG 마율루 → **고츠** 왼쪽 윙 · **멘데스 LB · 자이르-에메리 중원으로 제자리**(Foot Mercato) | 첫 배치(멘데스 LW)의 실패 교정 — 매체 해석 | — | 61–73′ PSG xG 0.50 · 하키미 역습 2슈팅 |\n| 73′ | 빌라 만잠비·맥긴 → **헤밍스·부엔디아** | 체력·리드 유지 | 74′ PSG 멘데스·뎀벨레 → **에르난데스·은장투** | 73–79′ 양 팀 xG 0.10 / 0 |\n| 79′ | 빌라 고레츠카·음바예 → **고메스·알리송** | 리드 지키기보다 압박 유지(높이 상승) | PSG 볼 보유 계속 | 빌라 수비 액션 평균 높이(def_x) 55.1 · PPDA 6.83 · PSG 81′ 빅찬스 · 88′ 세트피스 골 |\n\n## 7. 핵심 맞대결\n\n| 매치업 | 빌라 | PSG | 읽기 |\n|---|---|---|---|\n| 빌라 오른쪽 vs PSG 왼쪽 | 하우드-벨리스: 경합 5승 2패 · 태클 2 · 회수 5 | 누누 멘데스: 경합 7승 5패 · 박스 터치 2 · 키패스 1 | 하우드-벨리스 우세 — PSG 왼쪽은 74′ 교체 |\n| 빌라 왼쪽 vs PSG 오른쪽 | 마트센: 경합 2승 4패 · 가로채기 3 · 볼 손실 12 · 수비 액션 x<25 10/17 | 하키미: 슈팅 3(xG 0.50) · 박스 터치 6 · 경합 7승 7패 | **하키미 우세** — PSG 최대 위협은 오른쪽 |\n| 빌라 3선 vs PSG 2선 | 카마라 태클 5·회수 9 · 고레츠카 1골 | 비티냐 패스 95/106 · 라인 브레이킹 18 · 동점 도움 | 비티냐가 경기를 쥐었고(평점 8.0) 동점도 만들었다 |\n| 음바예 vs 사포노프 | 슈팅 5(xG 0.41) · 빅찬스 1 | 선방 6 · 막은 골 +0.47 | 사포노프 승 — 빌라 2점을 지운 선수 |\n\n## 8. 선수 — 빌라 전원 · PSG 전원\n\n| 빌라 선수 | 위치·실제 역할 | 분/평점·핵심 스탯 | 한 줄 평 | FC 역할/포커스 함의(합산 1위 · Δ) |\n|---|---|---|---|---|\n| 스즈키 | GK · 롱킥 배급 | 90 / 6.5 · 패스 15/28 · 선방 0 | 유효 슈팅 1개가 실점 · 롱킥 비중 높음 | gk_ballplaying/Build-Up(정본 · 대상 밖) |\n| 하우드-벨리스 | RB · 넓게 남는 풀백 | 90 / 7.1 · 패스 30/36 · 경합 5-2 | PSG 왼쪽을 지웠다 | fb_att_wb/Support · Δ0.064 |\n| 린델뢰프 | RCB · 전진 차단 | 90 / 6.8 · 패스 21/24 · 키패스 2 | 높이 유지 · 44′ 슈팅 | cb_bpd/Aggressive · Δ0.090(정본 같음) |\n| 파우 토레스 | LCB · 깊은 커버 | 90 / 7.0 · 태클 3 · 회수 7 | 87′ 파울이 동점 FK | cb_stopper/Balanced · 무결정 Δ0.016 |\n| 마트센 | LB · 깊은 수비 | 90 / 6.5 · 가로채기 3 · 경합 2-4 | 하키미에게 밀렸다 | fb_fullback/Versatile · Δ0.058 |\n| 카마라 | RDM · 홀딩 | 90 / 6.8 · 태클 5 · 회수 9 | 골의 출발 태클 | dm_holding/Roaming · Δ0.051 |\n| 고레츠카 | LDM · 운반+침투 | 79 / 8.1 · 1골 · 운반 9 · 박스 터치 5 | 경기 최고 | dm_boxcrasher/Balanced · 무결정 Δ0.045 |\n| 음바예 | RM · 폭 윙어 | 79 / 7.4 · 슈팅 5 · 키패스 4 · 박스 터치 11 | 가장 위협적 · 마무리 없음 | wm_winger/Attack · 무결정 Δ0.006(정본 같음) |\n| 맥긴 | CAM · 비보유 2번째 1선 | 73 / 7.3 · 슈팅 2 · 크로스 1/5 | 4-4-2의 앞줄 | cam_halfwinger/Balanced · Δ0.158 |\n| 만잠비 | LM · 안쪽 윙어 | 73 / 7.6 · 1도움 · 키패스 4 · 드리블 3/8 | 좁혀서 연결 | wm_insidefwd/Attack · 무결정 Δ0.046 |\n| 잭슨 | ST · 내려와 받는 9번 | 90 / 7.3 · 슈팅 4 · 경합 3-6 | 연결은 했고 마무리는 없었다 | st_false9/Build-Up · Δ0.085 |\n| 부엔디아 | CAM(73′) | 17 / 6.5 · 태클 3 · 파울 3 | 87′ 사슬의 첫 패스 | 커널 단독 cam_halfwinger/Roaming |\n| 헤밍스 | LM(73′) | 17 / 6.5 · 공중 2/2 | 87′ 터치 실수 | 히트맵 9점 — 그리드 무효 |\n| 주앙 고메스 | LDM(79′) | 11 / 6.4 | 짧은 출전 | 히트맵 12점 — 무효 |\n| 알리송 | RM(79′) | 11 / 6.7 · 드리블 1/1 | 짧은 출전 | 히트맵 11점 — 무효 |\n\n| PSG 선수 | 위치·실제 역할 | 분/평점·핵심 스탯 | 한 줄 평(빌라에 무엇을 했나) |\n|---|---|---|---|\n| 사포노프 | GK | 90 / 7.6 · 선방 6 · 막은 골 +0.47 | 빌라 승리를 막은 선수 |\n| 하키미 | RB → 높은 오른쪽 폭 | 90 / 7.1 · 슈팅 3(xG 0.50) · 박스 터치 6 | PSG 최대 위협 · 72′ 역습 2슈팅 |\n| 자바르니 | RCB | 90 / 7.5 · 클리어 12 · 공중 4/6 | 빌라 롱볼을 받아냈다 |\n| 파초 | LCB | 90 / 8.2 · 88′ 동점 헤더 · 태클 4 · 60′ 경고 | 경기 최고 평점 |\n| 자이르-에메리 | LB → 보유 시 안쪽 3번째 CB | 90 / 7.0 · 패스 52/56 · 키패스 2 · 수비 액션 8 | 3백 빌드업의 왼쪽 |\n| 주앙 네베스 | CM(오른쪽) | 90 / 6.9 · 패스 69/72 · 라인 브레이킹 14 | 34:42 회수 직후 공격 전환 중 골을 내준 쪽 |\n| 비티냐 | CM | 90 / 8.0 · 패스 95/106 · 라인 브레이킹 18 · 동점 도움 · 90+4′ 경고 | 경기를 쥔 선수 · 35′ 고레츠카 돌파를 막지 못함 |\n| 아클리우슈 | 2선 오른쪽 | 45 / 6.3 · 슈팅 1(34′ xG 0.14) | 하프타임 교체 |\n| 마율루 | 2선 중앙 | 61 / 6.0 · 경합 1-6 | 빌라 3선에 막혔다 |\n| 누누 멘데스 | 2선 왼쪽(SofaScore M) | 74 / 6.9 · 경합 7-5 · 수비 액션 6 | 하우드-벨리스와 비김 |\n| 뎀벨레 | 최전방(왼쪽 → 후반 오른쪽) | 74 / 6.7 · 키패스 3 · 박스 터치 6 | 기회 창출 3 · 슈팅 질은 낮음(xG 0.14) |\n| 페란 토레스 | ST(46′) | 45 / 5.9 · 81′ 빅찬스 빗나감(xG 0.50) | 경기 최대 기회를 놓쳤다 |\n| 고츠 | LW(61′) | 29 / 6.7 · 드리블 1/2 | 왼쪽 폭 |\n| 뤼카 에르난데스 | LB(74′) | 16 / 6.9 · 패스 8/8 | — |\n| 은장투 | RW(74′) | 16 / 7.0 · xA 0.44 · 87:20 회수 | 동점 사슬의 회수와 컷백 |\n\n## 9. 게임 구현 결론 — 어떻게 · 왜\n\n- **판정: 추가 관찰**(경기 전용 프리셋 기록 · 시즌 정본 변경 없음).\n- **어떻게(경기 전용 `match_game_setups` · MATCH ONLY)**: 4-2-3-1 Wide · **Counter / Balanced / 라인 52** · 보유 4-2-3-1 · 비보유 4-4-2. 선발 11 역할·포커스:\n\n| 자리 | 선수 | 경기 전용 | 2위(Δ) | 시즌 정본 |\n|---|---|---|---|---|\n| GK | 스즈키 | gk_ballplaying/Build-Up | — | 같음 |\n| RB | 하우드-벨리스 | fb_att_wb/Support | fb_wingback/Support(0.064) | fb_wingback/Balanced |\n| RCB | 린델뢰프 | cb_bpd/Aggressive | cb_bpd/Build-Up(0.090) | 같음 |\n| LCB | 파우 토레스 | cb_stopper/Balanced | cb_stopper/Aggressive(**무결정 0.016**) | cb_bpd/Build-Up |\n| LB | 마트센 | fb_fullback/Versatile | fb_fullback/Balanced(0.058) | fb_att_wb/Support |\n| RDM | 카마라 | dm_holding/Roaming | dm_dlp/Roaming(0.051) | dm_holding/Defend |\n| LDM | 고레츠카 | dm_boxcrasher/Balanced | dm_holding/Ball-Winning(**무결정 0.045**) | dm_dlp/Roaming |\n| RM | 음바예 | wm_winger/Attack | wm_winger/Balanced(**무결정 0.006**) | 같음 |\n| CAM | 맥긴 | cam_halfwinger/Balanced | cam_classic10/Versatile(0.158) | cam_playmaker/Roaming |\n| LM | 만잠비 | wm_insidefwd/Attack | wm_insidefwd/Balanced(**무결정 0.046**) | wm_insidefwd/Balanced |\n| ST | 잭슨 | st_false9/Build-Up | st_false9/Attack(0.085) | st_advanced/Support |\n\n- **왜** — 앞 절과 잇기:\n  - **Counter** ← §2·§4: 점유 37% · 롱볼 15.4% · 득점이 11초 역습. `core.team_settings.suggest` 규칙과 같다(RULE · 등급 C — 우리 매핑 규칙의 통제 실측).\n  - **라인 52(Balanced)** ← §3: 전반 깊은 블록(수비 액션 평균 높이(def_x) 25~27)과 79′ 뒤 높은 압박(55.1)이 섞여 평균 42.3 — 한 경기 안에서 두 높이를 썼으므로 중간값. 「이 슬라이더가 블록을 어떻게 움직이나」는 `game_system_changes` FC27 근거 범위 밖이라 **등급 D**로만 적는다.\n  - **비보유 4-4-2(맥긴 1선)** ← §2 H2: 맥긴·잭슨 수비 액션 평균 높이가 같다(53.4 · 51.0). FC27에서 4-2-3-1 CAM이 비보유 시 1선으로 올라가는지는 역할 설정(cam_halfwinger 등)과 팀 비보유 형태 지시에 달려 있고 EA 1차 근거는 확인하지 못했다(**등급 D** — 사용자 판단 대기).\n  - **고레츠카 dm_boxcrasher** ← §4 H1: 회수 → 운반 → 침투. 다만 무결정 Δ0.045 · 단일 경기라 정본 변경 근거가 아니다.\n  - **세트피스 수비** ← §5: 88′ 실점은 블록 높이가 아니라 재순환 FK 크로스 — 게임 설정으로 옮길 수 있는 축(세트피스 마크 지정)은 이 프로젝트 정본 밖이라 기록만 한다.\n- **시즌 정본을 바꾸나**: 아니다 — 단일 경기 · 무결정 Δ 4자리(LCB·LDM·RM·LM).\n- **다음 경기에서 다시 볼 것**: 하우드-벨리스 RB 선발 지속 여부(쟁점 #86 RDM 대체 서열과 별개) · 고레츠카 LDM 박스크래셔 경향(2경기째인지) · 리드 중 75′ 뒤 세트피스 실점 · 비보유 4-4-2 간격(H2 지표를 같은 정의로).\n\n## 관전 메모 가설 판정 (H1~H5)\n\n| # | 가설 | 실측 | 판정 |\n|---|---|---|---|\n| H1 | 고레츠카 첫 골 — 운반부터 슈팅 침착함까지 · 베테랑 선발 근거 | §4 — 34:48 회수 → 3초 30m 운반 → 만잠비 → 비티냐 제치고 2초 뒤 마무리 · xG 0.48 · 평점 8.1 · 합산 1위 dm_boxcrasher(무결정 Δ0.045) | **일치** — 기용 의도 발언은 회견 확인 대기 |\n| H2 | 비보유 4-4-2 컴팩트 블록 복귀 · 최근 PL 경기는 간격이 벌어졌다 | 수비 액션 평균 높이 라인 간격(미드 − 수비, 선발 · 4건+): **PSG 9.6** · 팰리스 7.9 · 에버턴 18.4 · 입스위치 10.1 · 갈라타사라이 15.7 / 팀 세로 길이(1선 − 수비): PSG 19.8 · 팰리스 5.8 · 에버턴 18.0 · 입스위치 17.7. 4-4-2 두 줄은 확인(맥긴·잭슨 1선). PSG 전반 xG 0.34 · 박스 안 슈팅 2 | **부분** — 4-4-2·전반 봉쇄는 맞다. 「최근 PL보다 좁다」는 에버턴 대비만 뚜렷하고 팰리스·입스위치와는 비슷 · 후반엔 PSG xG 1.38 |\n| H3 | 측면 미드필더 하강 → 5~6명 한 줄 수비 | 수비 액션 중 x<25 비율: 음바예 2/12 · 만잠비 2/10 · 헤밍스 1/4(교체) — 측면 미드필더 수비 액션 평균 높이 50~54(하프라인 근처). 깊은 쪽은 마트센 10/17 · 토레스 8/15 · 카마라 7/22 | **불일치(이벤트 기준)** — 수비 액션 좌표로는 측면 미드필더 하강이 보이지 않는다. 오프더볼 위치는 이벤트에 안 잡히므로 영상(D+1~D+3) 장면 확인 대기 |\n| H4 | 최종 1-1 · 리드 막판 실점 반복 | §5 — 이번 시즌 리드 중 75′ 뒤 실점으로 승점 잃은 경기 3(브렌트퍼드·맨유·PSG) · 이 경기 실점은 높은 구간(수비 액션 평균 높이(def_x) 55.1)의 볼 손실 → 세트피스 | **부분** — 반복은 맞고, 「못 버티고 내려앉았다」는 이 경기 실측과 다르다 |\n| H5 | 경기 후 인터뷰 전수 | §1a·§D+1 — 수집 시각이 종료 1시간 뒤라 회견 전문은 13:30 회차·D+2로 | **대기** |\n\n## 1a. 경기 전·후 회견\n\n### 경기 전 회견\n\n**에메리 (2026-12-07 · 보디무어 히스 · 빌라 공식 전사 직접 열람)**\n- ⑴ 선발·로테이션 예고 — 선발 11명은 밝히지 않았다. 단서는 음바예뿐: 「So, I think he's close to playing. Of course, he's playing, not in the starting 11 so much, but he is close to playing and to add for him more minutes.」(이제 뛸 때가 가까워졌다. 지금도 뛰지만 선발은 많지 않다. 출전 시간을 더 줄 때가 됐다) · 「He has huge speed, and he can play in both sides – right side, left side.」(속도가 엄청나고 오른쪽·왼쪽 다 뛸 수 있다) → **실제 오른쪽 선발 79분(일치)**.\n- ⑵ 부상·복귀 — 회견 전사에는 부상 언급이 없다. 언론 정리(The False 9 · 12-08)의 밍스 햄스트링 「출전 불투명」 → 실제 벤치·미출전.\n- ⑶ PSG 분석 — 전술 구체 언급은 없고 동기 진단: 「The last two years with a new way in European competitions, [PSG] weren't qualifying for the top eight … tomorrow they will push so much for the win」(새 방식의 지난 2년 PSG는 8위 안에 못 들었다 … 내일 그들은 승리를 위해 강하게 밀어붙일 것) · 「This year, it's more difficult to surprise some teams like PSG」(올해는 PSG 같은 팀을 놀라게 하기가 더 어렵다). ⇒ 실제 PSG는 점유 63%·PPDA 7.69로 밀어붙였다(예고 일치).\n- ⑷ 팰리스전 진단 — 이 회견에는 없다(같은 주 Tanswell 분석 기사 「팰리스전 에메리의 가라앉은 반응」은 유료 · 소개문만).\n- 경기 직전 TNT(BBC 라이브 19:27 GMT 게재): 「I want to try to compete in the gameplan that we have」(우리가 준비한 게임 플랜 안에서 경쟁하고 싶다) · 카마라 복귀에 「Every player must be ready to play, to compete, to follow the gameplan.」(모든 선수가 뛰고 싸우고 게임 플랜을 따를 준비가 돼 있어야 한다).\n\n**루이스 엔리케 (2026-12-07 18:00 CET · 빌라 파크 · 스페인어 답변의 프랑스어 통역 전사 — CulturePSG 전문 직접 열람 · 스페인어 원 육성은 PSG 공식 영상 `oDhutI2PWGY`)**\n- ⑴ 선발 예고 — 「누누 멘데스 윙어?」 질문에 직답 회피: 「Ce que je peux dire, c'est qu'avec une équipe comme la nôtre, tu peux voir beaucoup de joueurs jouant à différentes positions. La performance est la même, ou presque.」(우리 같은 팀에서는 많은 선수가 여러 위치에서 뛰는 걸 볼 수 있다. 경기력은 같거나 거의 같다) · 「je parle de Warren, de Senny, des joueurs qui peuvent jouer milieu, attaquant, latéral... Vitinha aussi」(워렌, 세니처럼 미드필더·공격수·풀백을 다 볼 수 있는 선수들을 말하는 것이다 … 비티냐도) → **실제 이름을 든 자이르-에메리·마율루가 위치 변환 대상(일치)**.\n- ⑵ 결장 — 크바라츠헬리아·두에 부재(「Peu importe les joueurs que tu as à disposition, c'est difficile de jouer à Villa Park en Angleterre.」(가용 선수가 누구든 빌라 파크에서 뛰는 건 어렵다)).\n- ⑶ 빌라 분석 — 「C'est très difficile de jouer contre son équipe. Quand tu l'affrontes, tu dois être concentré sur le match pendant 90 minutes. Il y a toujours une surprise, un détail.」(그의 팀을 상대하기는 매우 어렵다. 90분 내내 집중해야 한다. 늘 하나의 기습, 하나의 디테일이 있다) · 음바예 「Il a la qualité physique et la mentalité pour jouer.」(뛸 신체 능력과 멘털이 있다).\n- ⑷ 태도 — 「On continue sur la même idée en voulant jouer de la même manière à tout moment du match, à n'importe quel résultat du match.」(스코어가 어떻든 모든 순간 같은 방식으로 뛰겠다) · 「Cette année, on pense que si on gagne demain, ce sera presque obtenu.」(올해는 내일 이기면 8위 안은 거의 확보라고 본다).\n- 누누 멘데스(같은 자리): 「Il va falloir qu'on rentre bien dans le match, qu'on marque tôt et qu'on essaie de contrôler le match avec le ballon.」(경기에 잘 들어가 일찍 득점하고 공으로 경기를 통제해야 한다) → 실제는 전반 유효 슈팅 0 · 35′ 실점(불일치).\n- 프랑스 언론 예고(ViPSG 정리 · L'Équipe·Le Parisien 4-3-3 · 마르키뉴스 · 마율루 9번) ↔ 실제 — 세 곳 불일치(자바르니 선발 · 마율루 미드 자유 · 멘데스 LW).\n\n### 경기 후 회견\n\n**에메리 — 수집 시각(종료 약 1시간 뒤) 기준 미발행** — 빌라 공식 뉴스 · BBC 리포트(「More to follow」) · Sky 라이브에 없음. 13:30 회차·D+2가 전문을 받는다(H5).\n\n**고레츠카 (TNT 플래시 · Sky 라이브 21:55 GMT 게재 · 직접 열람)**\n- 「If you concede that late, it doesn't feel great. We were the better team today to be honest.」(그렇게 늦게 실점하면 기분이 좋을 리 없다. 솔직히 오늘은 우리가 더 나은 팀이었다) — H4\n- 「We knew we had to be really good today in the duels and we did.」(오늘 경합에서 정말 잘해야 한다는 걸 알았고, 그렇게 했다) — 실측 경합 승률 51% 대 49%\n- 「I think it can show us that we are capable of playing with teams at the highest level… This is another step.」(최고 수준의 팀들과도 겨룰 수 있다는 걸 보여준다 … 또 한 걸음이다)\n\n**루이스 엔리케 — 수집 시각 기준 미발행**(프랑스어·스페인어·영어·포르투갈어 색인 모두 종료 직후에서 끊김). 경기 중 모습은 매체 관찰뿐 — Foot Mercato 「Sur son banc de touche, Luis Enrique fulminait. Agacé par les innombrables erreurs techniques de joueurs tels que Mayulu ou Akliouche, l'Espagnol n'a cessé de donner de la voix.」(벤치의 엔리케는 격노했다. 마율루·아클리우슈 같은 선수들의 수많은 기술 실수에 짜증 나 쉬지 않고 소리쳤다).\n\n**하키미 (Canal+ · 경기 직후 · Foot Mercato 22:03 UTC 직접 열람) — PSG 쪽 유일한 사후 육성**\n- 「Je ne sais pas si c'est mérité ou non, mais on s'est battus jusqu'à la fin. (…) c'est un stade et un adversaire difficiles, ils nous ont mis en difficulté.」(마땅한 결과인지는 모르겠지만 끝까지 싸웠다 … 어려운 경기장, 어려운 상대였고 그들이 우리를 곤경에 빠뜨렸다)\n- 깜짝 배치 질문에: 「Je sais que le coach a beaucoup d'idées dans la tête. Nous, on doit être derrière lui.」(감독 머릿속에 아이디어가 많다는 걸 안다. 우리는 그를 따라야 한다)\n- 파초(스페인어 · 에콰도르)·비티냐(포르투갈어)·사포노프(러시아어) 사후 인용 0건 — 사실 보도만.\n\n**프랑스 매체 — 빌라를 어떻게 봤나(구체 행동만)**\n- Foot Mercato 리포트(Matthieu Margueritte · 21:51 UTC): 멘데스 윙 실패 원인 「surtout face à un adversaire pressant constamment et l'obligeant à jouer dos au jeu」(계속 압박하며 그를 등지고 플레이하게 만든 상대 앞에서) · 「Comme en 2025, les Parisiens ont été bousculés dans l'intensité et battus sur quasiment chaque duel.」(2025년처럼 강도에서 밀렸고 거의 모든 경합에서 졌다 — ⚠️ 실측 경합 승률은 49% 대 51%로 「거의 모든」은 과장) · 「le duo Mbaye-Jackson faisait vivre un calvaire aux défenseurs parisiens」(음바예-잭슨 듀오가 PSG 수비수들을 괴롭혔다) · 파우 토레스 「a parfaitement compris comment neutraliser les appels de Dembélé」(뎀벨레의 침투를 무력화하는 법을 완벽히 이해했다).\n- 교체 해석(엔리케 육성 아님 · Foot Mercato): 46′ 페란 토레스 최전방 · 뎀벨레 오른쪽 이동 / 61′ 고츠 투입으로 「Nuno Mendes à celui de latéral gauche et Zaïre-Emery au milieu」(멘데스는 LB, 자이르-에메리는 중원으로 — 제자리) / 74′ 은장투 오른쪽 · 에르난데스 LB. ⇒ §6 수와 응수에 반영.\n- ViPSG: 「À la 78e minute, Paris comptabilisait onze tirs, dont aucun cadré.」(78분까지 슈팅 11개, 유효 0) · 동점 「Sur un coup franc joué à deux, Vitinha a déposé le ballon sur la tête de Willian Pacho」(두 명이 짧게 처리한 프리킥에서 비티냐가 파초 머리에 올렸다) — WS 87:50~88:00 사슬과 일치.\n- 평점(PSG 기준): 사포노프 전 매체 1위(Foot Mercato 7.5 · ParisFans 8 · ViPSG 8) · 최하 아클리우슈(2~3) · ParisFans 엔리케 2점 「Ses choix n'ont absolument pas été payants.」(그의 선택은 전혀 통하지 않았다) · ParisFans 멘데스 「La tentative comme ailier est pour le moment un grand échec.」(윙어 실험은 현재로선 큰 실패다). L'Équipe 평점·Le Parisien·So Foot·RMC 분석은 미확보.\n\n**Jacob Tanswell (The Athletic · X 비로그인 직접 열람 + Bluesky 공개 API)**\n- 동점 직후: 「No idea why nearly all Villa's players just charged forward there from kick off. Kamara had to take a smart yellow to stop a PSG counter.」(킥오프 직후 왜 빌라 선수 거의 전원이 앞으로 돌진했는지 모르겠다. 카마라가 PSG 역습을 끊으려 영리한 경고를 받아야 했다) — 90′ 카마라 경고의 맥락 · H4(실점 뒤 구조 붕괴)\n- 종료 총평: 「Should have punished PSG when they continued to create chances in the second half, but failing to do so meant they were always vulnerable to conceding, especially with the recent record of defending crosses.」(후반에 PSG가 계속 기회를 만들 때 응징했어야 했다. 그러지 못해 늘 실점 위험을 안고 있었다 — 특히 최근의 크로스 수비 기록을 생각하면) — §5와 같은 진단(크로스 수비) · 「PSG's goal was largely a surprise, given a lot of their firepower had gone off but also a credit to how comfortable Villa were.」(PSG 골은 대체로 뜻밖이었다 — 화력 상당수가 빠진 뒤였고, 그만큼 빌라가 편했다는 뜻)\n- 경기 전(12-08): 하우드-벨리스 — 「Emery mentioned to staff he admired comfortable Harwood-Bellis was on the ball.」(에메리는 하우드-벨리스가 공을 편하게 다루는 점을 칭찬했다고 스태프에게 말했다) · 기사 「Why Taylor Harwood-Bellis is playing in midfield」(유료 · 소개문만).\n\n**선수 모국어권 매체(불변규칙 10)**\n- 독일어(고레츠카) — Sport1(12-08 22:01): 골 서술 「자기 진영에서 몰고 나와 → 만잠비와 원투 → 비티냐를 미끄러뜨리고 오른발」(영국 매체 반응의 독일어 재번역 기사 — 원 발언 원문은 BBC 5 Live 「The way Leon Goretzka drives forward is fantastic… the finish is striker-esque.」(고레츠카가 전진하는 방식이 환상적이다 … 마무리는 스트라이커 같았다)) · Eurosport.de 티커 79′ 「Der Villa Park - inklusive Prince William - erhebt sich und verabschiedet Goretzka mit Standing Ovations.」(윌리엄 왕세자를 포함한 빌라 파크 전체가 일어나 기립박수로 고레츠카를 보냈다) · 같은 티커 79′ 「PSG hat merklich das Risiko erhöht und den Gastgebern bieten sich damit viele Räume.」(PSG가 눈에 띄게 위험을 높였고 홈팀에 공간이 많이 생겼다). kicker는 403(검색 요약만).\n- 스위스(만잠비) — nau.ch 「Leon Goretzka spielt einen Doppelpass mit Nati-Star Johan Manzambi」(고레츠카가 대표팀 스타 만잠비와 원투 패스를 주고받는다) — WS 34:51→34:54 사슬과 일치.\n- 일본어(스즈키) — 게키사카(12-09 06:52) 「29分にも彩艶のキックから最前線のジャクソン、エムバイェがスタート。」(29분에도 스즈키의 킥에서 최전방 잭슨·음바예가 뛰어나갔다) · 제목 「パリSGは終了間際の初枠内シュート弾で勝ち点1奪取」(PSG는 종료 직전 첫 유효 슈팅 골로 승점 1) — 실측 PSG 유효 슈팅 1과 일치. 풋볼채널 「鈴木が得意のロングフィードで攻撃の起点となった。」(스즈키가 장기인 롱 피드로 공격의 출발점이 됐다) — GK 롱패스 비중과 같은 방향.\n- 세네갈·프랑스어(음바예·잭슨) · 스웨덴어(린델뢰프) · 네덜란드어(마트센) · 스페인어(파우 토레스 · 에메리 사후) — 경기 후 기사 없음 또는 검색 도구 차단(§10).\n\n**경기 중 장면 보강(BBC·Sky 라이브 · 직접 열람)**: 84′ 고메스 스루패스 → 잭슨 골 **오프사이드 취소**(Sky: 3경기 연속 세 번째) · 84′ 헤밍스 헤더가 페란 토레스 팔에 맞았다는 핸드볼 어필 불인정 · 65′ 맥긴 경고 = 이번 대회 3장째 → **다음 UCL 도르트문트전 출장정지**(BBC Ian Dennis).\n\n## 10. 근거·출처·한계\n\n- **SofaScore** `/api/v1/event/16938850` · `/incidents` · `/lineups` · `/statistics` · `/shotmap`(33) · `/graph`(91) · `/average-positions` · `/managers` — Playwright 헤드리스 same-origin fetch(2026-12-09 06:5x KST · 종료 약 1시간 뒤).\n- **FotMob** matchDetails `6106282` — 선수 15명 경기 스탯 · xG 4종 · 하프별 점유·xG(페이지 안 fetch 200). ⚠️ 같은 회차 `collect_fotmob_players.py`(§0-1 선수 상태)는 playerData 401이 다수(AVL 28명 중 24명 · CHE·LIV·ATM 전원) — 적재 AVL 시즌 +32 · 상태 +8만.\n- **WhoScored** matchCentreData `2029161`(Opta · 1,593건 · scope=full) — PPDA·수비 액션 평균 높이(def_x)·국면 그리드 15명·구간 지표 81행·세트피스 21행.\n- **DB에 추가한 행**: matches #140 · player_matches 15 · match_opp_players 15 · team_match_stats 1 · match_events 14 · match_shots 33 · match_period_stats 2 · match_phase_metrics 81 · match_set_pieces 21 · match_momentum 91 · match_reports #76 · match_player_reports 15 · match_game_setups 1 · match_player_prescriptions 15.\n- **한계**: ⑴ 종료 1시간 뒤 스냅샷 — Opta·SofaScore 사후 개정 가능(D+N 재수집 시 「수치 정정」으로). ⑵ 라인 간격·측면 하강은 **수비 액션 좌표**로만 잰 근사 — 오프더볼 위치(트래킹)는 공개 자료에 없다. ⑶ 팬 채널 경기 후 영상은 수집 시각에 0편(1874 경기 후 라이브 23:30 UTC 예약 1편) — 13:30 회차·D+2로.\n- **영상 — 빌라 필수 3채널**(UTV @UTVFANCHANNEL · The Villans @TheViIIans · 1874 @The1874Podcast): 2026-12-08 이후 업로드 **0편**(수집 시각 종료 약 10~60분 뒤) · 1874 「MATCH REACTION: Aston Villa v PSG」(`14iZWLN0kIY`) 23:30 UTC 예약 라이브 1편 — 전사는 13:30 회차. 경기 전 프리뷰 3편(UTV `ZP-Iw8e7zcg` · The Villans `G6FlC1HYRfs` · 1874 `oZo9RAr86n0`)은 이미 전사·색인됨(12-07 채널 스윕).\n- **영상 — PSG 필수 3채널(고른 이유)**: ⑴ **L' immigré parisien**(PSG 팬 · 구독 279만 · 경기마다 라이브 해설 + 「제목(스코어)」 리액션) ⑵ **PARIS CENTRAL - PSG**(PSG 팬 · 4.08만 · 예상 → 라이브 해설 → 라이브 디브리프 사이클 고정) ⑶ **LE COACH**(프랑스어 전술 분석 · 11.5만 · PSG 빅매치 분석 최다 — 마지막 업로드 11-16 · 대안 Julien Momont·Kick Off FR은 장기 공백으로 탈락 · 예비 PSGfanTV). 12-08 이후 업로드: L' immigré parisien `VU89DZqItXw`(아스널-레알 예정 라이브 — 이 경기 무관) · 빌라-PSG 라이브 해설 `q9aOudrF6pA`(게시 12-07 · 방송 12-08 · 3:05:38) / PARIS CENTRAL `7HuhxMjN3AM`(이적 잡담 · 1:01:16) · `d5OklkjqXX0`(빌라-PSG 라이브 해설 · 3:03:16) · `oAHYqOmSnLI`(빌라-PSG 라이브 디브리프 · 수집 시각 방송 중) / LE COACH 0편. ⇒ **전사·요약·match_videos side='o' 적재는 13:30 회차**(라이브 자동 자막은 방송 종료 몇 시간 뒤 생성).\n- **회견·기사(빌라)**: avfc.co.uk 사전 회견 전사(12-07) https://www.avfc.co.uk/news/2026/december/07/prematch-emery-looks-ahead-to-european-encounter/ · BBC 라이브 https://www.bbc.com/sport/football/live/c6rmgld78ykrt · Sky 라이브(고레츠카 TNT) · Tanswell X https://x.com/J_Tanswell/status/2130419938082893928 + Bluesky jacobtanswell.bsky.social · The False 9(12-08) · Sport1(독일어) · Eurosport.de · nau.ch·bluewin(스위스) · 게키사카·풋볼채널(일본어).\n- **회견·기사(PSG)**: CulturePSG 엔리케 회견 전문 https://www.culturepsg.com/news/match/digne-godts-le-top-8-villa-park-etc-la-conf-complete-de-luis-enrique-avant-aston-villa-psg/61808 · 멘데스 회견 https://www.culturepsg.com/news/x/x/61809 · ViPSG 예고 선발 · ParisFans 공식 명단 · Foot Mercato 리포트·평점·하키미 인터뷰 · ParisFans 평점 · ViPSG 리포트·평점 · Canal Supporters 라이브 · Madeinfoot 평점(자이르-에메리 「오른쪽 풀백」 표기는 오기로 판단).\n- **미수행·사유**: 에메리·엔리케 경기 후 회견 전문(미발행 — 13:30·D+2) · 스페인어 주요 매체(AS·Marca·Relevo·El País — 검색 도구 차단) · The Athletic 분석(「How did Goretzka sit Vitinha down?」 — nytimes 403) · kicker(403) · L'Équipe 평점(미확보) · 세네갈·스웨덴·네덜란드어 매체(경기 후 기사 없음) · 영문 빠른판은 렌더(아래 「인스타 게시 대기」).\n\n## D+1 추적 (2026-12-09 · 이 회차)\n\n- 이 회차가 경기 종료 약 10분~1시간 뒤에 돌았다 — 실측(SofaScore·FotMob·WS)은 전부 받았고, 회견·영상은 사전 회견·플래시 일부뿐이다.\n- **13:30 회차(`mw-avl-psg-collect-1330`)가 할 일**: ⑴ 에메리·엔리케 사후 회견 전문(원문+번역 · 스페인어 포함) — H1(고레츠카 기용 의도)·H2·H3(수비 형태 의도)·H4(막판 실점 진단)·H5 ⑵ 빌라 3채널 경기 후 업로드 전수 전사(1874 `14iZWLN0kIY` 포함) ⑶ PSG 3채널 전사(`d5OklkjqXX0` · `oAHYqOmSnLI` · `q9aOudrF6pA` 경기 구간 · 이후 리액션) → index_transcripts · 요약 · side='o' ⑷ Tanswell 사후 에메리 verbatim ⑸ SofaScore·Opta 재수집 대조(종료 1시간 뒤 스냅샷 → 값 이동 시 「수치 정정」).\n\n## 열린 판정 쟁점 — 이 경기로 트리거가 찬 것 (`claim_issues.py --due`)\n\n| 쟁점 | 상태 | 이 경기 실측(단일 경기 — 집계 판정은 별도) |\n|---|---|---|\n| #6 RM 인선: 침투형 윙어 vs 맥긴 체제 | ⭐ 판정할 차례(음바예 RM 선발 3/3) | 음바예 RM 79분 · 박스 터치 11 · 슈팅 5 · 합산 1위 wm_winger/Attack(무결정 Δ0.006) |\n| #7 음바예 역할: 터치라인 윙어 vs 인사이드 포워드 | ⭐ 판정할 차례(선발 2/2) | 1위 winger/Attack 0.675 · 2위 winger/Balanced 0.669 · 3위 insidefwd/Balanced 0.645 · SS 평균 위치(앞뒤, 좌우) (68.7, 30.8) — 터치라인 쪽이나 무결정 |\n| #48 음바예 우측 윙어 기능 | ⭐ 재판정할 차례(2/2) | 볼 소유 시 폭 — WS 볼 소유 평균 위치(앞뒤, 좌우 · 0~100 · 좌우 0 = 빌라 오른쪽) 0–35′ (69, 29) · 수비 액션 12 중 깊은 곳 2 |\n| #5 잭슨 ST 포커스·변형 | ⭐ 재판정할 차례(선발 3/3) | 이 경기 1위 st_false9/Build-Up(Δ0.085) · st_advanced/Support 3위 — 집계 기준(선발 45분+ · hp15+)으로 다시 잰다 |\n| #23 토레스·린델뢰프 CB 포커스 | ⭐ 재판정할 차례(3/3) | 토레스 1위 cb_stopper/Balanced(무결정 Δ0.016) · 린델뢰프 cb_bpd/Aggressive(Δ0.090) |\n| #86 카마라 결장 시 RDM 대체 서열 | 감시 3/5 | 이 경기는 카마라 선발 — 해당 표본 아님(하우드-벨리스 RB) |\n| #29 세트피스 허용 억제 | 감시(리그만 계수) | UCL이라 계수 밖 · 다만 88′ 세트피스 실점(PSG 세트피스 xG 0.32) |\n\n⇒ 다섯 쟁점은 **집계 판정**(여러 경기 · 정본 변경 여부)이라 이 수집 회차에서 닫지 않았다 — 찬 날 2026-12-09 · G39 유예 7일 안에 D+2~D+4 회차 또는 사용자 대화에서 `claim_issues.py --close`.\n\n## 감독 프로필 갱신 판정\n\n- `manager_profiles` 갱신 **보류** — 에메리·엔리케 사후 회견 전문이 아직 없다(수집 시각 종료 약 1시간 뒤). 실측상 덧붙일 후보: situational(강팀 원정 상대 깊은 4-4-2 + 역습 · 리드 뒤 79′ 교체로 압박 높이 상승) · set_pieces(리드 막판 세트피스·크로스 실점 반복). 13:30 회차가 회견과 함께 판정한다.\n\n## 인스타 게시 대기(빠른판)\n\n- 카드 8장(1080×1350) + 9:16 릴스 `reel-9x16-a.mp4` 13.2초(표지 + 형태·흐름 애니) · 트라이얼 `reel-9x16-b.mp4` 8.2초(득점 카드 + 흐름) · 4:5 `reel-4x5.mp4` · 캡션 `caption.md`(해시태그 5개) — 경로 `reports/match-watch/social/2026-12-08-avl-psg/quick/`. ⛔ 게시하지 않았다(사용자 승인 뒤 대화 세션).\n\n## D+1 보강 (2026-12-09 09:30)\n\n> 09:30 예약 회차. 전체 수집은 07:19 커밋(f33968c1)에 이미 들어가 있어 다시 수집하지 않았다. 이 회차는 **양 팀 경기 후 발언**만 채운다. 영상 전사, 재판정, 정형 축 보강, 감독 프로필은 13:30 회차가 맡는다.\n\n**결론**: 두 감독의 사후 발언이 실측 두 가지와 맞는다.\n- 리드 뒤 빌라는 내려앉지 않고 두 번째 골을 노렸다 — H4의 「부분」 판정을 받친다.\n- PSG는 빌라 압박에 연결 패스가 끊겼다 — §2 판정을 받친다.\n\nH1(고레츠카 기용 의도)과 H3(측면 하강 의도)를 직접 말한 대목은 **두 감독 모두 없다.**\n\n### 에메리 (TNT Sports 플래시 + 빌라 공식 사후 인터뷰)\n\n| 대목 | 원문 「…」(한국어 번역) | 이 리포트와 |\n|---|---|---|\n| 리드 뒤 태도 | 「I think we played after going up 1-0, to try and score the second goal.」(1-0이 된 뒤에도 두 번째 골을 넣으려고 뛰었다고 본다) · 「we were playing to score another goal, not defend our advantage.」(리드를 지키는 게 아니라 한 골 더 넣으려고 뛰었다) | **H4·§5 일치** — 실점 장면 수비 액션 평균 높이 55.1(높은 구간) · 79′ 교체 뒤 압박 상승. 「막판 내려앉아 실점」 서사는 감독 발언으로도 아니다 |\n| 실점 진단 | 「Of course, we had chances to score the second goal and when you don't, they could score like they did.」(물론 두 번째 골 기회가 있었고, 못 넣으면 그들이 그렇게 넣을 수 있다) · 「we need to score, we need to be clinical」(넣어야 한다, 결정력이 있어야 한다) | Tanswell 총평(후반 응징 실패)과 같은 진단 · 세트피스·크로스 수비 언급은 **없다** |\n| 잭슨 | 「Today Nicolas Jackson scored an offside goal, but he did a fantastic job, facing them and getting duels.」(오늘 잭슨은 오프사이드 골을 넣었지만 상대와 맞서고 경합을 따내며 훌륭히 해냈다) | 쟁점 #5(잭슨 ST 포커스)의 정성 근거 — 「경합·등지기」 쪽 |\n| 계획 수행 | 「Every player played like we planned, and we're building the team.」(모든 선수가 계획대로 뛰었고, 우리는 팀을 만들어 가고 있다) | §1 의도 = 실제 구조(비보유 4-4-2)를 감독이 부정하지 않음 · 세부 형태 언급은 없음 |\n| 교체 | 「Today we needed some fresh legs on the field and the subs tried to help us.」(오늘은 새 다리가 필요했고 교체 선수들이 도우려 했다) | 79′ 교체는 **체력 교체**로 설명 — 전술 수(手)라는 해석은 감독 발언으로 확인되지 않음(§6) |\n| 총평 | 「We are sad because I think we played a fantastic game.」(훌륭한 경기를 했다고 보기에 아쉽다) · 「I'm a little bit sad with the result because I think we deserved to win」(이길 자격이 있었다고 보기에 결과가 조금 아쉽다) | — |\n\n- PA 기사(Express & Star · Shropshire Star)에 나온 「I am a little bit confused about how we are up and down.」(우리가 왜 오르락내리락하는지 조금 혼란스럽다)는 **검색 요약으로만 봤다**(두 사이트 403). 원문 맥락을 확인하지 못해 판정 근거로 쓰지 않는다.\n- ⚠️ TNT 라이브 블로그는 「one of the worst matches」 발언을 에메리 것으로 잘못 실었다. Sports Mole·ParisFans 기준으로 **엔리케 발언**이다.\n\n### 루이스 엔리케 (Canal+ 플래시 + 사후 기자회견)\n\n| 대목 | 원문 「…」(한국어 번역) | 출처 | 이 리포트와 |\n|---|---|---|---|\n| 정밀도 | 「On est une équipe qui a besoin du ballon. En termes de précision, ça a été le pire match en Ligue des champions」(우리는 공이 필요한 팀이다. 정밀도로 보면 챔피언스리그 최악의 경기였다) | 기자회견(befoot) | §2 빌라 압박 승리 판정 일치 |\n| 연결 실패 | 「Quand tu n'es pas précis, que tu ne fais pas 4-5 passes consécutives, c'est fini.」(정확하지 않고 4~5개 연속 패스를 못 하면 끝이다) · 영어 「When you lose the ball continually and you cannot play the ball through your players then it's very difficult」(계속 공을 잃고 선수들 사이로 공을 못 돌리면 매우 어렵다) | 사후(befoot) · 영어 인터뷰(Sports Mole) | 같음 |\n| 빌라 평가 | 「they did great, they press all the time with that atmosphere, it's always difficult.」(그들은 훌륭했다. 그 분위기 속에서 내내 압박했다. 언제나 어렵다) · 「I think we played worse than two years ago」(2년 전보다 못했다고 본다) | Sports Mole | §2·§7 일치 |\n| 동점골 | 「Oui, bien sûr, on a eu de la chance. La dynamique du match dès le début ça a été avec beaucoup d'erreurs.」(그렇다, 물론 운이 좋았다. 처음부터 경기 흐름이 실수투성이였다) | Canal+(ParisFans) | §5 — PSG 유효 슈팅 1이 골 |\n| 후반 수정 | 「On a cherché à changer ça après la mi-temps, mais la dynamique a été la même, avec beaucoup d'erreurs」(하프타임 뒤 바꾸려 했지만 흐름은 같았다, 실수가 많았다) | Canal+(ParisFans) | §6 46′ 페란 토레스 투입·뎀벨레 이동 = 엔리케의 「수」로 확인. 다만 **효과가 없었다는 건 본인 평가** — 실측 후반 xG 1.38과는 엇갈린다(기회는 늘었고 정확도는 안 늘었다는 뜻으로 읽힌다) |\n| 실험 | 「On veut avoir plus d'informations et quels sont les joueurs les mieux préparés.」(더 많은 정보를, 누가 가장 준비됐는지를 알고 싶다) · 「On va faire de nouvelles choses à l'avenir」(앞으로 새로운 것들을 하겠다) | Canal+ · befoot | 멘데스 LW·마율루 배치를 **실험으로 인정한 것으로 읽힌다**(추론 · 선수 이름은 말하지 않았다) |\n| 뎀벨레 | 「On n'a pas eu la possibilité d'avoir le ballon avec plus de 10 passes entre les joueurs.」(선수들 사이에 10개 넘는 패스로 공을 가질 기회가 없었다) | 질문 답변(befoot) | 뎀벨레 침묵 원인 = 공급 부족(토레스 대인 대응은 언급 없음) |\n| 결장 | 「Oubliez ça.」(그건 잊어라) — 두에·크바라츠헬리아 결장 질문 | Canal+ | 사전 회견 ⑵와 같은 태도 |\n\n### H 판정 갱신 (원래 표는 고치지 않는다)\n\n| # | 09:30 보강 판정 | 근거 |\n|---|---|---|\n| H1 | 일치 유지 · 「기용 의도」는 **발언 없음** | 두 인터뷰 모두 고레츠카 개인 언급 없음 |\n| H4 | **부분 → 근거 보강** | 에메리 「to try and score the second goal」 = 실측(높은 구간 볼 손실 → 세트피스) |\n| H5 | 대기 → **부분** | 양 감독 플래시·사후 발언 확보 · 회견 전문 영상·스페인어 매체는 13:30·D+2 |\n\n### 게임 구현 함의 (사용자 판단 대기 · 정본 변경 없음)\n\n- 「리드 뒤에도 라인 유지·추가 골 시도」는 감독 의도로 확인됐다(**등급: 1차 발언**). 경기 전용 설정(Counter/Balanced · 라인 52)의 리드 시 전환 프리셋을 「내려앉기」로 바꾸지 **않는** 쪽을 받친다.\n- 다만 같은 태도에서 리드 막판 세트피스 실점이 세 번째다(H4). 「75′ 뒤 리드 시 세트피스 수비 프리셋」은 여전히 **사용자 판단 대기**다. FC27에서 이 축을 어떤 설정으로 옮길지는 EA 1차 근거가 없다(**등급 D**).\n\n### 출처\n\n- 빌라 공식 https://www.avfc.co.uk/news/2026/december/08/postmatch-unai-emery-paris-saint-germain\n- Sports Mole(TNT 에메리 · 엔리케 영어) https://www.sportsmole.co.uk/football/aston-villa/champions-league/news/sad-one-of-our-worst-matches-emery-luis-enrique-react-to-villa-psg-draw_610804.html\n- ParisFans(Canal+ 엔리케) https://www.parisfans.fr/coupes/ldc/aston-villa-psg-luis-enrique-ne-mache-pas-ses-mots-apres-le-nul-948763.html\n- befoot(엔리케 기자회견) https://www.befoot.net/psg-luis-enrique-reaction-aston-villa/\n- 미확보: Express & Star·Shropshire Star PA 기사(403) · 스페인어 매체(에메리·엔리케 모국어 — 13:30 회차)\n\n### 13:30 회차에 넘기는 것 (07:19 목록 그대로 + 이 회차 결과 반영)\n\n1. 회견 영상 전문\n   - 에메리 스페인어 발언이 있으면 원문+번역으로 받는다.\n   - PA 기사의 「up and down」 맥락을 확인한다.\n2. 영상 전사 — 빌라 3채널(1874 `14iZWLN0kIY` 포함)과 PSG 3채널, 경기 후 업로드 전수.\n3. Tanswell 사후 에메리 verbatim.\n4. SofaScore·Opta 재수집 대조.\n5. `manager_profiles` 판정 — 후보 situational(리드 뒤에도 추가 골 지향)은 이번 발언으로 근거가 생겼다.\n\n## D+1 보강 (2026-12-09 13:30)\n\n> 13:30 예약 회차. 리포트 본문(§0~§10)은 07:19 회차가 해설형으로 이미 썼다 — 이 회차는 **새 자료와 재판정만** 덧붙인다. 원래 판정 행은 고치지 않았다(정정 3행 · supersedes).\n\n**결론**\n- 에메리 정식 회견에서 **리드 뒤 「계속 공격」은 감독의 선택**이었다고 확인됐다 → H4는 「부분」 유지, 근거는 1차 발언으로 올라갔다.\n- 경기 후 영상 6편(빌라 2 · PSG 4)을 전사·요약했다. 측면 미드필더 하강(H3)을 받치는 서술은 **0편** → H3 **불일치**로 정정.\n- 리포트에 없던 장면 1개: **55:42 PSG 골 오프사이드 취소**(Opta: 비티냐 롱패스 → 하키미 오프사이드).\n- 정본·경기 처방은 바꾸지 않았다. 구현 함의는 모두 「사용자 판단 대기」.\n\n### 1. 에메리 정식 회견 (TNT 플래시와 별개)\n\n출처: DPA(Yahoo 전재 · 12-08 23:33 UTC · 직접 열람) · ESPN(같은 내용 · 직접 열람) · PA(Irish News · 요약만).\n\n| 대목 | 원문 「…」(한국어 번역) | 이 리포트와 |\n|---|---|---|\n| 리드 뒤 선택 | 「When you are winning 1-0, you can have two ways」(1-0으로 이길 때는 두 가지 길이 있다) · 「First defend, or continue attacking」(먼저 지키거나, 계속 공격하거나) · 「And we chose it, the second one, to continue attacking, to continue playing the match, to win, scoring the second goal」(우리는 두 번째를 택했다 — 계속 공격하고, 두 번째 골로 이기는 것) | **H4·§5 일치** — 79–88′ 수비 액션 평균 높이(def_x) 55.1 · PPDA 6.83 |\n| 실점 진단 | 「The only issue was not to score the second goal」(유일한 문제는 두 번째 골을 못 넣은 것) · 「So I am not blaming myself. I am not as well blaming the players」(나 자신도, 선수들도 탓하지 않는다) | 세트피스·크로스 수비 언급은 여전히 **없다** |\n| 「up and down」 맥락 | 「But it's about how we are building the team, how we are competing up and down」(우리가 팀을 어떻게 만들고, 기복 속에서 어떻게 경쟁하느냐의 문제다) → 「So I am a little bit confused myself about how we are up and down」(그래서 우리가 왜 오르락내리락하는지 나 자신도 좀 혼란스럽다) | 09:30이 보류한 PA 문장의 맥락 확인 — **시즌 기복**(팰리스전 0-3 등)에 대한 말이지 이 경기 진단이 아니다 |\n| 게임 플랜 | 「I felt good because the players were responding and understanding the game plan」(선수들이 게임 플랜에 반응하고 이해하고 있어서 좋았다) | §1 의도 = 실제 구조 |\n\n- 고레츠카·카마라 기용 의도, 4-4-2 의도, 79′ 교체의 전술 이유는 **여전히 발언 없음**(H1 「기용 의도」 대기 유지).\n- ⚠️ 「음바예 50%」(「In my expectation, he is now at 50%」(내 기대치로 보면 지금 50%다))는 **12-07 사전 회견** 발언이다. 일부 사후 기사가 사후 발언처럼 섞어 썼다.\n\n### 2. 엔리케·선수 — 새로 잡힌 대목\n\n| 누구 | 원문 「…」(한국어 번역) | 출처 |\n|---|---|---|\n| 엔리케 | 「This type of day, that normally happens once, twice, during the whole season」(이런 날은 보통 시즌 전체에 한두 번 온다) · 「We can compete and play crazy games, but that's not what we're looking for」(우리도 난타전을 할 수는 있지만, 그건 우리가 원하는 게 아니다) | France 24/AFP(직접 열람) |\n| 엔리케 | 「I can't remember too many occasions when we put five passes together」(다섯 번 패스를 이은 장면이 별로 기억나지 않는다) | DPA(직접 열람) |\n| 사포노프 | 「It was not a perfect match. Our opponents played well, maybe we didn't play very well」(완벽한 경기는 아니었다. 상대가 잘했고 우리는 그다지 잘하지 못했을 수도 있다) | beIN(영어 번역본 · 직접 열람) |\n| 맥긴 | 「It feels like a defeat. I thought we were the better team but when you are not clinical, you get punished」(진 것 같은 기분이다. 우리가 더 나은 팀이었지만 결정력이 없으면 벌을 받는다) | TNT 인용(검색 요약) |\n\n- 스페인어 원 육성(에메리·엔리케)·파초(스페인어)·비티냐(포르투갈어)·멘데스 사후 발언은 **검색 0건**.\n\n### 3. Jacob Tanswell\n\n- 경기 중(20:39 UTC · X 직접 열람): 「Goretzka has license to run forward. Because Joao Neves is needing to drop into right-back to cover Hakimi on transitions, having either Kamara or Goretzka just making straight runs forward is really effective as they are not being tracked」(고레츠카에게 전진 침투 권한이 있다. 전환 때 주앙 네베스가 하키미를 메우러 라이트백으로 내려가야 해서, 카마라나 고레츠카가 곧장 앞으로 뛰면 아무도 따라붙지 않아 매우 효과적이다).\n  - ⇒ **H1의 「왜」에 대한 첫 구체 설명** — 고레츠카 침투가 통한 구조적 이유는 PSG 네베스의 하키미 뒤 커버였다. 감독 발언은 아니므로 H1 판정은 그대로 두고 근거만 더한다.\n- 경기 후(Bluesky 21:57 UTC): The Athletic 분석 기사 링크 — 소개문 「Leon Goretzka, Villa set up to exploit PSG, PSG's disappointing performance saved by Willian Pacho …」(고레츠카, PSG를 공략하도록 짜인 빌라, 파초가 구해낸 PSG의 실망스러운 경기력 …). 본문은 nytimes 접근 불가로 미확보.\n- 경기 후 X의 에메리 verbatim·부상 게시물은 찾지 못했다(X 타임라인 직접 조회 불가).\n\n### 4. 영상 6편 — 전사·요약·구현 주장 (auto-caption)\n\n| 쪽 | 채널 | 영상 | 핵심 | 구현 주장 |\n|---|---|---|---|---|\n| 빌라 | UTV | `GZDVXRi4AMU` 경기장 밖 팬 반응 | 「이길 자격」 · 마무리·결정적 패스 부족 · 음바예 1대1 옹호 | HELD 2(#59 · #10) |\n| 빌라 | 1874 | `14iZWLN0kIY` 경기 후 라이브 | 「We are not a pressing team. We were tonight.」(우리는 압박하는 팀이 아니지만 오늘은 그랬다) · MOTM 잭슨 · 교체 비판(65′ 뒤 마트센 고립) | HELD 4(#59 · #13 · #47 · #87) |\n| PSG | L'immigré parisien | `J-6EErkwWjk` 경기 후 리액션 | 「miracle」(기적) · 빌라 = GK 보유 시 2-4-4 → 따라오면 잭슨 롱볼 · 비보유는 존 4-4-2 · 「Vitinha tout seul au milieu」(비티냐가 중원에 혼자) | HELD 2(#1 · #15) |\n| PSG | PARIS CENTRAL | `oAHYqOmSnLI` 라이브 디브리프 | 「braquage」(강도질) · 엔리케 선발 책임 — 「tout notre côté gauche était complètement dysfonctionnel」(왼쪽 전체가 완전히 고장 났다) | HELD 1(#2) |\n| PSG | PARIS CENTRAL | `d5OklkjqXX0` 라이브 해설 | 「빌라는 리드 뒤에도 내려앉지 않는다」(실측 일치) · 승점 1은 기적 | HELD 2(#16 · #49) |\n| PSG | L'immigré parisien | `q9aOudrF6pA` 라이브 해설(+바르사-맨시티 · 그 구간 무관) | 경기 전부터 빌라 = 존 4-4-2 · 하프타임 「존 수비 상대로 멘데스 윙은 실수」 | HELD 2(#15 · #1) |\n\n- 구현 주장 13행 모두 **HELD**(열린 감시 쟁점에 연결 · 정본 변경 제안 0).\n- LE COACH(PSG 전술 분석)는 12-08 이후 업로드 0편 · The Villans 0편. PSG 채널의 다른 업로드 3편(이적 잡담 `7HuhxMjN3AM` · 바르사-맨시티 리액션 `prvHXSyFLcY` · 아스널-레알 예정 라이브 `VU89DZqItXw`)은 이 경기 무관이라 전사하지 않았다.\n\n**영상 주장 ↔ 실측 — 어긋난 것만**\n\n| 주장 | 실측 |\n|---|---|\n| 「the high line was back」(높은 라인이 돌아왔다 · UTV) · 「hunted in packs」(무리 지어 압박 · 1874) | 15–35′ 수비 액션 평균 높이(def_x) 25~27의 깊은 4-4-2 · 빌라 PPDA 12.94(PSG 7.69) — 높았던 건 0–15′(43.1)·79′ 뒤(55.1)뿐 |\n| 하우드-벨리스 RB = 셋으로 빌드업(1874 · PARIS CENTRAL 사전 예측 3-2-5) | 넓게 남는 RB(합산 1위 fb_att_wb/Support · Δ0.064) — 3백 잔류 근거 없음 |\n| 「Matty Cash」·「Mings」가 좋았다(1874 · UTV) | 둘 다 미출전 — 마트센·린델뢰프 혼동으로 보인다 |\n| 80′ 무렵 PSG 슈팅 17 · 유효 0(PARIS CENTRAL) | 경기 전체 PSG 슈팅 13 |\n| 72′ 맥긴→부엔디아·알리송 동시 투입 · 84′ 스루패스 알리송(L'immigré 라이브) | 73′ 맥긴→부엔디아·만잠비→헤밍스 / 79′ 음바예→알리송·고레츠카→고메스 · 84′ 스루패스는 고메스 |\n| 하프타임 교체 = 하키미(L'immigré 리액션) | 하프타임 교체는 아클리우슈 → 페란 토레스 · 하키미 90분 |\n\n### 5. 새로 확인한 장면 · 수치 대조\n\n- **55:42 PSG 골 오프사이드 취소** — WS(Opta): 비티냐 롱패스(`OffsidePass` · `GoalDisallowed`) → 하키미 오프사이드, 파우 토레스가 오프사이드를 유도(`OffsideProvoked`). PSG 팬 라이브 2편은 「페란 토레스 칩슛」으로 전했다 — 득점자 표기는 **Opta를 채택**. ⇒ §3 후반 흐름에 「56′ 전후 PSG 골 취소 1」을 더해 읽는다(PSG 후반 기회 증가와 같은 방향).\n- **교체 시각** — SofaScore 재수집: 73′(맥긴→부엔디아 · 만잠비→헤밍스) · 79′(음바예→알리송 · 고레츠카→고메스) = 리포트와 같다. 빌라 공식 리포트는 72′·78′(분 반올림 차이 · SofaScore 유지).\n- **SofaScore 재수집 대조(13:40 KST · 종료 약 15시간 뒤)** — 출전 시간 30명 전원 동일. 평점 이동 3명만: 린델뢰프 6.8 → 6.9 · 마트센 6.5 → 6.6 · 잭슨 7.3 → 7.4(나머지는 표기 차이 「7」↔「7.0」). DB 원래 행은 고치지 않았다(차이 ≤0.1 · 판정 영향 없음).\n- **맥긴 UCL 출장정지** — §1a의 BBC Ian Dennis 「대회 3장째 → 도르트문트전 정지」를 2차 출처로 확인하지 못했다(누적 경고 기사 0건). D+2에서 UEFA 징계 목록으로 확인한다.\n- 지표 출처 차이(정정 아님): 빌라 슈팅 Sky 20 · L'Équipe 인용 16 / PSG xG beIN 1.72 = 리포트 · 101GreatGoals 1.65.\n\n### 6. H 판정 정정 (원래 표는 고치지 않는다 · `match_hypotheses` D1 3행)\n\n| # | D0 | D1(이 회차) | 근거 |\n|---|---|---|---|\n| H3 측면 미드필더 하강 → 5~6명 한 줄 | 대기 | **불일치** | 이벤트(측면 미드 x<25 수비 액션 음바예 2/12 · 만잠비 2/10) + 영상 6편 서술 0 · PSG 채널은 「존으로 기다리는 4-4-2」 · 1874는 반대로 「65′ 뒤 만잠비가 못 내려옴」. ⚠️ 팬 채널 auto-caption이고 오프더볼 장면을 직접 본 것은 아니다 — 전술 분석 영상이 나오면 다시 본다 |\n| H4 리드 막판 실점 반복 | 부분 | **부분(근거 보강)** | 에메리 「we chose it, the second one, to continue attacking」(우리는 두 번째, 계속 공격하는 길을 택했다) |\n| H5 경기 후 인터뷰 전수 | 대기 | **부분** | 양 감독 회견 본문 확보 · 스페인어 원 육성과 PSG 선수 모국어 발언은 0건 |\n\n- H1은 고치지 않았다 — 「일치」 유지, 기용 의도 발언은 여전히 없음(Tanswell 구조 설명만 근거로 더함).\n\n### 7. 감독 프로필 갱신 (`manager_profiles` · obs#1211)\n\n- **situational**에 덧붙임: 「강팀 홈 → 깊은 4-4-2 출발 → 리드 뒤 내려앉지 않고 계속 공격(감독 직접 확인) → 79–88′ 올라선 채 세트피스 실점」. 리드 시 하강이 기본값이 아니라 **고르는 선택**임을 감독이 직접 말한 첫 사례.\n- **set_pieces**에 덧붙임: 88′ 실점은 코너가 아니라 빌라 진영 약 40m 파울 → 짧은 FK → 재순환 → 크로스 헤더 · 감독은 세트피스 수비를 말하지 않았다.\n\n### 8. 게임 구현 함의 (사용자 판단 대기 · 정본·경기 처방 변경 없음)\n\n- 「리드 시 전환 프리셋」은 내려앉기보다 **라인 유지 + 막판 세트피스·파울 관리** 쪽 근거가 하나 더 쌓였다(감독 1차 발언). 다만 FC27에서 「파울 줄이기」·「세트피스 수비」를 어떤 설정으로 옮길지는 EA 1차 근거가 없다 — **등급 D**.\n- 고레츠카 LDM 박스크래셔(무결정 Δ0.045)는 Tanswell의 구조 설명(네베스가 하키미 뒤를 메우느라 침투를 못 따라감)이 붙었다. **상대 구조 의존 근거**라 시즌 정본 근거로는 약하다 — 쟁점 #87·#93 감시 유지.\n\n### 9. 빠른판(인스타) 갱신\n\n- 카드 8 「Line height」 이유를 새 회견으로 고쳤다: 「Emery chose to keep attacking at 1-0, and Villa were still high (defending height 55) when they conceded.」(에메리는 1-0에서 계속 공격을 택했고, 실점 때도 빌라는 여전히 높았다(수비 높이 55)). 나머지 숫자는 그대로(재수집 대조 영향 없음) · 재렌더 완료 · 넘침 없음.\n\n### 출처 (13:30 회차)\n\n- ESPN https://www.espn.com/soccer/story/_/id/50726139/unai-emery-aston-villa-psg-uefa-champions-league\n- Yahoo/DPA https://sports.yahoo.com/soccer/articles/emery-confused-aston-villa-inconsistency-233354381.html\n- Irish News/PA(요약만) https://www.irishnews.com/sport/soccer/unai-emery-confused-by-aston-villas-inconsistency-after-paris-st-germain-draw-CWMMX4RJONJ63D6K2557JGO344/\n- France 24/AFP https://www.france24.com/en/live-news/20261208-villa-draw-was-one-of-psg-s-worst-matches-says-luis-enrique\n- beIN https://www.beinsports.com/en-au/football/uefa-champions-league/articles/luis-enrique-psgs-draw-with-aston-villa-one-of-our-worst-matches-2026-12-09\n- Tanswell X https://x.com/J_Tanswell/status/2130401954811810169 · Bluesky jacobtanswell.bsky.social\n- 빌라 공식 리포트 https://www.avfc.co.uk/news/2026/december/08/report-aston-villa-paris-saint-germain\n- 영상: UTV `GZDVXRi4AMU` · 1874 `14iZWLN0kIY` · L'immigré parisien `J-6EErkwWjk`·`q9aOudrF6pA` · PARIS CENTRAL `oAHYqOmSnLI`·`d5OklkjqXX0`(전사 `reports/transcripts/` · auto-caption · yt-dlp 429로 브라우저 경로 · 뮤트·자동재생 끔·포착 즉시 정지·탭 닫음)\n- 미확보·사유: The Athletic(접근 불가) · Express & Star·Ouest-France·Archyde(403) · UEFA 매치 페이지(본문 미렌더) · Birmingham Mail/Live(검색 0건) · 스페인어 매체 원 육성(검색 0건) · L'Équipe·Le Parisien·RMC·So Foot 사후 분석(원문 미검출)\n\n### D+2에 넘기는 것\n\n1. 맥긴 UCL 출장정지 — UEFA 징계 목록으로 확인.\n2. 스페인어 원 육성(에메리·엔리케) · 파초·비티냐 모국어 발언 — 다시 훑는다.\n3. LE COACH·The Villans 업로드 확인 — 전술 분석 영상이 나오면 H3 장면 재확인.\n4. 열린 쟁점 다섯(#5·#6·#7·#23·#48)은 집계 판정 — G39 유예(찬 날 12-09 + 7일) 안에 사용자 대화 또는 D+2~D+4에서 닫는다.\n",
+   "report_markdown": "# 2026-12-08 AVL vs Paris Saint-Germain — 1-1\n\n> 수집일 2026-12-09(경기 종료 약 1시간 뒤 · 예약 회차가 이르게 실행됨) · SofaScore event `16938850` · UEFA 챔피언스리그 리그 페이즈 6라운드 · 홈(빌라 파크) · 킥오프 2026-12-08 20:00 UTC(한국 12-09 05:00) · 포메이션 빌라 4-2-3-1 / PSG 4-2-3-1(SofaScore 표기)\n> FotMob matchId `6106282` · WhoScored matchId `2029161`(scope=full · 1,593건 · `reports/match-watch/data/2026-12-08-avl-ws-2029161.json`) · 게임 버전 FC27(`core.game_version.live_on`) · 감독 우나이 에메리 / 루이스 엔리케\n> matches #140 · 리포트 #76(draft) · 관전 메모 `reports/match-watch/notes/2026-12-08-avl-psg-user-live.md`(H1~H5)\n\n## 0. 한눈에\n\n- **이 경기를 한 문장으로**: 전반엔 깊고 좁은 4-4-2로 PSG를 슈팅 6개·xG 0.34·유효 슈팅 0으로 묶고 11초 역습 한 방(고레츠카)으로 앞섰지만, 후반 PSG가 오른쪽(하키미)과 교체 공격수로 기회를 늘렸고 88′ **짧게 돌린 프리킥 → 비티냐 크로스 → 파초 헤더** 한 번에 승점 2를 잃었다.\n- **결정적 장면 3개**\n  1. **34:46~34:57 — 11초 역습 골**: 카마라 자기 진영 태클 → 고레츠카 회수·운반(약 30m) → 만잠비 왼쪽 → 고레츠카 박스 중앙 침투·마무리(xG 0.48).\n  2. **73:50 — 음바예 빅찬스 선방**: 사포노프가 막은 6개 중 가장 큰 기회(빌라 유효 슈팅 7 · 유효 슈팅 xG(xGOT) 1.47 → 1골 · 사포노프 막은 골 +0.47).\n  3. **87:18~88:00 — 동점 사슬**: 헤밍스 왼쪽 터치 실수 → PSG 회수 → 토레스 파울 → 비티냐 짧은 FK → 하키미·은장투 → 비티냐 크로스 → 파초 헤더(빌라 공중 경합 이벤트 0).\n- **게임 구현 결론 한 줄**: 이 경기 전용 설정은 **Counter / Balanced / 라인 52 · 비보유 4-4-2(맥긴이 잭슨 옆)** — 규칙과 같다(RULE). 시즌 정본은 그대로 두고(**추가 관찰**), 고레츠카 LDM 박스크래셔(무결정 Δ0.045)·리드 막판 세트피스 수비는 사용자 판단 대기로 넘긴다.\n\n## 1. 두 감독의 의도 — 계획\n\n| | 빌라 (에메리) | PSG (루이스 엔리케) |\n|---|---|---|\n| 사전 회견에서 밝힌 것 | 선발은 숨겼고 음바예만 열어 둠 — 「Tomorrow is a very good opportunity as well for him – starting 11, or being [an] impact.」(내일은 그에게도 아주 좋은 기회다 — 선발이든, 교체로 흐름을 바꾸든) · PSG 진단 「tomorrow they will push so much for the win」(내일 그들은 승리를 위해 강하게 밀어붙일 것) | 엔리케는 직답 대신 다재다능을 강조 — 「quand tu as une équipe comme nous, avec des joueurs versatiles, je peux utiliser les mêmes joueurs dans différentes positions.」(우리처럼 다재다능한 선수들이 있으면 같은 선수를 다른 위치에 쓸 수 있다) · 빌라 진단 「Il y a toujours une surprise, un détail.」(늘 하나의 기습, 하나의 디테일이 있다) |\n| 선발·형태로 드러난 계획 | 팰리스전에서 네 자리 변경 — **카마라 복귀(RDM) · 하우드-벨리스 3선 → RB(캐시 벤치) · 고메스 → 고레츠카 · 부엔디아 자리에 음바예**. 잭슨·맥긴·만잠비는 그대로. 공을 내주고(점유 37%) 4-4-2 블록 → 역습 | 자이르-에메리를 **왼쪽 풀백**으로 두고 보유 시 안으로 좁혀 3백(파초·자바르니와) · 누누 멘데스는 풀백이 아니라 **왼쪽 윙** · 네베스는 오른쪽 측면으로 치우치고 마율루가 중앙 자유 · 뎀벨레 가짜 9번(Foot Mercato·Madeinfoot 배치 서술) |\n| 상대를 어떻게 공략하려 했나 | 깊게 막고(15–35′ 수비 액션 평균 높이(def_x) 25~27) 회수 즉시 측면·전방으로(GK 롱패스 비중 0–15′ 70%) | 점유 63% · 패스 590 · 자기 진영 패스 성공 95%(15–30′)로 빌라를 끌어내고 오른쪽(하키미 xG 0.50)으로 마무리 |\n| 예고 ↔ 실제 | 음바예 「선발이든 교체든」 → **선발(일치)** · 밍스 출전 불투명 보도 → 벤치·미출전 · 고레츠카·카마라는 예고 없음 | 위치 변환 예고 → **일치**(자이르-에메리 LB · 멘데스 LW · 마율루 중앙 자유 · 뎀벨레 가짜 9번). 프랑스 언론 예고(4-3-3 · 마르키뉴스 · 마율루 9번)와는 세 곳 불일치(자바르니 선발 · 마율루 미드 · 멘데스 LW) |\n\n**팰리스전 H9(교체 원인 = 스코어 vs PSG 로테이션) 대조** — 팰리스전에 일찍 빠진 다섯 명의 이 경기 선발 여부:\n\n| 선수 | 팰리스전(12-05) | PSG전(12-08) | 읽기 |\n|---|---|---|---|\n| 잭슨 | 60′ 아웃 | **선발 90분** | 로테이션 보호였다면 선발 = 맞음, 스코어 교체였어도 = 맞음 → 중립 |\n| 만잠비 | 선발 | **선발 73분**(도움) | 중립 |\n| 맥긴 | 78′ 아웃 | **선발 73분** | 중립 |\n| 고메스 | 60′ 아웃 | **벤치 → 79′ 교체 11분** | 고레츠카에게 자리를 줬다 — 로테이션·상대 맞춤 쪽 |\n| 캐시 | 선발 | **벤치 미출전** | 하우드-벨리스 RB 선발 — 상대 맞춤 쪽 |\n\n⇒ 팰리스전 H9는 **부분 유지**: 공격진 교체(잭슨·맥긴)는 PSG전 선발로 돌아왔으니 「체력 보호 로테이션」만으로 설명되지 않고 스코어 교정 쪽이 여전히 우세하다. 다만 고메스·캐시 두 자리는 PSG전에서 실제로 다른 선수가 섰다 — 상대 맞춤 선발 변화가 섞였다(D3 행으로 남긴다).\n\n## 2. 두 팀의 구조 — 무엇을 하는 팀이었나\n\n| 국면 | 빌라 | PSG | 맞물림 — 누가 이겼나 |\n|---|---|---|---|\n| 점유·빌드업 | 짧게 시작하다 막히면 스즈키 롱킥(GK 롱패스 비중 0–15′ 70% · 79′ 뒤 100%). 하우드-벨리스는 오른쪽에 넓게 남는 RB(팰리스전 RDM 아님). 잭슨이 내려와(평균 높이 58.9 — 2선보다 낮다) 받고 만잠비가 안으로 좁힌다 | 자이르-에메리가 안으로 들어와 3백 · 비티냐(패스 95/106)·네베스(69/72)가 받치고 하키미·멘데스가 폭. 2선 셋(아클리우슈·마율루·뎀벨레)은 안쪽 | **PSG** — 점유 63% · 파이널서드 진입 61 대 44. 그러나 빌라 박스까지는 적게 왔다(박스 터치 21 대 빌라 41) |\n| 비점유·압박 | **4-4-2**: 맥긴이 잭슨 옆으로 올라 두 번째 1선(WS 수비 액션 평균 위치(앞뒤, 좌우 · 0~100 · 좌우 0 = 빌라 오른쪽) 맥긴 (53.4, 45.1) · 잭슨 (51.0, 49.0)). 전반 중반은 깊게(15–35′ 수비 액션 평균 높이(def_x) 25~27 · PPDA 45) · 79′ 뒤 높게(수비 액션 평균 높이(def_x) 55.1 · PPDA 6.83) | 공을 잃으면 바로 압박(PPDA 7.69 — 빌라 12.94보다 강함 · 후반 6.27). 빌라가 롱킥으로 넘기면 자기 진영에서 받음(수비 액션 평균 높이(def_x) 35.5) | **전반 빌라 · 후반 PSG** — 전반 PSG xG 0.34 · 유효 슈팅 0 → 후반 xG 1.38 · 빅찬스 2 |\n| 전환·rest-defense | 회수 즉시 전진 — 득점이 11초 역습 · 빌라 「fast-break」 슈팅 2(골 포함) | PSG 볼 손실 뒤 실책이 슈팅으로 3번(errors led to shot 3 · 빌라 0) · 72′ 하키미 역습 슈팅 2개(xG 0.14 + 0.28) | **반반** — 빌라는 역습 한 방을 넣었고, PSG는 72′ 역습을 못 넣었다 |\n| 세트피스 | 코너 6 · FK 6 → 슈팅 6 · 골 0 · 세트피스 xG 0.10 | 코너 5 · FK 4 → 골 1(88′) · 세트피스 xG 0.32 | **PSG** — 결과를 가른 국면 |\n\n- **형태(보유/비보유)**: 빌라 **4-2-3-1 / 4-4-2** · PSG **3-2-5(자이르-에메리 안쪽) / 4-2-3-1 압박**.\n- **나란히 숫자**(SofaScore · FotMob 같은 응답 · WS 같은 이벤트):\n\n| 지표 | 빌라 | PSG |\n|---|---|---|\n| 점유 | 37% | 63% |\n| xG(오픈플레이 / 세트피스) | 1.82(1.73 / 0.10) | 1.72(1.40 / 0.32) |\n| 슈팅 · 유효 · 빅찬스 | 20 · 7 · 3 | 13 · 1 · 2 |\n| 유효 슈팅 xG(xGOT) | 1.47 | 0.76 |\n| GK 선방 · 막은 골 | 스즈키 0 · −0.24 | 사포노프 6 · +0.47 |\n| 박스 터치 · 파이널서드 진입 | 41 · 44 | 21 · 61 |\n| 수비 액션 평균 높이(def_x) | 42.3 | 35.5 |\n| PPDA(전반 · 후반) | 12.94(17.62 · 9.90) | 7.69(9.21 · 6.27) |\n| 크로스 성공 | 2/14 | 1/12 |\n| 롱볼 성공 | 29/52 | 29/50 |\n| 경합 승률 | 51% | 49% |\n\n## 3. 경기 흐름 — 구간별 이야기\n\n| 구간 | 무슨 일이 있었나 | 빌라 지표 | PSG 지표 |\n|---|---|---|---|\n| 0–15′ | 빌라가 먼저 높게 나갔다 — 0:32 마트센 빅찬스(선방) · 4′ 잭슨 역습 · 10′ 맥긴 선방 | 수비 액션 평균 높이(def_x) 43.1 · PPDA 9.0 · xG 0.23(4) | 수비 액션 평균 높이(def_x) 44.2 · xG 0.09(2) |\n| 15–35′ | PSG가 공을 쥐고(자기 진영 패스 성공 95%) 빌라는 깊은 4-4-2로 내려앉았다. PSG 슈팅은 먼 거리·블록뿐 | 수비 액션 평균 높이(def_x) 26.5 → 25.5 · PPDA 45.0(압박 거의 없음) · xG 0.24 | xG 0.25(4) · 유효 0 |\n| 35′ 골 | 깊은 블록에서 나온 11초 역습(§4) | — | — |\n| 35–46′ | 앞선 빌라가 PSG를 자기 진영에 묶었다 — 44′ 린델뢰프·고레츠카 연속 슈팅 | xG 0.70(4 · 골 0.48 포함) | xG 0 · 자기 진영 패스 53 |\n| 46–61′ | PSG 하프타임 페란 토레스 투입 · 압박 강화(PPDA 3.83). 빌라도 중간 높이(36.4)로 버텼다 | xG 0.24(3) | PPDA 3.83 · xG 0.10 |\n| 61–73′ | 고츠 투입(61′) 뒤 PSG 왼쪽·오른쪽 모두 폭 · 72′ 하키미 역습 연속 슈팅 2 | 수비 액션 평균 높이(def_x) 46.9 · xG 0.24 | xG 0.50(3) |\n| 73–79′ | 양 팀 이중 교체(빌라 헤밍스·부엔디아 · PSG 에르난데스·은장투) | 74′ 음바예 선방 | — |\n| 79–88′ | 고메스·알리송 투입 뒤 빌라는 **내려앉지 않고 더 높게 압박**했다(수비 액션 평균 높이(def_x) 55.1 · PPDA 6.83). 81:49 페란 토레스 빅찬스 빗나감(xG 0.50) | xG 0.03 | xG 0.50(1) |\n| 88′~ | 87:18 헤밍스 터치 실수 → 토레스 파울 → 짧은 FK → 파초 헤더 1-1 | 수비 액션 평균 높이(def_x) 50.7 | 세트피스 xG 0.28 |\n\n- **흐름이 꺾인 순간**: ⑴ 전반 15′ 뒤 PSG가 공을 쥐면서 빌라가 내려앉았지만 PSG는 박스 안 슈팅이 2개뿐이었다(전반 박스 안 슈팅 8 대 2). ⑵ 후반 PSG 교체(46′·61′)로 슈팅 질이 올랐다(후반 xG 1.38 · 빅찬스 2). ⑶ 79′ 이후 빌라는 높이를 올렸다 — 동점은 「내려앉은 블록이 뚫린」 것이 아니라 **볼 손실 → 파울 → 세트피스**였다.\n- SofaScore 모멘텀(`match_momentum` 91점) 제안 경계 10′·21′ — 21–35′이 PSG 우세 묶음(−27.2 · −20.8), 44–48′·54–64′·66–70′·75–81′은 빌라 우세.\n\n## 4. 득점 장면 해설 (빌라)\n\n**35′ 고레츠카 (도움 만잠비) · 1-0 · xG 0.48 · 오른발 · 박스 중앙 · Opta 「FastBreak」**\n\n| 시각 | 이벤트(WS · 빌라 공격 방향 좌표) |\n|---|---|\n| 34:42~34:46 | PSG 네베스 회수 → 하키미 → 아클리우슈 돌파 시도 실패 |\n| 34:46 | **카마라 태클** — 자기 진영 WS 좌표 (32.4, 68.3) |\n| 34:48 | **고레츠카 회수** WS 좌표 (40.6, 69.4) |\n| 34:48→34:51 | 고레츠카 **직접 운반** → WS 좌표 (69.0, 62.0) — 약 28(피치 길이 %) ≈ 30m 전진, 3초 |\n| 34:51 | 고레츠카 → 만잠비 왼쪽 WS 좌표 (72.3, 84.1) |\n| 34:54 | 만잠비 → 박스 중앙 WS 좌표 (88.5, 66.1) — 키패스 · 도움 |\n| 34:55 | 고레츠카 **비티냐를 제치고**(TakeOn 성공 WS 좌표 (89.0, 58.6)) |\n| 34:57 | 고레츠카 슈팅 골 WS 좌표 (90.7, 60.5) — 빅찬스 |\n\n- **왜 들어갔나 — 설계 + 상대 전환 수비 공백**: 빌라 깊은 블록(15–35′ 수비 액션 평균 높이(def_x) 25~27)이 만든 회수 지점에서 3선 미드필더가 공을 끌고 올라갔고, PSG는 하키미·아클리우슈가 공격에 올라가 있던 오른쪽(빌라 왼쪽)이 비어 있었다. 고레츠카는 패스 후 멈추지 않고 박스로 뛰어 들어갔다 — **회수 → 운반 → 침투**가 한 선수 안에서 이어졌다.\n- **관전 메모 H1(「볼을 끌고 올라간 것부터 슛 순간의 침착함까지」) → 일치**: 운반 30m(3초) · 박스 안 터치 직전 1대1 돌파 성공 · 슈팅은 돌파 2초 뒤. 경기 전체로도 SS 실측 운반 9(전진 3 · 전진 거리 68m) · 박스 터치 5 · 평점 8.1(팀 최고). 역할 함의는 §9.\n\n## 5. 실점 장면 해설\n\n**88′ 파초 (도움 비티냐) · 1-1 · 헤더 · 박스 중앙 · xG 0.28 · Opta 「SetPiece」**\n\n| 시각 | 이벤트 |\n|---|---|\n| 87:13 | 부엔디아 회수 WS 좌표 (43.0, 71.2) → 87:14 왼쪽 헤밍스에게 |\n| 87:18 | **헤밍스 볼 터치 실패**(41.9, 95.6 — 왼쪽 터치라인) → PSG 은장투 회수 |\n| 87:21 | **파우 토레스 파울**(빌라 좌표 37.6, 80.8) — PSG 오른쪽 하프라인 근처 FK |\n| 87:50 | 비티냐 **짧은 FK** → 하키미 → 87:55 은장투 컷백 → 비티냐 |\n| 87:57 | 비티냐 **오른쪽 하프스페이스 WS 좌표 (67.2, 18.1)에서 박스 중앙으로 크로스** |\n| 88:00 | 파초 헤더 골 WS 좌표 (92.4, 52.4) — 빌라 공중 경합·클리어 이벤트 0 |\n\n- **PSG가 노린 것**: 바로 차지 않고 짧게 돌려 빌라 수비 라인을 한 번 흔든 뒤(29초 정지 → 7초 재순환) 깊은 위치에서 높은 크로스 — 정지 상태 FK보다 마크가 흩어진다.\n- **어디서 끊겼나**: 끊기지 않았다 — FK 뒤 PSG 5개 패스가 모두 성공했고, 빌라는 크로스를 올린 비티냐를 막지 못했다.\n- **무엇이 빠졌나**: 파초(센터백)에게 붙은 경합이 없다(Opta 이벤트상 그 순간 빌라 Aerial·Clearance 0). 그 직전 교체로 빌라 공중 자원이 바뀌었다(79′ 고레츠카 공중 1/1 · 클리어 3 아웃).\n- **구조인가 개인인가**: 사슬의 첫 고리는 **개인 실수(헤밍스 터치) + 불필요한 파울(토레스)**, 마지막 고리는 **세트피스 재순환 수비(구조)**. 블록 높이 문제는 아니다 — 79–88′ 빌라 수비 액션 평균 높이(def_x) 55.1(경기 최고 구간)·PPDA 6.83이었다.\n- **관전 메모 H4(「또 마지막까지 못 버티고」) → 부분 일치**: 이번 시즌 리드 중 75′ 이후 실점으로 승점을 잃은 경기는 **브렌트퍼드 2-2(79′) · 맨유 4-4(92′·96′) · PSG 1-1(88′)** 3경기다(동점에서 진 노팅엄 1-2(88′)·갈라타사라이 0-1(77′)까지 넣으면 5경기). 「또」는 표본상 실제 경향이다. 다만 원인을 「내려앉음」으로 보면 이 경기는 맞지 않는다 — 실점은 높이 올라선 구간의 **볼 손실 → 세트피스**였다.\n\n## 6. 전술 변화 — 수와 응수\n\n| 분 | 누가 무엇을 바꿨나 | 의도(발언·정황) | 상대의 응수 | 효과(전후 지표) |\n|---|---|---|---|---|\n| 15′~ | 빌라 블록 하강(4-4-2 깊게) | PSG 점유를 받아들임 | PSG 자기 진영 패스 성공 95% | 빌라 수비 액션 평균 높이(def_x) 43.1 → 26.5 · PSG 전반 xG 0.34 · 유효 0 |\n| 46′ | PSG 아클리우슈 → **페란 토레스** 최전방 · 뎀벨레 오른쪽 이동(Foot Mercato) | 엔리케 육성 미확보 | 빌라 그대로 | PSG PPDA 9.21 → 3.83(46–61′) · 후반 xG 1.38 |\n| 61′ | PSG 마율루 → **고츠** 왼쪽 윙 · **멘데스 LB · 자이르-에메리 중원으로 제자리**(Foot Mercato) | 첫 배치(멘데스 LW)의 실패 교정 — 매체 해석 | — | 61–73′ PSG xG 0.50 · 하키미 역습 2슈팅 |\n| 73′ | 빌라 만잠비·맥긴 → **헤밍스·부엔디아** | 체력·리드 유지 | 74′ PSG 멘데스·뎀벨레 → **에르난데스·은장투** | 73–79′ 양 팀 xG 0.10 / 0 |\n| 79′ | 빌라 고레츠카·음바예 → **고메스·알리송** | 리드 지키기보다 압박 유지(높이 상승) | PSG 볼 보유 계속 | 빌라 수비 액션 평균 높이(def_x) 55.1 · PPDA 6.83 · PSG 81′ 빅찬스 · 88′ 세트피스 골 |\n\n## 7. 핵심 맞대결\n\n| 매치업 | 빌라 | PSG | 읽기 |\n|---|---|---|---|\n| 빌라 오른쪽 vs PSG 왼쪽 | 하우드-벨리스: 경합 5승 2패 · 태클 2 · 회수 5 | 누누 멘데스: 경합 7승 5패 · 박스 터치 2 · 키패스 1 | 하우드-벨리스 우세 — PSG 왼쪽은 74′ 교체 |\n| 빌라 왼쪽 vs PSG 오른쪽 | 마트센: 경합 2승 4패 · 가로채기 3 · 볼 손실 12 · 수비 액션 x<25 10/17 | 하키미: 슈팅 3(xG 0.50) · 박스 터치 6 · 경합 7승 7패 | **하키미 우세** — PSG 최대 위협은 오른쪽 |\n| 빌라 3선 vs PSG 2선 | 카마라 태클 5·회수 9 · 고레츠카 1골 | 비티냐 패스 95/106 · 라인 브레이킹 18 · 동점 도움 | 비티냐가 경기를 쥐었고(평점 8.0) 동점도 만들었다 |\n| 음바예 vs 사포노프 | 슈팅 5(xG 0.41) · 빅찬스 1 | 선방 6 · 막은 골 +0.47 | 사포노프 승 — 빌라 2점을 지운 선수 |\n\n## 8. 선수 — 빌라 전원 · PSG 전원\n\n| 빌라 선수 | 위치·실제 역할 | 분/평점·핵심 스탯 | 한 줄 평 | FC 역할/포커스 함의(합산 1위 · Δ) |\n|---|---|---|---|---|\n| 스즈키 | GK · 롱킥 배급 | 90 / 6.5 · 패스 15/28 · 선방 0 | 유효 슈팅 1개가 실점 · 롱킥 비중 높음 | gk_ballplaying/Build-Up(정본 · 대상 밖) |\n| 하우드-벨리스 | RB · 넓게 남는 풀백 | 90 / 7.1 · 패스 30/36 · 경합 5-2 | PSG 왼쪽을 지웠다 | fb_att_wb/Support · Δ0.064 |\n| 린델뢰프 | RCB · 전진 차단 | 90 / 6.8 · 패스 21/24 · 키패스 2 | 높이 유지 · 44′ 슈팅 | cb_bpd/Aggressive · Δ0.090(정본 같음) |\n| 파우 토레스 | LCB · 깊은 커버 | 90 / 7.0 · 태클 3 · 회수 7 | 87′ 파울이 동점 FK | cb_stopper/Balanced · 무결정 Δ0.016 |\n| 마트센 | LB · 깊은 수비 | 90 / 6.5 · 가로채기 3 · 경합 2-4 | 하키미에게 밀렸다 | fb_fullback/Versatile · Δ0.058 |\n| 카마라 | RDM · 홀딩 | 90 / 6.8 · 태클 5 · 회수 9 | 골의 출발 태클 | dm_holding/Roaming · Δ0.051 |\n| 고레츠카 | LDM · 운반+침투 | 79 / 8.1 · 1골 · 운반 9 · 박스 터치 5 | 경기 최고 | dm_boxcrasher/Balanced · 무결정 Δ0.045 |\n| 음바예 | RM · 폭 윙어 | 79 / 7.4 · 슈팅 5 · 키패스 4 · 박스 터치 11 | 가장 위협적 · 마무리 없음 | wm_winger/Attack · 무결정 Δ0.006(정본 같음) |\n| 맥긴 | CAM · 비보유 2번째 1선 | 73 / 7.3 · 슈팅 2 · 크로스 1/5 | 4-4-2의 앞줄 | cam_halfwinger/Balanced · Δ0.158 |\n| 만잠비 | LM · 안쪽 윙어 | 73 / 7.6 · 1도움 · 키패스 4 · 드리블 3/8 | 좁혀서 연결 | wm_insidefwd/Attack · 무결정 Δ0.046 |\n| 잭슨 | ST · 내려와 받는 9번 | 90 / 7.3 · 슈팅 4 · 경합 3-6 | 연결은 했고 마무리는 없었다 | st_false9/Build-Up · Δ0.085 |\n| 부엔디아 | CAM(73′) | 17 / 6.5 · 태클 3 · 파울 3 | 87′ 사슬의 첫 패스 | 커널 단독 cam_halfwinger/Roaming |\n| 헤밍스 | LM(73′) | 17 / 6.5 · 공중 2/2 | 87′ 터치 실수 | 히트맵 9점 — 그리드 무효 |\n| 주앙 고메스 | LDM(79′) | 11 / 6.4 | 짧은 출전 | 히트맵 12점 — 무효 |\n| 알리송 | RM(79′) | 11 / 6.7 · 드리블 1/1 | 짧은 출전 | 히트맵 11점 — 무효 |\n\n| PSG 선수 | 위치·실제 역할 | 분/평점·핵심 스탯 | 한 줄 평(빌라에 무엇을 했나) |\n|---|---|---|---|\n| 사포노프 | GK | 90 / 7.6 · 선방 6 · 막은 골 +0.47 | 빌라 승리를 막은 선수 |\n| 하키미 | RB → 높은 오른쪽 폭 | 90 / 7.1 · 슈팅 3(xG 0.50) · 박스 터치 6 | PSG 최대 위협 · 72′ 역습 2슈팅 |\n| 자바르니 | RCB | 90 / 7.5 · 클리어 12 · 공중 4/6 | 빌라 롱볼을 받아냈다 |\n| 파초 | LCB | 90 / 8.2 · 88′ 동점 헤더 · 태클 4 · 60′ 경고 | 경기 최고 평점 |\n| 자이르-에메리 | LB → 보유 시 안쪽 3번째 CB | 90 / 7.0 · 패스 52/56 · 키패스 2 · 수비 액션 8 | 3백 빌드업의 왼쪽 |\n| 주앙 네베스 | CM(오른쪽) | 90 / 6.9 · 패스 69/72 · 라인 브레이킹 14 | 34:42 회수 직후 공격 전환 중 골을 내준 쪽 |\n| 비티냐 | CM | 90 / 8.0 · 패스 95/106 · 라인 브레이킹 18 · 동점 도움 · 90+4′ 경고 | 경기를 쥔 선수 · 35′ 고레츠카 돌파를 막지 못함 |\n| 아클리우슈 | 2선 오른쪽 | 45 / 6.3 · 슈팅 1(34′ xG 0.14) | 하프타임 교체 |\n| 마율루 | 2선 중앙 | 61 / 6.0 · 경합 1-6 | 빌라 3선에 막혔다 |\n| 누누 멘데스 | 2선 왼쪽(SofaScore M) | 74 / 6.9 · 경합 7-5 · 수비 액션 6 | 하우드-벨리스와 비김 |\n| 뎀벨레 | 최전방(왼쪽 → 후반 오른쪽) | 74 / 6.7 · 키패스 3 · 박스 터치 6 | 기회 창출 3 · 슈팅 질은 낮음(xG 0.14) |\n| 페란 토레스 | ST(46′) | 45 / 5.9 · 81′ 빅찬스 빗나감(xG 0.50) | 경기 최대 기회를 놓쳤다 |\n| 고츠 | LW(61′) | 29 / 6.7 · 드리블 1/2 | 왼쪽 폭 |\n| 뤼카 에르난데스 | LB(74′) | 16 / 6.9 · 패스 8/8 | — |\n| 은장투 | RW(74′) | 16 / 7.0 · xA 0.44 · 87:20 회수 | 동점 사슬의 회수와 컷백 |\n\n## 9. 게임 구현 결론 — 어떻게 · 왜\n\n- **판정: 추가 관찰**(경기 전용 프리셋 기록 · 시즌 정본 변경 없음).\n- **어떻게(경기 전용 `match_game_setups` · MATCH ONLY)**: 4-2-3-1 Wide · **Counter / Balanced / 라인 52** · 보유 4-2-3-1 · 비보유 4-4-2. 선발 11 역할·포커스:\n\n| 자리 | 선수 | 경기 전용 | 2위(Δ) | 시즌 정본 |\n|---|---|---|---|---|\n| GK | 스즈키 | gk_ballplaying/Build-Up | — | 같음 |\n| RB | 하우드-벨리스 | fb_att_wb/Support | fb_wingback/Support(0.064) | fb_wingback/Balanced |\n| RCB | 린델뢰프 | cb_bpd/Aggressive | cb_bpd/Build-Up(0.090) | 같음 |\n| LCB | 파우 토레스 | cb_stopper/Balanced | cb_stopper/Aggressive(**무결정 0.016**) | cb_bpd/Build-Up |\n| LB | 마트센 | fb_fullback/Versatile | fb_fullback/Balanced(0.058) | fb_att_wb/Support |\n| RDM | 카마라 | dm_holding/Roaming | dm_dlp/Roaming(0.051) | dm_holding/Defend |\n| LDM | 고레츠카 | dm_boxcrasher/Balanced | dm_holding/Ball-Winning(**무결정 0.045**) | dm_dlp/Roaming |\n| RM | 음바예 | wm_winger/Attack | wm_winger/Balanced(**무결정 0.006**) | 같음 |\n| CAM | 맥긴 | cam_halfwinger/Balanced | cam_classic10/Versatile(0.158) | cam_playmaker/Roaming |\n| LM | 만잠비 | wm_insidefwd/Attack | wm_insidefwd/Balanced(**무결정 0.046**) | wm_insidefwd/Balanced |\n| ST | 잭슨 | st_false9/Build-Up | st_false9/Attack(0.085) | st_advanced/Support |\n\n- **왜** — 앞 절과 잇기:\n  - **Counter** ← §2·§4: 점유 37% · 롱볼 15.4% · 득점이 11초 역습. `core.team_settings.suggest` 규칙과 같다(RULE · 등급 C — 우리 매핑 규칙의 통제 실측).\n  - **라인 52(Balanced)** ← §3: 전반 깊은 블록(수비 액션 평균 높이(def_x) 25~27)과 79′ 뒤 높은 압박(55.1)이 섞여 평균 42.3 — 한 경기 안에서 두 높이를 썼으므로 중간값. 「이 슬라이더가 블록을 어떻게 움직이나」는 `game_system_changes` FC27 근거 범위 밖이라 **등급 D**로만 적는다.\n  - **비보유 4-4-2(맥긴 1선)** ← §2 H2: 맥긴·잭슨 수비 액션 평균 높이가 같다(53.4 · 51.0). FC27에서 4-2-3-1 CAM이 비보유 시 1선으로 올라가는지는 역할 설정(cam_halfwinger 등)과 팀 비보유 형태 지시에 달려 있고 EA 1차 근거는 확인하지 못했다(**등급 D** — 사용자 판단 대기).\n  - **고레츠카 dm_boxcrasher** ← §4 H1: 회수 → 운반 → 침투. 다만 무결정 Δ0.045 · 단일 경기라 정본 변경 근거가 아니다.\n  - **세트피스 수비** ← §5: 88′ 실점은 블록 높이가 아니라 재순환 FK 크로스 — 게임 설정으로 옮길 수 있는 축(세트피스 마크 지정)은 이 프로젝트 정본 밖이라 기록만 한다.\n- **시즌 정본을 바꾸나**: 아니다 — 단일 경기 · 무결정 Δ 4자리(LCB·LDM·RM·LM).\n- **다음 경기에서 다시 볼 것**: 하우드-벨리스 RB 선발 지속 여부(쟁점 #86 RDM 대체 서열과 별개) · 고레츠카 LDM 박스크래셔 경향(2경기째인지) · 리드 중 75′ 뒤 세트피스 실점 · 비보유 4-4-2 간격(H2 지표를 같은 정의로).\n\n## 관전 메모 가설 판정 (H1~H5)\n\n| # | 가설 | 실측 | 판정 |\n|---|---|---|---|\n| H1 | 고레츠카 첫 골 — 운반부터 슈팅 침착함까지 · 베테랑 선발 근거 | §4 — 34:48 회수 → 3초 30m 운반 → 만잠비 → 비티냐 제치고 2초 뒤 마무리 · xG 0.48 · 평점 8.1 · 합산 1위 dm_boxcrasher(무결정 Δ0.045) | **일치** — 기용 의도 발언은 회견 확인 대기 |\n| H2 | 비보유 4-4-2 컴팩트 블록 복귀 · 최근 PL 경기는 간격이 벌어졌다 | 수비 액션 평균 높이 라인 간격(미드 − 수비, 선발 · 4건+): **PSG 9.6** · 팰리스 7.9 · 에버턴 18.4 · 입스위치 10.1 · 갈라타사라이 15.7 / 팀 세로 길이(1선 − 수비): PSG 19.8 · 팰리스 5.8 · 에버턴 18.0 · 입스위치 17.7. 4-4-2 두 줄은 확인(맥긴·잭슨 1선). PSG 전반 xG 0.34 · 박스 안 슈팅 2 | **부분** — 4-4-2·전반 봉쇄는 맞다. 「최근 PL보다 좁다」는 에버턴 대비만 뚜렷하고 팰리스·입스위치와는 비슷 · 후반엔 PSG xG 1.38 |\n| H3 | 측면 미드필더 하강 → 5~6명 한 줄 수비 | 수비 액션 중 x<25 비율: 음바예 2/12 · 만잠비 2/10 · 헤밍스 1/4(교체) — 측면 미드필더 수비 액션 평균 높이 50~54(하프라인 근처). 깊은 쪽은 마트센 10/17 · 토레스 8/15 · 카마라 7/22 | **불일치(이벤트 기준)** — 수비 액션 좌표로는 측면 미드필더 하강이 보이지 않는다. 오프더볼 위치는 이벤트에 안 잡히므로 영상(D+1~D+3) 장면 확인 대기 |\n| H4 | 최종 1-1 · 리드 막판 실점 반복 | §5 — 이번 시즌 리드 중 75′ 뒤 실점으로 승점 잃은 경기 3(브렌트퍼드·맨유·PSG) · 이 경기 실점은 높은 구간(수비 액션 평균 높이(def_x) 55.1)의 볼 손실 → 세트피스 | **부분** — 반복은 맞고, 「못 버티고 내려앉았다」는 이 경기 실측과 다르다 |\n| H5 | 경기 후 인터뷰 전수 | §1a·§D+1 — 수집 시각이 종료 1시간 뒤라 회견 전문은 13:30 회차·D+2로 | **대기** |\n\n## 1a. 경기 전·후 회견\n\n### 경기 전 회견\n\n**에메리 (2026-12-07 · 보디무어 히스 · 빌라 공식 전사 직접 열람)**\n- ⑴ 선발·로테이션 예고 — 선발 11명은 밝히지 않았다. 단서는 음바예뿐: 「So, I think he's close to playing. Of course, he's playing, not in the starting 11 so much, but he is close to playing and to add for him more minutes.」(이제 뛸 때가 가까워졌다. 지금도 뛰지만 선발은 많지 않다. 출전 시간을 더 줄 때가 됐다) · 「He has huge speed, and he can play in both sides – right side, left side.」(속도가 엄청나고 오른쪽·왼쪽 다 뛸 수 있다) → **실제 오른쪽 선발 79분(일치)**.\n- ⑵ 부상·복귀 — 회견 전사에는 부상 언급이 없다. 언론 정리(The False 9 · 12-08)의 밍스 햄스트링 「출전 불투명」 → 실제 벤치·미출전.\n- ⑶ PSG 분석 — 전술 구체 언급은 없고 동기 진단: 「The last two years with a new way in European competitions, [PSG] weren't qualifying for the top eight … tomorrow they will push so much for the win」(새 방식의 지난 2년 PSG는 8위 안에 못 들었다 … 내일 그들은 승리를 위해 강하게 밀어붙일 것) · 「This year, it's more difficult to surprise some teams like PSG」(올해는 PSG 같은 팀을 놀라게 하기가 더 어렵다). ⇒ 실제 PSG는 점유 63%·PPDA 7.69로 밀어붙였다(예고 일치).\n- ⑷ 팰리스전 진단 — 이 회견에는 없다(같은 주 Tanswell 분석 기사 「팰리스전 에메리의 가라앉은 반응」은 유료 · 소개문만).\n- 경기 직전 TNT(BBC 라이브 19:27 GMT 게재): 「I want to try to compete in the gameplan that we have」(우리가 준비한 게임 플랜 안에서 경쟁하고 싶다) · 카마라 복귀에 「Every player must be ready to play, to compete, to follow the gameplan.」(모든 선수가 뛰고 싸우고 게임 플랜을 따를 준비가 돼 있어야 한다).\n\n**루이스 엔리케 (2026-12-07 18:00 CET · 빌라 파크 · 스페인어 답변의 프랑스어 통역 전사 — CulturePSG 전문 직접 열람 · 스페인어 원 육성은 PSG 공식 영상 `oDhutI2PWGY`)**\n- ⑴ 선발 예고 — 「누누 멘데스 윙어?」 질문에 직답 회피: 「Ce que je peux dire, c'est qu'avec une équipe comme la nôtre, tu peux voir beaucoup de joueurs jouant à différentes positions. La performance est la même, ou presque.」(우리 같은 팀에서는 많은 선수가 여러 위치에서 뛰는 걸 볼 수 있다. 경기력은 같거나 거의 같다) · 「je parle de Warren, de Senny, des joueurs qui peuvent jouer milieu, attaquant, latéral... Vitinha aussi」(워렌, 세니처럼 미드필더·공격수·풀백을 다 볼 수 있는 선수들을 말하는 것이다 … 비티냐도) → **실제 이름을 든 자이르-에메리·마율루가 위치 변환 대상(일치)**.\n- ⑵ 결장 — 크바라츠헬리아·두에 부재(「Peu importe les joueurs que tu as à disposition, c'est difficile de jouer à Villa Park en Angleterre.」(가용 선수가 누구든 빌라 파크에서 뛰는 건 어렵다)).\n- ⑶ 빌라 분석 — 「C'est très difficile de jouer contre son équipe. Quand tu l'affrontes, tu dois être concentré sur le match pendant 90 minutes. Il y a toujours une surprise, un détail.」(그의 팀을 상대하기는 매우 어렵다. 90분 내내 집중해야 한다. 늘 하나의 기습, 하나의 디테일이 있다) · 음바예 「Il a la qualité physique et la mentalité pour jouer.」(뛸 신체 능력과 멘털이 있다).\n- ⑷ 태도 — 「On continue sur la même idée en voulant jouer de la même manière à tout moment du match, à n'importe quel résultat du match.」(스코어가 어떻든 모든 순간 같은 방식으로 뛰겠다) · 「Cette année, on pense que si on gagne demain, ce sera presque obtenu.」(올해는 내일 이기면 8위 안은 거의 확보라고 본다).\n- 누누 멘데스(같은 자리): 「Il va falloir qu'on rentre bien dans le match, qu'on marque tôt et qu'on essaie de contrôler le match avec le ballon.」(경기에 잘 들어가 일찍 득점하고 공으로 경기를 통제해야 한다) → 실제는 전반 유효 슈팅 0 · 35′ 실점(불일치).\n- 프랑스 언론 예고(ViPSG 정리 · L'Équipe·Le Parisien 4-3-3 · 마르키뉴스 · 마율루 9번) ↔ 실제 — 세 곳 불일치(자바르니 선발 · 마율루 미드 자유 · 멘데스 LW).\n\n### 경기 후 회견\n\n**에메리 — 수집 시각(종료 약 1시간 뒤) 기준 미발행** — 빌라 공식 뉴스 · BBC 리포트(「More to follow」) · Sky 라이브에 없음. 13:30 회차·D+2가 전문을 받는다(H5).\n\n**고레츠카 (TNT 플래시 · Sky 라이브 21:55 GMT 게재 · 직접 열람)**\n- 「If you concede that late, it doesn't feel great. We were the better team today to be honest.」(그렇게 늦게 실점하면 기분이 좋을 리 없다. 솔직히 오늘은 우리가 더 나은 팀이었다) — H4\n- 「We knew we had to be really good today in the duels and we did.」(오늘 경합에서 정말 잘해야 한다는 걸 알았고, 그렇게 했다) — 실측 경합 승률 51% 대 49%\n- 「I think it can show us that we are capable of playing with teams at the highest level… This is another step.」(최고 수준의 팀들과도 겨룰 수 있다는 걸 보여준다 … 또 한 걸음이다)\n\n**루이스 엔리케 — 수집 시각 기준 미발행**(프랑스어·스페인어·영어·포르투갈어 색인 모두 종료 직후에서 끊김). 경기 중 모습은 매체 관찰뿐 — Foot Mercato 「Sur son banc de touche, Luis Enrique fulminait. Agacé par les innombrables erreurs techniques de joueurs tels que Mayulu ou Akliouche, l'Espagnol n'a cessé de donner de la voix.」(벤치의 엔리케는 격노했다. 마율루·아클리우슈 같은 선수들의 수많은 기술 실수에 짜증 나 쉬지 않고 소리쳤다).\n\n**하키미 (Canal+ · 경기 직후 · Foot Mercato 22:03 UTC 직접 열람) — PSG 쪽 유일한 사후 육성**\n- 「Je ne sais pas si c'est mérité ou non, mais on s'est battus jusqu'à la fin. (…) c'est un stade et un adversaire difficiles, ils nous ont mis en difficulté.」(마땅한 결과인지는 모르겠지만 끝까지 싸웠다 … 어려운 경기장, 어려운 상대였고 그들이 우리를 곤경에 빠뜨렸다)\n- 깜짝 배치 질문에: 「Je sais que le coach a beaucoup d'idées dans la tête. Nous, on doit être derrière lui.」(감독 머릿속에 아이디어가 많다는 걸 안다. 우리는 그를 따라야 한다)\n- 파초(스페인어 · 에콰도르)·비티냐(포르투갈어)·사포노프(러시아어) 사후 인용 0건 — 사실 보도만.\n\n**프랑스 매체 — 빌라를 어떻게 봤나(구체 행동만)**\n- Foot Mercato 리포트(Matthieu Margueritte · 21:51 UTC): 멘데스 윙 실패 원인 「surtout face à un adversaire pressant constamment et l'obligeant à jouer dos au jeu」(계속 압박하며 그를 등지고 플레이하게 만든 상대 앞에서) · 「Comme en 2025, les Parisiens ont été bousculés dans l'intensité et battus sur quasiment chaque duel.」(2025년처럼 강도에서 밀렸고 거의 모든 경합에서 졌다 — ⚠️ 실측 경합 승률은 49% 대 51%로 「거의 모든」은 과장) · 「le duo Mbaye-Jackson faisait vivre un calvaire aux défenseurs parisiens」(음바예-잭슨 듀오가 PSG 수비수들을 괴롭혔다) · 파우 토레스 「a parfaitement compris comment neutraliser les appels de Dembélé」(뎀벨레의 침투를 무력화하는 법을 완벽히 이해했다).\n- 교체 해석(엔리케 육성 아님 · Foot Mercato): 46′ 페란 토레스 최전방 · 뎀벨레 오른쪽 이동 / 61′ 고츠 투입으로 「Nuno Mendes à celui de latéral gauche et Zaïre-Emery au milieu」(멘데스는 LB, 자이르-에메리는 중원으로 — 제자리) / 74′ 은장투 오른쪽 · 에르난데스 LB. ⇒ §6 수와 응수에 반영.\n- ViPSG: 「À la 78e minute, Paris comptabilisait onze tirs, dont aucun cadré.」(78분까지 슈팅 11개, 유효 0) · 동점 「Sur un coup franc joué à deux, Vitinha a déposé le ballon sur la tête de Willian Pacho」(두 명이 짧게 처리한 프리킥에서 비티냐가 파초 머리에 올렸다) — WS 87:50~88:00 사슬과 일치.\n- 평점(PSG 기준): 사포노프 전 매체 1위(Foot Mercato 7.5 · ParisFans 8 · ViPSG 8) · 최하 아클리우슈(2~3) · ParisFans 엔리케 2점 「Ses choix n'ont absolument pas été payants.」(그의 선택은 전혀 통하지 않았다) · ParisFans 멘데스 「La tentative comme ailier est pour le moment un grand échec.」(윙어 실험은 현재로선 큰 실패다). L'Équipe 평점·Le Parisien·So Foot·RMC 분석은 미확보.\n\n**Jacob Tanswell (The Athletic · X 비로그인 직접 열람 + Bluesky 공개 API)**\n- 동점 직후: 「No idea why nearly all Villa's players just charged forward there from kick off. Kamara had to take a smart yellow to stop a PSG counter.」(킥오프 직후 왜 빌라 선수 거의 전원이 앞으로 돌진했는지 모르겠다. 카마라가 PSG 역습을 끊으려 영리한 경고를 받아야 했다) — 90′ 카마라 경고의 맥락 · H4(실점 뒤 구조 붕괴)\n- 종료 총평: 「Should have punished PSG when they continued to create chances in the second half, but failing to do so meant they were always vulnerable to conceding, especially with the recent record of defending crosses.」(후반에 PSG가 계속 기회를 만들 때 응징했어야 했다. 그러지 못해 늘 실점 위험을 안고 있었다 — 특히 최근의 크로스 수비 기록을 생각하면) — §5와 같은 진단(크로스 수비) · 「PSG's goal was largely a surprise, given a lot of their firepower had gone off but also a credit to how comfortable Villa were.」(PSG 골은 대체로 뜻밖이었다 — 화력 상당수가 빠진 뒤였고, 그만큼 빌라가 편했다는 뜻)\n- 경기 전(12-08): 하우드-벨리스 — 「Emery mentioned to staff he admired comfortable Harwood-Bellis was on the ball.」(에메리는 하우드-벨리스가 공을 편하게 다루는 점을 칭찬했다고 스태프에게 말했다) · 기사 「Why Taylor Harwood-Bellis is playing in midfield」(유료 · 소개문만).\n\n**선수 모국어권 매체(불변규칙 10)**\n- 독일어(고레츠카) — Sport1(12-08 22:01): 골 서술 「자기 진영에서 몰고 나와 → 만잠비와 원투 → 비티냐를 미끄러뜨리고 오른발」(영국 매체 반응의 독일어 재번역 기사 — 원 발언 원문은 BBC 5 Live 「The way Leon Goretzka drives forward is fantastic… the finish is striker-esque.」(고레츠카가 전진하는 방식이 환상적이다 … 마무리는 스트라이커 같았다)) · Eurosport.de 티커 79′ 「Der Villa Park - inklusive Prince William - erhebt sich und verabschiedet Goretzka mit Standing Ovations.」(윌리엄 왕세자를 포함한 빌라 파크 전체가 일어나 기립박수로 고레츠카를 보냈다) · 같은 티커 79′ 「PSG hat merklich das Risiko erhöht und den Gastgebern bieten sich damit viele Räume.」(PSG가 눈에 띄게 위험을 높였고 홈팀에 공간이 많이 생겼다). kicker는 403(검색 요약만).\n- 스위스(만잠비) — nau.ch 「Leon Goretzka spielt einen Doppelpass mit Nati-Star Johan Manzambi」(고레츠카가 대표팀 스타 만잠비와 원투 패스를 주고받는다) — WS 34:51→34:54 사슬과 일치.\n- 일본어(스즈키) — 게키사카(12-09 06:52) 「29分にも彩艶のキックから最前線のジャクソン、エムバイェがスタート。」(29분에도 스즈키의 킥에서 최전방 잭슨·음바예가 뛰어나갔다) · 제목 「パリSGは終了間際の初枠内シュート弾で勝ち点1奪取」(PSG는 종료 직전 첫 유효 슈팅 골로 승점 1) — 실측 PSG 유효 슈팅 1과 일치. 풋볼채널 「鈴木が得意のロングフィードで攻撃の起点となった。」(스즈키가 장기인 롱 피드로 공격의 출발점이 됐다) — GK 롱패스 비중과 같은 방향.\n- 세네갈·프랑스어(음바예·잭슨) · 스웨덴어(린델뢰프) · 네덜란드어(마트센) · 스페인어(파우 토레스 · 에메리 사후) — 경기 후 기사 없음 또는 검색 도구 차단(§10).\n\n**경기 중 장면 보강(BBC·Sky 라이브 · 직접 열람)**: 84′ 고메스 스루패스 → 잭슨 골 **오프사이드 취소**(Sky: 3경기 연속 세 번째) · 84′ 헤밍스 헤더가 페란 토레스 팔에 맞았다는 핸드볼 어필 불인정 · 65′ 맥긴 경고 = 이번 대회 3장째 → **다음 UCL 도르트문트전 출장정지**(BBC Ian Dennis).\n\n## 10. 근거·출처·한계\n\n- **SofaScore** `/api/v1/event/16938850` · `/incidents` · `/lineups` · `/statistics` · `/shotmap`(33) · `/graph`(91) · `/average-positions` · `/managers` — Playwright 헤드리스 same-origin fetch(2026-12-09 06:5x KST · 종료 약 1시간 뒤).\n- **FotMob** matchDetails `6106282` — 선수 15명 경기 스탯 · xG 4종 · 하프별 점유·xG(페이지 안 fetch 200). ⚠️ 같은 회차 `collect_fotmob_players.py`(§0-1 선수 상태)는 playerData 401이 다수(AVL 28명 중 24명 · CHE·LIV·ATM 전원) — 적재 AVL 시즌 +32 · 상태 +8만.\n- **WhoScored** matchCentreData `2029161`(Opta · 1,593건 · scope=full) — PPDA·수비 액션 평균 높이(def_x)·국면 그리드 15명·구간 지표 81행·세트피스 21행.\n- **DB에 추가한 행**: matches #140 · player_matches 15 · match_opp_players 15 · team_match_stats 1 · match_events 14 · match_shots 33 · match_period_stats 2 · match_phase_metrics 81 · match_set_pieces 21 · match_momentum 91 · match_reports #76 · match_player_reports 15 · match_game_setups 1 · match_player_prescriptions 15.\n- **한계**: ⑴ 종료 1시간 뒤 스냅샷 — Opta·SofaScore 사후 개정 가능(D+N 재수집 시 「수치 정정」으로). ⑵ 라인 간격·측면 하강은 **수비 액션 좌표**로만 잰 근사 — 오프더볼 위치(트래킹)는 공개 자료에 없다. ⑶ 팬 채널 경기 후 영상은 수집 시각에 0편(1874 경기 후 라이브 23:30 UTC 예약 1편) — 13:30 회차·D+2로.\n- **영상 — 빌라 필수 3채널**(UTV @UTVFANCHANNEL · The Villans @TheViIIans · 1874 @The1874Podcast): 2026-12-08 이후 업로드 **0편**(수집 시각 종료 약 10~60분 뒤) · 1874 「MATCH REACTION: Aston Villa v PSG」(`14iZWLN0kIY`) 23:30 UTC 예약 라이브 1편 — 전사는 13:30 회차. 경기 전 프리뷰 3편(UTV `ZP-Iw8e7zcg` · The Villans `G6FlC1HYRfs` · 1874 `oZo9RAr86n0`)은 이미 전사·색인됨(12-07 채널 스윕).\n- **영상 — PSG 필수 3채널(고른 이유)**: ⑴ **L' immigré parisien**(PSG 팬 · 구독 279만 · 경기마다 라이브 해설 + 「제목(스코어)」 리액션) ⑵ **PARIS CENTRAL - PSG**(PSG 팬 · 4.08만 · 예상 → 라이브 해설 → 라이브 디브리프 사이클 고정) ⑶ **LE COACH**(프랑스어 전술 분석 · 11.5만 · PSG 빅매치 분석 최다 — 마지막 업로드 11-16 · 대안 Julien Momont·Kick Off FR은 장기 공백으로 탈락 · 예비 PSGfanTV). 12-08 이후 업로드: L' immigré parisien `VU89DZqItXw`(아스널-레알 예정 라이브 — 이 경기 무관) · 빌라-PSG 라이브 해설 `q9aOudrF6pA`(게시 12-07 · 방송 12-08 · 3:05:38) / PARIS CENTRAL `7HuhxMjN3AM`(이적 잡담 · 1:01:16) · `d5OklkjqXX0`(빌라-PSG 라이브 해설 · 3:03:16) · `oAHYqOmSnLI`(빌라-PSG 라이브 디브리프 · 수집 시각 방송 중) / LE COACH 0편. ⇒ **전사·요약·match_videos side='o' 적재는 13:30 회차**(라이브 자동 자막은 방송 종료 몇 시간 뒤 생성).\n- **회견·기사(빌라)**: avfc.co.uk 사전 회견 전사(12-07) https://www.avfc.co.uk/news/2026/december/07/prematch-emery-looks-ahead-to-european-encounter/ · BBC 라이브 https://www.bbc.com/sport/football/live/c6rmgld78ykrt · Sky 라이브(고레츠카 TNT) · Tanswell X https://x.com/J_Tanswell/status/2130419938082893928 + Bluesky jacobtanswell.bsky.social · The False 9(12-08) · Sport1(독일어) · Eurosport.de · nau.ch·bluewin(스위스) · 게키사카·풋볼채널(일본어).\n- **회견·기사(PSG)**: CulturePSG 엔리케 회견 전문 https://www.culturepsg.com/news/match/digne-godts-le-top-8-villa-park-etc-la-conf-complete-de-luis-enrique-avant-aston-villa-psg/61808 · 멘데스 회견 https://www.culturepsg.com/news/x/x/61809 · ViPSG 예고 선발 · ParisFans 공식 명단 · Foot Mercato 리포트·평점·하키미 인터뷰 · ParisFans 평점 · ViPSG 리포트·평점 · Canal Supporters 라이브 · Madeinfoot 평점(자이르-에메리 「오른쪽 풀백」 표기는 오기로 판단).\n- **미수행·사유**: 에메리·엔리케 경기 후 회견 전문(미발행 — 13:30·D+2) · 스페인어 주요 매체(AS·Marca·Relevo·El País — 검색 도구 차단) · The Athletic 분석(「How did Goretzka sit Vitinha down?」 — nytimes 403) · kicker(403) · L'Équipe 평점(미확보) · 세네갈·스웨덴·네덜란드어 매체(경기 후 기사 없음) · 영문 빠른판은 렌더(아래 「인스타 게시 대기」).\n\n## D+1 추적 (2026-12-09 · 이 회차)\n\n- 이 회차가 경기 종료 약 10분~1시간 뒤에 돌았다 — 실측(SofaScore·FotMob·WS)은 전부 받았고, 회견·영상은 사전 회견·플래시 일부뿐이다.\n- **13:30 회차(`mw-avl-psg-collect-1330`)가 할 일**: ⑴ 에메리·엔리케 사후 회견 전문(원문+번역 · 스페인어 포함) — H1(고레츠카 기용 의도)·H2·H3(수비 형태 의도)·H4(막판 실점 진단)·H5 ⑵ 빌라 3채널 경기 후 업로드 전수 전사(1874 `14iZWLN0kIY` 포함) ⑶ PSG 3채널 전사(`d5OklkjqXX0` · `oAHYqOmSnLI` · `q9aOudrF6pA` 경기 구간 · 이후 리액션) → index_transcripts · 요약 · side='o' ⑷ Tanswell 사후 에메리 verbatim ⑸ SofaScore·Opta 재수집 대조(종료 1시간 뒤 스냅샷 → 값 이동 시 「수치 정정」).\n\n## 열린 판정 쟁점 — 이 경기로 트리거가 찬 것 (`claim_issues.py --due`)\n\n| 쟁점 | 상태 | 이 경기 실측(단일 경기 — 집계 판정은 별도) |\n|---|---|---|\n| #6 RM 인선: 침투형 윙어 vs 맥긴 체제 | ⭐ 판정할 차례(음바예 RM 선발 3/3) | 음바예 RM 79분 · 박스 터치 11 · 슈팅 5 · 합산 1위 wm_winger/Attack(무결정 Δ0.006) |\n| #7 음바예 역할: 터치라인 윙어 vs 인사이드 포워드 | ⭐ 판정할 차례(선발 2/2) | 1위 winger/Attack 0.675 · 2위 winger/Balanced 0.669 · 3위 insidefwd/Balanced 0.645 · SS 평균 위치(앞뒤, 좌우) (68.7, 30.8) — 터치라인 쪽이나 무결정 |\n| #48 음바예 우측 윙어 기능 | ⭐ 재판정할 차례(2/2) | 볼 소유 시 폭 — WS 볼 소유 평균 위치(앞뒤, 좌우 · 0~100 · 좌우 0 = 빌라 오른쪽) 0–35′ (69, 29) · 수비 액션 12 중 깊은 곳 2 |\n| #5 잭슨 ST 포커스·변형 | ⭐ 재판정할 차례(선발 3/3) | 이 경기 1위 st_false9/Build-Up(Δ0.085) · st_advanced/Support 3위 — 집계 기준(선발 45분+ · hp15+)으로 다시 잰다 |\n| #23 토레스·린델뢰프 CB 포커스 | ⭐ 재판정할 차례(3/3) | 토레스 1위 cb_stopper/Balanced(무결정 Δ0.016) · 린델뢰프 cb_bpd/Aggressive(Δ0.090) |\n| #86 카마라 결장 시 RDM 대체 서열 | 감시 3/5 | 이 경기는 카마라 선발 — 해당 표본 아님(하우드-벨리스 RB) |\n| #29 세트피스 허용 억제 | 감시(리그만 계수) | UCL이라 계수 밖 · 다만 88′ 세트피스 실점(PSG 세트피스 xG 0.32) |\n\n⇒ 다섯 쟁점은 **집계 판정**(여러 경기 · 정본 변경 여부)이라 이 수집 회차에서 닫지 않았다 — 찬 날 2026-12-09 · G39 유예 7일 안에 D+2~D+4 회차 또는 사용자 대화에서 `claim_issues.py --close`.\n\n## 감독 프로필 갱신 판정\n\n- `manager_profiles` 갱신 **보류** — 에메리·엔리케 사후 회견 전문이 아직 없다(수집 시각 종료 약 1시간 뒤). 실측상 덧붙일 후보: situational(강팀 원정 상대 깊은 4-4-2 + 역습 · 리드 뒤 79′ 교체로 압박 높이 상승) · set_pieces(리드 막판 세트피스·크로스 실점 반복). 13:30 회차가 회견과 함께 판정한다.\n\n## 인스타 게시 대기(빠른판)\n\n- 카드 8장(1080×1350) + 9:16 릴스 `reel-9x16-a.mp4` 13.2초(표지 + 형태·흐름 애니) · 트라이얼 `reel-9x16-b.mp4` 8.2초(득점 카드 + 흐름) · 4:5 `reel-4x5.mp4` · 캡션 `caption.md`(해시태그 5개) — 경로 `reports/match-watch/social/2026-12-08-avl-psg/quick/`. ⛔ 게시하지 않았다(사용자 승인 뒤 대화 세션).\n\n## D+1 보강 (2026-12-09 09:30)\n\n> 09:30 예약 회차. 전체 수집은 07:19 커밋(f33968c1)에 이미 들어가 있어 다시 수집하지 않았다. 이 회차는 **양 팀 경기 후 발언**만 채운다. 영상 전사, 재판정, 정형 축 보강, 감독 프로필은 13:30 회차가 맡는다.\n\n**결론**: 두 감독의 사후 발언이 실측 두 가지와 맞는다.\n- 리드 뒤 빌라는 내려앉지 않고 두 번째 골을 노렸다 — H4의 「부분」 판정을 받친다.\n- PSG는 빌라 압박에 연결 패스가 끊겼다 — §2 판정을 받친다.\n\nH1(고레츠카 기용 의도)과 H3(측면 하강 의도)를 직접 말한 대목은 **두 감독 모두 없다.**\n\n### 에메리 (TNT Sports 플래시 + 빌라 공식 사후 인터뷰)\n\n| 대목 | 원문 「…」(한국어 번역) | 이 리포트와 |\n|---|---|---|\n| 리드 뒤 태도 | 「I think we played after going up 1-0, to try and score the second goal.」(1-0이 된 뒤에도 두 번째 골을 넣으려고 뛰었다고 본다) · 「we were playing to score another goal, not defend our advantage.」(리드를 지키는 게 아니라 한 골 더 넣으려고 뛰었다) | **H4·§5 일치** — 실점 장면 수비 액션 평균 높이 55.1(높은 구간) · 79′ 교체 뒤 압박 상승. 「막판 내려앉아 실점」 서사는 감독 발언으로도 아니다 |\n| 실점 진단 | 「Of course, we had chances to score the second goal and when you don't, they could score like they did.」(물론 두 번째 골 기회가 있었고, 못 넣으면 그들이 그렇게 넣을 수 있다) · 「we need to score, we need to be clinical」(넣어야 한다, 결정력이 있어야 한다) | Tanswell 총평(후반 응징 실패)과 같은 진단 · 세트피스·크로스 수비 언급은 **없다** |\n| 잭슨 | 「Today Nicolas Jackson scored an offside goal, but he did a fantastic job, facing them and getting duels.」(오늘 잭슨은 오프사이드 골을 넣었지만 상대와 맞서고 경합을 따내며 훌륭히 해냈다) | 쟁점 #5(잭슨 ST 포커스)의 정성 근거 — 「경합·등지기」 쪽 |\n| 계획 수행 | 「Every player played like we planned, and we're building the team.」(모든 선수가 계획대로 뛰었고, 우리는 팀을 만들어 가고 있다) | §1 의도 = 실제 구조(비보유 4-4-2)를 감독이 부정하지 않음 · 세부 형태 언급은 없음 |\n| 교체 | 「Today we needed some fresh legs on the field and the subs tried to help us.」(오늘은 새 다리가 필요했고 교체 선수들이 도우려 했다) | 79′ 교체는 **체력 교체**로 설명 — 전술 수(手)라는 해석은 감독 발언으로 확인되지 않음(§6) |\n| 총평 | 「We are sad because I think we played a fantastic game.」(훌륭한 경기를 했다고 보기에 아쉽다) · 「I'm a little bit sad with the result because I think we deserved to win」(이길 자격이 있었다고 보기에 결과가 조금 아쉽다) | — |\n\n- PA 기사(Express & Star · Shropshire Star)에 나온 「I am a little bit confused about how we are up and down.」(우리가 왜 오르락내리락하는지 조금 혼란스럽다)는 **검색 요약으로만 봤다**(두 사이트 403). 원문 맥락을 확인하지 못해 판정 근거로 쓰지 않는다.\n- ⚠️ TNT 라이브 블로그는 「one of the worst matches」 발언을 에메리 것으로 잘못 실었다. Sports Mole·ParisFans 기준으로 **엔리케 발언**이다.\n\n### 루이스 엔리케 (Canal+ 플래시 + 사후 기자회견)\n\n| 대목 | 원문 「…」(한국어 번역) | 출처 | 이 리포트와 |\n|---|---|---|---|\n| 정밀도 | 「On est une équipe qui a besoin du ballon. En termes de précision, ça a été le pire match en Ligue des champions」(우리는 공이 필요한 팀이다. 정밀도로 보면 챔피언스리그 최악의 경기였다) | 기자회견(befoot) | §2 빌라 압박 승리 판정 일치 |\n| 연결 실패 | 「Quand tu n'es pas précis, que tu ne fais pas 4-5 passes consécutives, c'est fini.」(정확하지 않고 4~5개 연속 패스를 못 하면 끝이다) · 영어 「When you lose the ball continually and you cannot play the ball through your players then it's very difficult」(계속 공을 잃고 선수들 사이로 공을 못 돌리면 매우 어렵다) | 사후(befoot) · 영어 인터뷰(Sports Mole) | 같음 |\n| 빌라 평가 | 「they did great, they press all the time with that atmosphere, it's always difficult.」(그들은 훌륭했다. 그 분위기 속에서 내내 압박했다. 언제나 어렵다) · 「I think we played worse than two years ago」(2년 전보다 못했다고 본다) | Sports Mole | §2·§7 일치 |\n| 동점골 | 「Oui, bien sûr, on a eu de la chance. La dynamique du match dès le début ça a été avec beaucoup d'erreurs.」(그렇다, 물론 운이 좋았다. 처음부터 경기 흐름이 실수투성이였다) | Canal+(ParisFans) | §5 — PSG 유효 슈팅 1이 골 |\n| 후반 수정 | 「On a cherché à changer ça après la mi-temps, mais la dynamique a été la même, avec beaucoup d'erreurs」(하프타임 뒤 바꾸려 했지만 흐름은 같았다, 실수가 많았다) | Canal+(ParisFans) | §6 46′ 페란 토레스 투입·뎀벨레 이동 = 엔리케의 「수」로 확인. 다만 **효과가 없었다는 건 본인 평가** — 실측 후반 xG 1.38과는 엇갈린다(기회는 늘었고 정확도는 안 늘었다는 뜻으로 읽힌다) |\n| 실험 | 「On veut avoir plus d'informations et quels sont les joueurs les mieux préparés.」(더 많은 정보를, 누가 가장 준비됐는지를 알고 싶다) · 「On va faire de nouvelles choses à l'avenir」(앞으로 새로운 것들을 하겠다) | Canal+ · befoot | 멘데스 LW·마율루 배치를 **실험으로 인정한 것으로 읽힌다**(추론 · 선수 이름은 말하지 않았다) |\n| 뎀벨레 | 「On n'a pas eu la possibilité d'avoir le ballon avec plus de 10 passes entre les joueurs.」(선수들 사이에 10개 넘는 패스로 공을 가질 기회가 없었다) | 질문 답변(befoot) | 뎀벨레 침묵 원인 = 공급 부족(토레스 대인 대응은 언급 없음) |\n| 결장 | 「Oubliez ça.」(그건 잊어라) — 두에·크바라츠헬리아 결장 질문 | Canal+ | 사전 회견 ⑵와 같은 태도 |\n\n### H 판정 갱신 (원래 표는 고치지 않는다)\n\n| # | 09:30 보강 판정 | 근거 |\n|---|---|---|\n| H1 | 일치 유지 · 「기용 의도」는 **발언 없음** | 두 인터뷰 모두 고레츠카 개인 언급 없음 |\n| H4 | **부분 → 근거 보강** | 에메리 「to try and score the second goal」 = 실측(높은 구간 볼 손실 → 세트피스) |\n| H5 | 대기 → **부분** | 양 감독 플래시·사후 발언 확보 · 회견 전문 영상·스페인어 매체는 13:30·D+2 |\n\n### 게임 구현 함의 (사용자 판단 대기 · 정본 변경 없음)\n\n- 「리드 뒤에도 라인 유지·추가 골 시도」는 감독 의도로 확인됐다(**등급: 1차 발언**). 경기 전용 설정(Counter/Balanced · 라인 52)의 리드 시 전환 프리셋을 「내려앉기」로 바꾸지 **않는** 쪽을 받친다.\n- 다만 같은 태도에서 리드 막판 세트피스 실점이 세 번째다(H4). 「75′ 뒤 리드 시 세트피스 수비 프리셋」은 여전히 **사용자 판단 대기**다. FC27에서 이 축을 어떤 설정으로 옮길지는 EA 1차 근거가 없다(**등급 D**).\n\n### 출처\n\n- 빌라 공식 https://www.avfc.co.uk/news/2026/december/08/postmatch-unai-emery-paris-saint-germain\n- Sports Mole(TNT 에메리 · 엔리케 영어) https://www.sportsmole.co.uk/football/aston-villa/champions-league/news/sad-one-of-our-worst-matches-emery-luis-enrique-react-to-villa-psg-draw_610804.html\n- ParisFans(Canal+ 엔리케) https://www.parisfans.fr/coupes/ldc/aston-villa-psg-luis-enrique-ne-mache-pas-ses-mots-apres-le-nul-948763.html\n- befoot(엔리케 기자회견) https://www.befoot.net/psg-luis-enrique-reaction-aston-villa/\n- 미확보: Express & Star·Shropshire Star PA 기사(403) · 스페인어 매체(에메리·엔리케 모국어 — 13:30 회차)\n\n### 13:30 회차에 넘기는 것 (07:19 목록 그대로 + 이 회차 결과 반영)\n\n1. 회견 영상 전문\n   - 에메리 스페인어 발언이 있으면 원문+번역으로 받는다.\n   - PA 기사의 「up and down」 맥락을 확인한다.\n2. 영상 전사 — 빌라 3채널(1874 `14iZWLN0kIY` 포함)과 PSG 3채널, 경기 후 업로드 전수.\n3. Tanswell 사후 에메리 verbatim.\n4. SofaScore·Opta 재수집 대조.\n5. `manager_profiles` 판정 — 후보 situational(리드 뒤에도 추가 골 지향)은 이번 발언으로 근거가 생겼다.\n\n## D+1 보강 (2026-12-09 13:30)\n\n> 13:30 예약 회차. 리포트 본문(§0~§10)은 07:19 회차가 해설형으로 이미 썼다 — 이 회차는 **새 자료와 재판정만** 덧붙인다. 원래 판정 행은 고치지 않았다(정정 3행 · supersedes).\n\n**결론**\n- 에메리 정식 회견에서 **리드 뒤 「계속 공격」은 감독의 선택**이었다고 확인됐다 → H4는 「부분」 유지, 근거는 1차 발언으로 올라갔다.\n- 경기 후 영상 6편(빌라 2 · PSG 4)을 전사·요약했다. 측면 미드필더 하강(H3)을 받치는 서술은 **0편** → H3 **불일치**로 정정.\n- 리포트에 없던 장면 1개: **55:42 PSG 골 오프사이드 취소**(Opta: 비티냐 롱패스 → 하키미 오프사이드).\n- 정본·경기 처방은 바꾸지 않았다. 구현 함의는 모두 「사용자 판단 대기」.\n\n### 1. 에메리 정식 회견 (TNT 플래시와 별개)\n\n출처: DPA(Yahoo 전재 · 12-08 23:33 UTC · 직접 열람) · ESPN(같은 내용 · 직접 열람) · PA(Irish News · 요약만).\n\n| 대목 | 원문 「…」(한국어 번역) | 이 리포트와 |\n|---|---|---|\n| 리드 뒤 선택 | 「When you are winning 1-0, you can have two ways」(1-0으로 이길 때는 두 가지 길이 있다) · 「First defend, or continue attacking」(먼저 지키거나, 계속 공격하거나) · 「And we chose it, the second one, to continue attacking, to continue playing the match, to win, scoring the second goal」(우리는 두 번째를 택했다 — 계속 공격하고, 두 번째 골로 이기는 것) | **H4·§5 일치** — 79–88′ 수비 액션 평균 높이(def_x) 55.1 · PPDA 6.83 |\n| 실점 진단 | 「The only issue was not to score the second goal」(유일한 문제는 두 번째 골을 못 넣은 것) · 「So I am not blaming myself. I am not as well blaming the players」(나 자신도, 선수들도 탓하지 않는다) | 세트피스·크로스 수비 언급은 여전히 **없다** |\n| 「up and down」 맥락 | 「But it's about how we are building the team, how we are competing up and down」(우리가 팀을 어떻게 만들고, 기복 속에서 어떻게 경쟁하느냐의 문제다) → 「So I am a little bit confused myself about how we are up and down」(그래서 우리가 왜 오르락내리락하는지 나 자신도 좀 혼란스럽다) | 09:30이 보류한 PA 문장의 맥락 확인 — **시즌 기복**(팰리스전 0-3 등)에 대한 말이지 이 경기 진단이 아니다 |\n| 게임 플랜 | 「I felt good because the players were responding and understanding the game plan」(선수들이 게임 플랜에 반응하고 이해하고 있어서 좋았다) | §1 의도 = 실제 구조 |\n\n- 고레츠카·카마라 기용 의도, 4-4-2 의도, 79′ 교체의 전술 이유는 **여전히 발언 없음**(H1 「기용 의도」 대기 유지).\n- ⚠️ 「음바예 50%」(「In my expectation, he is now at 50%」(내 기대치로 보면 지금 50%다))는 **12-07 사전 회견** 발언이다. 일부 사후 기사가 사후 발언처럼 섞어 썼다.\n\n### 2. 엔리케·선수 — 새로 잡힌 대목\n\n| 누구 | 원문 「…」(한국어 번역) | 출처 |\n|---|---|---|\n| 엔리케 | 「This type of day, that normally happens once, twice, during the whole season」(이런 날은 보통 시즌 전체에 한두 번 온다) · 「We can compete and play crazy games, but that's not what we're looking for」(우리도 난타전을 할 수는 있지만, 그건 우리가 원하는 게 아니다) | France 24/AFP(직접 열람) |\n| 엔리케 | 「I can't remember too many occasions when we put five passes together」(다섯 번 패스를 이은 장면이 별로 기억나지 않는다) | DPA(직접 열람) |\n| 사포노프 | 「It was not a perfect match. Our opponents played well, maybe we didn't play very well」(완벽한 경기는 아니었다. 상대가 잘했고 우리는 그다지 잘하지 못했을 수도 있다) | beIN(영어 번역본 · 직접 열람) |\n| 맥긴 | 「It feels like a defeat. I thought we were the better team but when you are not clinical, you get punished」(진 것 같은 기분이다. 우리가 더 나은 팀이었지만 결정력이 없으면 벌을 받는다) | TNT 인용(검색 요약) |\n\n- 스페인어 원 육성(에메리·엔리케)·파초(스페인어)·비티냐(포르투갈어)·멘데스 사후 발언은 **검색 0건**.\n\n### 3. Jacob Tanswell\n\n- 경기 중(20:39 UTC · X 직접 열람): 「Goretzka has license to run forward. Because Joao Neves is needing to drop into right-back to cover Hakimi on transitions, having either Kamara or Goretzka just making straight runs forward is really effective as they are not being tracked」(고레츠카에게 전진 침투 권한이 있다. 전환 때 주앙 네베스가 하키미를 메우러 라이트백으로 내려가야 해서, 카마라나 고레츠카가 곧장 앞으로 뛰면 아무도 따라붙지 않아 매우 효과적이다).\n  - ⇒ **H1의 「왜」에 대한 첫 구체 설명** — 고레츠카 침투가 통한 구조적 이유는 PSG 네베스의 하키미 뒤 커버였다. 감독 발언은 아니므로 H1 판정은 그대로 두고 근거만 더한다.\n- 경기 후(Bluesky 21:57 UTC): The Athletic 분석 기사 링크 — 소개문 「Leon Goretzka, Villa set up to exploit PSG, PSG's disappointing performance saved by Willian Pacho …」(고레츠카, PSG를 공략하도록 짜인 빌라, 파초가 구해낸 PSG의 실망스러운 경기력 …). 본문은 nytimes 접근 불가로 미확보.\n- 경기 후 X의 에메리 verbatim·부상 게시물은 찾지 못했다(X 타임라인 직접 조회 불가).\n\n### 4. 영상 6편 — 전사·요약·구현 주장 (auto-caption)\n\n| 쪽 | 채널 | 영상 | 핵심 | 구현 주장 |\n|---|---|---|---|---|\n| 빌라 | UTV | `GZDVXRi4AMU` 경기장 밖 팬 반응 | 「이길 자격」 · 마무리·결정적 패스 부족 · 음바예 1대1 옹호 | HELD 2(#59 · #10) |\n| 빌라 | 1874 | `14iZWLN0kIY` 경기 후 라이브 | 「We are not a pressing team. We were tonight.」(우리는 압박하는 팀이 아니지만 오늘은 그랬다) · MOTM 잭슨 · 교체 비판(65′ 뒤 마트센 고립) | HELD 4(#59 · #13 · #47 · #87) |\n| PSG | L'immigré parisien | `J-6EErkwWjk` 경기 후 리액션 | 「miracle」(기적) · 빌라 = GK 보유 시 2-4-4 → 따라오면 잭슨 롱볼 · 비보유는 존 4-4-2 · 「Vitinha tout seul au milieu」(비티냐가 중원에 혼자) | HELD 2(#1 · #15) |\n| PSG | PARIS CENTRAL | `oAHYqOmSnLI` 라이브 디브리프 | 「braquage」(강도질) · 엔리케 선발 책임 — 「tout notre côté gauche était complètement dysfonctionnel」(왼쪽 전체가 완전히 고장 났다) | HELD 1(#2) |\n| PSG | PARIS CENTRAL | `d5OklkjqXX0` 라이브 해설 | 「빌라는 리드 뒤에도 내려앉지 않는다」(실측 일치) · 승점 1은 기적 | HELD 2(#16 · #49) |\n| PSG | L'immigré parisien | `q9aOudrF6pA` 라이브 해설(+바르사-맨시티 · 그 구간 무관) | 경기 전부터 빌라 = 존 4-4-2 · 하프타임 「존 수비 상대로 멘데스 윙은 실수」 | HELD 2(#15 · #1) |\n\n- 구현 주장 13행 모두 **HELD**(열린 감시 쟁점에 연결 · 정본 변경 제안 0).\n- LE COACH(PSG 전술 분석)는 12-08 이후 업로드 0편 · The Villans 0편. PSG 채널의 다른 업로드 3편(이적 잡담 `7HuhxMjN3AM` · 바르사-맨시티 리액션 `prvHXSyFLcY` · 아스널-레알 예정 라이브 `VU89DZqItXw`)은 이 경기 무관이라 전사하지 않았다.\n\n**영상 주장 ↔ 실측 — 어긋난 것만**\n\n| 주장 | 실측 |\n|---|---|\n| 「the high line was back」(높은 라인이 돌아왔다 · UTV) · 「hunted in packs」(무리 지어 압박 · 1874) | 15–35′ 수비 액션 평균 높이(def_x) 25~27의 깊은 4-4-2 · 빌라 PPDA 12.94(PSG 7.69) — 높았던 건 0–15′(43.1)·79′ 뒤(55.1)뿐 |\n| 하우드-벨리스 RB = 셋으로 빌드업(1874 · PARIS CENTRAL 사전 예측 3-2-5) | 넓게 남는 RB(합산 1위 fb_att_wb/Support · Δ0.064) — 3백 잔류 근거 없음 |\n| 「Matty Cash」·「Mings」가 좋았다(1874 · UTV) | 둘 다 미출전 — 마트센·린델뢰프 혼동으로 보인다 |\n| 80′ 무렵 PSG 슈팅 17 · 유효 0(PARIS CENTRAL) | 경기 전체 PSG 슈팅 13 |\n| 72′ 맥긴→부엔디아·알리송 동시 투입 · 84′ 스루패스 알리송(L'immigré 라이브) | 73′ 맥긴→부엔디아·만잠비→헤밍스 / 79′ 음바예→알리송·고레츠카→고메스 · 84′ 스루패스는 고메스 |\n| 하프타임 교체 = 하키미(L'immigré 리액션) | 하프타임 교체는 아클리우슈 → 페란 토레스 · 하키미 90분 |\n\n### 5. 새로 확인한 장면 · 수치 대조\n\n- **55:42 PSG 골 오프사이드 취소** — WS(Opta): 비티냐 롱패스(`OffsidePass` · `GoalDisallowed`) → 하키미 오프사이드, 파우 토레스가 오프사이드를 유도(`OffsideProvoked`). PSG 팬 라이브 2편은 「페란 토레스 칩슛」으로 전했다 — 득점자 표기는 **Opta를 채택**. ⇒ §3 후반 흐름에 「56′ 전후 PSG 골 취소 1」을 더해 읽는다(PSG 후반 기회 증가와 같은 방향).\n- **교체 시각** — SofaScore 재수집: 73′(맥긴→부엔디아 · 만잠비→헤밍스) · 79′(음바예→알리송 · 고레츠카→고메스) = 리포트와 같다. 빌라 공식 리포트는 72′·78′(분 반올림 차이 · SofaScore 유지).\n- **SofaScore 재수집 대조(13:40 KST · 종료 약 15시간 뒤)** — 출전 시간 30명 전원 동일. 평점 이동 3명만: 린델뢰프 6.8 → 6.9 · 마트센 6.5 → 6.6 · 잭슨 7.3 → 7.4(나머지는 표기 차이 「7」↔「7.0」). DB 원래 행은 고치지 않았다(차이 ≤0.1 · 판정 영향 없음).\n- **맥긴 UCL 출장정지** — §1a의 BBC Ian Dennis 「대회 3장째 → 도르트문트전 정지」를 2차 출처로 확인하지 못했다(누적 경고 기사 0건). D+2에서 UEFA 징계 목록으로 확인한다.\n- 지표 출처 차이(정정 아님): 빌라 슈팅 Sky 20 · L'Équipe 인용 16 / PSG xG beIN 1.72 = 리포트 · 101GreatGoals 1.65.\n\n### 6. H 판정 정정 (원래 표는 고치지 않는다 · `match_hypotheses` D1 3행)\n\n| # | D0 | D1(이 회차) | 근거 |\n|---|---|---|---|\n| H3 측면 미드필더 하강 → 5~6명 한 줄 | 대기 | **불일치** | 이벤트(측면 미드 x<25 수비 액션 음바예 2/12 · 만잠비 2/10) + 영상 6편 서술 0 · PSG 채널은 「존으로 기다리는 4-4-2」 · 1874는 반대로 「65′ 뒤 만잠비가 못 내려옴」. ⚠️ 팬 채널 auto-caption이고 오프더볼 장면을 직접 본 것은 아니다 — 전술 분석 영상이 나오면 다시 본다 |\n| H4 리드 막판 실점 반복 | 부분 | **부분(근거 보강)** | 에메리 「we chose it, the second one, to continue attacking」(우리는 두 번째, 계속 공격하는 길을 택했다) |\n| H5 경기 후 인터뷰 전수 | 대기 | **부분** | 양 감독 회견 본문 확보 · 스페인어 원 육성과 PSG 선수 모국어 발언은 0건 |\n\n- H1은 고치지 않았다 — 「일치」 유지, 기용 의도 발언은 여전히 없음(Tanswell 구조 설명만 근거로 더함).\n\n### 7. 감독 프로필 갱신 (`manager_profiles` · obs#1211)\n\n- **situational**에 덧붙임: 「강팀 홈 → 깊은 4-4-2 출발 → 리드 뒤 내려앉지 않고 계속 공격(감독 직접 확인) → 79–88′ 올라선 채 세트피스 실점」. 리드 시 하강이 기본값이 아니라 **고르는 선택**임을 감독이 직접 말한 첫 사례.\n- **set_pieces**에 덧붙임: 88′ 실점은 코너가 아니라 빌라 진영 약 40m 파울 → 짧은 FK → 재순환 → 크로스 헤더 · 감독은 세트피스 수비를 말하지 않았다.\n\n### 8. 게임 구현 함의 (사용자 판단 대기 · 정본·경기 처방 변경 없음)\n\n- 「리드 시 전환 프리셋」은 내려앉기보다 **라인 유지 + 막판 세트피스·파울 관리** 쪽 근거가 하나 더 쌓였다(감독 1차 발언). 다만 FC27에서 「파울 줄이기」·「세트피스 수비」를 어떤 설정으로 옮길지는 EA 1차 근거가 없다 — **등급 D**.\n- 고레츠카 LDM 박스크래셔(무결정 Δ0.045)는 Tanswell의 구조 설명(네베스가 하키미 뒤를 메우느라 침투를 못 따라감)이 붙었다. **상대 구조 의존 근거**라 시즌 정본 근거로는 약하다 — 쟁점 #87·#93 감시 유지.\n\n### 9. 빠른판(인스타) 갱신\n\n- 카드 8 「Line height」 이유를 새 회견으로 고쳤다: 「Emery chose to keep attacking at 1-0, and Villa were still high (defending height 55) when they conceded.」(에메리는 1-0에서 계속 공격을 택했고, 실점 때도 빌라는 여전히 높았다(수비 높이 55)). 나머지 숫자는 그대로(재수집 대조 영향 없음) · 재렌더 완료 · 넘침 없음.\n\n### 출처 (13:30 회차)\n\n- ESPN https://www.espn.com/soccer/story/_/id/50726139/unai-emery-aston-villa-psg-uefa-champions-league\n- Yahoo/DPA https://sports.yahoo.com/soccer/articles/emery-confused-aston-villa-inconsistency-233354381.html\n- Irish News/PA(요약만) https://www.irishnews.com/sport/soccer/unai-emery-confused-by-aston-villas-inconsistency-after-paris-st-germain-draw-CWMMX4RJONJ63D6K2557JGO344/\n- France 24/AFP https://www.france24.com/en/live-news/20261208-villa-draw-was-one-of-psg-s-worst-matches-says-luis-enrique\n- beIN https://www.beinsports.com/en-au/football/uefa-champions-league/articles/luis-enrique-psgs-draw-with-aston-villa-one-of-our-worst-matches-2026-12-09\n- Tanswell X https://x.com/J_Tanswell/status/2130401954811810169 · Bluesky jacobtanswell.bsky.social\n- 빌라 공식 리포트 https://www.avfc.co.uk/news/2026/december/08/report-aston-villa-paris-saint-germain\n- 영상: UTV `GZDVXRi4AMU` · 1874 `14iZWLN0kIY` · L'immigré parisien `J-6EErkwWjk`·`q9aOudrF6pA` · PARIS CENTRAL `oAHYqOmSnLI`·`d5OklkjqXX0`(전사 `reports/transcripts/` · auto-caption · yt-dlp 429로 브라우저 경로 · 뮤트·자동재생 끔·포착 즉시 정지·탭 닫음)\n- 미확보·사유: The Athletic(접근 불가) · Express & Star·Ouest-France·Archyde(403) · UEFA 매치 페이지(본문 미렌더) · Birmingham Mail/Live(검색 0건) · 스페인어 매체 원 육성(검색 0건) · L'Équipe·Le Parisien·RMC·So Foot 사후 분석(원문 미검출)\n\n### D+2에 넘기는 것\n\n1. 맥긴 UCL 출장정지 — UEFA 징계 목록으로 확인.\n2. 스페인어 원 육성(에메리·엔리케) · 파초·비티냐 모국어 발언 — 다시 훑는다.\n3. LE COACH·The Villans 업로드 확인 — 전술 분석 영상이 나오면 H3 장면 재확인.\n4. 열린 쟁점 다섯(#5·#6·#7·#23·#48)은 집계 판정 — G39 유예(찬 날 12-09 + 7일) 안에 사용자 대화 또는 D+2~D+4에서 닫는다.\n\n## D+2 추적 (2026-12-10)\n\n> D+2 예약 회차(`mw-avl-psg-d2`). 본문(§0~§10)과 D+1 절은 고치지 않았다 — **새 자료와 재판정만** 덧붙인다. 정정은 `match_hypotheses` D2 2행(supersedes) · obs#1222.\n\n**결론**\n- 새 영상 8편(빌라 3 · 중립 전술 1 · PSG 쪽 3 · 기존 전사 2편 PSG 관점 재요약 포함)을 읽었다. **해설을 뒤집는 자료는 없다.**\n- **H3(측면 미드필더 하강) 불일치 유지 · 근거 격상** — 전술 채널(Bains Analysis)이 반대 메커니즘을 서술했다: 측면 미드필더는 내려가지 않고 **PSG 풀백(과 안으로 좁히는 자이르-에메리)을 사람 기준으로 따라갔다**. 수비 액션 좌표도 같은 쪽(음바예 11개 중 6개가 PSG 진영 오른쪽).\n- **88′ 실점의 마크 귀속은 팬 채널끼리 갈린다**(하우드-벨리스 vs 파우 토레스) — 구조 결론(짧은 FK 재순환 → 크로스 수비)은 유지.\n- 맥긴 UCL 출장정지는 **아니다**(UEFA 기준 4장 · 맥긴 3장 — 12-09 전반 갱신 커밋 obs#1217에서 이미 확인 · 이 회차는 재확인만).\n- 정본·경기 처방·인게임 코드는 바꾸지 않았다. 구현 함의는 모두 「사용자 판단 대기」.\n\n### 1. 해설이 어떻게 바뀌나 (§2·§4·§5에 덧붙여 읽기)\n\n| 절 | 기존 서술 | D+2에 더해 읽을 것 | 근거 |\n|---|---|---|---|\n| §2 비보유 구조 | 깊고 좁은 4-4-2 · 측면 미드 하강 미관찰 | 측면 미드 임무 = **상대 풀백 추적**(음바예 → 자이르-에메리 · 만잠비 → 하키미 쪽). 압박 짝은 맥긴 → 파초 · 잭슨 → 자바르니 | Bains 01:02·06:06 · WS 수비 액션 좌표 |\n| §2 PSG 보유 구조 | 3-2-5(자이르-에메리 안쪽 3번째 CB) | **3-1-6에 더 가깝다** — 네베스가 오른쪽 넓게(전반 터치 평균 53.8, 21.5) 빠지고 비티냐가 중앙에 혼자(48.1, 53.2) | Bains 00:30 · UTV 「Vitinha on his own」(비티냐가 거의 혼자) · WS 터치 평균 |\n| §2 빌라 수비 라인 | 토레스·린델뢰프 CB | 린델뢰프가 높이 튀어나가 끊고(터치 평균 x 41.7 vs 토레스 28.3) 그때 하우드-벨리스가 안으로 좁혀 3백처럼 선다 | UTV POC2 |\n| §4 득점 | 카마라 태클 → 고레츠카 운반 → 만잠비 → 마무리 | PSG 쪽 해설: 자바르니가 중앙을 지키지 않고 밖으로 나갔고, 고레츠카를 아무도 따라가지 않았다 · BBC 워녹 「absolutely textbook from what Unai Emery wanted all night」(밤새 에메리가 원한 그대로의 교과서적 침투) — **해설자 발언**(감독 의도 발언은 여전히 없음) | PARIS CENTRAL 56:04 · RECOBA 14:45 · Villa News(BBC 인용) |\n| §5 실점 | 짧은 FK 재순환 → 비티냐 크로스 → 파초 헤더 · 공중 경합 0 | 마크 귀속 갈림 — UTV 「it should be Howard Bellis who should just now go and deal with him」(하우드-벨리스가 맡았어야 했다) · The Villans 「Pau just dropping that little bit more than defensive line that uh played him on」(파우가 라인보다 조금 더 내려서 온사이드로 만들었다). 이벤트로는 판별 불가 | UTV 25:13 · The Villans 20:56 |\n| §6 전술 변화 | 73′ 교체 | 영상 3편 모두 「체력 소진」 교체로 읽음(에메리 「fresh legs」와 같음) — 전술 수로 볼 근거 없음 · 변화 없음 | The Villans · 1874 · UTV |\n\n### 2. 영상 8편 — 요약·구현 주장 (전부 auto-caption · 뮤트·자동재생 끔·포착 즉시 정지·탭 닫음)\n\n| 쪽 | 채널 | 영상 | 핵심 | 구현 주장 |\n|---|---|---|---|---|\n| 중립 | **Bains Analysis**(전술 분석) | `2-UjA1jj8Vs` 12-09 | 4-4-2 중간 블록으로 PSG 3-1-6을 사람 기준 추적 · 음바예의 자이르-에메리 추적 「top」 · 고레츠카 침투 타이밍 | HELD 5(#15 · #47 · #48 · #59 · #93) |\n| 빌라 | The Villans | `QzHWZD8GiVA` 12-09 | 「panicked」(PSG를 당황시켰다) · 73′ 맥긴 교체 뒤 통제력 상실 · 88′은 파우 라인 이탈 | HELD 2(#29 · #59) · **REJECTED 1**(「부엔디아 움직임이 고레츠카 전진을 열었다」 — 함께 뛴 시간 약 6분 · 골은 34′) |\n| 빌라 | 1874 | `Eh7Kt8coA0g` 12-09 | 경기 당일 브이로그 · 「free header again」(또 자유 헤더) | HELD 1(#29) |\n| 빌라 | UTV | `POC2_Q4liC8` 12-09(기존 전사 · PSG 관점 재요약) | 린델뢰프 전진 차단 + 하우드-벨리스 좁히기 · 카마라–고레츠카 같은 선 · 「Emery zone」(PSG 수비 앞 공간) | HELD 5(#1 · #23 · #53 · #87 · #94) |\n| 빌라 | UTV 쇼츠 | `rZyyXqgtXHA`(기존 전사) | 박스 터치 41 대 21 · 경합 52% | HELD 1(#5) |\n| PSG | GOAL(프랑스어) | `ebA91Oi-aYQ` 12-08 | PSG 압박 엇박자·중원 장악 실패 · ⚠️ 장면 서술 다수가 「décrite dans les commentaires」(댓글에 묘사된) 기반이라고 스스로 밝힘 | HELD 2(#1 · #2) · **REJECTED 1**(「빌라 압박 조직이 흔들었다」 — PPDA 12.94 · 15–35′ PPDA 45) |\n| PSG | RECOBA(PSG 팬 · 5.4만) | `pyd-kt6AXII` 12-08 | 「Nuno Mendes ailier, ailier c'est un métier」(멘데스를 윙어로? 윙어는 따로 직업이다) · 빌라 골 = 「personne ne suit」(아무도 안 따라간다) | HELD 3(#29 · #60 · #93) |\n| PSG | PARIS CENTRAL(필수 채널) | `_iisr7JLcDo` 12-09 라이브(앞 약 70분만 이 경기) | 엔리케 실험 vs 선수 기술 논쟁 · 「Waren arrière gauche mais qui montait comme Nuno」(워렌은 왼쪽 풀백인데 멘데스처럼 올라갔다) | HELD 2(#59 · #60) · **REJECTED 1**(「맥긴 측면·만잠비 10번」 선발 읽기 — 터치 평균 맥긴 (65.1, 40.9) · 만잠비 (60.0, 58.3)) |\n\n- 구현 주장 **24행**(HELD 21 · REJECTED 3 · APPLIED 0) — 정본 변경 제안 0. 모두 열린 감시 쟁점에 연결.\n- **필수 채널 전수(경기일 이후 업로드)**: UTV 새 롱폼 0(`POC2_Q4liC8`은 기존 전사) · 쇼츠 2편 `XcdETenBoMk`·`U-jgnQSnxCg`는 **자막 미확보**(쇼츠·임베드 플레이어에서 자막 요청이 안 잡힘 · 3분 발췌라 본 영상 `GZDVXRi4AMU`·`POC2_Q4liC8`과 겹칠 것으로 추정) / The Villans 1편 · 1874 1편 = 전사 / L'immigré parisien 새 업로드는 아스널-레알 리액션 `b8R1YbjoSXo`뿐(무관) / PARIS CENTRAL `_iisr7JLcDo` 전사 · 아스널-레알 라이브 `3vsrAGELevI`(무관) · 「LE RECAP LDC」 `5Biti1VNp1U`는 **수집 시각 방송 전**(D+4로) / LE COACH 새 업로드는 아스널-레알 분석 `IeJI2hv_Nb8`뿐(무관 · 이 경기 분석 없음).\n- 오인식 주의: Bains 「Mukiele」(= 맥긴·잭슨 추정) · 「Zabanio」(자바르니) · UTV 「Mings」(미출전 · 만잠비 추정) — 인용에서 이름은 실측 기준으로 읽었다.\n\n### 3. 영상·기사 주장 ↔ 실측 — 어긋난 것만\n\n| 주장 | 실측 |\n|---|---|\n| 「Villa began to drop too deep」(빌라가 너무 깊이 내려앉기 시작했다 · GOAL tactics board) | 79–88′ 수비 액션 평균 높이(def_x) **55.1**(경기 중 가장 높음) · 에메리 「we chose … to continue attacking」(계속 공격을 택했다) — 기사 쪽이 틀렸다 |\n| 「high line … right behind the halfway line」(하프라인 바로 뒤 높은 라인 · The Villans) | 15–35′ 수비 액션 평균 높이(def_x) 25~27 — 높았던 건 0–15′·79′ 뒤뿐 |\n| 빌라 xG 0.66이 왼쪽에서(Bains) | 키패스 출발 중앙 9 · 왼쪽 4 · 오른쪽 3 — 왼쪽 편중 미확인 |\n| 사포노프 패스 18 · 롱볼 7(Bains) | WS 패스 27(성공 20) · 롱볼 10(성공 3) |\n| 멘데스 오프사이드 14번(RECOBA) | Opta 2회 |\n| 30분 뒤 PSG 기회 증가(RECOBA) | 35–46′ PSG xG 0 · 빌라 0.70 |\n\n### 4. 기사·회견 — 새로 잡힌 것\n\n- **GOAL 「The tactics board」**(Mohamed Saeed · 영어 원문, 프랑스어·튀르키예어판은 번역 복제 — 교차검증 아님): 「a disciplined 4-2-3-1 shape that functioned more as a compact 4-4-2 in the defensive phase」(수비 국면에선 촘촘한 4-4-2로 작동한 4-2-3-1) · 「Villa waited for PSG to enter the middle third before engaging」(빌라는 PSG가 중앙 3분의 1에 들어올 때까지 기다렸다가 붙었다) = §2 일치. 부엔디아·헤밍스 투입을 「to maintain the press」(압박 유지)로, 고레츠카 아웃을 「removed a vital physical presence during defensive set-pieces」(세트피스 수비의 중요한 신체 자원을 뺐다)로 서술 — 후자는 H4·#29와 같은 방향(등급 D).\n- **Villa News(12-10)**: BBC 워녹 「Kamara is on the back-up, he's making sure he's close to him」(카마라는 뒤를 받치며 그 가까이에 있다) · 「Goretzka really drives at the backline and asks them a really big question」(고레츠카가 수비 라인으로 몰고 가 큰 질문을 던진다) — 쟁점 #87(피벗 짝 간격)에 해설자 근거 1.\n- **빌라 공식 「Five talking points」(12-09)**: 맥긴 **UEFA 공식 경기 MOTM** · 구단 UCL 최다 출장(16) — 리포트 미기재였다. 감독·선수 발언 없음.\n- **감독 회견**: 에메리·엔리케 영어·프랑스어 전문은 D+1에 확보(CulturePSG · DPA · ESPN) — 새 대목 없음. 엔리케 회견 영상 `lrNAMp4LkPI`(프랑스어) 존재 확인 — 텍스트 전문(CulturePSG)과 같은 회견이라 전사하지 않았다.\n\n### 5. H 판정 정정 (원래 표는 고치지 않는다 · `match_hypotheses` D2 2행 · obs#1222)\n\n| # | D1 | D2(이 회차) | 근거 |\n|---|---|---|---|\n| H3 측면 미드필더 하강 | 불일치 | **불일치(근거 격상)** | Bains 「the two wide players following the two fullbacks of PSG」(두 측면 선수가 PSG 두 풀백을 따라간다) + 음바예 수비 액션 6/11이 PSG 진영 — 「서술 0」에서 「반대 메커니즘 서술 + 좌표 일치」로. 오프더볼 장면 직접 확인은 아니다 |\n| H5 경기 후 인터뷰 전수 | 부분 | **부분 유지** | 모국어 원 육성 재검색 0건(아래) — D+4에서 한 번 더 |\n\n- H1·H2·H4는 그대로 — 새 1차 근거 없음(H1은 해설자 워녹 근거만 더함 · H4는 The Villans 「we pushed」가 동점 **뒤** 이야기라 근거로 쓰지 않음).\n\n### 6. 게임 구현 함의 (사용자 판단 대기 · 정본·경기 처방 변경 없음)\n\n- 비보유 4-4-2에서 측면 미드필더를 「내려와 6백」으로 두는 설정(LM/RM 수비 복귀 강화)은 **이 경기 근거로는 지지되지 않는다** — 실제 임무는 상대 풀백 추적. FC27에서 측면 미드의 대인 추적을 직접 지정하는 설정은 없다(등급 D · `game_system_changes`에 EA 1차 근거 없음) → 쟁점 #15·#48 감시 유지.\n- 88′ 실점 귀속이 CB 둘로 갈려 「세트피스 수비 인선」 판단 근거로는 아직 약하다 — #29 감시 유지.\n\n### 7. 0건 기록 — 시도한 검색어·언어\n\n| 대상 | 검색어(언어) | 결과 |\n|---|---|---|\n| 에메리 스페인어 원 육성 | 「Emery rueda de prensa Aston Villa PSG empate」(es) | 0 — 영어 회견만(Soccerway es는 지난 시즌 기사) |\n| 파초 | 「Willian Pacho gol Aston Villa PSG declaraciones Ecuador」(es) | 에콰도르 매체 9곳 골 서술만 · 발언 0 |\n| 비티냐 | 「Vitinha Aston Villa PSG declarações empate」(pt) | 브라질·PSG 포르투갈어판 경기 기사만 · 발언 0 |\n| 고레츠카 독일어 | 「Goretzka Tor Aston Villa PSG Interview」(de 의도 · 결과는 영어) | VillaTV 발언(D+1 · obs#1219)뿐 |\n| L'Équipe·Le Parisien 전술 분석 | 「Aston Villa PSG analyse tactique L'Équipe Le Parisien bloc Emery Goretzka」(fr) | 원문 미검출 — Yahoo Actualités가 GOAL tactics board 번역본 |\n| 엔리케 회견 | 「Luis Enrique conférence de presse Aston Villa 1-1 PSG」(fr) | D+1 전문과 같은 내용(ParisFans · Tellement Foot · Foot-sur7) |\n\n### 출처 (D+2)\n\n- 영상(전사 `reports/transcripts/` · auto-caption · yt-dlp 봇 차단으로 브라우저 경로): Bains Analysis `2-UjA1jj8Vs` · The Villans `QzHWZD8GiVA` · 1874 `Eh7Kt8coA0g` · UTV `POC2_Q4liC8`·`rZyyXqgtXHA` · GOAL `ebA91Oi-aYQ` · RECOBA `pyd-kt6AXII` · PARIS CENTRAL `_iisr7JLcDo`\n- GOAL tactics board https://www.goal.com/en/news/aston-villa-paris-saint-germain-tactics-board-unai-emery-luis-enrique-/blt2a01520c5b782d5e\n- Villa News(BBC 워녹) https://uk.sports.yahoo.com/news/leon-goretzka-combined-aston-villa-070000469.html\n- 빌라 공식 Five talking points https://www.avfc.co.uk/news/2026/december/09/psg-home-2627-talking-points/\n- Read Aston Villa https://readastonvilla.com/2026/12/09/unai-emery-aston-villa-tactics-psg-draw/\n- 엔리케 회견 영상 https://www.youtube.com/watch?v=lrNAMp4LkPI · ParisFans https://parisfans.fr/coupes/ldc/aston-villa-psg-luis-enrique-sans-detour-un-des-pires-matchs-que-nous-ayons-joue-948752.html\n- 에콰도르 매체 예: El Universo https://eluniverso.com/deportes/futbol/willian-pacho-rescata-un-empate-para-el-psg-ante-aston-villa-con-un-gol-de-cabeza-en-la-champions-league-nota\n\n### D+3·D+4에 넘기는 것\n\n1. PARIS CENTRAL 「LE RECAP LDC」 `5Biti1VNp1U`(12-10 방송) — 방송 뒤 전사.\n2. UTV 쇼츠 2편 자막 — 다른 경로가 생기면 시도(본 영상과 겹칠 가능성 높음).\n3. 모국어 원 육성(에메리·파초·비티냐) 마지막 1회 검색 → H5 종결.\n4. **setup 캐러셀(`--part setup`)은 D+3 회차 몫** — 올릴 날짜 12-12.\n",
    "report_path": "reports/match-watch/2026-12-08-avl-psg.md",
    "result": "1-1",
    "season": "2026-27",
@@ -147549,7 +147575,7 @@
    "player_id": 2,
    "pulled": "2026-12-09",
    "source": "match_events(우리 팀 yellow · PL) · player_status 11월 부상 행(#1489 등)",
-   "stale_days": 0,
+   "stale_days": 1,
    "value": "PL yellow cards 6/10"
   },
   {
@@ -147562,7 +147588,7 @@
    "player_id": 10,
    "pulled": "2026-12-09",
    "source": "match_events(matches #99·#136·#140 우리 팀 yellow) · 규정: FootyRoom 2026-09-15 「Champions League Yellow Card Rules 2026/27」 원문 「a player or team official is suspended for the next UEFA club competition match after receiving four yellow cards」(선수·임원은 경고 4장을 받으면 다음 UEFA 클럽 대회 경기에 정지된다) · sport.tv 「Suspension after 4 Cautions」 · seneweb · ⚠️ UEFA.com 선수 페이지는 경고 1로 표기(낡음 · 리포트 기록과 불일치)",
-   "stale_days": 0,
+   "stale_days": 1,
    "value": "UCL yellow cards 3/4"
   },
   {
@@ -147575,7 +147601,7 @@
    "player_id": 56,
    "pulled": "2026-12-09",
    "source": "match_events(우리 팀 yellow · PL) · PL 경고 누적 규정(5장/19R · 10장/32R)은 통설 아닌 리그 규정이나 이 행에서 원문 재확인은 안 함",
-   "stale_days": 0,
+   "stale_days": 1,
    "value": "PL yellow cards 4/5"
   },
   {
@@ -147588,7 +147614,7 @@
    "player_id": 2,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 729731, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": "2029-06-30"
   },
   {
@@ -147601,7 +147627,7 @@
    "player_id": 4,
    "pulled": "2026-12-09",
    "source": "fotmob.com/api/data (player 792645, scripts/collect_fotmob_players.py, 2026-12-09 수집)",
-   "stale_days": 0,
+   "stale_days": 1,
    "value": "2028-06-30"
   },
   {
@@ -147614,7 +147640,7 @@
    "player_id": 6,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 966026, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": "2032-06-30"
   },
   {
@@ -147627,7 +147653,7 @@
    "player_id": 7,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 258269, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": "2028-06-30"
   },
   {
@@ -147640,7 +147666,7 @@
    "player_id": 8,
    "pulled": "2026-11-22",
    "source": "fotmob.com/api/data (player 1185748, scripts/collect_fotmob_players.py, 2026-11-22 수집)",
-   "stale_days": 17,
+   "stale_days": 18,
    "value": "2029-06-30"
   },
   {
@@ -147653,7 +147679,7 @@
    "player_id": 10,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 356406, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": "2028-06-30"
   },
   {
@@ -147666,7 +147692,7 @@
    "player_id": 11,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 1190033, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": "2028-06-30"
   },
   {
@@ -147679,7 +147705,7 @@
    "player_id": 12,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 816325, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": "2030-06-30"
   },
   {
@@ -147692,7 +147718,7 @@
    "player_id": 14,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 610184, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": "2027-06-30"
   },
   {
@@ -147705,7 +147731,7 @@
    "player_id": 17,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 419664, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": "2027-06-30"
   },
   {
@@ -147718,7 +147744,7 @@
    "player_id": 19,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 195782, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": "2027-06-30"
   },
   {
@@ -147731,7 +147757,7 @@
    "player_id": 21,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 215384, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": "2027-06-30"
   },
   {
@@ -147744,7 +147770,7 @@
    "player_id": 30,
    "pulled": "2026-12-09",
    "source": "fotmob.com/api/data (player 1607333, scripts/collect_fotmob_players.py, 2026-12-09 수집)",
-   "stale_days": 0,
+   "stale_days": 1,
    "value": "2031-06-30"
   },
   {
@@ -147757,7 +147783,7 @@
    "player_id": 55,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 1520063, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": "2031-06-30"
   },
   {
@@ -147770,7 +147796,7 @@
    "player_id": 56,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 1174672, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": "2031-06-30"
   },
   {
@@ -147783,7 +147809,7 @@
    "player_id": 57,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 1714552, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": "2029-06-30"
   },
   {
@@ -147796,7 +147822,7 @@
    "player_id": 58,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 1203665, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": "2032-06-30"
   },
   {
@@ -147809,7 +147835,7 @@
    "player_id": 59,
    "pulled": "2026-12-09",
    "source": "fotmob.com/api/data (player 1656860, scripts/collect_fotmob_players.py, 2026-12-09 수집)",
-   "stale_days": 0,
+   "stale_days": 1,
    "value": "2031-06-30"
   },
   {
@@ -147822,7 +147848,7 @@
    "player_id": 60,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 749661, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": "2030-06-30"
   },
   {
@@ -147835,7 +147861,7 @@
    "player_id": 61,
    "pulled": "2026-12-06",
    "source": "fotmob.com/api/data (player 1729841, scripts/collect_fotmob_players.py, 2026-12-06 수집)",
-   "stale_days": 3,
+   "stale_days": 4,
    "value": "2032-06-30"
   },
   {
@@ -147848,7 +147874,7 @@
    "player_id": 76,
    "pulled": "2026-12-09",
    "source": "fotmob.com/api/data (player 1197347, scripts/collect_fotmob_players.py, 2026-12-09 수집)",
-   "stale_days": 0,
+   "stale_days": 1,
    "value": "2031-06-30"
   },
   {
@@ -147861,7 +147887,7 @@
    "player_id": 78,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 1051097, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": "2031-06-30"
   },
   {
@@ -147874,7 +147900,7 @@
    "player_id": 86,
    "pulled": "2026-12-09",
    "source": "fotmob.com/api/data (player 1593857, scripts/collect_fotmob_players.py, 2026-12-09 수집)",
-   "stale_days": 0,
+   "stale_days": 1,
    "value": "2031-06-30"
   },
   {
@@ -147887,7 +147913,7 @@
    "player_id": 90,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 760320, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": "2031-06-30"
   },
   {
@@ -147900,7 +147926,7 @@
    "player_id": 132,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 1053679, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": "2031-06-30"
   },
   {
@@ -147913,7 +147939,7 @@
    "player_id": 178,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 966021, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": "2031-06-30"
   },
   {
@@ -147926,7 +147952,7 @@
    "player_id": 190,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 343748, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": "2028-06-30"
   },
   {
@@ -147939,7 +147965,7 @@
    "player_id": 2,
    "pulled": "2026-11-25",
    "source": "fotmob.com/api/data (player 729731, scripts/collect_fotmob_players.py, 2026-11-25 수집)",
-   "stale_days": 14,
+   "stale_days": 15,
    "value": "Concussion"
   },
   {
@@ -147952,7 +147978,7 @@
    "player_id": 4,
    "pulled": "2026-09-22",
    "source": "fotmob.com/api/data (player 792645, scripts/collect_fotmob_players.py, 2026-09-22 수집)",
-   "stale_days": 78,
+   "stale_days": 79,
    "value": "Hamstring injury"
   },
   {
@@ -147965,7 +147991,7 @@
    "player_id": 6,
    "pulled": "2026-10-22",
    "source": "fotmob.com/api/data (player 966026, scripts/collect_fotmob_players.py, 2026-10-22 수집)",
-   "stale_days": 48,
+   "stale_days": 49,
    "value": "Ankle injury"
   },
   {
@@ -147978,7 +148004,7 @@
    "player_id": 7,
    "pulled": "2026-11-25",
    "source": "fotmob.com/api/data (player 258269, scripts/collect_fotmob_players.py, 2026-11-25 수집)",
-   "stale_days": 14,
+   "stale_days": 15,
    "value": "Illness"
   },
   {
@@ -147991,7 +148017,7 @@
    "player_id": 8,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 1185748, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": "Cruciate ligament injury"
   },
   {
@@ -148004,7 +148030,7 @@
    "player_id": 17,
    "pulled": "2026-12-09",
    "source": "RotoWire 「Tyrone Mings Injury: Sidelined briefly by hamstring」(The Athletic Jacob Tanswell 전언) · The False 9 2026-12-08 「Mings Doubt」(FPL 출전 확률 75%) · 경기 기록: 12-08 player_matches 행 없음(리포트 reports/match-watch/2026-12-08-avl-psg.md §부상) · 웹 수집 2026-12-09(③ 선수 평가 갈래 — FotMob playerData 401로 스냅샷 불가)",
-   "stale_days": 0,
+   "stale_days": 1,
    "value": "Hamstring injury"
   },
   {
@@ -148017,7 +148043,7 @@
    "player_id": 19,
    "pulled": "2026-09-22",
    "source": "fotmob.com/api/data (player 195782, scripts/collect_fotmob_players.py, 2026-09-22 수집)",
-   "stale_days": 78,
+   "stale_days": 79,
    "value": "Back injury"
   },
   {
@@ -148030,7 +148056,7 @@
    "player_id": 21,
    "pulled": "2026-10-18",
    "source": "fotmob.com/api/data (player 215384, scripts/collect_fotmob_players.py, 2026-10-18 수집)",
-   "stale_days": 52,
+   "stale_days": 53,
    "value": "Physical discomfort"
   },
   {
@@ -148043,7 +148069,7 @@
    "player_id": 30,
    "pulled": "2026-10-22",
    "source": "fotmob.com/api/data (player 1607333, scripts/collect_fotmob_players.py, 2026-10-22 수집)",
-   "stale_days": 48,
+   "stale_days": 49,
    "value": "Knock"
   },
   {
@@ -148056,7 +148082,7 @@
    "player_id": 55,
    "pulled": "2026-10-25",
    "source": "fotmob.com/api/data (player 1520063, scripts/collect_fotmob_players.py, 2026-10-25 수집)",
-   "stale_days": 45,
+   "stale_days": 46,
    "value": "Physical discomfort"
   },
   {
@@ -148069,7 +148095,7 @@
    "player_id": 56,
    "pulled": "2026-09-18",
    "source": "웹 수집 2026-09-18 D+2 회차 — Yahoo Sports 2026-09-16 「The Brazilian is experiencing some 'discomfort'」(브라질 선수가 「불편」을 겪고 있다) · 에메리 스퍼스 D-1 회견(Read Aston Villa 2026-09-17 전재). obs#840",
-   "stale_days": 82,
+   "stale_days": 83,
    "value": "Calf discomfort"
   },
   {
@@ -148082,7 +148108,7 @@
    "player_id": 57,
    "pulled": "2026-10-29",
    "source": "fotmob.com/api/data (player 1714552, scripts/collect_fotmob_players.py, 2026-10-29 수집)",
-   "stale_days": 41,
+   "stale_days": 42,
    "value": "Knock"
   },
   {
@@ -148095,7 +148121,7 @@
    "player_id": 59,
    "pulled": "2026-09-20",
    "source": "reports/match-watch/2026-09-19-avl-tottenham.D1-findings.md(병렬 세션 인계 메모 — 흡수 후 삭제) · avfc.co.uk 에메리 회견 본문 · 에메리 D-1 회견 · Jacob Tanswell 2026-09-19",
-   "stale_days": 80,
+   "stale_days": 81,
    "value": "doubt"
   },
   {
@@ -148108,7 +148134,7 @@
    "player_id": 60,
    "pulled": "2026-08-21",
    "source": "fotmob.com/api/data (player 749661, scripts/collect_fotmob_players.py, 2026-08-21 수집)",
-   "stale_days": 110,
+   "stale_days": 111,
    "value": "Knock"
   },
   {
@@ -148121,7 +148147,7 @@
    "player_id": 61,
    "pulled": "2026-09-22",
    "source": "fotmob.com/api/data (player 1729841, scripts/collect_fotmob_players.py, 2026-09-22 수집)",
-   "stale_days": 78,
+   "stale_days": 79,
    "value": "Knock"
   },
   {
@@ -148134,7 +148160,7 @@
    "player_id": 78,
    "pulled": "2026-12-09",
    "source": "The False 9 2026-12-08 뉴스 정리(FPL 공식 데이터 인용) · FotMob 2026-11-30 스냅샷 「Hamstring injury · December 2026」(player_status #2006) · 웹 수집 2026-12-09(③ 갈래 — FotMob playerData 401)",
-   "stale_days": 0,
+   "stale_days": 1,
    "value": "Hamstring injury"
   },
   {
@@ -148147,7 +148173,7 @@
    "player_id": 90,
    "pulled": "2026-11-09",
    "source": "fotmob.com/api/data (player 760320, scripts/collect_fotmob_players.py, 2026-11-09 수집)",
-   "stale_days": 30,
+   "stale_days": 31,
    "value": "Hamstring injury"
   },
   {
@@ -148160,7 +148186,7 @@
    "player_id": 128,
    "pulled": "2026-11-04",
    "source": "Read Aston Villa 2026-09-02(09-22 갱신) https://readastonvilla.com/2026/09/02/42542/ — 원출처 Jacob Tanswell(The Athletic) 빌라 여름 이적 정리",
-   "stale_days": 35,
+   "stale_days": 36,
    "value": "Shoulder injury"
   },
   {
@@ -148173,7 +148199,7 @@
    "player_id": 190,
    "pulled": "2026-09-22",
    "source": "fotmob.com/api/data (player 343748, scripts/collect_fotmob_players.py, 2026-09-22 수집)",
-   "stale_days": 78,
+   "stale_days": 79,
    "value": "Knee injury"
   },
   {
@@ -148186,7 +148212,7 @@
    "player_id": 2,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 729731, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": null
   },
   {
@@ -148199,7 +148225,7 @@
    "player_id": 4,
    "pulled": "2026-12-09",
    "source": "fotmob.com/api/data (player 792645, scripts/collect_fotmob_players.py, 2026-12-09 수집)",
-   "stale_days": 0,
+   "stale_days": 1,
    "value": null
   },
   {
@@ -148212,7 +148238,7 @@
    "player_id": 6,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 966026, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": null
   },
   {
@@ -148225,7 +148251,7 @@
    "player_id": 7,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 258269, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": null
   },
   {
@@ -148238,7 +148264,7 @@
    "player_id": 10,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 356406, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": null
   },
   {
@@ -148251,7 +148277,7 @@
    "player_id": 11,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 1190033, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": null
   },
   {
@@ -148264,7 +148290,7 @@
    "player_id": 12,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 816325, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": null
   },
   {
@@ -148277,7 +148303,7 @@
    "player_id": 14,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 610184, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": null
   },
   {
@@ -148290,7 +148316,7 @@
    "player_id": 17,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 419664, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": null
   },
   {
@@ -148303,7 +148329,7 @@
    "player_id": 19,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 195782, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": null
   },
   {
@@ -148316,7 +148342,7 @@
    "player_id": 21,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 215384, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": null
   },
   {
@@ -148329,7 +148355,7 @@
    "player_id": 30,
    "pulled": "2026-12-09",
    "source": "fotmob.com/api/data (player 1607333, scripts/collect_fotmob_players.py, 2026-12-09 수집)",
-   "stale_days": 0,
+   "stale_days": 1,
    "value": null
   },
   {
@@ -148342,7 +148368,7 @@
    "player_id": 55,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 1520063, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": null
   },
   {
@@ -148355,7 +148381,7 @@
    "player_id": 56,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 1174672, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": null
   },
   {
@@ -148368,7 +148394,7 @@
    "player_id": 57,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 1714552, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": null
   },
   {
@@ -148381,7 +148407,7 @@
    "player_id": 58,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 1203665, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": null
   },
   {
@@ -148394,7 +148420,7 @@
    "player_id": 59,
    "pulled": "2026-12-09",
    "source": "fotmob.com/api/data (player 1656860, scripts/collect_fotmob_players.py, 2026-12-09 수집)",
-   "stale_days": 0,
+   "stale_days": 1,
    "value": null
   },
   {
@@ -148407,7 +148433,7 @@
    "player_id": 60,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 749661, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": null
   },
   {
@@ -148420,7 +148446,7 @@
    "player_id": 61,
    "pulled": "2026-12-06",
    "source": "fotmob.com/api/data (player 1729841, scripts/collect_fotmob_players.py, 2026-12-06 수집)",
-   "stale_days": 3,
+   "stale_days": 4,
    "value": null
   },
   {
@@ -148433,7 +148459,7 @@
    "player_id": 76,
    "pulled": "2026-12-09",
    "source": "fotmob.com/api/data (player 1197347, scripts/collect_fotmob_players.py, 2026-12-09 수집)",
-   "stale_days": 0,
+   "stale_days": 1,
    "value": null
   },
   {
@@ -148446,7 +148472,7 @@
    "player_id": 78,
    "pulled": "2026-09-22",
    "source": "fotmob.com/api/data (player 1051097, scripts/collect_fotmob_players.py, 2026-09-22 수집)",
-   "stale_days": 78,
+   "stale_days": 79,
    "value": null
   },
   {
@@ -148459,7 +148485,7 @@
    "player_id": 86,
    "pulled": "2026-12-09",
    "source": "fotmob.com/api/data (player 1593857, scripts/collect_fotmob_players.py, 2026-12-09 수집)",
-   "stale_days": 0,
+   "stale_days": 1,
    "value": null
   },
   {
@@ -148472,7 +148498,7 @@
    "player_id": 90,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 760320, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": null
   },
   {
@@ -148485,7 +148511,7 @@
    "player_id": 128,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 1557236, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": null
   },
   {
@@ -148498,7 +148524,7 @@
    "player_id": 132,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 1053679, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": null
   },
   {
@@ -148511,7 +148537,7 @@
    "player_id": 178,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 966021, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": null
   },
   {
@@ -148524,7 +148550,7 @@
    "player_id": 190,
    "pulled": "2026-11-30",
    "source": "fotmob.com/api/data (player 343748, scripts/collect_fotmob_players.py, 2026-11-30 수집)",
-   "stale_days": 9,
+   "stale_days": 10,
    "value": null
   },
   {
@@ -148537,7 +148563,7 @@
    "player_id": 56,
    "pulled": "2026-09-18",
    "source": "웹 수집 2026-09-18 D+2 회차 — Read Aston Villa 2026-09-13 「ban ends before Coventry」(코번트리전 전에 징계가 끝난다) · CL 브뤼헤전 선발 기록. obs#840 (obs#241의 열린 범위 판정을 닫는 새 스냅샷 — 기존 행은 보존)",
-   "stale_days": 82,
+   "stale_days": 83,
    "value": "Red card suspension (3 matches) — SERVED"
   }
  ],
