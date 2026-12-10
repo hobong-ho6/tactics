@@ -1,0 +1,2623 @@
+{
+ "avg_positions": [
+  {
+   "avg_x": 53.5,
+   "avg_y": 65.4,
+   "first_date": "2024-09-21",
+   "last_date": "2025-05-23",
+   "n": 33,
+   "player_id": 248
+  },
+  {
+   "avg_x": 52.4,
+   "avg_y": 36.2,
+   "first_date": "2024-08-10",
+   "last_date": "2025-05-23",
+   "n": 34,
+   "player_id": 249
+  },
+  {
+   "avg_x": 45.4,
+   "avg_y": 51.7,
+   "first_date": "2024-08-10",
+   "last_date": "2025-05-03",
+   "n": 32,
+   "player_id": 250
+  },
+  {
+   "avg_x": 64.5,
+   "avg_y": 44.6,
+   "first_date": "2024-09-15",
+   "last_date": "2025-05-23",
+   "n": 34,
+   "player_id": 251
+  },
+  {
+   "avg_x": 61.0,
+   "avg_y": 17.4,
+   "first_date": "2024-08-10",
+   "last_date": "2025-05-23",
+   "n": 35,
+   "player_id": 252
+  },
+  {
+   "avg_x": 48.8,
+   "avg_y": 17.5,
+   "first_date": "2024-08-10",
+   "last_date": "2025-05-23",
+   "n": 38,
+   "player_id": 253
+  },
+  {
+   "avg_x": 44.2,
+   "avg_y": 81.0,
+   "first_date": "2024-08-25",
+   "last_date": "2025-05-23",
+   "n": 26,
+   "player_id": 254
+  },
+  {
+   "avg_x": 64.1,
+   "avg_y": 76.2,
+   "first_date": "2024-08-10",
+   "last_date": "2024-12-29",
+   "n": 16,
+   "player_id": 255
+  },
+  {
+   "avg_x": 64.1,
+   "avg_y": 69.2,
+   "first_date": "2024-09-26",
+   "last_date": "2025-04-14",
+   "n": 15,
+   "player_id": 256
+  },
+  {
+   "avg_x": 53.5,
+   "avg_y": 85.0,
+   "first_date": "2024-08-10",
+   "last_date": "2025-05-23",
+   "n": 21,
+   "player_id": 257
+  }
+ ],
+ "departed": [],
+ "duties": [
+  {
+   "adherence": null,
+   "applied_note": "[2026-12-10] 사용자 FUT 세리에 A 스쿼드 비교용 — 관리 팀 처방에 직접 쓰지 않는다",
+   "applied_status": "MATCH",
+   "confidence": "measured(C) — 세리에 A 45분+ 집계 · 스탯 백분위는 프리미어리그 기준",
+   "duties": "왼쪽 하프스페이스에서 박스로 늦게 침투 — 히트맵 최고점이 왼쪽 위 공격 지역 · 세리에 A 12골 · 공중볼 90분당 2.0회 승(55%)",
+   "execution": null,
+   "game_role_implication": "cm_halfwinger/Balanced 0.581 (커널 적합 · prescriptions measured:benchmark)",
+   "label": "Scott McTominay",
+   "observed_from": "2024-08-18",
+   "observed_to": "2025-05-23",
+   "player_id": 248,
+   "position": "LCM",
+   "sample_note": "세리에 A 24/25 45분+ · 히트포인트 15+ (코파 이탈리아는 player_matches에만 적재)",
+   "sample_scope": "season_measured",
+   "source": "obs#1223 · SofaScore 선수 축 수집 2026-12-10(scripts/collect_sofascore.py)"
+  },
+  {
+   "adherence": null,
+   "applied_note": "[2026-12-10] 사용자 FUT 세리에 A 스쿼드 비교용 — 관리 팀 처방에 직접 쓰지 않는다",
+   "applied_status": "MATCH",
+   "confidence": "measured(C) — 세리에 A 45분+ 집계 · 스탯 백분위는 프리미어리그 기준",
+   "duties": "오른쪽 중원 박스투박스 — 볼 탈취 + 전진 · 공중볼 90분당 2.1회 승(56%) · 태클+인터셉트 2.4",
+   "execution": null,
+   "game_role_implication": "cm_b2b/Ball-Winning 0.857 (커널 적합 · prescriptions measured:benchmark)",
+   "label": "Frank Anguissa",
+   "observed_from": "2024-08-18",
+   "observed_to": "2025-05-23",
+   "player_id": 249,
+   "position": "RCM",
+   "sample_note": "세리에 A 24/25 45분+ · 히트포인트 15+ (코파 이탈리아는 player_matches에만 적재)",
+   "sample_scope": "season_measured",
+   "source": "obs#1223 · SofaScore 선수 축 수집 2026-12-10(scripts/collect_sofascore.py)"
+  },
+  {
+   "adherence": null,
+   "applied_note": "[2026-12-10] 사용자 FUT 세리에 A 스쿼드 비교용 — 관리 팀 처방에 직접 쓰지 않는다",
+   "applied_status": "MATCH",
+   "confidence": "measured(C) — 세리에 A 45분+ 집계 · 스탯 백분위는 프리미어리그 기준",
+   "duties": "단일 3선 조율 — 중앙에서 넓게 움직이며 받기 · 90분당 패스 59 · 슈팅·크로스 거의 없음",
+   "execution": null,
+   "game_role_implication": "dm_dlp/Roaming 0.909 (커널 적합 · prescriptions measured:benchmark)",
+   "label": "Stanislav Lobotka",
+   "observed_from": "2024-08-18",
+   "observed_to": "2025-05-23",
+   "player_id": 250,
+   "position": "CDM",
+   "sample_note": "세리에 A 24/25 45분+ · 히트포인트 15+ (코파 이탈리아는 player_matches에만 적재)",
+   "sample_scope": "season_measured",
+   "source": "obs#1223 · SofaScore 선수 축 수집 2026-12-10(scripts/collect_sofascore.py)"
+  },
+  {
+   "adherence": null,
+   "applied_note": "[2026-12-10] 사용자 FUT 세리에 A 스쿼드 비교용 — 관리 팀 처방에 직접 쓰지 않는다",
+   "applied_status": "MATCH",
+   "confidence": "measured(C) — 세리에 A 45분+ 집계 · 스탯 백분위는 프리미어리그 기준",
+   "duties": "내려와 연결하는 9번 — 평균 위치가 최전방보다 낮다 · 13골 10도움 · 경합 승률 34%(타깃맨 수치 아님)",
+   "execution": null,
+   "game_role_implication": "st_false9/Attack 0.703 (커널 적합 · prescriptions measured:benchmark)",
+   "label": "Romelu Lukaku",
+   "observed_from": "2024-08-18",
+   "observed_to": "2025-05-23",
+   "player_id": 251,
+   "position": "ST",
+   "sample_note": "세리에 A 24/25 45분+ · 히트포인트 15+ (코파 이탈리아는 player_matches에만 적재)",
+   "sample_scope": "season_measured",
+   "source": "obs#1223 · SofaScore 선수 축 수집 2026-12-10(scripts/collect_sofascore.py)"
+  },
+  {
+   "adherence": null,
+   "applied_note": "[2026-12-10] 사용자 FUT 세리에 A 스쿼드 비교용 — 관리 팀 처방에 직접 쓰지 않는다",
+   "applied_status": "MATCH",
+   "confidence": "measured(C) — 세리에 A 45분+ 집계 · 스탯 백분위는 프리미어리그 기준",
+   "duties": "오른쪽 터치라인 고정 윙어 — 90분당 크로스 7.2회 · 수비 가담",
+   "execution": null,
+   "game_role_implication": "w_winger/Versatile 0.925 (커널 적합 · prescriptions measured:benchmark)",
+   "label": "Matteo Politano",
+   "observed_from": "2024-08-18",
+   "observed_to": "2025-05-23",
+   "player_id": 252,
+   "position": "RW",
+   "sample_note": "세리에 A 24/25 45분+ · 히트포인트 15+ (코파 이탈리아는 player_matches에만 적재)",
+   "sample_scope": "season_measured",
+   "source": "obs#1223 · SofaScore 선수 축 수집 2026-12-10(scripts/collect_sofascore.py)"
+  },
+  {
+   "adherence": null,
+   "applied_note": "[2026-12-10] 사용자 FUT 세리에 A 스쿼드 비교용 — 관리 팀 처방에 직접 쓰지 않는다",
+   "applied_status": "MATCH",
+   "confidence": "measured(C) — 세리에 A 45분+ 집계 · 스탯 백분위는 프리미어리그 기준",
+   "duties": "공격형 윙백(지원) — 평균 위치 툴x 83 · 패스 90분당 50",
+   "execution": null,
+   "game_role_implication": "fb_att_wb/Support 0.899 (커널 적합 · prescriptions measured:benchmark)",
+   "label": "Giovanni Di Lorenzo",
+   "observed_from": "2024-08-18",
+   "observed_to": "2025-05-23",
+   "player_id": 253,
+   "position": "RB",
+   "sample_note": "세리에 A 24/25 45분+ · 히트포인트 15+ (코파 이탈리아는 player_matches에만 적재)",
+   "sample_scope": "season_measured",
+   "source": "obs#1223 · SofaScore 선수 축 수집 2026-12-10(scripts/collect_sofascore.py)"
+  },
+  {
+   "adherence": null,
+   "applied_note": "[2026-12-10] 사용자 FUT 세리에 A 스쿼드 비교용 — 관리 팀 처방에 직접 쓰지 않는다",
+   "applied_status": "MATCH",
+   "confidence": "measured(C) — 세리에 A 45분+ 집계 · 스탯 백분위는 프리미어리그 기준",
+   "duties": "윙백(지원) — 태클+인터셉트 3.5 · 크로스 적음",
+   "execution": null,
+   "game_role_implication": "fb_att_wb/Support 0.803 (커널 적합 · prescriptions measured:benchmark)",
+   "label": "Mathías Olivera",
+   "observed_from": "2024-08-18",
+   "observed_to": "2025-05-23",
+   "player_id": 254,
+   "position": "LB",
+   "sample_note": "세리에 A 24/25 45분+ · 히트포인트 15+ (코파 이탈리아는 player_matches에만 적재)",
+   "sample_scope": "season_measured",
+   "source": "obs#1223 · SofaScore 선수 축 수집 2026-12-10(scripts/collect_sofascore.py)"
+  },
+  {
+   "adherence": null,
+   "applied_note": "[2026-12-10] 사용자 FUT 세리에 A 스쿼드 비교용 — 관리 팀 처방에 직접 쓰지 않는다",
+   "applied_status": "MATCH",
+   "confidence": "measured(C) — 세리에 A 45분+ 집계 · 스탯 백분위는 프리미어리그 기준",
+   "duties": "왼쪽에서 받아 만드는 와이드 플레이메이커 — 1월 이적 전 15경기",
+   "execution": null,
+   "game_role_implication": "w_wideplm/Build-Up 0.845 (커널 적합 · prescriptions measured:benchmark)",
+   "label": "Khvicha Kvaratskhelia",
+   "observed_from": "2024-08-18",
+   "observed_to": "2025-05-23",
+   "player_id": 255,
+   "position": "LW",
+   "sample_note": "세리에 A 24/25 45분+ · 히트포인트 15+ (코파 이탈리아는 player_matches에만 적재)",
+   "sample_scope": "season_measured",
+   "source": "obs#1223 · SofaScore 선수 축 수집 2026-12-10(scripts/collect_sofascore.py)"
+  },
+  {
+   "adherence": null,
+   "applied_note": "[2026-12-10] 사용자 FUT 세리에 A 스쿼드 비교용 — 관리 팀 처방에 직접 쓰지 않는다",
+   "applied_status": "MATCH",
+   "confidence": "measured(C) — 세리에 A 45분+ 집계 · 스탯 백분위는 프리미어리그 기준",
+   "duties": "왼쪽 윙어(크바라 이적 뒤) — 크로스 90분당 6.3회",
+   "execution": null,
+   "game_role_implication": "w_winger/Versatile 0.901 (커널 적합 · prescriptions measured:benchmark)",
+   "label": "David Neres",
+   "observed_from": "2024-08-18",
+   "observed_to": "2025-05-23",
+   "player_id": 256,
+   "position": "LW",
+   "sample_note": "세리에 A 24/25 45분+ · 히트포인트 15+ (코파 이탈리아는 player_matches에만 적재)",
+   "sample_scope": "season_measured",
+   "source": "obs#1223 · SofaScore 선수 축 수집 2026-12-10(scripts/collect_sofascore.py)"
+  },
+  {
+   "adherence": null,
+   "applied_note": "[2026-12-10] 사용자 FUT 세리에 A 스쿼드 비교용 — 관리 팀 처방에 직접 쓰지 않는다",
+   "applied_status": "MATCH",
+   "confidence": "measured(C) — 세리에 A 45분+ 집계 · 스탯 백분위는 프리미어리그 기준",
+   "duties": "공격형 윙백 — 시즌 후반 LM으로도 출전 · 크로스 90분당 3.9회",
+   "execution": null,
+   "game_role_implication": "fb_att_wb/Support 0.926 (커널 적합 · prescriptions measured:benchmark)",
+   "label": "Leonardo Spinazzola",
+   "observed_from": "2024-08-18",
+   "observed_to": "2025-05-23",
+   "player_id": 257,
+   "position": "LB",
+   "sample_note": "세리에 A 24/25 45분+ · 히트포인트 15+ (코파 이탈리아는 player_matches에만 적재)",
+   "sample_scope": "season_measured",
+   "source": "obs#1223 · SofaScore 선수 축 수집 2026-12-10(scripts/collect_sofascore.py)"
+  },
+  {
+   "adherence": null,
+   "applied_note": "[2026-12-10] 사용자 FUT 세리에 A 스쿼드 비교용 — 관리 팀 처방에 직접 쓰지 않는다",
+   "applied_status": "NO_RX",
+   "confidence": "LOW — 자리표시",
+   "duties": "자리표시 — 실측 미수집",
+   "execution": null,
+   "game_role_implication": null,
+   "label": "Alex Meret",
+   "observed_from": "2024-08-18",
+   "observed_to": "2025-05-23",
+   "player_id": 258,
+   "position": "GK",
+   "sample_note": "실측 미수집 — G24 정본 칸 채움용",
+   "sample_scope": "none",
+   "source": "obs#1223 · SofaScore 선수 축 수집 2026-12-10(scripts/collect_sofascore.py)"
+  },
+  {
+   "adherence": null,
+   "applied_note": "[2026-12-10] 사용자 FUT 세리에 A 스쿼드 비교용 — 관리 팀 처방에 직접 쓰지 않는다",
+   "applied_status": "NO_RX",
+   "confidence": "LOW — 자리표시",
+   "duties": "자리표시 — 실측 미수집",
+   "execution": null,
+   "game_role_implication": null,
+   "label": "Amir Rrahmani",
+   "observed_from": "2024-08-18",
+   "observed_to": "2025-05-23",
+   "player_id": 259,
+   "position": "RCB",
+   "sample_note": "실측 미수집 — G24 정본 칸 채움용",
+   "sample_scope": "none",
+   "source": "obs#1223 · SofaScore 선수 축 수집 2026-12-10(scripts/collect_sofascore.py)"
+  },
+  {
+   "adherence": null,
+   "applied_note": "[2026-12-10] 사용자 FUT 세리에 A 스쿼드 비교용 — 관리 팀 처방에 직접 쓰지 않는다",
+   "applied_status": "NO_RX",
+   "confidence": "LOW — 자리표시",
+   "duties": "자리표시 — 실측 미수집",
+   "execution": null,
+   "game_role_implication": null,
+   "label": "Alessandro Buongiorno",
+   "observed_from": "2024-08-18",
+   "observed_to": "2025-05-23",
+   "player_id": 260,
+   "position": "LCB",
+   "sample_note": "실측 미수집 — G24 정본 칸 채움용",
+   "sample_scope": "none",
+   "source": "obs#1223 · SofaScore 선수 축 수집 2026-12-10(scripts/collect_sofascore.py)"
+  }
+ ],
+ "evaluations": [],
+ "fbref": {},
+ "form": {
+  "David Neres": [
+   [
+    "2025-01-18",
+    6.5,
+    "Serie A"
+   ],
+   [
+    "2025-01-25",
+    7.1,
+    "Serie A"
+   ],
+   [
+    "2025-02-02",
+    6.9,
+    "Serie A"
+   ],
+   [
+    "2025-02-09",
+    7.3,
+    "Serie A"
+   ],
+   [
+    "2025-03-30",
+    6.8,
+    "Serie A"
+   ],
+   [
+    "2025-04-07",
+    6.8,
+    "Serie A"
+   ],
+   [
+    "2025-04-14",
+    7.2,
+    "Serie A"
+   ],
+   [
+    "2025-05-11",
+    6.8,
+    "Serie A"
+   ],
+   [
+    "2025-05-18",
+    6.6,
+    "Serie A"
+   ],
+   [
+    "2025-05-23",
+    6.4,
+    "Serie A"
+   ]
+  ],
+  "Frank Anguissa": [
+   [
+    "2025-02-23",
+    6.6,
+    "Serie A"
+   ],
+   [
+    "2025-03-16",
+    6.7,
+    "Serie A"
+   ],
+   [
+    "2025-03-30",
+    6.9,
+    "Serie A"
+   ],
+   [
+    "2025-04-07",
+    7.2,
+    "Serie A"
+   ],
+   [
+    "2025-04-19",
+    7.0,
+    "Serie A"
+   ],
+   [
+    "2025-04-27",
+    7.0,
+    "Serie A"
+   ],
+   [
+    "2025-05-03",
+    6.9,
+    "Serie A"
+   ],
+   [
+    "2025-05-11",
+    6.7,
+    "Serie A"
+   ],
+   [
+    "2025-05-18",
+    7.3,
+    "Serie A"
+   ],
+   [
+    "2025-05-23",
+    6.7,
+    "Serie A"
+   ]
+  ],
+  "Giovanni Di Lorenzo": [
+   [
+    "2025-03-09",
+    7.6,
+    "Serie A"
+   ],
+   [
+    "2025-03-16",
+    7.5,
+    "Serie A"
+   ],
+   [
+    "2025-03-30",
+    7.2,
+    "Serie A"
+   ],
+   [
+    "2025-04-07",
+    6.8,
+    "Serie A"
+   ],
+   [
+    "2025-04-19",
+    7.1,
+    "Serie A"
+   ],
+   [
+    "2025-04-27",
+    7.4,
+    "Serie A"
+   ],
+   [
+    "2025-05-03",
+    6.9,
+    "Serie A"
+   ],
+   [
+    "2025-05-11",
+    7.1,
+    "Serie A"
+   ],
+   [
+    "2025-05-18",
+    7.1,
+    "Serie A"
+   ],
+   [
+    "2025-05-23",
+    7.2,
+    "Serie A"
+   ]
+  ],
+  "Khvicha Kvaratskhelia": [
+   [
+    "2024-10-20",
+    6.7,
+    "Serie A"
+   ],
+   [
+    "2024-10-26",
+    6.3,
+    "Serie A"
+   ],
+   [
+    "2024-10-29",
+    7.3,
+    "Serie A"
+   ],
+   [
+    "2024-11-03",
+    6.7,
+    "Serie A"
+   ],
+   [
+    "2024-11-10",
+    7.5,
+    "Serie A"
+   ],
+   [
+    "2024-11-24",
+    6.2,
+    "Serie A"
+   ],
+   [
+    "2024-12-01",
+    7.5,
+    "Serie A"
+   ],
+   [
+    "2024-12-08",
+    7.4,
+    "Serie A"
+   ],
+   [
+    "2024-12-21",
+    6.3,
+    "Serie A"
+   ],
+   [
+    "2024-12-29",
+    7.9,
+    "Serie A"
+   ]
+  ],
+  "Leonardo Spinazzola": [
+   [
+    "2025-03-01",
+    6.5,
+    "Serie A"
+   ],
+   [
+    "2025-03-09",
+    6.6,
+    "Serie A"
+   ],
+   [
+    "2025-03-16",
+    7.2,
+    "Serie A"
+   ],
+   [
+    "2025-04-14",
+    6.6,
+    "Serie A"
+   ],
+   [
+    "2025-04-19",
+    7.1,
+    "Serie A"
+   ],
+   [
+    "2025-04-27",
+    7.5,
+    "Serie A"
+   ],
+   [
+    "2025-05-03",
+    7.1,
+    "Serie A"
+   ],
+   [
+    "2025-05-11",
+    6.6,
+    "Serie A"
+   ],
+   [
+    "2025-05-18",
+    6.8,
+    "Serie A"
+   ],
+   [
+    "2025-05-23",
+    7.9,
+    "Serie A"
+   ]
+  ],
+  "Mathías Olivera": [
+   [
+    "2025-03-16",
+    6.6,
+    "Serie A"
+   ],
+   [
+    "2025-03-30",
+    6.6,
+    "Serie A"
+   ],
+   [
+    "2025-04-07",
+    7.0,
+    "Serie A"
+   ],
+   [
+    "2025-04-14",
+    7.5,
+    "Serie A"
+   ],
+   [
+    "2025-04-19",
+    7.0,
+    "Serie A"
+   ],
+   [
+    "2025-04-27",
+    7.1,
+    "Serie A"
+   ],
+   [
+    "2025-05-03",
+    7.5,
+    "Serie A"
+   ],
+   [
+    "2025-05-11",
+    6.5,
+    "Serie A"
+   ],
+   [
+    "2025-05-18",
+    7.0,
+    "Serie A"
+   ],
+   [
+    "2025-05-23",
+    7.8,
+    "Serie A"
+   ]
+  ],
+  "Matteo Politano": [
+   [
+    "2025-03-16",
+    7.5,
+    "Serie A"
+   ],
+   [
+    "2025-03-30",
+    7.7,
+    "Serie A"
+   ],
+   [
+    "2025-04-07",
+    6.5,
+    "Serie A"
+   ],
+   [
+    "2025-04-14",
+    7.4,
+    "Serie A"
+   ],
+   [
+    "2025-04-19",
+    6.7,
+    "Serie A"
+   ],
+   [
+    "2025-04-27",
+    7.3,
+    "Serie A"
+   ],
+   [
+    "2025-05-03",
+    6.7,
+    "Serie A"
+   ],
+   [
+    "2025-05-11",
+    7.2,
+    "Serie A"
+   ],
+   [
+    "2025-05-18",
+    6.9,
+    "Serie A"
+   ],
+   [
+    "2025-05-23",
+    7.0,
+    "Serie A"
+   ]
+  ],
+  "Romelu Lukaku": [
+   [
+    "2025-03-16",
+    7.1,
+    "Serie A"
+   ],
+   [
+    "2025-03-30",
+    7.0,
+    "Serie A"
+   ],
+   [
+    "2025-04-07",
+    6.5,
+    "Serie A"
+   ],
+   [
+    "2025-04-14",
+    8.2,
+    "Serie A"
+   ],
+   [
+    "2025-04-19",
+    6.4,
+    "Serie A"
+   ],
+   [
+    "2025-04-27",
+    6.4,
+    "Serie A"
+   ],
+   [
+    "2025-05-03",
+    6.5,
+    "Serie A"
+   ],
+   [
+    "2025-05-11",
+    7.6,
+    "Serie A"
+   ],
+   [
+    "2025-05-18",
+    6.8,
+    "Serie A"
+   ],
+   [
+    "2025-05-23",
+    7.3,
+    "Serie A"
+   ]
+  ],
+  "Scott McTominay": [
+   [
+    "2025-03-09",
+    7.5,
+    "Serie A"
+   ],
+   [
+    "2025-03-16",
+    7.6,
+    "Serie A"
+   ],
+   [
+    "2025-04-07",
+    7.0,
+    "Serie A"
+   ],
+   [
+    "2025-04-14",
+    9.5,
+    "Serie A"
+   ],
+   [
+    "2025-04-19",
+    7.9,
+    "Serie A"
+   ],
+   [
+    "2025-04-27",
+    8.6,
+    "Serie A"
+   ],
+   [
+    "2025-05-03",
+    6.8,
+    "Serie A"
+   ],
+   [
+    "2025-05-11",
+    8.7,
+    "Serie A"
+   ],
+   [
+    "2025-05-18",
+    7.5,
+    "Serie A"
+   ],
+   [
+    "2025-05-23",
+    7.4,
+    "Serie A"
+   ]
+  ],
+  "Stanislav Lobotka": [
+   [
+    "2025-03-01",
+    7.7,
+    "Serie A"
+   ],
+   [
+    "2025-03-09",
+    6.8,
+    "Serie A"
+   ],
+   [
+    "2025-03-16",
+    7.1,
+    "Serie A"
+   ],
+   [
+    "2025-03-30",
+    6.7,
+    "Serie A"
+   ],
+   [
+    "2025-04-07",
+    6.7,
+    "Serie A"
+   ],
+   [
+    "2025-04-14",
+    7.0,
+    "Serie A"
+   ],
+   [
+    "2025-04-19",
+    7.2,
+    "Serie A"
+   ],
+   [
+    "2025-04-27",
+    7.2,
+    "Serie A"
+   ],
+   [
+    "2025-05-03",
+    6.9,
+    "Serie A"
+   ],
+   [
+    "2025-05-11",
+    6.5,
+    "Serie A"
+   ]
+  ]
+ },
+ "fotmob_season": {},
+ "kernel_fidelity": [
+  {
+   "cos_avg": 0.47,
+   "cos_max": 0.61,
+   "cos_min": 0.33,
+   "fidelity": "n<3",
+   "focus": "Roaming",
+   "game_version": "FC26",
+   "n": 2,
+   "n_matches": 2,
+   "n_players": 2,
+   "role_id": "cam_playmaker"
+  },
+  {
+   "cos_avg": 0.65,
+   "cos_max": 0.72,
+   "cos_min": 0.54,
+   "fidelity": "HIGH",
+   "focus": "Aggressive",
+   "game_version": "FC26",
+   "n": 7,
+   "n_matches": 6,
+   "n_players": 2,
+   "role_id": "cb_bpd"
+  },
+  {
+   "cos_avg": 0.57,
+   "cos_max": 0.78,
+   "cos_min": 0.42,
+   "fidelity": "MID",
+   "focus": "Build-Up",
+   "game_version": "FC26",
+   "n": 6,
+   "n_matches": 6,
+   "n_players": 2,
+   "role_id": "cb_bpd"
+  },
+  {
+   "cos_avg": 0.8,
+   "cos_max": 0.89,
+   "cos_min": 0.49,
+   "fidelity": "HIGH",
+   "focus": "Roaming",
+   "game_version": "FC26",
+   "n": 8,
+   "n_matches": 6,
+   "n_players": 3,
+   "role_id": "dm_dlp"
+  },
+  {
+   "cos_avg": 0.48,
+   "cos_max": 0.74,
+   "cos_min": 0.17,
+   "fidelity": "MID",
+   "focus": "Ball-Winning",
+   "game_version": "FC26",
+   "n": 9,
+   "n_matches": 6,
+   "n_players": 2,
+   "role_id": "dm_holding"
+  },
+  {
+   "cos_avg": 0.43,
+   "cos_max": 0.6,
+   "cos_min": 0.29,
+   "fidelity": "LOW",
+   "focus": "Support",
+   "game_version": "FC26",
+   "n": 6,
+   "n_matches": 3,
+   "n_players": 3,
+   "role_id": "fb_att_wb"
+  },
+  {
+   "cos_avg": 0.32,
+   "cos_max": 0.42,
+   "cos_min": 0.2,
+   "fidelity": "LOW",
+   "focus": "Balanced",
+   "game_version": "FC26",
+   "n": 6,
+   "n_matches": 3,
+   "n_players": 2,
+   "role_id": "fb_wingback"
+  },
+  {
+   "cos_avg": 0.71,
+   "cos_max": 0.71,
+   "cos_min": 0.71,
+   "fidelity": "n<3",
+   "focus": "Build-Up",
+   "game_version": "FC26",
+   "n": 1,
+   "n_matches": 1,
+   "n_players": 1,
+   "role_id": "gk_ballplaying"
+  },
+  {
+   "cos_avg": 0.53,
+   "cos_max": 0.66,
+   "cos_min": 0.44,
+   "fidelity": "MID",
+   "focus": "Build-Up",
+   "game_version": "FC26",
+   "n": 3,
+   "n_matches": 3,
+   "n_players": 1,
+   "role_id": "gk_sweeper"
+  },
+  {
+   "cos_avg": 0.1,
+   "cos_max": 0.1,
+   "cos_min": 0.1,
+   "fidelity": "n<3",
+   "focus": "Support",
+   "game_version": "FC26",
+   "n": 1,
+   "n_matches": 1,
+   "n_players": 1,
+   "role_id": "st_advanced"
+  },
+  {
+   "cos_avg": 0.48,
+   "cos_max": 0.58,
+   "cos_min": 0.36,
+   "fidelity": "MID",
+   "focus": "Support",
+   "game_version": "FC26",
+   "n": 5,
+   "n_matches": 5,
+   "n_players": 1,
+   "role_id": "wm_widemid"
+  },
+  {
+   "cos_avg": 0.56,
+   "cos_max": 0.69,
+   "cos_min": 0.35,
+   "fidelity": "MID",
+   "focus": "Attack",
+   "game_version": "FC26",
+   "n": 5,
+   "n_matches": 4,
+   "n_players": 2,
+   "role_id": "wm_wideplm"
+  },
+  {
+   "cos_avg": 0.21,
+   "cos_max": 0.34,
+   "cos_min": 0.04,
+   "fidelity": "LOW",
+   "focus": "Attack",
+   "game_version": "FC26",
+   "n": 4,
+   "n_matches": 3,
+   "n_players": 2,
+   "role_id": "wm_winger"
+  }
+ ],
+ "limits": [
+  {
+   "added": "2026-09-08",
+   "axis": "formation",
+   "confidence": "HIGH",
+   "game_version": "FC26",
+   "id": 6,
+   "limitation": "FC26은 국면별 포메이션을 갖지 않는다 — 빌드업 스타일·수비접근이 국면을 대신한다",
+   "real_feature": "공/수 국면별 포메이션 전환(4-2-3-1↔4-4-2, 3-4-2-1↔3-2-5/5-4-1)",
+   "regime_id": null,
+   "source": "docs/10 · obs#27·#153",
+   "workaround": "컴팩트=수비접근×라인×역할·포커스의 창발 속성으로 다룬다(obs#27). 국면 분리 실측(cells_poss/cells_def)으로 역할 선택을 국면별로 검증"
+  },
+  {
+   "added": "2026-10-22",
+   "axis": "formation",
+   "confidence": "HIGH",
+   "game_version": "FC27",
+   "id": 20,
+   "limitation": "FC26은 국면별 포메이션을 갖지 않는다 — 빌드업 스타일·수비접근이 국면을 대신한다",
+   "real_feature": "공/수 국면별 포메이션 전환(4-2-3-1↔4-4-2, 3-4-2-1↔3-2-5/5-4-1)",
+   "regime_id": null,
+   "source": "docs/10 · obs#27·#153 ‖ 2026-10-22 FC27 승계(FC26 판 그대로 · FC27에서 재검증 안 함)",
+   "workaround": "컴팩트=수비접근×라인×역할·포커스의 창발 속성으로 다룬다(obs#27). 국면 분리 실측(cells_poss/cells_def)으로 역할 선택을 국면별로 검증"
+  },
+  {
+   "added": "2026-09-15",
+   "axis": "in_possession",
+   "confidence": "MEDIUM-HIGH — 4소스가 독립 지목했고 그중 1건은 상대팀(리즈) 관점이라 자기 팀 미화 동기가 없다. ⚠️ 다만 **전부 서사 소스**다(영상·라디오). 실측으로는 아직 측정 지표가 없어(위 workaround ⏰) 「재현 불가」의 정도를 정량화하지 못했다. ⚠️ auto-caption 전사 기반이므로 인용은 원문+번역 병기(불변규칙 11). ⭐ 같은 현상이 **리버풀·리즈 두 팀에서 같은 언어로** 나왔다는 점이 팀 특이성이 아니라 **하이프레스 일반의 대가**임을 시사한다.",
+   "game_version": "FC26",
+   "id": 14,
+   "limitation": "⛔ FC26에 **rest-defense 설정 축이 없다**. 팀 설정 3축(빌드업 스타일·수비 접근·라인 높이)은 **볼을 가진 상태와 잃은 상태를 각각** 규정할 뿐, 「점유 중 뒤에 몇 명을 어떤 모양으로 남기는가」를 직접 지정하지 못한다. ⇒ 하이프레스 팀에서 **압박이 깨진 순간 패스 한 번에 백라인이 노출되는 현상**이 그대로 재현되지 않는다.",
+   "real_feature": "rest-defense — 점유 중 볼 뒤에 남겨두는 형태(볼을 잃는 순간의 잔여 수비 배치)",
+   "regime_id": null,
+   "source": "영상 4소스 독립 지목(obs#774): 67TNBKbdUDw(Red Tactics, LIV) · kURILCR5GQA(Ben Eddy, LIV) · CQfQUokBtQo(talkSPORT, LIV) · K6PKQW16wv0(LockyLeeds, 리즈 관점). + 이라올라 회견 1차(gR_pzueBN2s·xBiwApe6wfk)의 「하이프레스에는 대가가 있다」 맥락.",
+   "workaround": "⭐ **역할 조합의 창발 속성으로만 간접 조절한다** — ⑴ **피벗 포커스**(dm/cm의 Defend·Ball-Winning ↔ Roaming·Build-Up)가 피벗의 잔류 깊이를 가른다 ⑵ **풀백 전진도**(fb_wingback/Balanced ↔ fb_att_wb/Attack)가 잃는 순간의 폭 노출을 가른다 ⑶ **와이드의 자기진영 질량**(obs#39 뱅크 사다리)이 복귀량을 가른다. ⛔ 세 축을 동시에 만지면 귀속이 안 된다 — 인게임 A/B는 **단일 변수**로(obs#702). ⏰ 측정 방법: 볼 상실 직후 상대 백라인 도달까지의 패스 수를 세는 지표가 우리에게 없다 — **신규 축 후보**."
+  },
+  {
+   "added": "2026-10-22",
+   "axis": "in_possession",
+   "confidence": "MEDIUM-HIGH — 4소스가 독립 지목했고 그중 1건은 상대팀(리즈) 관점이라 자기 팀 미화 동기가 없다. ⚠️ 다만 **전부 서사 소스**다(영상·라디오). 실측으로는 아직 측정 지표가 없어(위 workaround ⏰) 「재현 불가」의 정도를 정량화하지 못했다. ⚠️ auto-caption 전사 기반이므로 인용은 원문+번역 병기(불변규칙 11). ⭐ 같은 현상이 **리버풀·리즈 두 팀에서 같은 언어로** 나왔다는 점이 팀 특이성이 아니라 **하이프레스 일반의 대가**임을 시사한다.",
+   "game_version": "FC27",
+   "id": 28,
+   "limitation": "⛔ FC26에 **rest-defense 설정 축이 없다**. 팀 설정 3축(빌드업 스타일·수비 접근·라인 높이)은 **볼을 가진 상태와 잃은 상태를 각각** 규정할 뿐, 「점유 중 뒤에 몇 명을 어떤 모양으로 남기는가」를 직접 지정하지 못한다. ⇒ 하이프레스 팀에서 **압박이 깨진 순간 패스 한 번에 백라인이 노출되는 현상**이 그대로 재현되지 않는다.",
+   "real_feature": "rest-defense — 점유 중 볼 뒤에 남겨두는 형태(볼을 잃는 순간의 잔여 수비 배치)",
+   "regime_id": null,
+   "source": "영상 4소스 독립 지목(obs#774): 67TNBKbdUDw(Red Tactics, LIV) · kURILCR5GQA(Ben Eddy, LIV) · CQfQUokBtQo(talkSPORT, LIV) · K6PKQW16wv0(LockyLeeds, 리즈 관점). + 이라올라 회견 1차(gR_pzueBN2s·xBiwApe6wfk)의 「하이프레스에는 대가가 있다」 맥락. ‖ 2026-10-22 FC27 승계(FC26 판 그대로 · FC27에서 재검증 안 함)",
+   "workaround": "⭐ **역할 조합의 창발 속성으로만 간접 조절한다** — ⑴ **피벗 포커스**(dm/cm의 Defend·Ball-Winning ↔ Roaming·Build-Up)가 피벗의 잔류 깊이를 가른다 ⑵ **풀백 전진도**(fb_wingback/Balanced ↔ fb_att_wb/Attack)가 잃는 순간의 폭 노출을 가른다 ⑶ **와이드의 자기진영 질량**(obs#39 뱅크 사다리)이 복귀량을 가른다. ⛔ 세 축을 동시에 만지면 귀속이 안 된다 — 인게임 A/B는 **단일 변수**로(obs#702). ⏰ 측정 방법: 볼 상실 직후 상대 백라인 도달까지의 패스 수를 세는 지표가 우리에게 없다 — **신규 축 후보**."
+  },
+  {
+   "added": "2026-09-08",
+   "axis": "pressing",
+   "confidence": "HIGH",
+   "game_version": "FC26",
+   "id": 2,
+   "limitation": "FC26 팀 설정에 마킹 방식 축이 없다(수비접근 4종 + 라인 높이뿐)",
+   "real_feature": "존/맨 마킹 방식과 인계 규칙",
+   "regime_id": null,
+   "source": "docs/12 「FC26 구현 함의」 #2 · obs#68",
+   "workaround": "맨투맨의 실측 서명(전방 볼회수·CB 전진)을 역할·포커스 조합으로 근사(obs#27 창발 방법론)"
+  },
+  {
+   "added": "2026-09-08",
+   "axis": "pressing",
+   "confidence": "HIGH",
+   "game_version": "FC26",
+   "id": 3,
+   "limitation": "압박 강도·트리거 슬라이더가 없다. Aggressive는 「즉시 카운터프레스+오프사이드 트랩」 묶음이라 분리 조절 불가",
+   "real_feature": "압박 트리거·카운터프레스 강도",
+   "regime_id": null,
+   "source": "docs/11 「FC26 구현 함의」 #4 · obs#51",
+   "workaround": "수비접근 단계 + 라인 높이로 근사, 카운터프레스 실측이 있을 때만 Aggressive"
+  },
+  {
+   "added": "2026-09-08",
+   "axis": "pressing",
+   "confidence": "HIGH (방향) / 크기 미공개",
+   "game_version": "FC26",
+   "id": 4,
+   "limitation": "Team Press가 수비 진영에서 너프됐다(2026-05-28) — 압박 강도→설정값 사상이 진영별로 비선형. 손실 순서 AVL < CHE < LIV, 크기는 EA 비공개",
+   "real_feature": "실측 PPDA 서열의 그대로 재현",
+   "regime_id": null,
+   "source": "docs/20 ⑥ · EA The World's Game Update · obs#91",
+   "workaround": "압박 국면을 상대 진영에 한정하는 프리셋 검토"
+  },
+  {
+   "added": "2026-10-22",
+   "axis": "pressing",
+   "confidence": "HIGH",
+   "game_version": "FC27",
+   "id": 16,
+   "limitation": "FC26 팀 설정에 마킹 방식 축이 없다(수비접근 4종 + 라인 높이뿐)",
+   "real_feature": "존/맨 마킹 방식과 인계 규칙",
+   "regime_id": null,
+   "source": "docs/12 「FC26 구현 함의」 #2 · obs#68 ‖ 2026-10-22 FC27 승계(FC26 판 그대로 · FC27에서 재검증 안 함)",
+   "workaround": "맨투맨의 실측 서명(전방 볼회수·CB 전진)을 역할·포커스 조합으로 근사(obs#27 창발 방법론)"
+  },
+  {
+   "added": "2026-10-22",
+   "axis": "pressing",
+   "confidence": "HIGH",
+   "game_version": "FC27",
+   "id": 17,
+   "limitation": "압박 강도·트리거 슬라이더가 없다. Aggressive는 「즉시 카운터프레스+오프사이드 트랩」 묶음이라 분리 조절 불가",
+   "real_feature": "압박 트리거·카운터프레스 강도",
+   "regime_id": null,
+   "source": "docs/11 「FC26 구현 함의」 #4 · obs#51 ‖ 2026-10-22 FC27 승계(FC26 판 그대로 · FC27에서 재검증 안 함)",
+   "workaround": "수비접근 단계 + 라인 높이로 근사, 카운터프레스 실측이 있을 때만 Aggressive"
+  },
+  {
+   "added": "2026-10-22",
+   "axis": "pressing",
+   "confidence": "HIGH (방향) / 크기 미공개",
+   "game_version": "FC27",
+   "id": 18,
+   "limitation": "Team Press가 수비 진영에서 너프됐다(2026-05-28) — 압박 강도→설정값 사상이 진영별로 비선형. 손실 순서 AVL < CHE < LIV, 크기는 EA 비공개",
+   "real_feature": "실측 PPDA 서열의 그대로 재현",
+   "regime_id": null,
+   "source": "docs/20 ⑥ · EA The World's Game Update · obs#91 ‖ 2026-10-22 FC27 승계(FC26 판 그대로 · FC27에서 재검증 안 함)",
+   "workaround": "압박 국면을 상대 진영에 한정하는 프리셋 검토"
+  },
+  {
+   "added": "2026-11-18",
+   "axis": "pressing",
+   "confidence": "MEDIUM — 영상 서사 2건(팀별 1건) · 실측 축 없음(압박 형태는 좌표·PPDA로 재지 않는다)",
+   "game_version": "FC27",
+   "id": 32,
+   "limitation": "FC27 팀 설정의 압박 축은 수비 접근(defensive approach)·라인 높이뿐이다 — 압박을 거는 시점·유도 방향·압박 대형(오각형 등)을 지정하는 설정이 없다. 기존 pressing 행(#16 마킹 방식 · #17 트리거·강도 · #18 PPDA 서열)은 「언제·얼마나」이고 이 행은 「어떤 모양으로」다.",
+   "real_feature": "압박 형태 — 상시 압박이 아니라 형태로 짜는 함정: ATM(시메오네 · regime 4)의 간헐적·타이밍 기반 함정(상대를 중앙으로 유도한 뒤 수적으로 덮친다) · CHE(알론소 · regime 2)의 오각형 함정(라비아·리스 제임스 밑변, 좌 로저스·우 파머, 꼭대기 주앙 페드루)",
+   "regime_id": null,
+   "source": "video_impl_claims #30(ATM · 시메오네 체제 26/27 영상) · #4(CHE · 알론소 체제 26/27 영상) — 쟁점 #39 판정 2026-11-18 · ⚠️ 출처 팀·체제가 다르다(불변규칙 7) — 공통 한계로만 묶고 팀별 수치는 섞지 않는다",
+   "workaround": "근사: 수비 접근 Balanced + 중앙을 막는 역할 조합(측면 미드 wm_* Balanced·DM 2명 Defend 계열)으로 상대를 측면으로 내모는 형태만 흉내 낸다. 함정의 타이밍은 사람 조작(수동 압박)으로만 재현."
+  },
+  {
+   "added": "2026-09-08",
+   "axis": "role_demands",
+   "confidence": "HIGH (EA 1차)",
+   "game_version": "FC26",
+   "id": 1,
+   "limitation": "EA가 FC26에서 역할 구속을 의도적으로 풀었다(\"less constrained by their Roles\") — (역할×포커스)→히트맵 사상에 고칠 수 없는 상한이 있다",
+   "real_feature": "선수별 위치 성향의 정밀 재현",
+   "regime_id": null,
+   "source": "docs/20 ① · EA Gameplay Deep Dive · obs#91",
+   "workaround": "적합 Δ0.02~0.05는 노이즈로 취급하고 숙련도 등 이산 근거로 가른다"
+  },
+  {
+   "added": "2026-10-22",
+   "axis": "role_demands",
+   "confidence": "HIGH (EA 1차)",
+   "game_version": "FC27",
+   "id": 15,
+   "limitation": "EA가 FC26에서 역할 구속을 의도적으로 풀었다(\"less constrained by their Roles\") — (역할×포커스)→히트맵 사상에 고칠 수 없는 상한이 있다",
+   "real_feature": "선수별 위치 성향의 정밀 재현",
+   "regime_id": null,
+   "source": "docs/20 ① · EA Gameplay Deep Dive · obs#91 ‖ 2026-10-22 FC27 승계(FC26 판 그대로 · FC27에서 재검증 안 함)",
+   "workaround": "적합 Δ0.02~0.05는 노이즈로 취급하고 숙련도 등 이산 근거로 가른다"
+  },
+  {
+   "added": "2026-09-08",
+   "axis": "rotation",
+   "confidence": "MEDIUM",
+   "game_version": "FC26",
+   "id": 5,
+   "limitation": "시즌 누적 피로는 게임에 있으나 전술 설정 축이 아니다",
+   "real_feature": "주행 부하·일정 밀도에 따른 강도 조절",
+   "regime_id": null,
+   "source": "docs/11 #5 · docs/12 #3 · obs#56·#73",
+   "workaround": "기록만 남기고 재현 대상에서 제외(미결)"
+  },
+  {
+   "added": "2026-10-22",
+   "axis": "rotation",
+   "confidence": "MEDIUM",
+   "game_version": "FC27",
+   "id": 19,
+   "limitation": "시즌 누적 피로는 게임에 있으나 전술 설정 축이 아니다",
+   "real_feature": "주행 부하·일정 밀도에 따른 강도 조절",
+   "regime_id": null,
+   "source": "docs/11 #5 · docs/12 #3 · obs#56·#73 ‖ 2026-10-22 FC27 승계(FC26 판 그대로 · FC27에서 재검증 안 함)",
+   "workaround": "기록만 남기고 재현 대상에서 제외(미결)"
+  },
+  {
+   "added": "2026-09-08",
+   "axis": "set_pieces",
+   "confidence": "HIGH",
+   "game_version": "FC26",
+   "id": 7,
+   "limitation": "세트피스 설계 축이 없다 — 키커·타깃 지정 수준",
+   "real_feature": "세트피스 루틴(니어포스트 과부하·기만 러닝·롱스로)",
+   "regime_id": null,
+   "source": "manager_profiles set_pieces(regime 1~3) · report 26",
+   "workaround": "키커·세트피스 타깃 지정, 헤더 도착형 선수 배치"
+  },
+  {
+   "added": "2026-10-22",
+   "axis": "set_pieces",
+   "confidence": "HIGH",
+   "game_version": "FC27",
+   "id": 21,
+   "limitation": "세트피스 설계 축이 없다 — 키커·타깃 지정 수준",
+   "real_feature": "세트피스 루틴(니어포스트 과부하·기만 러닝·롱스로)",
+   "regime_id": null,
+   "source": "manager_profiles set_pieces(regime 1~3) · report 26 ‖ 2026-10-22 FC27 승계(FC26 판 그대로 · FC27에서 재검증 안 함)",
+   "workaround": "키커·세트피스 타깃 지정, 헤더 도착형 선수 배치"
+  },
+  {
+   "added": "2026-09-08",
+   "axis": "validation",
+   "confidence": "HIGH",
+   "game_version": "FC26",
+   "id": 13,
+   "limitation": "수동 플레이 환경 — 게임 히트맵은 EA 커널 산출과 사용자 조작의 혼합이다. 조작 선수·볼 배급·팀 설정 3축 체감·기능·도착은 사용자에게 귀속되어 검증 불가. 증명 가능한 것은 비조작 선수의 오프볼 위치 ↔ 선택한 커널의 유사도 하나뿐",
+   "real_feature": "게임 내 재현 결과의 검증(실축 히트맵 ↔ 게임 히트맵)",
+   "regime_id": null,
+   "source": "docs/50 2026-09-08 · 사용자 제기",
+   "workaround": "비조작 선수만 대조 · 조작 선수는 오염 표기 · 같은 코드 3경기 이상 · 처방 변경 근거로 쓰지 않음(docs/50 「한계」 표)"
+  },
+  {
+   "added": "2026-10-22",
+   "axis": "validation",
+   "confidence": "HIGH",
+   "game_version": "FC27",
+   "id": 27,
+   "limitation": "수동 플레이 환경 — 게임 히트맵은 EA 커널 산출과 사용자 조작의 혼합이다. 조작 선수·볼 배급·팀 설정 3축 체감·기능·도착은 사용자에게 귀속되어 검증 불가. 증명 가능한 것은 비조작 선수의 오프볼 위치 ↔ 선택한 커널의 유사도 하나뿐",
+   "real_feature": "게임 내 재현 결과의 검증(실축 히트맵 ↔ 게임 히트맵)",
+   "regime_id": null,
+   "source": "docs/50 2026-09-08 · 사용자 제기 ‖ 2026-10-22 FC27 승계(FC26 판 그대로 · FC27에서 재검증 안 함)",
+   "workaround": "비조작 선수만 대조 · 조작 선수는 오염 표기 · 같은 코드 3경기 이상 · 처방 변경 근거로 쓰지 않음(docs/50 「한계」 표)"
+  }
+ ],
+ "match_reports": [],
+ "phase_metric_defs": {
+  "box_touches_p10": {
+   "group": "threat",
+   "help": "상대 페널티 박스 안 터치 수(10분당).",
+   "label": "상대 박스 터치 /10분",
+   "lo_good": false,
+   "say": [
+    "박스 침투는 {w}가 더 잦았다",
+    "박스 침투 빈도는 비슷했다"
+   ],
+   "unit": ""
+  },
+  "def_x": {
+   "group": "press",
+   "help": "팀 수비 액션 8종의 평균 x(자기 공격 방향 0~100) — 높을수록 앞에서 막는다. 팀 수비액션 8종(Tackle·Interception·Challenge·Foul·Clearance·BlockedPass·Aerial·BallRecovery)의 x 평균(자기 공격 방향 0~100). 라인 높이 프록시 — core.whoscored.def_x",
+   "label": "수비 액션 높이",
+   "lo_good": false,
+   "say": [
+    "수비 라인은 {w}가 더 높았다",
+    "수비 라인 높이는 비슷했다"
+   ],
+   "unit": ""
+  },
+  "gk_long_share": {
+   "group": "build",
+   "help": "골키퍼 패스 중 롱패스(≥32m) 비율 — 짧은 빌드업에서 직접 배급으로 넘어갔는가.",
+   "label": "GK 롱패스 비중",
+   "lo_good": false,
+   "say": [
+    "GK 배급은 {w}가 더 길게 찼다",
+    "GK 배급 길이는 비슷했다"
+   ],
+   "unit": "%"
+  },
+  "own_half_pass_pct": {
+   "group": "build",
+   "help": "자기 진영(x<50)에서 시도한 패스의 성공 비율 — 상대 압박에 빌드업이 버티는가.",
+   "label": "자기 진영 패스 성공률",
+   "lo_good": false,
+   "say": [
+    "자기 진영 빌드업은 {w}가 더 안정적이었다",
+    "자기 진영 빌드업 안정성은 비슷했다"
+   ],
+   "unit": "%"
+  },
+  "own_third_losses": {
+   "group": "build",
+   "help": "자기 진영 1/3에서 공을 잃은 횟수.",
+   "label": "자기 1/3 볼 손실",
+   "lo_good": true,
+   "say": [
+    "자기 1/3 볼 손실은 {w}가 더 적었다",
+    "자기 1/3 볼 손실은 비슷했다"
+   ],
+   "unit": "회"
+  },
+  "possession": {
+   "group": "flow",
+   "help": "구간 점유율.",
+   "label": "점유",
+   "lo_good": false,
+   "say": [
+    "점유는 {w}가 가져갔다",
+    "점유는 팽팽했다"
+   ],
+   "unit": "%"
+  },
+  "ppda": {
+   "group": "press",
+   "help": "상대 패스 수 ÷ 우리 수비 액션 — 낮을수록 강하게 압박한다. 분자=상대가 자기 진영 3/5(x<60)에서 시도한 패스 · 분모=해당 팀 수비액션(Tackle·Interception·Challenge·Foul) 상대 진영 2/5(x>40). 원천=WhoScored matchCentreData(Opta) — core.whoscored.ppda",
+   "label": "PPDA",
+   "lo_good": true,
+   "say": [
+    "압박은 {w}가 거셌다",
+    "압박 강도는 비슷했다"
+   ],
+   "unit": ""
+  },
+  "shots_p10": {
+   "group": "threat",
+   "help": "슈팅 수(10분당).",
+   "label": "슈팅 /10분",
+   "lo_good": false,
+   "say": [
+    "슈팅은 {w}가 더 많이 때렸다",
+    "슈팅 빈도는 비슷했다"
+   ],
+   "unit": ""
+  },
+  "xg": {
+   "group": "threat",
+   "help": "그 구간에 쌓인 기대득점.",
+   "label": "구간 xG",
+   "lo_good": false,
+   "say": [
+    "기회의 질은 {w}가 앞섰다",
+    "기회의 질은 비슷했다"
+   ],
+   "unit": ""
+  }
+ },
+ "phase_metric_groups": [
+  [
+   "press",
+   "압박 — 높이·강도"
+  ],
+  [
+   "build",
+   "우리 빌드업"
+  ],
+  [
+   "threat",
+   "위협 — 박스·슈팅"
+  ],
+  [
+   "flow",
+   "점유"
+  ]
+ ],
+ "player_stats": [
+  {
+   "avg_rating": 7.27,
+   "dw_pg": 5.81,
+   "ic_pg": 0.67,
+   "kp_pg": 0.72,
+   "label": "Scott McTominay",
+   "minutes": 2972,
+   "n": 36,
+   "player_id": 248,
+   "pos_group": "WM",
+   "tk_pg": 1.19,
+   "xa_pg": 0.05,
+   "xg_pg": 0.248
+  },
+  {
+   "avg_rating": 7.08,
+   "dw_pg": 4.61,
+   "ic_pg": 0.95,
+   "kp_pg": 0.79,
+   "label": "Frank Anguissa",
+   "minutes": 2980,
+   "n": 38,
+   "player_id": 249,
+   "pos_group": "WM",
+   "tk_pg": 1.18,
+   "xa_pg": 0.076,
+   "xg_pg": 0.178
+  },
+  {
+   "avg_rating": 7.03,
+   "dw_pg": 2.69,
+   "ic_pg": 0.58,
+   "kp_pg": 0.61,
+   "label": "Stanislav Lobotka",
+   "minutes": 2799,
+   "n": 36,
+   "player_id": 250,
+   "pos_group": "DM",
+   "tk_pg": 1.39,
+   "xa_pg": 0.058,
+   "xg_pg": 0.047
+  },
+  {
+   "avg_rating": 6.98,
+   "dw_pg": 2.32,
+   "ic_pg": 0.03,
+   "kp_pg": 0.97,
+   "label": "Romelu Lukaku",
+   "minutes": 2896,
+   "n": 38,
+   "player_id": 251,
+   "pos_group": "ST",
+   "tk_pg": 0.11,
+   "xa_pg": 0.072,
+   "xg_pg": 0.42
+  },
+  {
+   "avg_rating": 7.05,
+   "dw_pg": 2.5,
+   "ic_pg": 0.33,
+   "kp_pg": 1.43,
+   "label": "Matteo Politano",
+   "minutes": 2932,
+   "n": 40,
+   "player_id": 252,
+   "pos_group": "WM",
+   "tk_pg": 0.72,
+   "xa_pg": 0.142,
+   "xg_pg": 0.102
+  },
+  {
+   "avg_rating": 7.18,
+   "dw_pg": 4.22,
+   "ic_pg": 0.82,
+   "kp_pg": 0.97,
+   "label": "Giovanni Di Lorenzo",
+   "minutes": 3438,
+   "n": 40,
+   "player_id": 253,
+   "pos_group": "FB",
+   "tk_pg": 1.65,
+   "xa_pg": 0.104,
+   "xg_pg": 0.202
+  },
+  {
+   "avg_rating": 7.04,
+   "dw_pg": 3.64,
+   "ic_pg": 0.78,
+   "kp_pg": 0.75,
+   "label": "Mathías Olivera",
+   "minutes": 2388,
+   "n": 36,
+   "player_id": 254,
+   "pos_group": "FB",
+   "tk_pg": 1.75,
+   "xa_pg": 0.026,
+   "xg_pg": 0.103
+  },
+  {
+   "avg_rating": 7.35,
+   "dw_pg": 3.95,
+   "ic_pg": 0.2,
+   "kp_pg": 1.95,
+   "label": "Khvicha Kvaratskhelia",
+   "minutes": 1291,
+   "n": 20,
+   "player_id": 255,
+   "pos_group": "WM",
+   "tk_pg": 0.9,
+   "xa_pg": 0.175,
+   "xg_pg": 0.259
+  },
+  {
+   "avg_rating": 6.97,
+   "dw_pg": 2.52,
+   "ic_pg": 0.26,
+   "kp_pg": 0.97,
+   "label": "David Neres",
+   "minutes": 1460,
+   "n": 31,
+   "player_id": 256,
+   "pos_group": "WM",
+   "tk_pg": 0.84,
+   "xa_pg": 0.114,
+   "xg_pg": 0.179
+  },
+  {
+   "avg_rating": 6.87,
+   "dw_pg": 1.83,
+   "ic_pg": 0.31,
+   "kp_pg": 0.92,
+   "label": "Leonardo Spinazzola",
+   "minutes": 1789,
+   "n": 36,
+   "player_id": 257,
+   "pos_group": "FB",
+   "tk_pg": 0.5,
+   "xa_pg": 0.127,
+   "xg_pg": 0.082
+  }
+ ],
+ "player_status": [],
+ "prescriptions": [
+  {
+   "avg_rating": 7.29,
+   "fit_sim": 0.581,
+   "focus": "Balanced",
+   "game_version": "FC27",
+   "grid_club": null,
+   "kind": "measured:benchmark",
+   "label": "Scott McTominay",
+   "map25": "24521983218X6317953111310",
+   "player_id": 248,
+   "pos_label": "LCM",
+   "rationale": "[2026-12-10] 나폴리(콘테) 24/25 벤치마크 · 표본 = 세리에 A 45분+ · 히트포인트 15+ 33경기(크바라츠헬리아는 1월 이적 전). 슬롯 = FC27 「4-3-3 (2)」 LCM(x=36) — 이 regime의 slots가 아니라 게임 포메이션 좌표다. 판정 = core.role_stats.rank(커널 0.6 + 경기 스탯 0.4) 1위 cm_halfwinger/Balanced 합산 0.670(커널 0.581 · 스탯 0.804). ⚠️ 스탯 백분위 기준은 빌라 경기 기록(프리미어리그) — 리그가 다르다. 용도: 사용자 FUT 세리에 A 스쿼드 전술 비교 기준선(관리 4팀 정본 아님 · 불변규칙 7 — 다른 팀 근거로 쓸 때 출처 「NAP 콘테 24/25」 명기).",
+   "role_id": "cm_halfwinger",
+   "sample_n": 33,
+   "season": "2024-25",
+   "starter": 0,
+   "x": 36,
+   "y": 52
+  },
+  {
+   "avg_rating": 7.09,
+   "fit_sim": 0.8566,
+   "focus": "Ball-Winning",
+   "game_version": "FC27",
+   "grid_club": null,
+   "kind": "measured:benchmark",
+   "label": "Frank Anguissa",
+   "map25": "113232349915697036X601211",
+   "player_id": 249,
+   "pos_label": "RCM",
+   "rationale": "[2026-12-10] 나폴리(콘테) 24/25 벤치마크 · 표본 = 세리에 A 45분+ · 히트포인트 15+ 33경기(크바라츠헬리아는 1월 이적 전). 슬롯 = FC27 「4-3-3 (2)」 RCM(x=64) — 이 regime의 slots가 아니라 게임 포메이션 좌표다. 판정 = core.role_stats.rank(커널 0.6 + 경기 스탯 0.4) 1위 cm_b2b/Ball-Winning 합산 0.683(커널 0.857 · 스탯 0.423). ⚠️ 스탯 백분위 기준은 빌라 경기 기록(프리미어리그) — 리그가 다르다. 용도: 사용자 FUT 세리에 A 스쿼드 전술 비교 기준선(관리 4팀 정본 아님 · 불변규칙 7 — 다른 팀 근거로 쓸 때 출처 「NAP 콘테 24/25」 명기).",
+   "role_id": "cm_b2b",
+   "sample_n": 33,
+   "season": "2024-25",
+   "starter": 0,
+   "x": 64,
+   "y": 52
+  },
+  {
+   "avg_rating": 7.04,
+   "fit_sim": 0.9092,
+   "focus": "Roaming",
+   "game_version": "FC27",
+   "grid_club": null,
+   "kind": "measured:benchmark",
+   "label": "Stanislav Lobotka",
+   "map25": "00000374622796238X8202221",
+   "player_id": 250,
+   "pos_label": "CDM",
+   "rationale": "[2026-12-10] 나폴리(콘테) 24/25 벤치마크 · 표본 = 세리에 A 45분+ · 히트포인트 15+ 30경기(크바라츠헬리아는 1월 이적 전). 슬롯 = FC27 「4-3-3 (2)」 CDM(x=50) — 이 regime의 slots가 아니라 게임 포메이션 좌표다. 판정 = core.role_stats.rank(커널 0.6 + 경기 스탯 0.4) 1위 dm_dlp/Roaming 합산 0.741(커널 0.909 · 스탯 0.489). ⚠️ 스탯 백분위 기준은 빌라 경기 기록(프리미어리그) — 리그가 다르다. 용도: 사용자 FUT 세리에 A 스쿼드 전술 비교 기준선(관리 4팀 정본 아님 · 불변규칙 7 — 다른 팀 근거로 쓸 때 출처 「NAP 콘테 24/25」 명기).",
+   "role_id": "dm_dlp",
+   "sample_n": 30,
+   "season": "2024-25",
+   "starter": 0,
+   "x": 50,
+   "y": 40
+  },
+  {
+   "avg_rating": 6.99,
+   "fit_sim": 0.7026,
+   "focus": "Attack",
+   "game_version": "FC27",
+   "grid_club": null,
+   "kind": "measured:benchmark",
+   "label": "Romelu Lukaku",
+   "map25": "03X6217795249650121100200",
+   "player_id": 251,
+   "pos_label": "ST",
+   "rationale": "[2026-12-10] 나폴리(콘테) 24/25 벤치마크 · 표본 = 세리에 A 45분+ · 히트포인트 15+ 34경기(크바라츠헬리아는 1월 이적 전). 슬롯 = FC27 「4-3-3 (2)」 ST(x=50) — 이 regime의 slots가 아니라 게임 포메이션 좌표다. 판정 = core.role_stats.rank(커널 0.6 + 경기 스탯 0.4) 1위 st_false9/Attack 합산 0.635(커널 0.703 · 스탯 0.534). ⚠️ 스탯 백분위 기준은 빌라 경기 기록(프리미어리그) — 리그가 다르다. 용도: 사용자 FUT 세리에 A 스쿼드 전술 비교 기준선(관리 4팀 정본 아님 · 불변규칙 7 — 다른 팀 근거로 쓸 때 출처 「NAP 콘테 24/25」 명기).",
+   "role_id": "st_false9",
+   "sample_n": 34,
+   "season": "2024-25",
+   "starter": 0,
+   "x": 50,
+   "y": 88
+  },
+  {
+   "avg_rating": 7.09,
+   "fit_sim": 0.9248,
+   "focus": "Versatile",
+   "game_version": "FC27",
+   "grid_club": null,
+   "kind": "measured:benchmark",
+   "label": "Matteo Politano",
+   "map25": "1113X00139000170001700023",
+   "player_id": 252,
+   "pos_label": "RW",
+   "rationale": "[2026-12-10] 나폴리(콘테) 24/25 벤치마크 · 표본 = 세리에 A 45분+ · 히트포인트 15+ 34경기(크바라츠헬리아는 1월 이적 전). 슬롯 = FC27 「4-3-3 (2)」 RW(x=86) — 이 regime의 slots가 아니라 게임 포메이션 좌표다. 판정 = core.role_stats.rank(커널 0.6 + 경기 스탯 0.4) 1위 w_winger/Versatile 합산 0.856(커널 0.925 · 스탯 0.753). ⚠️ 스탯 백분위 기준은 빌라 경기 기록(프리미어리그) — 리그가 다르다. 용도: 사용자 FUT 세리에 A 스쿼드 전술 비교 기준선(관리 4팀 정본 아님 · 불변규칙 7 — 다른 팀 근거로 쓸 때 출처 「NAP 콘테 24/25」 명기).",
+   "role_id": "w_winger",
+   "sample_n": 34,
+   "season": "2024-25",
+   "starter": 0,
+   "x": 86,
+   "y": 78
+  },
+  {
+   "avg_rating": 7.17,
+   "fit_sim": 0.8986,
+   "focus": "Support",
+   "game_version": "FC27",
+   "grid_club": null,
+   "kind": "measured:benchmark",
+   "label": "Giovanni Di Lorenzo",
+   "map25": "0011400039001390014X00123",
+   "player_id": 253,
+   "pos_label": "RB",
+   "rationale": "[2026-12-10] 나폴리(콘테) 24/25 벤치마크 · 표본 = 세리에 A 45분+ · 히트포인트 15+ 37경기(크바라츠헬리아는 1월 이적 전). 슬롯 = FC27 「4-3-3 (2)」 RB(x=88) — 이 regime의 slots가 아니라 게임 포메이션 좌표다. 판정 = core.role_stats.rank(커널 0.6 + 경기 스탯 0.4) 1위 fb_att_wb/Support 합산 0.796(커널 0.899 · 스탯 0.643). ⚠️ 스탯 백분위 기준은 빌라 경기 기록(프리미어리그) — 리그가 다르다. 용도: 사용자 FUT 세리에 A 스쿼드 전술 비교 기준선(관리 4팀 정본 아님 · 불변규칙 7 — 다른 팀 근거로 쓸 때 출처 「NAP 콘테 24/25」 명기).",
+   "role_id": "fb_att_wb",
+   "sample_n": 37,
+   "season": "2024-25",
+   "starter": 0,
+   "x": 88,
+   "y": 26
+  },
+  {
+   "avg_rating": 7.16,
+   "fit_sim": 0.8029,
+   "focus": "Support",
+   "game_version": "FC27",
+   "grid_club": null,
+   "kind": "measured:benchmark",
+   "label": "Mathías Olivera",
+   "map25": "211006310093100X610042100",
+   "player_id": 254,
+   "pos_label": "LB",
+   "rationale": "[2026-12-10] 나폴리(콘테) 24/25 벤치마크 · 표본 = 세리에 A 45분+ · 히트포인트 15+ 26경기(크바라츠헬리아는 1월 이적 전). 슬롯 = FC27 「4-3-3 (2)」 LB(x=12) — 이 regime의 slots가 아니라 게임 포메이션 좌표다. 판정 = core.role_stats.rank(커널 0.6 + 경기 스탯 0.4) 1위 fb_att_wb/Support 합산 0.669(커널 0.803 · 스탯 0.469). ⚠️ 스탯 백분위 기준은 빌라 경기 기록(프리미어리그) — 리그가 다르다. 용도: 사용자 FUT 세리에 A 스쿼드 전술 비교 기준선(관리 4팀 정본 아님 · 불변규칙 7 — 다른 팀 근거로 쓸 때 출처 「NAP 콘테 24/25」 명기).",
+   "role_id": "fb_att_wb",
+   "sample_n": 26,
+   "season": "2024-25",
+   "starter": 0,
+   "x": 12,
+   "y": 26
+  },
+  {
+   "avg_rating": 7.4,
+   "fit_sim": 0.8451,
+   "focus": "Build-Up",
+   "game_version": "FC27",
+   "grid_club": null,
+   "kind": "measured:benchmark",
+   "label": "Khvicha Kvaratskhelia",
+   "map25": "65210X7320731007310010000",
+   "player_id": 255,
+   "pos_label": "LW",
+   "rationale": "[2026-12-10] 나폴리(콘테) 24/25 벤치마크 · 표본 = 세리에 A 45분+ · 히트포인트 15+ 15경기(크바라츠헬리아는 1월 이적 전). 슬롯 = FC27 「4-3-3 (2)」 LW(x=14) — 이 regime의 slots가 아니라 게임 포메이션 좌표다. 판정 = core.role_stats.rank(커널 0.6 + 경기 스탯 0.4) 1위 w_wideplm/Build-Up 합산 0.798(커널 0.845 · 스탯 0.727). ⚠️ 스탯 백분위 기준은 빌라 경기 기록(프리미어리그) — 리그가 다르다. 용도: 사용자 FUT 세리에 A 스쿼드 전술 비교 기준선(관리 4팀 정본 아님 · 불변규칙 7 — 다른 팀 근거로 쓸 때 출처 「NAP 콘테 24/25」 명기).",
+   "role_id": "w_wideplm",
+   "sample_n": 15,
+   "season": "2024-25",
+   "starter": 0,
+   "x": 14,
+   "y": 78
+  },
+  {
+   "avg_rating": 7.06,
+   "fit_sim": 0.9015,
+   "focus": "Versatile",
+   "game_version": "FC27",
+   "grid_club": null,
+   "kind": "measured:benchmark",
+   "label": "David Neres",
+   "map25": "94112X4212821125211111000",
+   "player_id": 256,
+   "pos_label": "LW",
+   "rationale": "[2026-12-10] 나폴리(콘테) 24/25 벤치마크 · 표본 = 세리에 A 45분+ · 히트포인트 15+ 13경기(크바라츠헬리아는 1월 이적 전). 슬롯 = FC27 「4-3-3 (2)」 LW(x=14) — 이 regime의 slots가 아니라 게임 포메이션 좌표다. 판정 = core.role_stats.rank(커널 0.6 + 경기 스탯 0.4) 1위 w_winger/Versatile 합산 0.831(커널 0.901 · 스탯 0.725). ⚠️ 스탯 백분위 기준은 빌라 경기 기록(프리미어리그) — 리그가 다르다. 용도: 사용자 FUT 세리에 A 스쿼드 전술 비교 기준선(관리 4팀 정본 아님 · 불변규칙 7 — 다른 팀 근거로 쓸 때 출처 「NAP 콘테 24/25」 명기).",
+   "role_id": "w_winger",
+   "sample_n": 13,
+   "season": "2024-25",
+   "starter": 0,
+   "x": 14,
+   "y": 78
+  },
+  {
+   "avg_rating": 6.97,
+   "fit_sim": 0.926,
+   "focus": "Support",
+   "game_version": "FC27",
+   "grid_club": null,
+   "kind": "measured:benchmark",
+   "label": "Leonardo Spinazzola",
+   "map25": "63000X3000920009210032100",
+   "player_id": 257,
+   "pos_label": "LB",
+   "rationale": "[2026-12-10] 나폴리(콘테) 24/25 벤치마크 · 표본 = 세리에 A 45분+ · 히트포인트 15+ 18경기(크바라츠헬리아는 1월 이적 전). 슬롯 = FC27 「4-3-3 (2)」 LB(x=12) — 이 regime의 slots가 아니라 게임 포메이션 좌표다. 판정 = core.role_stats.rank(커널 0.6 + 경기 스탯 0.4) 1위 fb_att_wb/Support 합산 0.853(커널 0.926 · 스탯 0.744). ⚠️ 스탯 백분위 기준은 빌라 경기 기록(프리미어리그) — 리그가 다르다. 용도: 사용자 FUT 세리에 A 스쿼드 전술 비교 기준선(관리 4팀 정본 아님 · 불변규칙 7 — 다른 팀 근거로 쓸 때 출처 「NAP 콘테 24/25」 명기).",
+   "role_id": "fb_att_wb",
+   "sample_n": 18,
+   "season": "2024-25",
+   "starter": 0,
+   "x": 12,
+   "y": 26
+  }
+ ],
+ "profile": [],
+ "regime": {
+  "id": 8,
+  "is_main": 0,
+  "manager": "Antonio Conte",
+  "manager_kr": "콘테",
+  "start": "2024-06-05",
+  "team_code": "NAP",
+  "team_kr": "나폴리",
+  "team_name": "SSC Napoli"
+ },
+ "season_stats": {
+  "David Neres": [
+   {
+    "assists": 4,
+    "avg_rating": 6.92,
+    "competition": "Serie A",
+    "goals": 2,
+    "minutes": 1294,
+    "n": 29,
+    "season": "2024-25",
+    "starts": 13
+   },
+   {
+    "assists": 1,
+    "avg_rating": 7.7,
+    "competition": "Coppa Italia",
+    "goals": 1,
+    "minutes": 166,
+    "n": 2,
+    "season": "2024-25",
+    "starts": 2
+   }
+  ],
+  "Frank Anguissa": [
+   {
+    "assists": 4,
+    "avg_rating": 7.07,
+    "competition": "Serie A",
+    "goals": 6,
+    "minutes": 2857,
+    "n": 35,
+    "season": "2024-25",
+    "starts": 32
+   },
+   {
+    "assists": 0,
+    "avg_rating": 7.3,
+    "competition": "Coppa Italia",
+    "goals": 0,
+    "minutes": 123,
+    "n": 3,
+    "season": "2024-25",
+    "starts": 1
+   }
+  ],
+  "Giovanni Di Lorenzo": [
+   {
+    "assists": 2,
+    "avg_rating": 7.17,
+    "competition": "Serie A",
+    "goals": 3,
+    "minutes": 3330,
+    "n": 37,
+    "season": "2024-25",
+    "starts": 37
+   },
+   {
+    "assists": 0,
+    "avg_rating": 7.4,
+    "competition": "Coppa Italia",
+    "goals": 0,
+    "minutes": 108,
+    "n": 3,
+    "season": "2024-25",
+    "starts": 1
+   }
+  ],
+  "Khvicha Kvaratskhelia": [
+   {
+    "assists": 3,
+    "avg_rating": 7.27,
+    "competition": "Serie A",
+    "goals": 5,
+    "minutes": 1187,
+    "n": 17,
+    "season": "2024-25",
+    "starts": 15
+   },
+   {
+    "assists": 0,
+    "avg_rating": 8.0,
+    "competition": "Coppa Italia",
+    "goals": 0,
+    "minutes": 104,
+    "n": 3,
+    "season": "2024-25",
+    "starts": 1
+   }
+  ],
+  "Leonardo Spinazzola": [
+   {
+    "assists": 1,
+    "avg_rating": 6.84,
+    "competition": "Serie A",
+    "goals": 1,
+    "minutes": 1536,
+    "n": 33,
+    "season": "2024-25",
+    "starts": 17
+   },
+   {
+    "assists": 0,
+    "avg_rating": 7.1,
+    "competition": "Coppa Italia",
+    "goals": 0,
+    "minutes": 253,
+    "n": 3,
+    "season": "2024-25",
+    "starts": 3
+   }
+  ],
+  "Mathías Olivera": [
+   {
+    "assists": 2,
+    "avg_rating": 7.03,
+    "competition": "Serie A",
+    "goals": 0,
+    "minutes": 2371,
+    "n": 33,
+    "season": "2024-25",
+    "starts": 26
+   },
+   {
+    "assists": 0,
+    "avg_rating": 7.1,
+    "competition": "Coppa Italia",
+    "goals": 0,
+    "minutes": 17,
+    "n": 3,
+    "season": "2024-25",
+    "starts": 0
+   }
+  ],
+  "Matteo Politano": [
+   {
+    "assists": 4,
+    "avg_rating": 7.06,
+    "competition": "Serie A",
+    "goals": 3,
+    "minutes": 2828,
+    "n": 37,
+    "season": "2024-25",
+    "starts": 34
+   },
+   {
+    "assists": 0,
+    "avg_rating": 6.95,
+    "competition": "Coppa Italia",
+    "goals": 0,
+    "minutes": 104,
+    "n": 3,
+    "season": "2024-25",
+    "starts": 1
+   }
+  ],
+  "Romelu Lukaku": [
+   {
+    "assists": 10,
+    "avg_rating": 6.99,
+    "competition": "Serie A",
+    "goals": 14,
+    "minutes": 2870,
+    "n": 36,
+    "season": "2024-25",
+    "starts": 35
+   },
+   {
+    "assists": 1,
+    "avg_rating": 6.75,
+    "competition": "Coppa Italia",
+    "goals": 0,
+    "minutes": 26,
+    "n": 2,
+    "season": "2024-25",
+    "starts": 0
+   }
+  ],
+  "Scott McTominay": [
+   {
+    "assists": 4,
+    "avg_rating": 7.27,
+    "competition": "Serie A",
+    "goals": 12,
+    "minutes": 2941,
+    "n": 34,
+    "season": "2024-25",
+    "starts": 33
+   },
+   {
+    "assists": 0,
+    "avg_rating": 7.15,
+    "competition": "Coppa Italia",
+    "goals": 1,
+    "minutes": 31,
+    "n": 2,
+    "season": "2024-25",
+    "starts": 0
+   }
+  ],
+  "Stanislav Lobotka": [
+   {
+    "assists": 1,
+    "avg_rating": 7.01,
+    "competition": "Serie A",
+    "goals": 0,
+    "minutes": 2647,
+    "n": 33,
+    "season": "2024-25",
+    "starts": 31
+   },
+   {
+    "assists": 1,
+    "avg_rating": 7.4,
+    "competition": "Coppa Italia",
+    "goals": 0,
+    "minutes": 152,
+    "n": 3,
+    "season": "2024-25",
+    "starts": 2
+   }
+  ]
+ },
+ "setups": [],
+ "slot_candidates": [
+  {
+   "confidence": "[2026-12-10] measured(C) — prescriptions measured:benchmark와 같은 그리드·판정",
+   "fit_focus": "Roaming",
+   "fit_role": "dm_dlp",
+   "fit_sim": 0.9092,
+   "formation": "4-3-3 (2)",
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "Stanislav Lobotka",
+   "map25": "00000374622796238X8202221",
+   "name_en": "Stanislav Lobotka",
+   "name_kr": "Stanislav Lobotka",
+   "player_id": 250,
+   "pos": "CDM",
+   "rate_basis": null,
+   "rate_note": null,
+   "rating": null,
+   "regime_id": 8,
+   "shirt_number": null,
+   "slot_type": "DM",
+   "sort_order": 12,
+   "source": "SofaScore 선수 축 2026-12-10 · 세리에 A 24/25 45분+",
+   "source_kind": "squad",
+   "status": "OWNED",
+   "team_code": "NAP"
+  },
+  {
+   "confidence": "[2026-12-10] ⛔ 실측 0 — 자리표시(전부 0) 그리드(ATM·MIL 선례) · fit_* NULL. 콘테 24/25 주전 수비 라인 자리 채움용(벤치마크 대상은 중원·측면).",
+   "fit_focus": null,
+   "fit_role": null,
+   "fit_sim": null,
+   "formation": "4-3-3 (2)",
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "Alex Meret",
+   "map25": "0000000000000000000000000",
+   "name_en": "Alex Meret",
+   "name_kr": "Alex Meret",
+   "player_id": 258,
+   "pos": "GK",
+   "rate_basis": null,
+   "rate_note": null,
+   "rating": null,
+   "regime_id": 8,
+   "shirt_number": null,
+   "slot_type": "GK",
+   "sort_order": 0,
+   "source": "벤치마크 등록 2026-12-10",
+   "source_kind": "squad",
+   "status": "OWNED",
+   "team_code": "NAP"
+  },
+  {
+   "confidence": "[2026-12-10] measured(C) — prescriptions measured:benchmark와 같은 그리드·판정",
+   "fit_focus": "Support",
+   "fit_role": "fb_att_wb",
+   "fit_sim": 0.8029,
+   "formation": "4-3-3 (2)",
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "Mathías Olivera",
+   "map25": "211006310093100X610042100",
+   "name_en": "Mathías Olivera",
+   "name_kr": "Mathías Olivera",
+   "player_id": 254,
+   "pos": "LB",
+   "rate_basis": null,
+   "rate_note": null,
+   "rating": null,
+   "regime_id": 8,
+   "shirt_number": null,
+   "slot_type": "FB",
+   "sort_order": 16,
+   "source": "SofaScore 선수 축 2026-12-10 · 세리에 A 24/25 45분+",
+   "source_kind": "squad",
+   "status": "OWNED",
+   "team_code": "NAP"
+  },
+  {
+   "confidence": "[2026-12-10] measured(C) — prescriptions measured:benchmark와 같은 그리드·판정",
+   "fit_focus": "Support",
+   "fit_role": "fb_att_wb",
+   "fit_sim": 0.926,
+   "formation": "4-3-3 (2)",
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "Leonardo Spinazzola",
+   "map25": "63000X3000920009210032100",
+   "name_en": "Leonardo Spinazzola",
+   "name_kr": "Leonardo Spinazzola",
+   "player_id": 257,
+   "pos": "LB",
+   "rate_basis": null,
+   "rate_note": null,
+   "rating": null,
+   "regime_id": 8,
+   "shirt_number": null,
+   "slot_type": "FB",
+   "sort_order": 19,
+   "source": "SofaScore 선수 축 2026-12-10 · 세리에 A 24/25 45분+",
+   "source_kind": "squad",
+   "status": "OWNED",
+   "team_code": "NAP"
+  },
+  {
+   "confidence": "[2026-12-10] ⛔ 실측 0 — 자리표시(전부 0) 그리드(ATM·MIL 선례) · fit_* NULL. 콘테 24/25 주전 수비 라인 자리 채움용(벤치마크 대상은 중원·측면).",
+   "fit_focus": null,
+   "fit_role": null,
+   "fit_sim": null,
+   "formation": "4-3-3 (2)",
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "Alessandro Buongiorno",
+   "map25": "0000000000000000000000000",
+   "name_en": "Alessandro Buongiorno",
+   "name_kr": "Alessandro Buongiorno",
+   "player_id": 260,
+   "pos": "LCB",
+   "rate_basis": null,
+   "rate_note": null,
+   "rating": null,
+   "regime_id": 8,
+   "shirt_number": null,
+   "slot_type": "CB",
+   "sort_order": 2,
+   "source": "벤치마크 등록 2026-12-10",
+   "source_kind": "squad",
+   "status": "OWNED",
+   "team_code": "NAP"
+  },
+  {
+   "confidence": "[2026-12-10] measured(C) — prescriptions measured:benchmark와 같은 그리드·판정",
+   "fit_focus": "Balanced",
+   "fit_role": "cm_halfwinger",
+   "fit_sim": 0.581,
+   "formation": "4-3-3 (2)",
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "Scott McTominay",
+   "map25": "24521983218X6317953111310",
+   "name_en": "Scott McTominay",
+   "name_kr": "Scott McTominay",
+   "player_id": 248,
+   "pos": "LCM",
+   "rate_basis": null,
+   "rate_note": null,
+   "rating": null,
+   "regime_id": 8,
+   "shirt_number": null,
+   "slot_type": "CM",
+   "sort_order": 10,
+   "source": "SofaScore 선수 축 2026-12-10 · 세리에 A 24/25 45분+",
+   "source_kind": "squad",
+   "status": "OWNED",
+   "team_code": "NAP"
+  },
+  {
+   "confidence": "[2026-12-10] measured(C) — prescriptions measured:benchmark와 같은 그리드·판정",
+   "fit_focus": "Build-Up",
+   "fit_role": "w_wideplm",
+   "fit_sim": 0.8451,
+   "formation": "4-3-3 (2)",
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "Khvicha Kvaratskhelia",
+   "map25": "65210X7320731007310010000",
+   "name_en": "Khvicha Kvaratskhelia",
+   "name_kr": "Khvicha Kvaratskhelia",
+   "player_id": 255,
+   "pos": "LW",
+   "rate_basis": null,
+   "rate_note": null,
+   "rating": null,
+   "regime_id": 8,
+   "shirt_number": null,
+   "slot_type": "W",
+   "sort_order": 17,
+   "source": "SofaScore 선수 축 2026-12-10 · 세리에 A 24/25 45분+",
+   "source_kind": "squad",
+   "status": "OWNED",
+   "team_code": "NAP"
+  },
+  {
+   "confidence": "[2026-12-10] measured(C) — prescriptions measured:benchmark와 같은 그리드·판정",
+   "fit_focus": "Versatile",
+   "fit_role": "w_winger",
+   "fit_sim": 0.9015,
+   "formation": "4-3-3 (2)",
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "David Neres",
+   "map25": "94112X4212821125211111000",
+   "name_en": "David Neres",
+   "name_kr": "David Neres",
+   "player_id": 256,
+   "pos": "LW",
+   "rate_basis": null,
+   "rate_note": null,
+   "rating": null,
+   "regime_id": 8,
+   "shirt_number": null,
+   "slot_type": "W",
+   "sort_order": 18,
+   "source": "SofaScore 선수 축 2026-12-10 · 세리에 A 24/25 45분+",
+   "source_kind": "squad",
+   "status": "OWNED",
+   "team_code": "NAP"
+  },
+  {
+   "confidence": "[2026-12-10] measured(C) — prescriptions measured:benchmark와 같은 그리드·판정",
+   "fit_focus": "Support",
+   "fit_role": "fb_att_wb",
+   "fit_sim": 0.8986,
+   "formation": "4-3-3 (2)",
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "Giovanni Di Lorenzo",
+   "map25": "0011400039001390014X00123",
+   "name_en": "Giovanni Di Lorenzo",
+   "name_kr": "Giovanni Di Lorenzo",
+   "player_id": 253,
+   "pos": "RB",
+   "rate_basis": null,
+   "rate_note": null,
+   "rating": null,
+   "regime_id": 8,
+   "shirt_number": null,
+   "slot_type": "FB",
+   "sort_order": 15,
+   "source": "SofaScore 선수 축 2026-12-10 · 세리에 A 24/25 45분+",
+   "source_kind": "squad",
+   "status": "OWNED",
+   "team_code": "NAP"
+  },
+  {
+   "confidence": "[2026-12-10] ⛔ 실측 0 — 자리표시(전부 0) 그리드(ATM·MIL 선례) · fit_* NULL. 콘테 24/25 주전 수비 라인 자리 채움용(벤치마크 대상은 중원·측면).",
+   "fit_focus": null,
+   "fit_role": null,
+   "fit_sim": null,
+   "formation": "4-3-3 (2)",
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "Amir Rrahmani",
+   "map25": "0000000000000000000000000",
+   "name_en": "Amir Rrahmani",
+   "name_kr": "Amir Rrahmani",
+   "player_id": 259,
+   "pos": "RCB",
+   "rate_basis": null,
+   "rate_note": null,
+   "rating": null,
+   "regime_id": 8,
+   "shirt_number": null,
+   "slot_type": "CB",
+   "sort_order": 1,
+   "source": "벤치마크 등록 2026-12-10",
+   "source_kind": "squad",
+   "status": "OWNED",
+   "team_code": "NAP"
+  },
+  {
+   "confidence": "[2026-12-10] measured(C) — prescriptions measured:benchmark와 같은 그리드·판정",
+   "fit_focus": "Ball-Winning",
+   "fit_role": "cm_b2b",
+   "fit_sim": 0.8566,
+   "formation": "4-3-3 (2)",
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "Frank Anguissa",
+   "map25": "113232349915697036X601211",
+   "name_en": "Frank Anguissa",
+   "name_kr": "Frank Anguissa",
+   "player_id": 249,
+   "pos": "RCM",
+   "rate_basis": null,
+   "rate_note": null,
+   "rating": null,
+   "regime_id": 8,
+   "shirt_number": null,
+   "slot_type": "CM",
+   "sort_order": 11,
+   "source": "SofaScore 선수 축 2026-12-10 · 세리에 A 24/25 45분+",
+   "source_kind": "squad",
+   "status": "OWNED",
+   "team_code": "NAP"
+  },
+  {
+   "confidence": "[2026-12-10] measured(C) — prescriptions measured:benchmark와 같은 그리드·판정",
+   "fit_focus": "Versatile",
+   "fit_role": "w_winger",
+   "fit_sim": 0.9248,
+   "formation": "4-3-3 (2)",
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "Matteo Politano",
+   "map25": "1113X00139000170001700023",
+   "name_en": "Matteo Politano",
+   "name_kr": "Matteo Politano",
+   "player_id": 252,
+   "pos": "RW",
+   "rate_basis": null,
+   "rate_note": null,
+   "rating": null,
+   "regime_id": 8,
+   "shirt_number": null,
+   "slot_type": "W",
+   "sort_order": 14,
+   "source": "SofaScore 선수 축 2026-12-10 · 세리에 A 24/25 45분+",
+   "source_kind": "squad",
+   "status": "OWNED",
+   "team_code": "NAP"
+  },
+  {
+   "confidence": "[2026-12-10] measured(C) — prescriptions measured:benchmark와 같은 그리드·판정",
+   "fit_focus": "Attack",
+   "fit_role": "st_false9",
+   "fit_sim": 0.7026,
+   "formation": "4-3-3 (2)",
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "Romelu Lukaku",
+   "map25": "03X6217795249650121100200",
+   "name_en": "Romelu Lukaku",
+   "name_kr": "Romelu Lukaku",
+   "player_id": 251,
+   "pos": "ST",
+   "rate_basis": null,
+   "rate_note": null,
+   "rating": null,
+   "regime_id": 8,
+   "shirt_number": null,
+   "slot_type": "ST",
+   "sort_order": 13,
+   "source": "SofaScore 선수 축 2026-12-10 · 세리에 A 24/25 45분+",
+   "source_kind": "squad",
+   "status": "OWNED",
+   "team_code": "NAP"
+  }
+ ],
+ "slot_canon": [],
+ "slots": [
+  {
+   "formation": "4-3-3 (2)",
+   "is_canon": 1,
+   "pos": "GK",
+   "slot_type": "GK",
+   "sort_order": 0,
+   "x": 50,
+   "y": 6
+  },
+  {
+   "formation": "4-3-3 (2)",
+   "is_canon": 1,
+   "pos": "RB",
+   "slot_type": "FB",
+   "sort_order": 1,
+   "x": 88,
+   "y": 26
+  },
+  {
+   "formation": "4-3-3 (2)",
+   "is_canon": 1,
+   "pos": "RCB",
+   "slot_type": "CB",
+   "sort_order": 2,
+   "x": 66,
+   "y": 22
+  },
+  {
+   "formation": "4-3-3 (2)",
+   "is_canon": 1,
+   "pos": "LCB",
+   "slot_type": "CB",
+   "sort_order": 3,
+   "x": 34,
+   "y": 22
+  },
+  {
+   "formation": "4-3-3 (2)",
+   "is_canon": 1,
+   "pos": "LB",
+   "slot_type": "FB",
+   "sort_order": 4,
+   "x": 12,
+   "y": 26
+  },
+  {
+   "formation": "4-3-3 (2)",
+   "is_canon": 1,
+   "pos": "CDM",
+   "slot_type": "DM",
+   "sort_order": 5,
+   "x": 50,
+   "y": 40
+  },
+  {
+   "formation": "4-3-3 (2)",
+   "is_canon": 1,
+   "pos": "RCM",
+   "slot_type": "CM",
+   "sort_order": 6,
+   "x": 64,
+   "y": 52
+  },
+  {
+   "formation": "4-3-3 (2)",
+   "is_canon": 1,
+   "pos": "LCM",
+   "slot_type": "CM",
+   "sort_order": 7,
+   "x": 36,
+   "y": 52
+  },
+  {
+   "formation": "4-3-3 (2)",
+   "is_canon": 1,
+   "pos": "RW",
+   "slot_type": "W",
+   "sort_order": 8,
+   "x": 86,
+   "y": 78
+  },
+  {
+   "formation": "4-3-3 (2)",
+   "is_canon": 1,
+   "pos": "ST",
+   "slot_type": "ST",
+   "sort_order": 9,
+   "x": 50,
+   "y": 88
+  },
+  {
+   "formation": "4-3-3 (2)",
+   "is_canon": 1,
+   "pos": "LW",
+   "slot_type": "W",
+   "sort_order": 10,
+   "x": 14,
+   "y": 78
+  }
+ ],
+ "squad": [
+  {
+   "fit_focus": null,
+   "fit_role": null,
+   "fit_sim": null,
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "Alex Meret",
+   "lh": "OWNED",
+   "map25": "0000000000000000000000000",
+   "name_en": "Alex Meret",
+   "name_kr": "Alex Meret",
+   "player_id": 258,
+   "pos_only": "GK",
+   "rate_basis": null,
+   "rate_note": null,
+   "rate_v": null,
+   "shirt_number": null,
+   "slot_type": "GK",
+   "sort_order": 0
+  },
+  {
+   "fit_focus": null,
+   "fit_role": null,
+   "fit_sim": null,
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "Amir Rrahmani",
+   "lh": "OWNED",
+   "map25": "0000000000000000000000000",
+   "name_en": "Amir Rrahmani",
+   "name_kr": "Amir Rrahmani",
+   "player_id": 259,
+   "pos_only": "RCB",
+   "rate_basis": null,
+   "rate_note": null,
+   "rate_v": null,
+   "shirt_number": null,
+   "slot_type": "CB",
+   "sort_order": 1
+  },
+  {
+   "fit_focus": null,
+   "fit_role": null,
+   "fit_sim": null,
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "Alessandro Buongiorno",
+   "lh": "OWNED",
+   "map25": "0000000000000000000000000",
+   "name_en": "Alessandro Buongiorno",
+   "name_kr": "Alessandro Buongiorno",
+   "player_id": 260,
+   "pos_only": "LCB",
+   "rate_basis": null,
+   "rate_note": null,
+   "rate_v": null,
+   "shirt_number": null,
+   "slot_type": "CB",
+   "sort_order": 2
+  },
+  {
+   "fit_focus": "Balanced",
+   "fit_role": "cm_halfwinger",
+   "fit_sim": 0.581,
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "Scott McTominay",
+   "lh": "OWNED",
+   "map25": "24521983218X6317953111310",
+   "name_en": "Scott McTominay",
+   "name_kr": "Scott McTominay",
+   "player_id": 248,
+   "pos_only": "LCM",
+   "rate_basis": null,
+   "rate_note": null,
+   "rate_v": null,
+   "shirt_number": null,
+   "slot_type": "CM",
+   "sort_order": 10
+  },
+  {
+   "fit_focus": "Ball-Winning",
+   "fit_role": "cm_b2b",
+   "fit_sim": 0.8566,
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "Frank Anguissa",
+   "lh": "OWNED",
+   "map25": "113232349915697036X601211",
+   "name_en": "Frank Anguissa",
+   "name_kr": "Frank Anguissa",
+   "player_id": 249,
+   "pos_only": "RCM",
+   "rate_basis": null,
+   "rate_note": null,
+   "rate_v": null,
+   "shirt_number": null,
+   "slot_type": "CM",
+   "sort_order": 11
+  },
+  {
+   "fit_focus": "Roaming",
+   "fit_role": "dm_dlp",
+   "fit_sim": 0.9092,
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "Stanislav Lobotka",
+   "lh": "OWNED",
+   "map25": "00000374622796238X8202221",
+   "name_en": "Stanislav Lobotka",
+   "name_kr": "Stanislav Lobotka",
+   "player_id": 250,
+   "pos_only": "CDM",
+   "rate_basis": null,
+   "rate_note": null,
+   "rate_v": null,
+   "shirt_number": null,
+   "slot_type": "DM",
+   "sort_order": 12
+  },
+  {
+   "fit_focus": "Attack",
+   "fit_role": "st_false9",
+   "fit_sim": 0.7026,
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "Romelu Lukaku",
+   "lh": "OWNED",
+   "map25": "03X6217795249650121100200",
+   "name_en": "Romelu Lukaku",
+   "name_kr": "Romelu Lukaku",
+   "player_id": 251,
+   "pos_only": "ST",
+   "rate_basis": null,
+   "rate_note": null,
+   "rate_v": null,
+   "shirt_number": null,
+   "slot_type": "ST",
+   "sort_order": 13
+  },
+  {
+   "fit_focus": "Versatile",
+   "fit_role": "w_winger",
+   "fit_sim": 0.9248,
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "Matteo Politano",
+   "lh": "OWNED",
+   "map25": "1113X00139000170001700023",
+   "name_en": "Matteo Politano",
+   "name_kr": "Matteo Politano",
+   "player_id": 252,
+   "pos_only": "RW",
+   "rate_basis": null,
+   "rate_note": null,
+   "rate_v": null,
+   "shirt_number": null,
+   "slot_type": "W",
+   "sort_order": 14
+  },
+  {
+   "fit_focus": "Support",
+   "fit_role": "fb_att_wb",
+   "fit_sim": 0.8986,
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "Giovanni Di Lorenzo",
+   "lh": "OWNED",
+   "map25": "0011400039001390014X00123",
+   "name_en": "Giovanni Di Lorenzo",
+   "name_kr": "Giovanni Di Lorenzo",
+   "player_id": 253,
+   "pos_only": "RB",
+   "rate_basis": null,
+   "rate_note": null,
+   "rate_v": null,
+   "shirt_number": null,
+   "slot_type": "FB",
+   "sort_order": 15
+  },
+  {
+   "fit_focus": "Support",
+   "fit_role": "fb_att_wb",
+   "fit_sim": 0.8029,
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "Mathías Olivera",
+   "lh": "OWNED",
+   "map25": "211006310093100X610042100",
+   "name_en": "Mathías Olivera",
+   "name_kr": "Mathías Olivera",
+   "player_id": 254,
+   "pos_only": "LB",
+   "rate_basis": null,
+   "rate_note": null,
+   "rate_v": null,
+   "shirt_number": null,
+   "slot_type": "FB",
+   "sort_order": 16
+  },
+  {
+   "fit_focus": "Build-Up",
+   "fit_role": "w_wideplm",
+   "fit_sim": 0.8451,
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "Khvicha Kvaratskhelia",
+   "lh": "OWNED",
+   "map25": "65210X7320731007310010000",
+   "name_en": "Khvicha Kvaratskhelia",
+   "name_kr": "Khvicha Kvaratskhelia",
+   "player_id": 255,
+   "pos_only": "LW",
+   "rate_basis": null,
+   "rate_note": null,
+   "rate_v": null,
+   "shirt_number": null,
+   "slot_type": "W",
+   "sort_order": 17
+  },
+  {
+   "fit_focus": "Versatile",
+   "fit_role": "w_winger",
+   "fit_sim": 0.9015,
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "David Neres",
+   "lh": "OWNED",
+   "map25": "94112X4212821125211111000",
+   "name_en": "David Neres",
+   "name_kr": "David Neres",
+   "player_id": 256,
+   "pos_only": "LW",
+   "rate_basis": null,
+   "rate_note": null,
+   "rate_v": null,
+   "shirt_number": null,
+   "slot_type": "W",
+   "sort_order": 18
+  },
+  {
+   "fit_focus": "Support",
+   "fit_role": "fb_att_wb",
+   "fit_sim": 0.926,
+   "grid_caveat": null,
+   "grid_club": "SSC Napoli",
+   "label": "Leonardo Spinazzola",
+   "lh": "OWNED",
+   "map25": "63000X3000920009210032100",
+   "name_en": "Leonardo Spinazzola",
+   "name_kr": "Leonardo Spinazzola",
+   "player_id": 257,
+   "pos_only": "LB",
+   "rate_basis": null,
+   "rate_note": null,
+   "rate_v": null,
+   "shirt_number": null,
+   "slot_type": "FB",
+   "sort_order": 19
+  }
+ ],
+ "tactic_changes": [],
+ "traits": {},
+ "transfer": {
+  "ledger": [],
+  "outgoing": [],
+  "summary": null,
+  "targets": []
+ },
+ "understat": {}
+}

@@ -4871,6 +4871,17 @@
    "team_code": "CHE"
   },
   {
+   "fit_sim": 0.86,
+   "focus": "Ball-Winning",
+   "map25": "113232349915697036X601211",
+   "player": "Frank Anguissa",
+   "pos_label": "RCM",
+   "role_id": "cm_b2b",
+   "sample_n": 33,
+   "season": "2024-25",
+   "team_code": "NAP"
+  },
+  {
    "fit_sim": 0.66,
    "focus": "Ball-Winning",
    "map25": "000240046X224420002600000",
@@ -4882,15 +4893,15 @@
    "team_code": "ATM"
   },
   {
-   "fit_sim": 0.64,
-   "focus": "Ball-Winning",
-   "map25": "10193333X6000440000100000",
-   "player": "멘도사",
-   "pos_label": "RCM",
-   "role_id": "cm_b2b",
-   "sample_n": 1,
-   "season": "2026-27",
-   "team_code": "ATM"
+   "fit_sim": 0.58,
+   "focus": "Balanced",
+   "map25": "24521983218X6317953111310",
+   "player": "Scott McTominay",
+   "pos_label": "LCM",
+   "role_id": "cm_halfwinger",
+   "sample_n": 33,
+   "season": "2024-25",
+   "team_code": "NAP"
   },
   {
    "fit_sim": 0.85,
@@ -4937,6 +4948,17 @@
    "team_code": "AVL"
   },
   {
+   "fit_sim": 0.91,
+   "focus": "Roaming",
+   "map25": "00000374622796238X8202221",
+   "player": "Stanislav Lobotka",
+   "pos_label": "CDM",
+   "role_id": "dm_dlp",
+   "sample_n": 30,
+   "season": "2024-25",
+   "team_code": "NAP"
+  },
+  {
    "fit_sim": 0.9,
    "focus": "Roaming",
    "map25": "001102564226X512675211111",
@@ -4957,17 +4979,6 @@
    "sample_n": 6,
    "season": "2026-27",
    "team_code": "AVL"
-  },
-  {
-   "fit_sim": 0.88,
-   "focus": "Roaming",
-   "map25": "0001039660189714X95115310",
-   "player": "율만",
-   "pos_label": "LDM",
-   "role_id": "dm_dlp",
-   "sample_n": 3,
-   "season": "2026-27",
-   "team_code": "ATM"
   },
   {
    "fit_sim": 0.76,
@@ -5179,15 +5190,15 @@
    "team_code": "AVL"
   },
   {
-   "fit_sim": 0.56,
+   "fit_sim": 0.7,
    "focus": "Attack",
-   "map25": "46142X6858488313733030101",
-   "player": "바에나",
-   "pos_label": "LST",
+   "map25": "03X6217795249650121100200",
+   "player": "Romelu Lukaku",
+   "pos_label": "ST",
    "role_id": "st_false9",
-   "sample_n": 2,
-   "season": "2026-27",
-   "team_code": "ATM"
+   "sample_n": 34,
+   "season": "2024-25",
+   "team_code": "NAP"
   },
   {
    "fit_sim": 0.71,
@@ -5223,6 +5234,17 @@
    "team_code": "LIV"
   },
   {
+   "fit_sim": 0.85,
+   "focus": "Build-Up",
+   "map25": "65210X7320731007310010000",
+   "player": "Khvicha Kvaratskhelia",
+   "pos_label": "LW",
+   "role_id": "w_wideplm",
+   "sample_n": 15,
+   "season": "2024-25",
+   "team_code": "NAP"
+  },
+  {
    "fit_sim": 0.84,
    "focus": "Balanced",
    "map25": "012350125X111370012700013",
@@ -5232,6 +5254,28 @@
    "sample_n": 42,
    "season": "2025-26",
    "team_code": "AVL"
+  },
+  {
+   "fit_sim": 0.92,
+   "focus": "Versatile",
+   "map25": "1113X00139000170001700023",
+   "player": "Matteo Politano",
+   "pos_label": "RW",
+   "role_id": "w_winger",
+   "sample_n": 34,
+   "season": "2024-25",
+   "team_code": "NAP"
+  },
+  {
+   "fit_sim": 0.9,
+   "focus": "Versatile",
+   "map25": "94112X4212821125211111000",
+   "player": "David Neres",
+   "pos_label": "LW",
+   "role_id": "w_winger",
+   "sample_n": 13,
+   "season": "2024-25",
+   "team_code": "NAP"
   },
   {
    "fit_sim": 0.77,

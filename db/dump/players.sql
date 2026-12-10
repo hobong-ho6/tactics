@@ -239,3 +239,16 @@ INSERT INTO players VALUES(244,'Christian Pulisic','풀리식',NULL,NULL,1998,'S
 INSERT INTO players VALUES(245,'Diego Moreira','디에구 모레이라',NULL,NULL,2004,'RW','[2026-11-18] AC Milan 베스트 11 등록(상대 팀) · FotMob `/api/data/teams?id=8564&tab=squad` (in-app 브라우저, 2026-11-18 수집) — id·국적·생년·등번호',1342754,'Belgium',NULL,NULL);
 INSERT INTO players VALUES(246,'Alphadjo Cissè','알파조 시세',NULL,NULL,2006,'AM','[2026-11-18] AC Milan 베스트 11 등록(상대 팀) · FotMob `/api/data/teams?id=8564&tab=squad` (in-app 브라우저, 2026-11-18 수집) — id·국적·생년·등번호 | [2026-11-18] primary_position을 FotMob 값으로 정정(등록 당일 손 입력값은 positions_alt에 보존)',1445650,'Italy',NULL,'LW');
 INSERT INTO players VALUES(247,'Gonçalo Ramos','곤살루 하무스',NULL,NULL,2001,'ST','[2026-11-18] AC Milan 베스트 11 등록(상대 팀) · FotMob `/api/data/teams?id=8564&tab=squad` (in-app 브라우저, 2026-11-18 수집) — id·국적·생년·등번호',940087,'Portugal',NULL,NULL);
+INSERT INTO players VALUES(248,'Scott McTominay',NULL,879346,NULL,NULL,'CM','[2026-12-10] 나폴리 24/25 벤치마크 수집으로 등록(sofascore 검색 API · 국적은 기억 기반)',NULL,'Scotland',NULL,NULL);
+INSERT INTO players VALUES(249,'Frank Anguissa',NULL,787941,NULL,NULL,'CM','[2026-12-10] 나폴리 24/25 벤치마크 수집으로 등록(sofascore 검색 API · 국적은 기억 기반)',NULL,'Cameroon',NULL,NULL);
+INSERT INTO players VALUES(250,'Stanislav Lobotka',NULL,150383,NULL,NULL,'CDM','[2026-12-10] 나폴리 24/25 벤치마크 수집으로 등록(sofascore 검색 API · 국적은 기억 기반)',NULL,'Slovakia',NULL,NULL);
+INSERT INTO players VALUES(251,'Romelu Lukaku',NULL,78893,NULL,NULL,'ST','[2026-12-10] 나폴리 24/25 벤치마크 수집으로 등록(sofascore 검색 API · 국적은 기억 기반)',NULL,'Belgium',NULL,NULL);
+INSERT INTO players VALUES(252,'Matteo Politano',NULL,235672,NULL,NULL,'RW','[2026-12-10] 나폴리 24/25 벤치마크 수집으로 등록(sofascore 검색 API · 국적은 기억 기반)',NULL,'Italy',NULL,NULL);
+INSERT INTO players VALUES(253,'Giovanni Di Lorenzo',NULL,153257,NULL,NULL,'RB','[2026-12-10] 나폴리 24/25 벤치마크 수집으로 등록(sofascore 검색 API · 국적은 기억 기반)',NULL,'Italy',NULL,NULL);
+INSERT INTO players VALUES(254,'Mathías Olivera',NULL,805078,NULL,NULL,'LB','[2026-12-10] 나폴리 24/25 벤치마크 수집으로 등록(sofascore 검색 API · 국적은 기억 기반)',NULL,'Uruguay',NULL,NULL);
+INSERT INTO players VALUES(255,'Khvicha Kvaratskhelia',NULL,889259,NULL,NULL,'LW','[2026-12-10] 나폴리 24/25 벤치마크 수집으로 등록(sofascore 검색 API · 국적은 기억 기반)',NULL,'Georgia',NULL,NULL);
+INSERT INTO players VALUES(256,'David Neres',NULL,850993,NULL,NULL,'LW','[2026-12-10] 나폴리 24/25 벤치마크 수집으로 등록(sofascore 검색 API · 국적은 기억 기반)',NULL,'Brazil',NULL,NULL);
+INSERT INTO players VALUES(257,'Leonardo Spinazzola',NULL,148899,NULL,NULL,'LB','[2026-12-10] 나폴리 24/25 벤치마크 수집으로 등록(sofascore 검색 API · 국적은 기억 기반)',NULL,'Italy',NULL,NULL);
+INSERT INTO players VALUES(258,'Alex Meret',NULL,592794,NULL,NULL,'GK','[2026-12-10] 나폴리 24/25 벤치마크 자리표시로 등록(실측 미수집 · sofascore 검색 API · 국적 기억 기반)',NULL,'Italy',NULL,NULL);
+INSERT INTO players VALUES(259,'Amir Rrahmani',NULL,332155,NULL,NULL,'CB','[2026-12-10] 나폴리 24/25 벤치마크 자리표시로 등록(실측 미수집 · sofascore 검색 API · 국적 기억 기반)',NULL,'Kosovo',NULL,NULL);
+INSERT INTO players VALUES(260,'Alessandro Buongiorno',NULL,870263,NULL,NULL,'CB','[2026-12-10] 나폴리 24/25 벤치마크 자리표시로 등록(실측 미수집 · sofascore 검색 API · 국적 기억 기반)',NULL,'Italy',NULL,NULL);
