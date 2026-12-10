@@ -11,8 +11,8 @@
    "tiles": [
     {
      "l": "Our card",
-     "n": "<span class=\"y\">77</span>",
-     "d": "GK · Rare"
+     "n": "<span class=\"y\">84</span>",
+     "d": "GK · from a 77 base"
     },
     {
      "l": "Villa 2026-27",
@@ -20,18 +20,18 @@
      "d": "starts in 10 apps"
     }
    ],
-   "next": "Swipe → <span class=\"y\">the card · key stats · PlayStyles · real Bizot</span>"
+   "next": "Swipe → <span class=\"y\">the card · key stats · PlayStyles · evo path · real Bizot</span>"
   },
   {
    "type": "clubcard_auto",
    "cid": 1296,
    "name": "Bizot",
    "kicker": "The card",
-   "title": "77 GK,<br><span class=\"y\">1★ / 2★</span>",
+   "title": "84 GK,<br><span class=\"y\">1★ / 2★</span>",
    "notes": [
     {
      "head": "Best stats",
-     "body": "Positioning 78 · Reflexes 77 · Diving 77"
+     "body": "Positioning 86 · Handling 84 · Reflexes 83"
     }
    ]
   },
@@ -89,8 +89,26 @@
   {
    "type": "rows",
    "kicker": "PlayStyles · what they do in FC27",
-   "title": "1 PlayStyles,<br>read <span class=\"y\">honestly</span>",
+   "title": "4 PlayStyles,<br>read <span class=\"y\">honestly</span>",
    "rows": [
+    {
+     "k": "Rush Out+",
+     "v": "No FC27 change found",
+     "tag": "D",
+     "why": "Not in EA's FC27 notes; effect size not published."
+    },
+    {
+     "k": "Pinged Pass",
+     "v": "Receiver bonus removed",
+     "tag": "A",
+     "why": "No longer cleans up the teammate's first touch."
+    },
+    {
+     "k": "Deflector",
+     "v": "Safer parries",
+     "tag": "B",
+     "why": "Game text: parries shots into safer areas."
+    },
     {
      "k": "Footwork",
      "v": "Low shots",
@@ -100,6 +118,15 @@
    ],
    "note": null,
    "src": "A = EA pitch notes / Q&A (FC27) · B = game data / community · D = no FC27 source found · PlayStyles are a ~5–10% boost (EA design target)"
+  },
+  {
+   "type": "evo_auto",
+   "cid": 1296,
+   "since": "2026-12-08",
+   "skip": [],
+   "kicker": "Evo path",
+   "title": "77 → 84<br>in <span class=\"y\">1 evo</span>",
+   "note": "Evos rotate weekly — check what's live in-game."
   },
   {
    "type": "rows",
@@ -129,9 +156,12 @@
   "a": [
    1,
    2,
-   3
+   3,
+   4,
+   5,
+   6
   ]
  },
- "alt": "Aston Villa goalkeeper Marco Bizot player profile in EA FC27: 77 card, key stats, PlayStyles and real 2026-27 stats",
- "caption": "Meet Aston Villa's Marco Bizot in EA FC27 — 77 GK\n\nBest stats: Positioning 78, Reflexes 77, Diving 77.\nPlayStyles: Footwork — each read against EA's FC27 changes.\nReal Villa 2026-27: 10 apps, 0 goals, 0 assists.\n\nCard: our club (fut.gg) · Real: SofaScore · FC27 changes: EA pitch notes\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #UltimateTeam #Bizot"
+ "alt": "Aston Villa goalkeeper Marco Bizot player profile in EA FC27: 84 card, key stats, PlayStyles, evolution path and real 2026-27 stats",
+ "caption": "Meet Aston Villa's Marco Bizot in EA FC27 — 84 GK, 77 → 84 through evos\n\nBest stats: Positioning 86, Handling 84, Reflexes 83.\nPlayStyles: Rush Out+, Pinged Pass, Deflector, Footwork — each read against EA's FC27 changes.\nReal Villa 2026-27: 10 apps, 0 goals, 0 assists.\n\nCard: our club (fut.gg) · Real: SofaScore · FC27 changes: EA pitch notes\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #UltimateTeam #Bizot"
 }

@@ -11,8 +11,8 @@
    "tiles": [
     {
      "l": "Our card",
-     "n": "<span class=\"y\">85</span>",
-     "d": "RM · from a 70 base"
+     "n": "<span class=\"y\">87</span>",
+     "d": "RM · from a 73 base"
     },
     {
      "l": "Villa 2026-27",
@@ -20,24 +20,24 @@
      "d": "goals in 26 apps"
     }
    ],
-   "next": "Swipe → <span class=\"y\">the card · key stats · PlayStyles · real Alysson</span>"
+   "next": "Swipe → <span class=\"y\">the card · key stats · PlayStyles · evo path · real Alysson</span>"
   },
   {
    "type": "clubcard_auto",
-   "cid": 25,
+   "cid": 1396,
    "name": "Alysson",
    "kicker": "The card",
-   "title": "85 RM,<br><span class=\"y\">4★ / 4★</span>",
+   "title": "87 RM,<br><span class=\"y\">4★ / 4★</span>",
    "notes": [
     {
      "head": "Best stats",
-     "body": "Sprint 89 · Dribbling 86 · Ball control 86"
+     "body": "Agility 89 · Ball control 87 · Finishing 86"
     }
    ]
   },
   {
    "type": "attrs_auto",
-   "cid": 25,
+   "cid": 1396,
    "kicker": "Key stats",
    "title": "What Alysson<br><span class=\"y\">does best</span>",
    "groups": [
@@ -114,29 +114,44 @@
   {
    "type": "rows",
    "kicker": "PlayStyles · what they do in FC27",
-   "title": "3 PlayStyles,<br>read <span class=\"y\">honestly</span>",
+   "title": "5 PlayStyles,<br>read <span class=\"y\">honestly</span>",
    "rows": [
     {
-     "k": "Technical",
-     "v": "Smaller gap to Technical+",
+     "k": "Low Driven Shot+",
+     "v": "Accuracy only now",
      "tag": "A",
-     "why": "FC27 narrowed the difference between the two."
+     "why": "FC27 removed the shot-speed bonus — power comes from shooting stats."
+    },
+    {
+     "k": "Finesse Shot",
+     "v": "Scales with his stats",
+     "tag": "A",
+     "why": "Spin and speed now depend on the player's attributes."
+    },
+    {
+     "k": "Rapid",
+     "v": "Smaller dribble-speed bonus",
+     "tag": "A",
+     "why": "Trimmed in FC27 — the pace stat does more of the work."
     },
     {
      "k": "Quick Step",
      "v": "Smaller burst",
      "tag": "A",
      "why": "FC27 trimmed the acceleration bonus."
-    },
-    {
-     "k": "First Touch",
-     "v": "No FC27 change found",
-     "tag": "D",
-     "why": "Not in EA's FC27 notes; effect size not published."
     }
    ],
-   "note": null,
+   "note": "Also: Trickster",
    "src": "A = EA pitch notes / Q&A (FC27) · B = game data / community · D = no FC27 source found · PlayStyles are a ~5–10% boost (EA design target)"
+  },
+  {
+   "type": "evo_auto",
+   "cid": 1396,
+   "since": "2026-12-08",
+   "skip": [],
+   "kicker": "Evo path",
+   "title": "73 → 87<br>in <span class=\"y\">1 evo</span>",
+   "note": "Evos rotate weekly — check what's live in-game."
   },
   {
    "type": "rows",
@@ -166,9 +181,12 @@
   "a": [
    1,
    2,
-   3
+   3,
+   4,
+   5,
+   6
   ]
  },
- "alt": "Aston Villa attacking midfielder Alysson player profile in EA FC27: 85 card, key stats, PlayStyles and real 2026-27 stats",
- "caption": "Meet Aston Villa's Alysson in EA FC27 — 85 RM\n\nBest stats: Sprint 89, Dribbling 86, Ball control 86.\nPlayStyles: Technical, Quick Step, First Touch — each read against EA's FC27 changes.\nReal Villa 2026-27: 26 apps, 4 goals, 1 assist.\n\nCard: our club (fut.gg) · Real: SofaScore · FC27 changes: EA pitch notes\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #UltimateTeam #Alysson"
+ "alt": "Aston Villa attacking midfielder Alysson player profile in EA FC27: 87 card, key stats, PlayStyles, evolution path and real 2026-27 stats",
+ "caption": "Meet Aston Villa's Alysson in EA FC27 — 87 RM, 73 → 87 through evos\n\nBest stats: Agility 89, Ball control 87, Finishing 86.\nPlayStyles: Low Driven Shot+, Finesse Shot, Rapid, Quick Step — each read against EA's FC27 changes.\nReal Villa 2026-27: 26 apps, 4 goals, 1 assist.\n\nCard: our club (fut.gg) · Real: SofaScore · FC27 changes: EA pitch notes\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #UltimateTeam #Alysson"
 }

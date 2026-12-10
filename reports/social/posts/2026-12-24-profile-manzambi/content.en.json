@@ -12,7 +12,7 @@
     {
      "l": "Our card",
      "n": "<span class=\"y\">85</span>",
-     "d": "CM · from an 80 base"
+     "d": "CM · Future Stars"
     },
     {
      "l": "Villa 2026-27",
@@ -20,24 +20,24 @@
      "d": "starts in 16 apps"
     }
    ],
-   "next": "Swipe → <span class=\"y\">the card · key stats · PlayStyles · evo path · real Manzambi</span>"
+   "next": "Swipe → <span class=\"y\">the card · key stats · PlayStyles · real Manzambi</span>"
   },
   {
    "type": "clubcard_auto",
-   "cid": 10,
+   "cid": 683,
    "name": "Manzambi",
    "kicker": "The card",
-   "title": "85 CM,<br><span class=\"y\">4★ / 4★</span>",
+   "title": "85 CM,<br><span class=\"y\">4★ / 3★</span>",
    "notes": [
     {
      "head": "Best stats",
-     "body": "Dribbling 89 · Shot power 87 · Ball control 87"
+     "body": "Dribbling 91 · Short pass 90 · Ball control 89"
     }
    ]
   },
   {
    "type": "attrs_auto",
-   "cid": 10,
+   "cid": 683,
    "kicker": "Key stats",
    "title": "What Manzambi<br><span class=\"y\">does best</span>",
    "groups": [
@@ -127,13 +127,25 @@
   {
    "type": "rows",
    "kicker": "PlayStyles · what they do in FC27",
-   "title": "2 PlayStyles,<br>read <span class=\"y\">honestly</span>",
+   "title": "4 PlayStyles,<br>read <span class=\"y\">honestly</span>",
    "rows": [
+    {
+     "k": "Finesse Shot",
+     "v": "Scales with his stats",
+     "tag": "A",
+     "why": "Spin and speed now depend on the player's attributes."
+    },
     {
      "k": "Technical",
      "v": "Smaller gap to Technical+",
      "tag": "A",
      "why": "FC27 narrowed the difference between the two."
+    },
+    {
+     "k": "Incisive Pass",
+     "v": "Receiver bonus removed",
+     "tag": "B",
+     "why": "Community write-ups; EA's text no longer mentions the receiver."
     },
     {
      "k": "Power Shot",
@@ -144,15 +156,6 @@
    ],
    "note": null,
    "src": "A = EA pitch notes / Q&A (FC27) · B = game data / community · D = no FC27 source found · PlayStyles are a ~5–10% boost (EA design target)"
-  },
-  {
-   "type": "evo_auto",
-   "cid": 10,
-   "since": "2026-09-29",
-   "skip": [],
-   "kicker": "Evo path",
-   "title": "80 → 85<br>in <span class=\"y\">5 evos</span>",
-   "note": "Evos rotate weekly — check what's live in-game."
   },
   {
    "type": "rows",
@@ -182,9 +185,11 @@
   "a": [
    1,
    2,
-   3
+   3,
+   4,
+   5
   ]
  },
- "alt": "Aston Villa midfielder Johan Manzambi player profile in EA FC27: 85 card, key stats, PlayStyles, evolution path and real 2026-27 stats",
- "caption": "Meet Aston Villa's Johan Manzambi in EA FC27 — 85 CM, 80 → 85 through evos\n\nBest stats: Dribbling 89, Shot power 87, Ball control 87.\nPlayStyles: Technical, Power Shot — each read against EA's FC27 changes.\nReal Villa 2026-27: 16 apps, 3 goals, 5 assists.\n\nCard: our club (fut.gg) · Real: SofaScore · FC27 changes: EA pitch notes\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #UltimateTeam #Manzambi"
+ "alt": "Aston Villa midfielder Johan Manzambi player profile in EA FC27: 85 card, key stats, PlayStyles and real 2026-27 stats",
+ "caption": "Meet Aston Villa's Johan Manzambi in EA FC27 — 85 CM\n\nBest stats: Dribbling 91, Short pass 90, Ball control 89.\nPlayStyles: Finesse Shot, Technical, Incisive Pass, Power Shot — each read against EA's FC27 changes.\nReal Villa 2026-27: 16 apps, 3 goals, 5 assists.\n\nCard: our club (fut.gg) · Real: SofaScore · FC27 changes: EA pitch notes\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #UltimateTeam #Manzambi"
 }

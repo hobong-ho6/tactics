@@ -749,12 +749,21 @@ def render_rest(a, part, slug, out, html, data, content, db):
         print(f"✅ 애니 {len(vids)} · 릴스 reel-4x5.mp4")
         if LANG == "en":   # 인스타 릴스 탭은 9:16 — 4:5 카드를 세로 캔버스 가운데 두고 짧게(첫 2초 = 표지 결론)
             reels = content.get("reels") or {"a": REEL_DEFAULT}   # a = 정규 릴스 · 그 밖의 이름 = 트라이얼 릴스(첫 장만 바꿔 훅 비교)
+            # 릴스엔 넘길 장이 없다 — 표지의 「Swipe → …」 줄을 뺀 릴스용 표지(reel-cover.png)를 따로 찍는다(2026-12-10 릴스 비중 확대)
+            cover = None
+            if data["cards"] and data["cards"][0]["type"] == "cover" and data["cards"][0].get("next"):
+                rd = dict(data, cards=[dict(data["cards"][0], next=None)] + data["cards"][1:])
+                rh = out / "render-reel.html"
+                rh.write_text(TEMPLATE.read_text().replace("/*__DATA__*/null", json.dumps(rd, ensure_ascii=False)))
+                cover = out / "reel-cover.png"
+                shot(rh, cover, "s=1")
+                rh.unlink()
             for name, items in reels.items():
                 segs, sec = [], 0.0
                 for it in items:
                     if isinstance(it, int):
                         dur = 5 if data["cards"][it - 1]["type"] == "quote" else 3.5
-                        segs.append(["-loop", "1", "-t", str(dur), "-i", str(out / f"slide-{it:02d}.png")])
+                        segs.append(["-loop", "1", "-t", str(dur), "-i", str(cover if it == 1 and cover else out / f"slide-{it:02d}.png")])
                         sec += dur
                     elif (out / f"{it}.mp4").exists():
                         segs.append(["-i", str(out / f"{it}.mp4")])

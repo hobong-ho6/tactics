@@ -11,8 +11,8 @@
    "tiles": [
     {
      "l": "Our card",
-     "n": "<span class=\"y\">86</span>",
-     "d": "ST · from an 81 base"
+     "n": "<span class=\"y\">85</span>",
+     "d": "ST · POTM Premier League"
     },
     {
      "l": "Villa 2026-27",
@@ -20,24 +20,24 @@
      "d": "goals in 20 apps"
     }
    ],
-   "next": "Swipe → <span class=\"y\">the card · key stats · PlayStyles · evo path · real Jackson</span>"
+   "next": "Swipe → <span class=\"y\">the card · key stats · PlayStyles · real Jackson</span>"
   },
   {
    "type": "clubcard_auto",
-   "cid": 848,
+   "cid": 1047,
    "name": "Jackson",
    "kicker": "The card",
-   "title": "86 ST,<br><span class=\"y\">3★ / 3★</span>",
+   "title": "85 ST,<br><span class=\"y\">4★ / 3★</span>",
    "notes": [
     {
      "head": "Best stats",
-     "body": "Jumping 89 · Strength 87 · Sprint 86"
+     "body": "Jumping 94 · Positioning 91 · Finishing 89"
     }
    ]
   },
   {
    "type": "attrs_auto",
-   "cid": 848,
+   "cid": 1047,
    "kicker": "Key stats",
    "title": "What Jackson<br><span class=\"y\">does best</span>",
    "groups": [
@@ -114,13 +114,13 @@
   {
    "type": "rows",
    "kicker": "PlayStyles · what they do in FC27",
-   "title": "4 PlayStyles,<br>read <span class=\"y\">honestly</span>",
+   "title": "5 PlayStyles,<br>read <span class=\"y\">honestly</span>",
    "rows": [
     {
-     "k": "Enforcer+",
-     "v": "Shoulder duels & shielding on the ball",
+     "k": "Low Driven Shot",
+     "v": "Accuracy only now",
      "tag": "A",
-     "why": "Not part of FC27's PlayStyle rebalance."
+     "why": "FC27 removed the shot-speed bonus — power comes from shooting stats."
     },
     {
      "k": "Technical",
@@ -129,29 +129,20 @@
      "why": "FC27 narrowed the difference between the two."
     },
     {
-     "k": "Low Driven Shot",
-     "v": "Accuracy only now",
-     "tag": "A",
-     "why": "FC27 removed the shot-speed bonus — power comes from shooting stats."
+     "k": "Game Changer",
+     "v": "No FC27 change found",
+     "tag": "D",
+     "why": "Not in EA's FC27 notes; effect size not published."
     },
     {
-     "k": "Game Changer",
+     "k": "First Touch",
      "v": "No FC27 change found",
      "tag": "D",
      "why": "Not in EA's FC27 notes; effect size not published."
     }
    ],
-   "note": null,
+   "note": "Also: Relentless",
    "src": "A = EA pitch notes / Q&A (FC27) · B = game data / community · D = no FC27 source found · PlayStyles are a ~5–10% boost (EA design target)"
-  },
-  {
-   "type": "evo_auto",
-   "cid": 848,
-   "since": "2026-12-02",
-   "skip": [],
-   "kicker": "Evo path",
-   "title": "81 → 86<br>in <span class=\"y\">1 evo</span>",
-   "note": "Evos rotate weekly — check what's live in-game."
   },
   {
    "type": "rows",
@@ -181,9 +172,11 @@
   "a": [
    1,
    2,
-   3
+   3,
+   4,
+   5
   ]
  },
- "alt": "Aston Villa striker Nicolas Jackson player profile in EA FC27: 86 card, key stats, PlayStyles, evolution path and real 2026-27 stats",
- "caption": "Meet Aston Villa's Nicolas Jackson in EA FC27 — 86 ST, 81 → 86 through evos\n\nBest stats: Jumping 89, Strength 87, Sprint 86.\nPlayStyles: Enforcer+, Technical, Low Driven Shot, Game Changer — each read against EA's FC27 changes.\nReal Villa 2026-27: 20 apps, 9 goals, 1 assist.\n\nCard: our club (fut.gg) · Real: SofaScore · FC27 changes: EA pitch notes\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #UltimateTeam #Jackson"
+ "alt": "Aston Villa striker Nicolas Jackson player profile in EA FC27: 85 card, key stats, PlayStyles and real 2026-27 stats",
+ "caption": "Meet Aston Villa's Nicolas Jackson in EA FC27 — 85 ST\n\nBest stats: Jumping 94, Positioning 91, Finishing 89.\nPlayStyles: Low Driven Shot, Technical, Game Changer, First Touch — each read against EA's FC27 changes.\nReal Villa 2026-27: 20 apps, 9 goals, 1 assist.\n\nCard: our club (fut.gg) · Real: SofaScore · FC27 changes: EA pitch notes\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #UltimateTeam #Jackson"
 }

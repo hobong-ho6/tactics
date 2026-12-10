@@ -11,8 +11,8 @@
    "tiles": [
     {
      "l": "Our card",
-     "n": "<span class=\"y\">84</span>",
-     "d": "CAM · Team of the week"
+     "n": "<span class=\"y\">87</span>",
+     "d": "RM · from an 83 base"
     },
     {
      "l": "Villa 2026-27",
@@ -20,24 +20,24 @@
      "d": "goals in 26 apps"
     }
    ],
-   "next": "Swipe → <span class=\"y\">the card · key stats · PlayStyles · real McGinn</span>"
+   "next": "Swipe → <span class=\"y\">the card · key stats · PlayStyles · evo path · real McGinn</span>"
   },
   {
    "type": "clubcard_auto",
-   "cid": 1069,
+   "cid": 82,
    "name": "McGinn",
    "kicker": "The card",
-   "title": "84 CAM,<br><span class=\"y\">3★ / 3★</span>",
+   "title": "87 RM,<br><span class=\"y\">4★ / 4★</span>",
    "notes": [
     {
      "head": "Best stats",
-     "body": "Composure 85 · Ball control 84 · Vision 83"
+     "body": "Sprint 88 · Curve 88 · Agility 88"
     }
    ]
   },
   {
    "type": "attrs_auto",
-   "cid": 1069,
+   "cid": 82,
    "kicker": "Key stats",
    "title": "What McGinn<br><span class=\"y\">does best</span>",
    "groups": [
@@ -114,29 +114,44 @@
   {
    "type": "rows",
    "kicker": "PlayStyles · what they do in FC27",
-   "title": "3 PlayStyles,<br>read <span class=\"y\">honestly</span>",
+   "title": "5 PlayStyles,<br>read <span class=\"y\">honestly</span>",
    "rows": [
     {
-     "k": "Press Proven+",
+     "k": "Quick Step+",
+     "v": "Smaller burst",
+     "tag": "A",
+     "why": "FC27 trimmed the acceleration bonus."
+    },
+    {
+     "k": "Finesse Shot",
+     "v": "Scales with his stats",
+     "tag": "A",
+     "why": "Spin and speed now depend on the player's attributes."
+    },
+    {
+     "k": "Enforcer",
+     "v": "Shoulder duels & shielding on the ball",
+     "tag": "A",
+     "why": "Not part of FC27's PlayStyle rebalance."
+    },
+    {
+     "k": "Press Proven",
      "v": "Always on at jogging dribble",
      "tag": "A",
      "why": "EA December Q&A — not only when the icon flashes."
-    },
-    {
-     "k": "Pinged Pass",
-     "v": "Receiver bonus removed",
-     "tag": "A",
-     "why": "No longer cleans up the teammate's first touch."
-    },
-    {
-     "k": "Relentless",
-     "v": "No FC27 change found",
-     "tag": "D",
-     "why": "Not in EA's FC27 notes; effect size not published."
     }
    ],
-   "note": null,
+   "note": "Also: Relentless",
    "src": "A = EA pitch notes / Q&A (FC27) · B = game data / community · D = no FC27 source found · PlayStyles are a ~5–10% boost (EA design target)"
+  },
+  {
+   "type": "evo_auto",
+   "cid": 82,
+   "since": "2026-11-01",
+   "skip": [],
+   "kicker": "Evo path",
+   "title": "83 → 87<br>in <span class=\"y\">4 evos</span>",
+   "note": "Evos rotate weekly — check what's live in-game."
   },
   {
    "type": "rows",
@@ -166,9 +181,12 @@
   "a": [
    1,
    2,
-   3
+   3,
+   4,
+   5,
+   6
   ]
  },
- "alt": "Aston Villa attacking midfielder John McGinn player profile in EA FC27: 84 card, key stats, PlayStyles and real 2026-27 stats",
- "caption": "Meet Aston Villa's John McGinn in EA FC27 — 84 CAM\n\nBest stats: Composure 85, Ball control 84, Vision 83.\nPlayStyles: Press Proven+, Pinged Pass, Relentless — each read against EA's FC27 changes.\nReal Villa 2026-27: 26 apps, 3 goals, 5 assists.\n\nCard: our club (fut.gg) · Real: SofaScore · FC27 changes: EA pitch notes\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #UltimateTeam #McGinn"
+ "alt": "Aston Villa attacking midfielder John McGinn player profile in EA FC27: 87 card, key stats, PlayStyles, evolution path and real 2026-27 stats",
+ "caption": "Meet Aston Villa's John McGinn in EA FC27 — 87 RM, 83 → 87 through evos\n\nBest stats: Sprint 88, Curve 88, Agility 88.\nPlayStyles: Quick Step+, Finesse Shot, Enforcer, Press Proven — each read against EA's FC27 changes.\nReal Villa 2026-27: 26 apps, 3 goals, 5 assists.\n\nCard: our club (fut.gg) · Real: SofaScore · FC27 changes: EA pitch notes\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #UltimateTeam #McGinn"
 }

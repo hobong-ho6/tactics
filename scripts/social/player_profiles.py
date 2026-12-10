@@ -181,7 +181,7 @@ def build(con, cid):
            + f"\n\n#AstonVilla #AVFC #EAFC27 #UltimateTeam #{tag}")
     return last, {"header": "<b>VILLA TACTICS</b> · EA FC27 · Player profile", "brand": "@astonvillainfc27",
                   "_how": f"python3 scripts/social/player_profiles.py {last} → python3 scripts/social_cards.py --post reports/social/posts/profiles/<폴더>",
-                  "cards": cards, "reels": {"a": [1, 2, 3]},
+                  "cards": cards, "reels": {"a": list(range(1, len(cards) + 1))},   # 릴스 우선(2026-12-10) — 카드 전부 3.5초씩 ≤ 21초
                   "alt": f"Aston Villa {POS_WORD[g]} {full} player profile in EA FC27: {ovr} card, key stats, PlayStyles"
                          + (", evolution path" if evos else "") + f" and real {SEASON} stats",
                   "caption": cap}
