@@ -32,6 +32,9 @@
 <!-- evo-ledger:start -->
 **진화 원장 (자동 · 최근 14일 + 진행 중 · 정본 DB `fut_evolution_log` · `ship.py`가 갱신)**
 
+- 2026-12-11 · Jamaldeen Jimoh-Aloba ← RM Roles++ 1단계 · OVR 83→83 · 완료 2026-12-11
+- 2026-12-11 · Jamaldeen Jimoh-Aloba ← LM Roles++ 1단계 · OVR 83→83 · 완료 2026-12-11
+- 2026-12-11 · Jamaldeen Jimoh-Aloba ← CAM Roles++ 1단계 · OVR 83→83 · 완료 2026-12-11
 - 2026-12-11 · Hemmings ← The Little Prince 5단계 · OVR 82→86 · 완료 2026-12-11
 - 2026-12-11 · Ibrahim Sulemana ← Glow-Up General 1단계 · OVR 73→82 · 진행 중
 - 2026-12-08 · 비조 ← Safe as Houses 2단계 · OVR 77→84 · 완료 2026-12-09
