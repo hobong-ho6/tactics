@@ -31,6 +31,7 @@
 <!-- evo-ledger:start -->
 **진화 원장 (자동 · 최근 14일 + 진행 중 · 정본 DB `fut_evolution_log` · `ship.py`가 갱신)**
 
+- 2026-12-11 · Jamaldeen Jimoh-Aloba ← The Little Prince 5단계 · OVR 83→86 · 완료 2026-12-11
 - 2026-12-11 · Jamaldeen Jimoh-Aloba ← RM Roles++ 1단계 · OVR 83→83 · 완료 2026-12-11
 - 2026-12-11 · Jamaldeen Jimoh-Aloba ← LM Roles++ 1단계 · OVR 83→83 · 완료 2026-12-11
 - 2026-12-11 · Jamaldeen Jimoh-Aloba ← CAM Roles++ 1단계 · OVR 83→83 · 완료 2026-12-11
