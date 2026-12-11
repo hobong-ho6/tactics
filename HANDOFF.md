@@ -32,6 +32,7 @@
 <!-- evo-ledger:start -->
 **진화 원장 (자동 · 최근 14일 + 진행 중 · 정본 DB `fut_evolution_log` · `ship.py`가 갱신)**
 
+- 2026-12-11 · Ibrahim Sulemana ← Glow-Up General 1단계 · OVR 73→82 · 진행 중
 - 2026-12-08 · 비조 ← Safe as Houses 2단계 · OVR 77→84 · 완료 2026-12-09
 - 2026-12-08 · 오나나 ← La Pausa 5단계 · OVR 81→86 · 완료 2026-12-08
 - 2026-12-08 · 오나나 ← CDM Roles++ 1단계 · OVR 81→81 · 완료 2026-12-08
