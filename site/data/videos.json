@@ -2,7 +2,252 @@
  "all": [
   {
    "channel": "1874",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-10] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-11] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 626,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "mcginn_sub_timing",
+     "field_kr": "맥긴 교체 시점",
+     "focus": null,
+     "headline_kr": "맥긴 교체 = 체력 소진 · 이후 통제력 저하",
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 94,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "2선 재배치(맥긴 RM·만잠비 CAM·부엔디아 LM) 효과",
+      "trigger": "2026-12-03 이후 리그 4경기 (1/4)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": "[\"체력 소진 교체\", \"교체 뒤 통제력 저하(시청자 질문)\"]",
+     "quote": "「he was running out of gas a little bit on on Tuesday against PSG」(화요일 PSG전에서 조금 지쳐 있었다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "McGinn subbed due to fatigue; team loses control when he goes off",
+     "value_kr": "체력 소진으로 교체 · 그가 나가면 통제력을 잃는다(시청자 질문)",
+     "verdict": "HELD",
+     "verdict_note": "실측 — 73′ 맥긴→부엔디아 뒤 73–88′ 빌라 xG 0.03 · PSG xG 0.50(빅찬스 1) · 실점은 볼 손실→파울→세트피스. 교체 후 통제력 저하는 숫자와 맞지만 원인(교체 vs PSG 교체 공격수)은 분리 불가 · 에메리 「fresh legs」(새 다리 = 체력이 남은 선수)(D+1)와 같은 방향. 쟁점 #94 감시"
+    },
+    {
+     "axis": "team_axis",
+     "field": "pressing_intensity_with_block",
+     "field_kr": "압박 강도와 블록",
+     "focus": null,
+     "headline_kr": "2~3명 몰아 압박 + 필요하면 내려앉기",
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 59,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "수비 블록 높이·후반 붕괴",
+      "trigger": "2026-11-30 이후 리그 5경기 (2/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": "[\"몰아 압박\", \"중간~낮은 블록\"]",
+     "quote": "「two or three bodies getting around PSG players … could also sit in that mid to low block when we needed to」(2~3명이 PSG 선수를 둘러쌌고 … 필요할 땐 중간~낮은 블록에도 앉았다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "swarm pressing (2-3 players) plus mid-to-low block when needed",
+     "value_kr": "2~3명 몰아 압박 + 필요할 땐 중간~낮은 블록",
+     "verdict": "HELD",
+     "verdict_note": "실측 — 경기 PPDA 12.94 · 0–15′ PPDA 9.0 · 15–35′ 45.0 · 46–61′ PSG 쪽 3.83 · 79–88′ 빌라 6.83: 「몰아 압박」은 0–15′·79′ 뒤에만, 15–35′은 깊은 블록(def_x 25~27). 구간 의존이라 팀 단일 설정 근거로 쓸 수 없다. 쟁점 #59 감시 — 다음 홈 강팀전 구간별 PPDA·def_x 비교"
+    }
+   ],
+   "key_points": [
+    "압박 강도: 「two or three bodies getting around PSG players like when we were trying to turn them over on on Tuesday」(화요일처럼 2~3명이 PSG 선수를 둘러싸 공을 뺏으려 했다) · 「could also sit in that mid to low block when we needed to」(필요할 땐 중간~낮은 블록에도 앉을 수 있었다)",
+    "맥긴 교체: 「he was running out of gas a little bit on on Tuesday against PSG. It was the same with Man Zambia to an extent and Boy as well」(화요일 PSG전에서 조금 지쳐 있었다. 만잠비와 음바예도 어느 정도 그랬다) — 「Man Zambia」(자막 표기)=만잠비 · 「Boy」=음바예(auto-caption 오인식)",
+    "재계약 시점: 「Feels like PSG and the performance that they put on … feels like the right moment」(PSG전과 그 경기력이 적기였던 것 같다) — 진행자 추론",
+    "코번트리 예고: 「Coventry probably won't come and attack us … you can still press with intensity」(코번트리는 공격해 오지 않을 것 … 그래도 강도 있게 압박할 수 있다)"
+   ],
+   "kind": "경기반응",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-10",
+   "published_approx": 0,
+   "report_id": 76,
+   "summary": "1874 진행자의 에메리 재계약(2031년까지) 회차(28분 · 12-10). 재계약 발표 시점을 「PSG전 경기력 직후가 적기」로 읽고, PSG전의 핵심을 압박 강도로 본다. 「2~3명이 PSG 선수를 둘러싸 뺏으려 했다」면서도 필요할 때는 중간·낮은 블록으로 내려앉았다고 정리한다. 코번트리전은 상대가 공격해 오지 않으니 같은 방식은 안 되지만 강도는 가져가자고 말한다. 맥긴 교체는 시청자 질문(「교체되면 성적이 나쁘다」)에 대해 「running out of gas」(기름이 떨어지고 있었다 = 체력 소진)라 답한다 — 만잠비·음바예도 같다고 봤다.",
+   "team_code": "AVL",
+   "title": "Unai Emery Signs New Aston Villa Deal – Why The Spectre of Atletico Madrid Remains",
+   "transcript_path": "reports/transcripts/Z76ni031Lv4.en.md",
+   "url": "https://www.youtube.com/watch?v=Z76ni031Lv4",
+   "video_id": "Z76ni031Lv4"
+  },
+  {
+   "channel": "PARIS CENTRAL - PSG",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-11] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 624,
+   "impl_claims": [
+    {
+     "axis": "limit",
+     "field": "opp_lw_experiment",
+     "field_kr": "상대 왼쪽 윙 실험",
+     "focus": null,
+     "headline_kr": "엔리케의 멘데스 왼쪽 윙 실험 = 실패",
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 60,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "상대팀 전술 프리셋 축 개설 여부",
+      "trigger": "2027-02-03 이후"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": "[\"멘데스 왼쪽 윙 시험\", \"팬은 실패로 평가\"]",
+     "quote": "「Luis Enrique a voulu tester des choses. … Nuno Mendes ailier gauche」(엔리케가 이것저것 시험하고 싶어 했다 … 누누 멘데스 왼쪽 윙 · 19:58)",
+     "role_id": null,
+     "team_code": "PSG",
+     "value": "Enrique experimented with Nuno Mendes at LW; fans see it as a failed test",
+     "value_kr": "엔리케가 누누 멘데스를 왼쪽 윙으로 시험 · 팬은 실패한 실험으로 본다",
+     "verdict": "HELD",
+     "verdict_note": "실측 — 멘데스 74′ 교체 · 경합 7승 5패 · 박스 터치 2 · 키패스 1(§7) · 하우드-벨리스 경합 5승 2패. Foot Mercato 평점 멘데스 3 · 「pas une solution convaincante au poste d'ailier gauche」(왼쪽 윙에서 설득력 있는 해법이 아니었다). 상대 프리셋 축이 없어 적용처 없음 — 쟁점 #60 감시"
+    }
+   ],
+   "key_points": [
+    "엔리케 실험: 「Luis Enrique a voulu tester des choses. … le fait d'avoir mis par exemple Nuno Mendes ailier gauche」(엔리케가 이것저것 시험하고 싶어 했다 … 예를 들어 누누 멘데스를 왼쪽 윙에 둔 것 · 19:58)",
+    "채팅 인용: 「il faut que Luis Enrique arrête de faire des tests durant la Ligue des Champions」(엔리케는 챔피언스리그에서 실험을 멈춰야 한다 · 30:43) — 시청자 댓글",
+    "무켈레 서열: 「à Villa mardi, où Luis Enrique a tenté des choses et même en tentant des choses, Mukiele n'a pas été titulaire」(화요일 빌라전에서 엔리케가 시험을 했는데도 무켈레는 선발이 아니었다 · 09:46)",
+    "빌라 쪽 새 전술 서술 0 — 나머지는 이적(크루피·니코 윌리엄스 등)·하키미·페란 토레스 평가"
+   ],
+   "kind": "상대팀",
+   "lang": "fr",
+   "obs_points": [],
+   "published": "2026-12-10",
+   "published_approx": 0,
+   "report_id": 76,
+   "summary": "PARIS CENTRAL(PSG 팬)의 챔피언스리그 주간 정리 라이브(57분 · 12-10). 주제는 부상 윙어 공백과 겨울 이적 필요성이고 빌라전은 출발점으로만 나온다. 패널은 빌라전을 「un mauvais match」(나쁜 경기)로 인정하며 엔리케가 「a voulu tester des choses」(이것저것 시험하고 싶어 했다) — 특히 누누 멘데스 왼쪽 윙 기용 — 고 본다. 채팅에서는 「챔피언스리그에서 실험하지 말라」는 비판이 읽힌다. 무켈레가 빌라전에서도 선발이 아니었던 점을 엔리케 서열의 증거로 든다. 빌라의 전술에 대한 새 서술은 없다.",
+   "team_code": "AVL",
+   "title": "TOUTE L'EUROPE COMMENCE À DOUTER DU PSG : LE RECAP LDC",
+   "transcript_path": "reports/transcripts/5Biti1VNp1U.fr.md",
+   "url": "https://www.youtube.com/watch?v=5Biti1VNp1U",
+   "video_id": "5Biti1VNp1U"
+  },
+  {
+   "channel": "UTV | Aston Villa Fan Channel",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-11] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 625,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "rb_inverts_to_back_three",
+     "field_kr": "오른쪽 풀백 보유 위치",
+     "focus": null,
+     "headline_kr": "보유 때 하우드-벨리스가 백3의 세 번째 CB",
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 13,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
+      "trigger": "2026-12-07 이후 캐시 RB 선발 5경기 (0/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": "[\"상대 진영에선 CDM 자리까지\", \"파우·린델뢰프와 백3\"]",
+     "quote": "「we're trying to really get into a shape that looks somewhat similar to this, a three at the back vibe」(백3 느낌의 형태를 만들려 한다 · 02:04)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "Harwood-Bellis as RB forms back three in possession, steps into CDM zone in opposition half",
+     "value_kr": "하우드-벨리스가 보유 때 백3의 세 번째 CB · 상대 진영에선 CDM 자리",
+     "verdict": "HELD",
+     "verdict_note": "실측 — WS 터치 평균 하우드-벨리스 (49.1, 17.2) · 마트센 (42.9, 85.8) · 린델뢰프 (44.6, 32.6): 경기 평균으로는 하우드-벨리스가 오른쪽 넓게 서 있어 「안으로 좁힌 CB」가 드러나지 않는다(평균은 국면을 섞는다). 같은 채널 POC2(12-09)도 같은 읽기라 독립 근거 아님. 쟁점 #13 감시 — 보유 국면만 자른 터치 평균(빌드업 1/3)으로 다음 하우드-벨리스 RB 선발 경기에서 재판정"
+    },
+    {
+     "axis": "instruction",
+     "field": "wide_mid_drop_back_five",
+     "field_kr": "측면 미드필더 하강",
+     "focus": null,
+     "headline_kr": "만잠비 백5 하강 장면 1회",
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 15,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "비보유 기본 형태: 4-4-2 vs 4-4-1-1",
+      "trigger": "2026-12-31 이후"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": "[\"상대 풀백 추적의 결과로 읽음\"]",
+     "quote": "「we now locked in into a back five with Manzambi dropping into a five」(만잠비가 내려와 백5로 잠갔다 · 16:32)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "Manzambi dropped into a back five at least once",
+     "value_kr": "만잠비가 내려와 백5를 만든 장면(1회)",
+     "verdict": "HELD",
+     "verdict_note": "실측 — 만잠비 수비 액션 중 자기 진영 깊은 곳(x<25) 2/10 · Bains(12-09)는 측면 미드의 임무를 「상대 풀백 추적」으로 서술 → 하키미를 따라 내려간 결과로 생긴 장면 1개로 읽는다(H3 불일치 유지 · 반례 장면 1). 쟁점 #15 감시 — 다음 강팀 원정에서 측면 미드 x<25 비율이 30%를 넘으면 재판정"
+    },
+    {
+     "axis": "instruction",
+     "field": "set_piece_back_post_cover",
+     "field_kr": "세트피스 뒤 포스트 커버",
+     "focus": null,
+     "headline_kr": "88′ 동점 — 오른쪽 풀백이 건너왔어야",
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 53,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "실점 장면 수비 귀속: 침투 추적·박스 앞",
+      "trigger": "2026-11-30 이후 리그 3경기 (2/3)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": "[\"뒤 포스트에서 커버 실패\", \"귀속은 채널마다 갈림\"]",
+     "quote": "「I actually think Howard Bellis probably should get across and defend this one」(하우드-벨리스가 건너가 이걸 막았어야 했다고 본다 · 23:44)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "RB should have come across from back post on the 88' equaliser",
+     "value_kr": "88′ 동점 때 오른쪽 풀백이 뒤 포스트에서 건너왔어야 했다",
+     "verdict": "HELD",
+     "verdict_note": "실측 — 87:57 비티냐 크로스 지점 WS (67, 18) → 88:00 파초 헤더 (92, 52) · 그 사이 빌라 수비 이벤트 0(공중 경합·클리어 없음). 귀속은 여전히 갈린다(UTV 하우드-벨리스 · The Villans 파우 토레스) — 같은 UTV 채널 두 편은 독립 근거가 아니다. 쟁점 #53 감시 — 중계 리플레이를 서술한 전술 분석이 나오면 재판정"
+    }
+   ],
+   "key_points": [
+    "보유 형태: 「we're trying to really get into a shape that looks somewhat similar to this, a three at the back vibe」(빌라가 만들려는 건 백3 느낌의 형태다 · 02:04) — 하우드-벨리스가 세 번째 CB · 상대 진영에서는 CDM 자리(09:49)",
+    "압박: 「Howard Bellis has pressured this player and now they're having to go backwards. Then Aston Villa can get set in their 4-4-2 shape」(하우드-벨리스가 압박하자 상대가 뒤로 돌렸고, 그사이 빌라가 4-4-2로 자리를 잡는다 · 19:37)",
+    "측면 미드 하강 장면: 「we now locked in into a back five with Manzambi dropping into a five」(만잠비가 내려와 백5로 잠갔다 · 16:32) — H3 반례 장면 1",
+    "88′ 실점: 「I actually think Howard Bellis probably should get across and defend this one」(하우드-벨리스가 건너가 이걸 막았어야 했다고 본다 · 23:44) — 같은 채널 POC2(12-09)의 하우드-벨리스 귀속과 같은 방향(독립 근거 아님)",
+    "CB 스타일 대비: 파우·린델뢰프는 「defend a zone」(지역을 지킨다), 하우드-벨리스는 「steps out, engage and be aggressive」(튀어나가 붙는 공격형) — 비티냐 슈팅 차단 장면(13:56)",
+    "자막 오인식: 「Mbemba」「Mbai」「and by」(자막 표기)= 음바예 · 「Rjigeri」= 로제리우 추정 · 「Howard Bellis/Harvard Bellis」(자막 표기)= 하우드-벨리스"
+   ],
+   "kind": "전술분석",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-10",
+   "published_approx": 0,
+   "report_id": 76,
+   "summary": "UTV 진행자가 PSG전 하우드-벨리스의 모든 볼 관여 장면을 직접 편집해 분석한 영상(28분 · 12-10). 에메리는 「센터백을 오른쪽 풀백에」 쓰는 걸 오래 원했고, 하우드-벨리스가 그 시험을 통과했다고 본다. 보유 때는 「a three at the back vibe」(백3 느낌)를 만드는 세 번째 수비수, 상대 진영에서는 CDM 자리까지 들어가는 하이브리드라고 설명한다. 핵심 장면은 측면 상대에게 붙어 뒤로 돌려보내는 「pressures」(압박 장면)이고, 그 덕에 빌라가 4-4-2로 다시 자리를 잡는다고 읽는다. 16:32에는 만잠비가 내려와 백5를 만든 장면을 「tactical flex」(전술적 유연성)로 짚었다. 유일한 흠은 88′ 실점 장면 — 뒤 포스트를 보던 하우드-벨리스가 「should get across」(건너가 막았어야) 했다고 자평한다.",
+   "team_code": "AVL",
+   "title": "WHY TAYLOR HARWOOD-BELLIS IS UNAI EMERY'S CHOSEN ONE",
+   "transcript_path": "reports/transcripts/K3iPEpH_bkA.en.md",
+   "url": "https://www.youtube.com/watch?v=K3iPEpH_bkA",
+   "video_id": "K3iPEpH_bkA"
+  },
+  {
+   "channel": "1874",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 619,
    "impl_claims": [
     {
@@ -56,7 +301,7 @@
   },
   {
    "channel": "Bains Analysis",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-10] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 618,
    "impl_claims": [
     {
@@ -210,7 +455,13 @@
    ],
    "kind": "전술분석",
    "lang": "en",
-   "obs_points": [],
+   "obs_points": [
+    {
+     "claim": "AVL v PSG(12-08) D+2 — 비보유 4-4-2의 측면 미드필더 임무는 「수비 라인으로 내려가 5~6명 한 줄」이 아니라 「PSG 풀백·안으로 좁히는 자이르-에메리를 사람 기준으로 따라가기」였다(H3 불일치 유지 · 근거 격상). 88′ 실점의 마크 귀속은 팬 채널끼리 갈린다(UTV 하우드-벨리스 · The Villans 파우 토레스) — 구조 결론(세트피스 재순환 수비) 유지.",
+     "id": 1222,
+     "scope": "match"
+    }
+   ],
    "published": "2026-12-09",
    "published_approx": 0,
    "report_id": 76,
@@ -223,7 +474,7 @@
   },
   {
    "channel": "PARIS CENTRAL - PSG",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-10] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 621,
    "impl_claims": [
     {
@@ -324,7 +575,7 @@
   },
   {
    "channel": "The Villans",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-10] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 620,
    "impl_claims": [
     {
@@ -412,7 +663,13 @@
    ],
    "kind": "경기반응",
    "lang": "en",
-   "obs_points": [],
+   "obs_points": [
+    {
+     "claim": "AVL v PSG(12-08) D+2 — 비보유 4-4-2의 측면 미드필더 임무는 「수비 라인으로 내려가 5~6명 한 줄」이 아니라 「PSG 풀백·안으로 좁히는 자이르-에메리를 사람 기준으로 따라가기」였다(H3 불일치 유지 · 근거 격상). 88′ 실점의 마크 귀속은 팬 채널끼리 갈린다(UTV 하우드-벨리스 · The Villans 파우 토레스) — 구조 결론(세트피스 재순환 수비) 유지.",
+     "id": 1222,
+     "scope": "match"
+    }
+   ],
    "published": "2026-12-09",
    "published_approx": 0,
    "report_id": 76,
@@ -425,7 +682,7 @@
   },
   {
    "channel": "UTV | Aston Villa Fan Channel",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-10] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 615,
    "impl_claims": [
     {
@@ -579,7 +836,13 @@
    ],
    "kind": "경기반응",
    "lang": "en",
-   "obs_points": [],
+   "obs_points": [
+    {
+     "claim": "AVL v PSG(12-08) D+2 — 비보유 4-4-2의 측면 미드필더 임무는 「수비 라인으로 내려가 5~6명 한 줄」이 아니라 「PSG 풀백·안으로 좁히는 자이르-에메리를 사람 기준으로 따라가기」였다(H3 불일치 유지 · 근거 격상). 88′ 실점의 마크 귀속은 팬 채널끼리 갈린다(UTV 하우드-벨리스 · The Villans 파우 토레스) — 구조 결론(세트피스 재순환 수비) 유지.",
+     "id": 1222,
+     "scope": "match"
+    }
+   ],
    "published": "2026-12-09",
    "published_approx": 0,
    "report_id": 76,
@@ -592,7 +855,7 @@
   },
   {
    "channel": "UTV | Aston Villa Fan Channel",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-10] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 617,
    "impl_claims": [
     {
@@ -792,7 +1055,7 @@
   },
   {
    "channel": "GOAL ⚽",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-10] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 622,
    "impl_claims": [
     {
@@ -1235,7 +1498,7 @@
   },
   {
    "channel": "RECOBA",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-10] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 623,
    "impl_claims": [
     {
@@ -44774,6 +45037,9 @@
    595
   ],
   "76": [
+   626,
+   624,
+   625,
    619,
    618,
    621,

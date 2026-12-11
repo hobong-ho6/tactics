@@ -55,8 +55,8 @@
   },
   {
    "adherence": null,
-   "applied_note": "[2026-12-11] 상대 팀 로테이션·대안 자원 — opt 선발 처방 없음(정본 칸 후보로만 둔다)",
-   "applied_status": "NO_RX",
+   "applied_note": "[2026-12-11 자동 재계산] 사람 승인 아님 — 분석이 명시한 역할 코드 ↔ prescriptions·match_player_prescriptions·squad_entries.fit_role 전량 대조(슬롯 접두가 다른 같은 역할은 동일하게 봄 — canon()이 접두를 뗀다). 분석 cb_stopper ↔ 보유 처방 fb_fullback — 사람 판정 대기.",
+   "applied_status": "CONFLICT",
    "confidence": "LOW — 개요 수준 서술 해석 · 우리 실측 없음",
    "duties": "RCB — 11-30 칼리아리전 백3 오른쪽 선발 · 무릎 건염으로 12-06부터 이탈(FotMob Doubtful)",
    "execution": null,
@@ -140,8 +140,8 @@
   },
   {
    "adherence": null,
-   "applied_note": "[2026-12-11] 상대 팀 로테이션·대안 자원 — opt 선발 처방 없음(정본 칸 후보로만 둔다)",
-   "applied_status": "NO_RX",
+   "applied_note": "[2026-12-11 자동 재계산] 사람 승인 아님 — 분석이 명시한 역할 코드 ↔ prescriptions·match_player_prescriptions·squad_entries.fit_role 전량 대조(슬롯 접두가 다른 같은 역할은 동일하게 봄 — canon()이 접두를 뗀다). 분석 cb_bpd ↔ 보유 처방 fb_fullback — 사람 판정 대기.",
+   "applied_status": "CONFLICT",
    "confidence": "LOW — 개요 수준 서술 해석 · 우리 실측 없음",
    "duties": "LCB — 11-30·12-06 백3 왼쪽 선발(파블로비치 신장 산통 이탈 중)",
    "execution": null,
@@ -293,8 +293,8 @@
   },
   {
    "adherence": null,
-   "applied_note": "[2026-12-11] 상대 팀 로테이션·대안 자원 — opt 선발 처방 없음(정본 칸 후보로만 둔다)",
-   "applied_status": "NO_RX",
+   "applied_note": "[2026-12-11 자동 재계산] 사람 승인 아님 — 분석이 명시한 역할 코드 ↔ prescriptions·match_player_prescriptions·squad_entries.fit_role 전량 대조(슬롯 접두가 다른 같은 역할은 동일하게 봄 — canon()이 접두를 뗀다). 분석 cam_halfwinger ↔ 보유 처방 wm_insidefwd — 사람 판정 대기.",
+   "applied_status": "CONFLICT",
    "confidence": "LOW — 개요 수준 서술 해석 · 우리 실측 없음",
    "duties": "LAM — 라비오 결장 중 2선 후보(코리에레 델로 스포르트 12-09 「soluzione iper offensiva」(초공격적 해법)) · 11-22 교체 득점 · 12-10 선발",
    "execution": null,
