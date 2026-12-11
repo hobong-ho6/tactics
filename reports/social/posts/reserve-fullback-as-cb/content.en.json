@@ -1,0 +1,149 @@
+{
+ "header": "<b>VILLA TACTICS</b> · EA FC27 · Tactics explained",
+ "brand": "@astonvillainfc27",
+ "_how": "풀터백의 반대 사례(2026-12-11) — 리서치 reports/research/2026-12-11-fullback-as-cb.md · python3 scripts/social_cards.py --post reports/social/posts/<폴더>",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "Tactics explained · the reverse",
+   "title": "Villa put a CB at full-back.<br><span class=\"y\">Conte did the opposite.</span>",
+   "sub": "A right-back as a centre-back. Napoli made it a plan — Real, Liverpool and Feyenoord used it as a patch.",
+   "tiles": [
+    {
+     "l": "Napoli · Conte",
+     "n": "<span class=\"y\">Di Lorenzo</span>",
+     "d": "RB → right CB of a back three"
+    },
+    {
+     "l": "Built for",
+     "n": "the pass",
+     "d": "not the header"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">Napoli · the back-four version · CB↔FB compared · FC27</span>"
+  },
+  {
+   "type": "rows",
+   "kicker": "The plan · Napoli 2024-26",
+   "title": "A full-back<br>in the <span class=\"y\">back three</span>",
+   "rows": [
+    {
+     "k": "Di Lorenzo",
+     "v": "Right CB (braccetto)",
+     "why": "Steps wide when the wing-back goes; starts the build-up."
+    },
+    {
+     "k": "Conte, day one",
+     "v": "\"Build-up for 4 or 3\"",
+     "why": "\"We'll work on a build-up that works with four or with three\" (Italian, translated)."
+    },
+    {
+     "k": "Same-side trio",
+     "v": "Politano · Anguissa · Rahmani",
+     "why": "Wing-back gives width, Anguissa the right lane inside, Rahmani covers the middle."
+    },
+    {
+     "k": "The cost",
+     "v": "Marking in the box",
+     "why": "Italian pundits' read: cleaner build-up, weaker at defending crosses."
+    }
+   ],
+   "src": "Conte presser 13 Jul 2024 (Fantacalcio) · Il Napoli Online · Il Napolista"
+  },
+  {
+   "type": "rows",
+   "kicker": "The patch · back four",
+   "title": "One full-back<br><span class=\"y\">tucks in</span>",
+   "rows": [
+    {
+     "k": "Liverpool 25-26 (Slot)",
+     "v": "Kerkez → 3rd CB",
+     "why": "Left-back joins Van Dijk and Konaté; Frimpong/Bradley go high on the right (analysts)."
+    },
+    {
+     "k": "Real Madrid 25-26 (Alonso)",
+     "v": "Carreras at left CB",
+     "why": "Rest days and injuries — not to free Alexander-Arnold, who was injured that day."
+    },
+    {
+     "k": "Feyenoord (van Persie)",
+     "v": "3+1 build-up",
+     "why": "One full-back drops beside the two CBs, the No. 6 is the +1."
+    },
+    {
+     "k": "The original",
+     "v": "Azpilicueta, Chelsea 16-17",
+     "why": "Conte again: \"fast, good technique, good positioning.\""
+    }
+   ],
+   "src": "Medium · Attacking Football · Grada3 · Mundiario · ESPN NL · BeSoccer"
+  },
+  {
+   "type": "rows",
+   "kicker": "CB at FB vs FB at CB",
+   "title": "Same back three,<br><span class=\"y\">opposite reasons</span>",
+   "rows": [
+    {
+     "k": "CB at full-back (Villa)",
+     "v": "Security",
+     "why": "Stays wide and deep — our data: 7 deeper than Cash. The winger attacks."
+    },
+    {
+     "k": "FB at centre-back (Napoli)",
+     "v": "Passing & pace",
+     "why": "Starts the build-up and covers wide space. The wing-back attacks."
+    },
+    {
+     "k": "Weak spot",
+     "v": "Height vs marking",
+     "why": "Villa lose right-side height; Napoli's risk is crosses into the box."
+    },
+    {
+     "k": "Plan or patch?",
+     "v": "Mostly patch",
+     "why": "Only Conte built a system on it; most others started from injuries."
+    }
+   ],
+   "src": "Villa = our WhoScored data · others = Italian, Spanish, Dutch, English media"
+  },
+  {
+   "type": "rows",
+   "kicker": "FC27 · how to copy Conte's version",
+   "title": "Put a <span class=\"y\">full-back card</span><br>at right CB",
+   "rows": [
+    {
+     "k": "Formation",
+     "v": "Back three (3-4-2-1 / 3-5-2)",
+     "why": "Conte's Napoli shape."
+    },
+    {
+     "k": "RCB",
+     "v": "Wide Back / Support",
+     "why": "EA: the centre-back who covers out to the flank on the outside of a three. In-game behaviour: our read (grade D)."
+    },
+    {
+     "k": "RWB",
+     "v": "Wingback / Balanced",
+     "why": "Politano's job — the width comes from him."
+    },
+    {
+     "k": "Card pick",
+     "v": "Pace + passing over height",
+     "why": "The point is the first pass and covering wide; watch crosses into the box."
+    }
+   ],
+   "src": "Role names: EA FC27 · in-game behaviour = our mapping (grade D, not EA-confirmed)"
+  }
+ ],
+ "reels": {
+  "a": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "alt": "Aston Villa play a centre-back at full-back; this explains the reverse trend: Napoli's Di Lorenzo as a full-back playing centre-back under Conte, Liverpool, Real Madrid and Feyenoord, and how to set it up in EA FC27",
+ "caption": "Aston Villa play a centre-back at right-back. Conte did the opposite 🔄\n\nAt Napoli, right-back Di Lorenzo became the right centre-back of a back three — chosen for his passing and pace, not his headers. Conte on day one: build-up that works \"with four or with three\".\nLiverpool (Kerkez), Real Madrid (Carreras) and Feyenoord did it too — but mostly as a patch for injuries.\n\nSame back three, opposite reasons. How to copy Conte's version in EA FC27 👉 last card.\n\nSources: Italian, Spanish, Dutch and English media · Villa data: WhoScored (Opta)\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #FC27Tactics #Napoli"
+}
