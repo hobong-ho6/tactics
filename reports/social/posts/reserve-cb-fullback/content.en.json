@@ -1,0 +1,231 @@
+{
+ "header": "<b>VILLA TACTICS</b> · EA FC27 · Tactics explained",
+ "brand": "@astonvillainfc27",
+ "_how": "풀터백 해설(2026-12-11) — 리서치 reports/research/2026-12-11-cb-as-fullback.md · 피치 = WhoScored 볼 관여 평균 위치 0~60분(하우드-벨리스 RB 4경기 평균) · python3 scripts/social_cards.py --post reports/social/posts/<폴더>",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "Tactics explained · centre-back at full-back",
+   "title": "Why Villa play a<br><span class=\"y\">centre-back</span><br>at right-back",
+   "sub": "Arsenal, City, Juve and Bayern do it too — but each team's version is different.",
+   "tiles": [
+    {
+     "l": "Harwood-Bellis at RB",
+     "n": "<span class=\"y\">7</span> deeper",
+     "d": "than Cash · same width"
+    },
+    {
+     "l": "Villa in possession",
+     "n": "3-2-5",
+     "d": "he is the right of the three"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">Villa's real shape · the right-side trio · 4 versions · why · FC27</span>"
+  },
+  {
+   "type": "rolepitch",
+   "kicker": "Real data · Villa in possession",
+   "title": "A back three<br>with <span class=\"y\">no extra CB</span>",
+   "players": [
+    {
+     "x": 85.9,
+     "y": 42.2,
+     "short": "Harwood-Bellis",
+     "role": "RB · stays wide",
+     "focus": ""
+    },
+    {
+     "x": 67.8,
+     "y": 35.3,
+     "short": "Lindelöf",
+     "role": "RCB",
+     "focus": ""
+    },
+    {
+     "x": 28.0,
+     "y": 32.4,
+     "short": "Torres",
+     "role": "LCB",
+     "focus": ""
+    },
+    {
+     "x": 13.0,
+     "y": 51.1,
+     "short": "Maatsen",
+     "role": "LB · high & wide",
+     "focus": ""
+    },
+    {
+     "x": 54.5,
+     "y": 45.2,
+     "short": "Kamara",
+     "role": "RDM",
+     "focus": ""
+    },
+    {
+     "x": 41.0,
+     "y": 48.3,
+     "short": "Gomes",
+     "role": "LDM*",
+     "focus": ""
+    },
+    {
+     "x": 62.0,
+     "y": 60.8,
+     "short": "McGinn",
+     "role": "right half-space",
+     "focus": "",
+     "above": true
+    },
+    {
+     "x": 75.8,
+     "y": 64.5,
+     "short": "Alysson",
+     "role": "RW · width",
+     "focus": ""
+    },
+    {
+     "x": 35.6,
+     "y": 59.1,
+     "short": "Manzambi",
+     "role": "left half-space",
+     "focus": ""
+    },
+    {
+     "x": 36.1,
+     "y": 66.7,
+     "short": "Jackson",
+     "role": "ST",
+     "focus": "",
+     "above": true
+    }
+   ],
+   "note": "Average on-ball positions, 0–60′ · his 4 starts at RB · *LDM = Gomes 2, Goretzka 2 · WhoScored (Opta)",
+   "raw": true
+  },
+  {
+   "type": "rows",
+   "kicker": "The right-side trio",
+   "title": "Three players,<br><span class=\"y\">three lanes</span>",
+   "rows": [
+    {
+     "k": "Harwood-Bellis",
+     "v": "Stays wide and deep",
+     "why": "7 lower than Cash, same width — the right of a back three, not tucked inside."
+    },
+    {
+     "k": "McGinn",
+     "v": "Right half-space",
+     "why": "Inside the winger — never in the same lane."
+    },
+    {
+     "k": "Alysson / Mbaye",
+     "v": "Holds the touchline",
+     "why": "Width on the right comes from the winger, not the full-back."
+    },
+    {
+     "k": "Kamara",
+     "v": "Slides to the middle",
+     "why": "8 more central than with Cash — the right is already covered."
+    }
+   ],
+   "src": "WhoScored (Opta) · 4 matches vs Cash's 8 · on-ball positions only"
+  },
+  {
+   "type": "rows",
+   "kicker": "Same idea · 4 versions",
+   "title": "Where does the<br><span class=\"y\">centre-back</span> go?",
+   "rows": [
+    {
+     "k": "Stays wide",
+     "v": "Villa · PSV",
+     "why": "Outside of the back three. Winger holds width."
+    },
+    {
+     "k": "Tucks inside",
+     "v": "Juventus · Marseille · Newcastle · City now",
+     "why": "Next to the centre-backs; the other full-back flies."
+    },
+    {
+     "k": "Steps into midfield",
+     "v": "City 22-23 (Stones) · Arsenal 23-24 (White)",
+     "why": "Beside the No. 6 — a 2-3-5."
+    },
+    {
+     "k": "Changes each game",
+     "v": "Arsenal now · Bayern",
+     "why": "Whoever fits fills the third spot."
+    }
+   ],
+   "src": "Villa = our data · others = local tactical media in 7 languages"
+  },
+  {
+   "type": "rows",
+   "kicker": "Why coaches do it",
+   "title": "One side goes,<br><span class=\"y\">one side stays</span>",
+   "rows": [
+    {
+     "k": "Rest defence",
+     "v": "3 + 1 stay back",
+     "why": "The other full-back and the wingers can attack without leaving a 2v2 behind."
+    },
+    {
+     "k": "Guardiola",
+     "v": "\"so solid\"",
+     "why": "\"I like when we play with four centre-backs, we are so solid.\""
+    },
+    {
+     "k": "Spalletti (Juve)",
+     "v": "Build with three",
+     "why": "\"Starts with four, builds with three\" — no midfielder has to drop in."
+    },
+    {
+     "k": "Emery",
+     "v": "\"important in the build-up\"",
+     "why": "On Harwood-Bellis: \"normally plays as a defender and is important in the build-up.\""
+    }
+   ],
+   "src": "Quotes: Goal (Guardiola) · Ju24 (Italian, translated) · My Old Man Said (Emery)"
+  },
+  {
+   "type": "rows",
+   "kicker": "FC27 · how to copy Villa's version",
+   "title": "Set the <span class=\"y\">right side</span>,<br>not just the RB",
+   "rows": [
+    {
+     "k": "RB",
+     "v": "Fullback / Defend",
+     "why": "EA: the traditional full-back who holds position. Whether it forms a back three in-game: our read (grade D)."
+    },
+    {
+     "k": "LB",
+     "v": "Wingback / Support",
+     "why": "The side that goes — Maatsen's job."
+    },
+    {
+     "k": "RW",
+     "v": "Keep a real winger",
+     "why": "Width on the right has to come from him."
+    },
+    {
+     "k": "Right CM",
+     "v": "Into the half-space",
+     "why": "McGinn's lane — not the touchline."
+    }
+   ],
+   "src": "Role names: EA FC27 · in-game behaviour = our mapping (grade D, not EA-confirmed)"
+  }
+ ],
+ "reels": {
+  "a": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "alt": "Aston Villa tactics explained: why Emery plays centre-back Harwood-Bellis at right-back, Villa's real 3-2-5 shape, how Arsenal, Man City, Juventus and Bayern do it differently, and the EA FC27 setup",
+ "caption": "Aston Villa tactics: why a centre-back plays right-back 🧠\n\nWith Harwood-Bellis at RB, Villa build in a 3-2-5. Our data: he sits 7 deeper than Cash with the same width — the right of a back three. McGinn takes the half-space, the winger holds the touchline, Maatsen flies on the left.\n\nArsenal, City, Juve, Bayern do it too — but their centre-backs tuck inside, step into midfield or change every game.\n\nHow to copy Villa's version in EA FC27 👉 last card.\n\nData: WhoScored (Opta) · coaches' quotes and tactical media\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #FC27Tactics #HarwoodBellis"
+}

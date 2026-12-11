@@ -11048,6 +11048,120 @@
    "vote_pct": null
   },
   {
+   "accelerate": "Controlled",
+   "ea_item_id": 241095,
+   "style_name": "Anchor",
+   "vote_pct": null
+  },
+  {
+   "accelerate": "Controlled",
+   "ea_item_id": 241095,
+   "style_name": "Architect",
+   "vote_pct": null
+  },
+  {
+   "accelerate": "Controlled",
+   "ea_item_id": 241095,
+   "style_name": "Artist",
+   "vote_pct": null
+  },
+  {
+   "accelerate": "Controlled",
+   "ea_item_id": 241095,
+   "style_name": "Backbone",
+   "vote_pct": null
+  },
+  {
+   "accelerate": "Controlled",
+   "ea_item_id": 241095,
+   "style_name": "Basic",
+   "vote_pct": null
+  },
+  {
+   "accelerate": "Explosive",
+   "ea_item_id": 241095,
+   "style_name": "Catalyst",
+   "vote_pct": null
+  },
+  {
+   "accelerate": "Controlled",
+   "ea_item_id": 241095,
+   "style_name": "Deadeye",
+   "vote_pct": null
+  },
+  {
+   "accelerate": "Controlled",
+   "ea_item_id": 241095,
+   "style_name": "Engine",
+   "vote_pct": null
+  },
+  {
+   "accelerate": "Controlled",
+   "ea_item_id": 241095,
+   "style_name": "Finisher",
+   "vote_pct": null
+  },
+  {
+   "accelerate": "Controlled",
+   "ea_item_id": 241095,
+   "style_name": "Gladiator",
+   "vote_pct": null
+  },
+  {
+   "accelerate": "Controlled",
+   "ea_item_id": 241095,
+   "style_name": "Guardian",
+   "vote_pct": null
+  },
+  {
+   "accelerate": "Controlled",
+   "ea_item_id": 241095,
+   "style_name": "Hawk",
+   "vote_pct": null
+  },
+  {
+   "accelerate": "Explosive",
+   "ea_item_id": 241095,
+   "style_name": "Hunter",
+   "vote_pct": null
+  },
+  {
+   "accelerate": "Controlled",
+   "ea_item_id": 241095,
+   "style_name": "Maestro",
+   "vote_pct": null
+  },
+  {
+   "accelerate": "Controlled",
+   "ea_item_id": 241095,
+   "style_name": "Marksman",
+   "vote_pct": null
+  },
+  {
+   "accelerate": "Controlled",
+   "ea_item_id": 241095,
+   "style_name": "Powerhouse",
+   "vote_pct": null
+  },
+  {
+   "accelerate": "Controlled",
+   "ea_item_id": 241095,
+   "style_name": "Sentinel",
+   "vote_pct": null
+  },
+  {
+   "accelerate": "Explosive",
+   "ea_item_id": 241095,
+   "style_name": "Shadow",
+   "vote_pct": null
+  },
+  {
+   "accelerate": "Controlled",
+   "ea_item_id": 241095,
+   "style_name": "Sniper",
+   "vote_pct": null
+  },
+  {
    "accelerate": "Lengthy",
    "ea_item_id": 241464,
    "style_name": "Anchor",
@@ -30943,13 +31057,13 @@
     "applied_at": "2026-12-08",
     "attrs_delta": null,
     "club_player_id": 1392,
-    "completed_at": "2026-12-11",
+    "completed_at": "2026-12-08",
     "evo_id": 2740,
     "evo_name": "Proper Glow Up",
     "id": 371,
     "is_void": 0,
     "level": 1,
-    "notes": "EA 싱크 12-08 — Proper Glow Up 진행 중(0/4) · 원장 누락분 시작 기록",
+    "notes": "EA 싱크 12-08 — Proper Glow Up 진행 중(0/4) · 원장 누락분 시작 기록 ⚠️ 2026-12-11 완료일 정정 2026-12-11 → 2026-12-08: GG Club 액티비티 evo.completed가 2026-12-08(KST)에 이미 발견했다(싱크 발견 시각 = 완료 상한 · collect_ggclub_activity.py · migration 137).",
     "ovr_after": 82,
     "ovr_before": 74,
     "playstyles_after": "[\"Rapid\", \"First Touch\", \"Quick Step\"]",
@@ -31279,13 +31393,13 @@
     "applied_at": "2026-12-08",
     "attrs_delta": null,
     "club_player_id": 1296,
-    "completed_at": "2026-12-11",
+    "completed_at": "2026-12-09",
     "evo_id": 2739,
     "evo_name": "Safe as Houses",
     "id": 387,
     "is_void": 0,
     "level": 1,
-    "notes": "사용자 「비조 진화하나 제거하고 철통방어 시작」(2026-12-08)",
+    "notes": "사용자 「비조 진화하나 제거하고 철통방어 시작」(2026-12-08) ⚠️ 2026-12-11 완료일 정정 2026-12-11 → 2026-12-09: GG Club 액티비티 evo.completed가 2026-12-09(KST)에 이미 발견했다(싱크 발견 시각 = 완료 상한 · collect_ggclub_activity.py · migration 137).",
     "ovr_after": 84,
     "ovr_before": 77,
     "playstyles_after": "[\"Footwork\", \"Rush Out+\"]",
@@ -31297,37 +31411,16 @@
     "six_before": "{\"DIV\": 77, \"HAN\": 74, \"KIC\": 71, \"REF\": 77, \"SPD\": 44, \"POS\": 78}"
    },
    {
-    "applied_at": "2026-12-11",
-    "attrs_delta": null,
-    "club_player_id": 1296,
-    "completed_at": "2026-12-11",
-    "evo_id": 2739,
-    "evo_name": "Safe as Houses",
-    "id": 388,
-    "is_void": 0,
-    "level": 2,
-    "notes": "EA 진화 이력(GG Club 2026-12-11 싱크) 완료 단계로 확인",
-    "ovr_after": 84,
-    "ovr_before": 84,
-    "playstyles_after": "[\"Deflector\", \"Footwork\", \"Pinged Pass\", \"Rush Out+\"]",
-    "removed_at": null,
-    "removed_how": null,
-    "roles_plus_after": "[45]",
-    "roles_plus_plus_after": "[]",
-    "six_after": "{\"DIV\": 81, \"HAN\": 84, \"KIC\": 78, \"REF\": 83, \"SPD\": 45, \"POS\": 86}",
-    "six_before": "{\"DIV\": 77, \"HAN\": 74, \"KIC\": 78, \"REF\": 83, \"SPD\": 44, \"POS\": 78}"
-   },
-   {
-    "applied_at": "2026-12-11",
+    "applied_at": "2026-12-08",
     "attrs_delta": null,
     "club_player_id": 1392,
-    "completed_at": "2026-12-11",
+    "completed_at": "2026-12-08",
     "evo_id": 2740,
     "evo_name": "Proper Glow Up",
     "id": 389,
     "is_void": 0,
     "level": 2,
-    "notes": "EA 진화 이력(GG Club 2026-12-11 싱크) 완료 4단계로 확인",
+    "notes": "EA 진화 이력(GG Club 2026-12-11 싱크) 완료 4단계로 확인 ⚠️ 2026-12-11 완료일 정정 2026-12-11 → 2026-12-08: GG Club 액티비티 evo.completed가 2026-12-08(KST)에 이미 발견했다(싱크 발견 시각 = 완료 상한 · collect_ggclub_activity.py · migration 137).",
     "ovr_after": 82,
     "ovr_before": 82,
     "playstyles_after": "[\"Rapid\", \"First Touch\", \"Quick Step\"]",
@@ -31339,16 +31432,16 @@
     "six_before": "{\"PAC\": 69, \"SHO\": 75, \"PAS\": 75, \"DRI\": 78, \"DEF\": 61, \"PHY\": 52}"
    },
    {
-    "applied_at": "2026-12-11",
+    "applied_at": "2026-12-08",
     "attrs_delta": null,
     "club_player_id": 1392,
-    "completed_at": "2026-12-11",
+    "completed_at": "2026-12-08",
     "evo_id": 2740,
     "evo_name": "Proper Glow Up",
     "id": 390,
     "is_void": 0,
     "level": 3,
-    "notes": "EA 진화 이력(GG Club 2026-12-11 싱크) 완료 4단계로 확인",
+    "notes": "EA 진화 이력(GG Club 2026-12-11 싱크) 완료 4단계로 확인 ⚠️ 2026-12-11 완료일 정정 2026-12-11 → 2026-12-08: GG Club 액티비티 evo.completed가 2026-12-08(KST)에 이미 발견했다(싱크 발견 시각 = 완료 상한 · collect_ggclub_activity.py · migration 137).",
     "ovr_after": 82,
     "ovr_before": 82,
     "playstyles_after": "[\"Rapid\", \"First Touch\", \"Quick Step\"]",
@@ -31360,16 +31453,16 @@
     "six_before": "{\"PAC\": 74, \"SHO\": 77, \"PAS\": 78, \"DRI\": 78, \"DEF\": 61, \"PHY\": 55}"
    },
    {
-    "applied_at": "2026-12-11",
+    "applied_at": "2026-12-08",
     "attrs_delta": null,
     "club_player_id": 1392,
-    "completed_at": "2026-12-11",
+    "completed_at": "2026-12-08",
     "evo_id": 2740,
     "evo_name": "Proper Glow Up",
     "id": 391,
     "is_void": 0,
     "level": 4,
-    "notes": "EA 진화 이력(GG Club 2026-12-11 싱크) 완료 4단계로 확인",
+    "notes": "EA 진화 이력(GG Club 2026-12-11 싱크) 완료 4단계로 확인 ⚠️ 2026-12-11 완료일 정정 2026-12-11 → 2026-12-08: GG Club 액티비티 evo.completed가 2026-12-08(KST)에 이미 발견했다(싱크 발견 시각 = 완료 상한 · collect_ggclub_activity.py · migration 137).",
     "ovr_after": 82,
     "ovr_before": 82,
     "playstyles_after": "[\"Rapid\", \"First Touch\", \"Quick Step\"]",
@@ -31379,6 +31472,27 @@
     "roles_plus_plus_after": "[]",
     "six_after": "{\"PAC\": 80, \"SHO\": 80, \"PAS\": 81, \"DRI\": 82, \"DEF\": 61, \"PHY\": 55}",
     "six_before": "{\"PAC\": 80, \"SHO\": 79, \"PAS\": 80, \"DRI\": 80, \"DEF\": 61, \"PHY\": 55}"
+   },
+   {
+    "applied_at": "2026-12-09",
+    "attrs_delta": null,
+    "club_player_id": 1296,
+    "completed_at": "2026-12-09",
+    "evo_id": 2739,
+    "evo_name": "Safe as Houses",
+    "id": 388,
+    "is_void": 0,
+    "level": 2,
+    "notes": "EA 진화 이력(GG Club 2026-12-11 싱크) 완료 단계로 확인 ⚠️ 2026-12-11 완료일 정정 2026-12-11 → 2026-12-09: GG Club 액티비티 evo.completed가 2026-12-09(KST)에 이미 발견했다(싱크 발견 시각 = 완료 상한 · collect_ggclub_activity.py · migration 137).",
+    "ovr_after": 84,
+    "ovr_before": 84,
+    "playstyles_after": "[\"Deflector\", \"Footwork\", \"Pinged Pass\", \"Rush Out+\"]",
+    "removed_at": null,
+    "removed_how": null,
+    "roles_plus_after": "[45]",
+    "roles_plus_plus_after": "[]",
+    "six_after": "{\"DIV\": 81, \"HAN\": 84, \"KIC\": 78, \"REF\": 83, \"SPD\": 45, \"POS\": 86}",
+    "six_before": "{\"DIV\": 77, \"HAN\": 74, \"KIC\": 78, \"REF\": 83, \"SPD\": 44, \"POS\": 78}"
    }
   ],
   "players": [
@@ -37453,6 +37567,50 @@
     "updated": "2026-12-07",
     "weak_foot": 4,
     "weight_kg": 68
+   },
+   {
+    "accelerate": null,
+    "account_id": 1,
+    "acquired": "2026-10-21",
+    "acquired_how": "GG Club 싱크",
+    "attrs": "{\"가속\": 74, \"질주 속도\": 68, \"공격 위치 선정\": 78, \"결정력\": 77, \"슈팅력\": 81, \"중거리슛\": 82, \"발리 슛\": 68, \"페널티킥\": 70, \"시야\": 81, \"크로스\": 74, \"프리킥 정확도\": 72, \"짧은 패스\": 82, \"긴 패스\": 75, \"커브\": 70, \"민첩성\": 77, \"균형 감각\": 78, \"반응력\": 75, \"볼컨트롤\": 84, \"드리블\": 83, \"침착\": 80, \"차단력\": 62, \"헤딩 정확도\": 65, \"수비 위치 선정\": 54, \"스탠딩 태클\": 62, \"슬라이딩 태클\": 37, \"점프\": 73, \"체력\": 81, \"힘\": 64, \"공격성\": 75, \"다이빙\": 6, \"핸들링\": 14, \"킥\": 15, \"포지셔닝\": 9, \"반사신경\": 14}",
+    "birthdate": "1997-10-04",
+    "card_art": "{\"frames\": [\"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/rarities-level-1-large/0.79b2a5aa3902a8b057f4acb6326065a1ec863510cce00fc702328e28451cb6c7.png\", \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/rarities-level-2-large/0.c17401f46193bac8fa70fc57cf2b3cfd322bf982152ec613f327934236667fb1.png\", \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/rarities-level-3-large/0.2bc4206d6031a959b4077ff2003606fe684cdf8f9de7138063ea96999d762785.png\"], \"render\": \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/player-item/27-241095.fb6c5bb4cbe4748a493cab4cbbb58a56df3a9a351f30b30ec8d1e94ba95b849b.webp\", \"nation\": \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=80/2027/nation/10.7f4f8d8066323f16561f8d0f3c0b0e4bcfc39b01197aab63bc4499a37a6fe908.png\", \"league\": \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=80/2027/league/31.b1950cc3e90e9a2e75be5bbbf06967a217db45e22180c84bac2e5588ede83541.png\", \"club\": \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=80/2027/club/54.a886d973ff483a7f2bec7bb81386a5c6541b8f40096aac6d866394fb8494848e.png\", \"text\": [\"3e281c\", \"1e252a\", \"2d2410\"], \"line\": [\"e6a46b\", \"c1c4cf\", \"e1be5d\"], \"rarity_ea\": 0, \"rarity\": \"Rare\", \"name\": \"Nikola Vlašić\", \"pos\": \"CAM\", \"dyn\": false, \"card\": \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/player-item-card/27-241095.2094d89a3f1de2c88db5d98abf887735c88ac09ba0b1e8f4009a2df58dedbd53.webp\"}",
+    "card_image_url": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-241095.70cbc3c6f751494242e0c80c1e0a88e727539d73f859a7e3f35730eb3389f97e.webp",
+    "card_ovr": 80,
+    "chem_extra": "{\"club\": 0, \"league\": 0, \"nation\": 0}",
+    "chem_points": 0,
+    "chem_style_ea": 250,
+    "club": "Torino FC",
+    "current_attrs": "{\"가속\": 74, \"질주 속도\": 68, \"공격 위치 선정\": 78, \"결정력\": 77, \"슈팅력\": 81, \"중거리슛\": 82, \"발리 슛\": 68, \"페널티킥\": 70, \"시야\": 81, \"크로스\": 74, \"프리킥 정확도\": 72, \"짧은 패스\": 82, \"긴 패스\": 75, \"커브\": 70, \"민첩성\": 77, \"균형 감각\": 78, \"반응력\": 75, \"볼컨트롤\": 84, \"드리블\": 83, \"침착\": 80, \"차단력\": 62, \"헤딩 정확도\": 65, \"수비 위치 선정\": 54, \"스탠딩 태클\": 62, \"슬라이딩 태클\": 37, \"점프\": 73, \"체력\": 81, \"힘\": 64, \"공격성\": 75, \"다이빙\": 6, \"핸들링\": 14, \"킥\": 15, \"포지셔닝\": 9, \"반사신경\": 14}",
+    "current_ovr": 80,
+    "current_playstyles": "Technical, Intercept",
+    "current_roles_plus": "[21, 31]",
+    "current_roles_plus_plus": "[]",
+    "current_six": "{\"PAC\": 71, \"SHO\": 78, \"PAS\": 78, \"DRI\": 82, \"DEF\": 57, \"PHY\": 71}",
+    "ea_item_id": 241095,
+    "evo_count": 0,
+    "full_chem": 0,
+    "height_cm": 179,
+    "id": 717,
+    "is_hero": 0,
+    "is_icon": 0,
+    "is_real_face": 1,
+    "league": "Serie A Enilive",
+    "name": "Nikola Vlašić",
+    "name_fut": "Nikola Vlašić",
+    "nation": "Croatia",
+    "notes": "gg-club 2568732-953470628600 · 80 · 구매가 0 (2026-10-22 싱크) · 2026-12-11 자동 처분: EA 목록에서 사라짐(거래불가 → sbc 추정)",
+    "player_id": null,
+    "positions": "CAM/CM",
+    "preferred_foot": "오른쪽",
+    "rarity_ea_id": 0,
+    "skill_moves": 3,
+    "status": "owned",
+    "synced_at": "2026-12-11",
+    "updated": "2026-12-11",
+    "weak_foot": 5,
+    "weight_kg": 79
    },
    {
     "accelerate": null,
@@ -66981,50 +67139,6 @@
    {
     "accelerate": null,
     "account_id": 1,
-    "acquired": "2026-10-21",
-    "acquired_how": "GG Club 싱크",
-    "attrs": "{\"가속\": 74, \"질주 속도\": 68, \"공격 위치 선정\": 78, \"결정력\": 77, \"슈팅력\": 81, \"중거리슛\": 82, \"발리 슛\": 68, \"페널티킥\": 70, \"시야\": 81, \"크로스\": 74, \"프리킥 정확도\": 72, \"짧은 패스\": 82, \"긴 패스\": 75, \"커브\": 70, \"민첩성\": 77, \"균형 감각\": 78, \"반응력\": 75, \"볼컨트롤\": 84, \"드리블\": 83, \"침착\": 80, \"차단력\": 62, \"헤딩 정확도\": 65, \"수비 위치 선정\": 54, \"스탠딩 태클\": 62, \"슬라이딩 태클\": 37, \"점프\": 73, \"체력\": 81, \"힘\": 64, \"공격성\": 75, \"다이빙\": 6, \"핸들링\": 14, \"킥\": 15, \"포지셔닝\": 9, \"반사신경\": 14}",
-    "birthdate": "1997-10-04",
-    "card_art": "{\"frames\": [\"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/rarities-level-1-large/0.79b2a5aa3902a8b057f4acb6326065a1ec863510cce00fc702328e28451cb6c7.png\", \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/rarities-level-2-large/0.c17401f46193bac8fa70fc57cf2b3cfd322bf982152ec613f327934236667fb1.png\", \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/rarities-level-3-large/0.2bc4206d6031a959b4077ff2003606fe684cdf8f9de7138063ea96999d762785.png\"], \"render\": \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/player-item/27-241095.fb6c5bb4cbe4748a493cab4cbbb58a56df3a9a351f30b30ec8d1e94ba95b849b.webp\", \"nation\": \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=80/2027/nation/10.7f4f8d8066323f16561f8d0f3c0b0e4bcfc39b01197aab63bc4499a37a6fe908.png\", \"league\": \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=80/2027/league/31.b1950cc3e90e9a2e75be5bbbf06967a217db45e22180c84bac2e5588ede83541.png\", \"club\": \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=80/2027/club/54.a886d973ff483a7f2bec7bb81386a5c6541b8f40096aac6d866394fb8494848e.png\", \"text\": [\"3e281c\", \"1e252a\", \"2d2410\"], \"line\": [\"e6a46b\", \"c1c4cf\", \"e1be5d\"], \"rarity_ea\": 0, \"rarity\": \"Rare\", \"name\": \"Nikola Vlašić\", \"pos\": \"CAM\", \"dyn\": false, \"card\": \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/player-item-card/27-241095.2094d89a3f1de2c88db5d98abf887735c88ac09ba0b1e8f4009a2df58dedbd53.webp\"}",
-    "card_image_url": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-241095.70cbc3c6f751494242e0c80c1e0a88e727539d73f859a7e3f35730eb3389f97e.webp",
-    "card_ovr": 80,
-    "chem_extra": "{\"club\": 0, \"league\": 0, \"nation\": 0}",
-    "chem_points": 0,
-    "chem_style_ea": 250,
-    "club": "Torino FC",
-    "current_attrs": "{\"가속\": 74, \"질주 속도\": 68, \"공격 위치 선정\": 78, \"결정력\": 77, \"슈팅력\": 81, \"중거리슛\": 82, \"발리 슛\": 68, \"페널티킥\": 70, \"시야\": 81, \"크로스\": 74, \"프리킥 정확도\": 72, \"짧은 패스\": 82, \"긴 패스\": 75, \"커브\": 70, \"민첩성\": 77, \"균형 감각\": 78, \"반응력\": 75, \"볼컨트롤\": 84, \"드리블\": 83, \"침착\": 80, \"차단력\": 62, \"헤딩 정확도\": 65, \"수비 위치 선정\": 54, \"스탠딩 태클\": 62, \"슬라이딩 태클\": 37, \"점프\": 73, \"체력\": 81, \"힘\": 64, \"공격성\": 75, \"다이빙\": 6, \"핸들링\": 14, \"킥\": 15, \"포지셔닝\": 9, \"반사신경\": 14}",
-    "current_ovr": 80,
-    "current_playstyles": "Technical, Intercept",
-    "current_roles_plus": "[21, 31]",
-    "current_roles_plus_plus": "[]",
-    "current_six": "{\"PAC\": 71, \"SHO\": 78, \"PAS\": 78, \"DRI\": 82, \"DEF\": 57, \"PHY\": 71}",
-    "ea_item_id": 241095,
-    "evo_count": 0,
-    "full_chem": 0,
-    "height_cm": 179,
-    "id": 717,
-    "is_hero": 0,
-    "is_icon": 0,
-    "is_real_face": 1,
-    "league": "Serie A Enilive",
-    "name": "Nikola Vlašić",
-    "name_fut": "Nikola Vlašić",
-    "nation": "Croatia",
-    "notes": "gg-club 2568732-953470628600 · 80 · 구매가 0 (2026-10-22 싱크) · 2026-12-11 자동 처분: EA 목록에서 사라짐(거래불가 → sbc 추정)",
-    "player_id": null,
-    "positions": "CAM/CM",
-    "preferred_foot": "오른쪽",
-    "rarity_ea_id": 0,
-    "skill_moves": 3,
-    "status": "sbc",
-    "synced_at": "2026-12-10",
-    "updated": "2026-12-11",
-    "weak_foot": 5,
-    "weight_kg": 79
-   },
-   {
-    "accelerate": null,
-    "account_id": 1,
     "acquired": "2026-10-03",
     "acquired_how": "GG Club 싱크",
     "attrs": "{\"가속\": 84, \"질주 속도\": 76, \"공격 위치 선정\": 75, \"결정력\": 80, \"슈팅력\": 74, \"중거리슛\": 76, \"발리 슛\": 80, \"페널티킥\": 73, \"시야\": 77, \"크로스\": 69, \"프리킥 정확도\": 57, \"짧은 패스\": 77, \"긴 패스\": 68, \"커브\": 75, \"민첩성\": 87, \"균형 감각\": 83, \"반응력\": 80, \"볼컨트롤\": 84, \"드리블\": 84, \"침착\": 81, \"차단력\": 57, \"헤딩 정확도\": 49, \"수비 위치 선정\": 47, \"스탠딩 태클\": 51, \"슬라이딩 태클\": 43, \"점프\": 68, \"체력\": 78, \"힘\": 60, \"공격성\": 74, \"다이빙\": 13, \"핸들링\": 7, \"킥\": 13, \"포지셔닝\": 12, \"반사신경\": 12}",
@@ -95405,6 +95519,24 @@
     "is_in_active_squad": 0,
     "is_untradeable": 1,
     "kit_number": 0,
+    "lifetime_assists": 0,
+    "lifetime_games_played": 0,
+    "lifetime_goals": 0,
+    "number_of_owners": 1,
+    "pulled": "2026-12-11",
+    "red_cards": 0,
+    "yellow_cards": 0
+   },
+   "717": {
+    "assists": 0,
+    "club_player_id": 717,
+    "ga": 0.0,
+    "games_played": 0,
+    "goals": 0,
+    "is_captain": 0,
+    "is_in_active_squad": 1,
+    "is_untradeable": 1,
+    "kit_number": 18,
     "lifetime_assists": 0,
     "lifetime_games_played": 0,
     "lifetime_goals": 0,
@@ -133359,7 +133491,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 200,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "183277": {
    "has_price": 1,
@@ -133373,14 +133505,14 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 1200,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "186146": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 800,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "187157": {
    "has_price": 1,
@@ -133485,14 +133617,14 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "193747": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "199189": {
    "has_price": 1,
@@ -133513,7 +133645,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "200110": {
    "has_price": 1,
@@ -133541,7 +133673,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 9400,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "201024": {
    "has_price": 1,
@@ -133557,6 +133689,13 @@
    "price": 750,
    "pulled": "2026-09-28"
   },
+  "202884": {
+   "has_price": 1,
+   "momentum": null,
+   "platform": "futwiz-console",
+   "price": 650,
+   "pulled": "2026-12-11"
+  },
   "203263": {
    "has_price": 1,
    "momentum": null,
@@ -133569,7 +133708,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 9100,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "203574": {
    "has_price": 1,
@@ -133653,7 +133792,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "207897": {
    "has_price": 1,
@@ -133730,7 +133869,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 1500,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "210044": {
    "has_price": 1,
@@ -133835,14 +133974,14 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "213516": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "213654": {
    "has_price": 1,
@@ -133884,7 +134023,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "215051": {
    "has_price": 1,
@@ -133919,7 +134058,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 6000,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "216354": {
    "has_price": 1,
@@ -133940,7 +134079,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "216594": {
    "has_price": 1,
@@ -133996,7 +134135,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 850,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "220570": {
    "has_price": 1,
@@ -134024,7 +134163,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 800,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "221664": {
    "has_price": 1,
@@ -134059,7 +134198,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 3800,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "223273": {
    "has_price": 1,
@@ -134101,7 +134240,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 650,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "224019": {
    "has_price": 1,
@@ -134137,6 +134276,13 @@
    "platform": "ps5",
    "price": 500,
    "pulled": "2026-11-21"
+  },
+  "225116": {
+   "has_price": 1,
+   "momentum": null,
+   "platform": "futwiz-console",
+   "price": 650,
+   "pulled": "2026-12-11"
   },
   "225134": {
    "has_price": 1,
@@ -134178,7 +134324,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "225926": {
    "has_price": 1,
@@ -134220,14 +134366,14 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 5700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "226162": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 650,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "226166": {
    "has_price": 1,
@@ -134283,14 +134429,14 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "227154": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 350,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "227174": {
    "has_price": 1,
@@ -134339,7 +134485,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "227369": {
    "has_price": 1,
@@ -134353,7 +134499,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 850,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "227927": {
    "has_price": 1,
@@ -134388,7 +134534,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "229476": {
    "has_price": 1,
@@ -134451,7 +134597,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "230964": {
    "has_price": 1,
@@ -134472,28 +134618,28 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 1300,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "231416": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 650,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "232074": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "232223": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 2100,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "232410": {
    "has_price": 1,
@@ -134507,7 +134653,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "232658": {
    "has_price": 1,
@@ -134535,14 +134681,14 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "232999": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 650,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "233096": {
    "has_price": 1,
@@ -134563,14 +134709,14 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "233731": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 4000,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "233738": {
    "has_price": 1,
@@ -134738,14 +134884,14 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 3100,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "236920": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 650,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "236987": {
    "has_price": 1,
@@ -134766,7 +134912,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 3300,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "237257": {
    "has_price": 1,
@@ -134794,7 +134940,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 650,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "237920": {
    "has_price": 1,
@@ -134808,7 +134954,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 800,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "238389": {
    "has_price": 1,
@@ -134822,7 +134968,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 800,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "238631": {
    "has_price": 1,
@@ -134836,7 +134982,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 350,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "239207": {
    "has_price": 1,
@@ -134864,7 +135010,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "239858": {
    "has_price": 1,
@@ -134878,7 +135024,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 350,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "239981": {
    "has_price": 1,
@@ -134908,12 +135054,19 @@
    "price": 650,
    "pulled": "2026-09-28"
   },
+  "240716": {
+   "has_price": 1,
+   "momentum": null,
+   "platform": "futwiz-console",
+   "price": 1400,
+   "pulled": "2026-12-11"
+  },
   "240717": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "240798": {
    "has_price": 1,
@@ -134969,7 +135122,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 650,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "242006": {
    "has_price": 1,
@@ -134983,7 +135136,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 350,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "242181": {
    "has_price": 1,
@@ -134997,7 +135150,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "242629": {
    "has_price": 1,
@@ -135019,6 +135172,13 @@
    "platform": "ps5",
    "price": 700,
    "pulled": "2026-10-09"
+  },
+  "243241": {
+   "has_price": 1,
+   "momentum": null,
+   "platform": "futwiz-console",
+   "price": 650,
+   "pulled": "2026-12-11"
   },
   "243245": {
    "has_price": 1,
@@ -135081,7 +135241,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 650,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "243830": {
    "has_price": 1,
@@ -135116,7 +135276,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 4700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "244204": {
    "has_price": 1,
@@ -135144,7 +135304,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "244749": {
    "has_price": 1,
@@ -135179,7 +135339,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "245286": {
    "has_price": 1,
@@ -135221,7 +135381,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 1700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "246106": {
    "has_price": 1,
@@ -135249,7 +135409,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 4300,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "246287": {
    "has_price": 1,
@@ -135284,7 +135444,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "247159": {
    "has_price": 1,
@@ -135314,12 +135474,19 @@
    "price": 650,
    "pulled": "2026-12-04"
   },
+  "247635": {
+   "has_price": 1,
+   "momentum": null,
+   "platform": "futwiz-console",
+   "price": 16000,
+   "pulled": "2026-12-11"
+  },
   "247658": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 200,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "247789": {
    "has_price": 1,
@@ -135375,14 +135542,14 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "248695": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 800,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "248823": {
    "has_price": 1,
@@ -135494,14 +135661,14 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "252064": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 650,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "252094": {
    "has_price": 1,
@@ -135515,7 +135682,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 4100,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "252295": {
    "has_price": 1,
@@ -135550,21 +135717,21 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 350,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "253149": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 1000,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "253163": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 1200,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "253171": {
    "has_price": 1,
@@ -135585,7 +135752,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 350,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "253416": {
    "has_price": 1,
@@ -135599,7 +135766,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 900,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "253727": {
    "has_price": 1,
@@ -135697,7 +135864,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 4800,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "256118": {
    "has_price": 1,
@@ -135739,14 +135906,14 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 4100,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "256769": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 650,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "256903": {
    "has_price": 1,
@@ -135795,7 +135962,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "257289": {
    "has_price": 1,
@@ -135809,14 +135976,14 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 650,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "257534": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 1300,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "257889": {
    "has_price": 0,
@@ -135837,7 +136004,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 350,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "258271": {
    "has_price": 1,
@@ -135851,14 +136018,14 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 800,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "258437": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 900,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "258464": {
    "has_price": 1,
@@ -135872,7 +136039,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "258615": {
    "has_price": 1,
@@ -135900,14 +136067,14 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 350,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "259131": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 350,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "259273": {
    "has_price": 1,
@@ -135921,7 +136088,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 800,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "259356": {
    "has_price": 1,
@@ -135935,7 +136102,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 650,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "259583": {
    "has_price": 1,
@@ -136005,7 +136172,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 800,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "260264": {
    "has_price": 1,
@@ -136019,7 +136186,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 350,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "260463": {
    "has_price": 1,
@@ -136047,7 +136214,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "261063": {
    "has_price": 1,
@@ -136096,7 +136263,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "261863": {
    "has_price": 1,
@@ -136180,7 +136347,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 850,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "262865": {
    "has_price": 1,
@@ -136243,14 +136410,14 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 1300,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "263701": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 950,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "263712": {
    "has_price": 1,
@@ -136285,7 +136452,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 650,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "264173": {
    "has_price": 1,
@@ -136327,7 +136494,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 850,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "264348": {
    "has_price": 1,
@@ -136376,7 +136543,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 800,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "264763": {
    "has_price": 1,
@@ -136418,7 +136585,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 650,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "264905": {
    "has_price": 1,
@@ -136432,7 +136599,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "264946": {
    "has_price": 1,
@@ -136523,7 +136690,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "265695": {
    "has_price": 1,
@@ -136537,7 +136704,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 3200,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "265800": {
    "has_price": 1,
@@ -136600,21 +136767,21 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 850,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "266039": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "266127": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "266401": {
    "has_price": 1,
@@ -136782,7 +136949,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 350,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "269400": {
    "has_price": 1,
@@ -136817,7 +136984,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 650,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "270455": {
    "has_price": 1,
@@ -136859,14 +137026,14 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 200,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "270821": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 1800,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "270901": {
    "has_price": 1,
@@ -136957,7 +137124,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 350,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "272445": {
    "has_price": 1,
@@ -136971,7 +137138,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "272607": {
    "has_price": 1,
@@ -136992,7 +137159,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 1300,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "273173": {
    "has_price": 1,
@@ -137153,7 +137320,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 200,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "275262": {
    "has_price": 1,
@@ -137167,7 +137334,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "275300": {
    "has_price": 1,
@@ -137265,7 +137432,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 200,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "276694": {
    "has_price": 1,
@@ -137384,14 +137551,14 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 800,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "278523": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 800,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "278573": {
    "has_price": 1,
@@ -137405,7 +137572,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 11250,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "278928": {
    "has_price": 1,
@@ -137426,14 +137593,14 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 850,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "279128": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 6400,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "279709": {
    "has_price": 1,
@@ -137503,7 +137670,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 612000,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50411471": {
    "has_price": 1,
@@ -137524,7 +137691,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 483000,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50412988": {
    "has_price": 1,
@@ -137573,14 +137740,14 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 23750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50517794": {
    "has_price": 0,
    "momentum": null,
    "platform": "futwiz-console",
    "price": null,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50522413": {
    "has_price": 1,
@@ -137594,42 +137761,42 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 2700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50535024": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 365000,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50541306": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50541656": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 14750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50542529": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 27000,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50544067": {
    "has_price": 0,
    "momentum": null,
    "platform": "futwiz-console",
    "price": null,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50545213": {
    "has_price": 1,
@@ -137664,14 +137831,14 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 294000,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50559444": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 33750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50560166": {
    "has_price": 1,
@@ -137699,14 +137866,14 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 43500,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50563169": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50563792": {
    "has_price": 1,
@@ -137720,14 +137887,14 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 15250,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50565379": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 155000,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50566542": {
    "has_price": 1,
@@ -137741,7 +137908,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 355000,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50568937": {
    "has_price": 1,
@@ -137755,21 +137922,21 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": null,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50570264": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 143000,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50571485": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 92500,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50573315": {
    "has_price": 1,
@@ -137804,49 +137971,56 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50575428": {
    "has_price": 0,
    "momentum": null,
    "platform": "futwiz-console",
    "price": null,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50575715": {
    "has_price": 0,
    "momentum": null,
    "platform": "futwiz-console",
    "price": null,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50575716": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 650,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50577752": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 120000,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50577839": {
    "has_price": 0,
    "momentum": null,
    "platform": "futwiz-console",
    "price": null,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
+  },
+  "50579283": {
+   "has_price": 1,
+   "momentum": null,
+   "platform": "futwiz-console",
+   "price": 766000,
+   "pulled": "2026-12-11"
   },
   "50580140": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 16000,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50582642": {
    "has_price": 1,
@@ -137874,7 +138048,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": null,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50584815": {
    "has_price": 1,
@@ -137909,49 +138083,49 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 47000,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50588278": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 16250,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50588551": {
    "has_price": 0,
    "momentum": null,
    "platform": "futwiz-console",
    "price": null,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50588927": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 14000,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50589048": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 19250,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50589182": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 187000,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50590845": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 650,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50591227": {
    "has_price": 1,
@@ -137965,7 +138139,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 97500,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50591938": {
    "has_price": 1,
@@ -137986,7 +138160,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 31750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50592673": {
    "has_price": 1,
@@ -138028,7 +138202,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 1800,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50597044": {
    "has_price": 1,
@@ -138049,7 +138223,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 466000,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50598581": {
    "has_price": 1,
@@ -138063,7 +138237,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 18250,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50602460": {
    "has_price": 1,
@@ -138084,7 +138258,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 33250,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "50606840": {
    "has_price": 0,
@@ -138126,7 +138300,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 347000,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "67179208": {
    "has_price": 1,
@@ -138140,7 +138314,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 16500,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "67319745": {
    "has_price": 1,
@@ -138154,14 +138328,14 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "67352494": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 15000,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "67368061": {
    "has_price": 1,
@@ -138175,7 +138349,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 395000,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "67388468": {
    "has_price": 1,
@@ -138245,7 +138419,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 1200,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "70979": {
    "has_price": 1,
@@ -138315,7 +138489,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 350,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "71593": {
    "has_price": 1,
@@ -138329,7 +138503,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 7500,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "71671": {
    "has_price": 1,
@@ -138364,7 +138538,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "72438": {
    "has_price": 1,
@@ -138469,7 +138643,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 750,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "74704": {
    "has_price": 1,
@@ -138560,7 +138734,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "76060": {
    "has_price": 1,
@@ -138616,7 +138790,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 800,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "76730": {
    "has_price": 1,
@@ -138805,7 +138979,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 1600,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "80485": {
    "has_price": 1,
@@ -138896,7 +139070,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 500,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "82888": {
    "has_price": 1,
@@ -139022,7 +139196,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 60000,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "84069791": {
    "has_price": 0,
@@ -139057,14 +139231,14 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 268000,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "84122852": {
    "has_price": 1,
    "momentum": null,
    "platform": "futwiz-console",
    "price": 21250,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "84124696": {
    "has_price": 0,
@@ -139106,7 +139280,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 23500,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "84146988": {
    "has_price": 0,
@@ -139162,7 +139336,7 @@
    "momentum": null,
    "platform": "futwiz-console",
    "price": 700,
-   "pulled": "2026-12-10"
+   "pulled": "2026-12-11"
   },
   "85847": {
    "has_price": 1,
@@ -140842,7 +141016,7 @@
     "awards_text": "[{\"name\": \"Gold Pack\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 3,
     "challenge_type": "BRICK_CHALLENGE",
-    "cheapest_price": 900,
+    "cheapest_price": 750,
     "chem_total": null,
     "description": "Exchange 3 Player Items with OVRs between 65 and 74.",
     "hidden_reason": null,
@@ -140902,7 +141076,7 @@
     "awards_text": "[{\"name\": \"Gold Pack\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 14,
     "challenge_type": "OPEN_CHALLENGE",
-    "cheapest_price": 2850,
+    "cheapest_price": 2750,
     "chem_total": null,
     "description": "Exchange a full squad with OVRs between 65 and 74.",
     "hidden_reason": null,
@@ -141022,7 +141196,7 @@
     "awards_text": "[{\"name\": \"Gold Pack\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 20,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 600,
+    "cheapest_price": 705,
     "chem_total": null,
     "description": "Submit any silver or bronze Player Items from your collection.",
     "hidden_reason": null,
@@ -141102,7 +141276,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 24,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 2285,
+    "cheapest_price": 2300,
     "chem_total": null,
     "description": "Submit 1,250 Score to earn Rewards.",
     "hidden_reason": null,
@@ -141142,7 +141316,7 @@
     "awards_text": "[{\"name\": \"Large Electrum Players Pack\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 26,
     "challenge_type": "OPEN_CHALLENGE",
-    "cheapest_price": 4150,
+    "cheapest_price": 4300,
     "chem_total": null,
     "description": "Exchange a squad with four leagues and five nations.",
     "hidden_reason": null,
@@ -141182,7 +141356,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 47,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 2790,
+    "cheapest_price": 2780,
     "chem_total": null,
     "description": "Complete the Intro to Player SBCs to earn Squad Foundations Cristian Espinoza.",
     "hidden_reason": null,
@@ -141202,7 +141376,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 182,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 9890,
+    "cheapest_price": 9720,
     "chem_total": null,
     "description": "Earn the Liga F Player of the Month for October.",
     "hidden_reason": null,
@@ -141222,7 +141396,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 212,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 11850,
+    "cheapest_price": 11770,
     "chem_total": null,
     "description": "Earn the Premier League Player of the Month for October.",
     "hidden_reason": null,
@@ -141242,7 +141416,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 213,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 8370,
+    "cheapest_price": 8330,
     "chem_total": null,
     "description": "Earn the Ligue 1 Player of the Month for October.",
     "hidden_reason": null,
@@ -141402,7 +141576,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 240,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 286100,
+    "cheapest_price": 278000,
     "chem_total": null,
     "description": "Earn a special Thunderstruck Icon Dunga.",
     "hidden_reason": null,
@@ -141422,7 +141596,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 242,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 184140,
+    "cheapest_price": 179290,
     "chem_total": null,
     "description": "Earn a special Thunderstruck Alphonso Davies.",
     "hidden_reason": null,
@@ -141442,7 +141616,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 262,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 255410,
+    "cheapest_price": 248790,
     "chem_total": null,
     "description": "Earn a Flashback Paulo Dybala celebrating his remarkable season for Juventus in 2019-2020.",
     "hidden_reason": null,
@@ -141462,7 +141636,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 274,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 170190,
+    "cheapest_price": 166060,
     "chem_total": null,
     "description": "Earn a special Thunderstruck João Félix.",
     "hidden_reason": null,
@@ -141482,7 +141656,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 275,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 68340,
+    "cheapest_price": 66710,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -141502,7 +141676,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 277,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 68340,
+    "cheapest_price": 66710,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -141522,7 +141696,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 278,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 68340,
+    "cheapest_price": 66710,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -141542,7 +141716,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 279,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 68340,
+    "cheapest_price": 66710,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -141562,7 +141736,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 280,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 68340,
+    "cheapest_price": 66710,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -141582,7 +141756,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 300,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 68340,
+    "cheapest_price": 66710,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -141602,7 +141776,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 310,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 68340,
+    "cheapest_price": 66710,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -141622,7 +141796,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 311,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 68340,
+    "cheapest_price": 66710,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -141642,7 +141816,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 306,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 89970,
+    "cheapest_price": 87570,
     "chem_total": null,
     "description": "Earn a special Thunderstruck Julián Álvarez.",
     "hidden_reason": null,
@@ -141662,7 +141836,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 313,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 68340,
+    "cheapest_price": 66710,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -141682,7 +141856,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 314,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 68340,
+    "cheapest_price": 66710,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -141702,7 +141876,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 315,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 68340,
+    "cheapest_price": 66710,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -141722,7 +141896,7 @@
     "awards_text": "[{\"name\": \"Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 319,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 31630,
+    "cheapest_price": 30580,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -141742,7 +141916,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 321,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 10580,
+    "cheapest_price": 10410,
     "chem_total": null,
     "description": "Earn a pack containing 1 TOTW Player Item, rated 82 or higher, from TOTW 1 to 12.",
     "hidden_reason": null,
@@ -141762,7 +141936,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 327,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 34170,
+    "cheapest_price": 33360,
     "chem_total": null,
     "description": "Earn 1 of 3 Destined for Glory, Future Stars, Ultimate Scream (not including Heroes), UEFA RTTK or Hall of FUT: Unleashed Player Item.",
     "hidden_reason": null,
@@ -141782,7 +141956,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 328,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 54530,
+    "cheapest_price": 53470,
     "chem_total": null,
     "description": "Earn 1 of 3 Base or Ultimate Scream Hero Player Item, rated 86 or higher.",
     "hidden_reason": null,
@@ -141802,7 +141976,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 331,
     "challenge_type": "OPEN_CHALLENGE",
-    "cheapest_price": 2500,
+    "cheapest_price": 2250,
     "chem_total": null,
     "description": "Complete this challenge to earn a reward.",
     "hidden_reason": null,
@@ -141842,7 +142016,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 333,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 30690,
+    "cheapest_price": 30350,
     "chem_total": null,
     "description": "Earn a special PL Barclaysmen Hero Tomáš Rosický.",
     "hidden_reason": null,
@@ -141862,7 +142036,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 334,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 16740,
+    "cheapest_price": 16450,
     "chem_total": null,
     "description": "Earn the LALIGA Player of the Month for November.",
     "hidden_reason": null,
@@ -141882,7 +142056,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 335,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 2590,
+    "cheapest_price": 2550,
     "chem_total": null,
     "description": "Earn 7-day loan Base versions of Icon Sol Campbell and Hero Cesc Fàbregas, celebrating their recent induction into the Premier League Hall of Fame.",
     "hidden_reason": null,
@@ -141902,7 +142076,7 @@
     "awards_text": "[{\"name\": \"Yaya Touré\", \"count\": 1, \"untradeable\": true}]",
     "challenge_ea_id": 336,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 13950,
+    "cheapest_price": 13850,
     "chem_total": null,
     "description": "Complete this challenge to earn the 7-Match Loan version of PL Barclaysmen Icon Yaya Touré.",
     "hidden_reason": null,
@@ -141922,7 +142096,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 337,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 68340,
+    "cheapest_price": 66710,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -141942,7 +142116,7 @@
     "awards_text": "[{\"name\": \"Large Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 338,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 68340,
+    "cheapest_price": 66710,
     "chem_total": null,
     "description": "Complete this challenge to earn a pack reward!",
     "hidden_reason": null,
@@ -141962,7 +142136,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 339,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 7100,
+    "cheapest_price": 6940,
     "chem_total": null,
     "description": "Earn a Showdown Steven Bergwijn from the ROSHN Saudi League match-up between Al Ittihad and Al Ahli.",
     "hidden_reason": null,
@@ -141982,7 +142156,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 340,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 7100,
+    "cheapest_price": 6940,
     "chem_total": null,
     "description": "Earn a Showdown Firas Al-Buraikan from the ROSHN Saudi League match-up between Al Ittihad and Al Ahli.",
     "hidden_reason": null,
@@ -142002,7 +142176,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 341,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 12540,
+    "cheapest_price": 12490,
     "chem_total": null,
     "description": "Earn the Liga F Player of the Month for November.",
     "hidden_reason": null,
@@ -142022,7 +142196,7 @@
     "awards_text": "[{\"name\": \"Gold Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 342,
     "challenge_type": "OPEN_CHALLENGE",
-    "cheapest_price": 2850,
+    "cheapest_price": 3150,
     "chem_total": 14,
     "description": "Exchange a squad themed around SV Werder Bremen and Bayer 04 Leverkusen.",
     "hidden_reason": null,
@@ -142042,7 +142216,7 @@
     "awards_text": "[{\"name\": \"Small Mixed Electrum Players Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 343,
     "challenge_type": "OPEN_CHALLENGE",
-    "cheapest_price": 2800,
+    "cheapest_price": 3550,
     "chem_total": 18,
     "description": "Exchange a squad themed around Paris FC and PSG.",
     "hidden_reason": null,
@@ -142062,7 +142236,7 @@
     "awards_text": "[{\"name\": \"Large Electrum Players Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 344,
     "challenge_type": "OPEN_CHALLENGE",
-    "cheapest_price": 3750,
+    "cheapest_price": 3900,
     "chem_total": 12,
     "description": "Exchange a squad themed around SS Lazio and AS Roma.",
     "hidden_reason": null,
@@ -142082,7 +142256,7 @@
     "awards_text": "[{\"name\": \"Small Electrum Pack\", \"count\": 1, \"untradeable\": false}]",
     "challenge_ea_id": 345,
     "challenge_type": "OPEN_CHALLENGE",
-    "cheapest_price": 3650,
+    "cheapest_price": 4250,
     "chem_total": 26,
     "description": "Exchange a squad themed around Manchester City and Chelsea.",
     "hidden_reason": null,
@@ -142102,7 +142276,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 350,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 3690,
+    "cheapest_price": 3470,
     "chem_total": null,
     "description": "Earn a pack containing 2 Gold Player Items, rated 84 or higher.",
     "hidden_reason": null,
@@ -142122,7 +142296,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 351,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 27720,
+    "cheapest_price": 27060,
     "chem_total": null,
     "description": "Earn a special Star Performer Aleksandar Pavlović, celebrating his hat-trick in his team’s latest dominant Cup win.",
     "hidden_reason": null,
@@ -142142,7 +142316,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 358,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 10560,
+    "cheapest_price": 10410,
     "chem_total": null,
     "description": "Earn the Bundesliga Player of the Month for November.",
     "hidden_reason": null,
@@ -142162,7 +142336,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 359,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 32190,
+    "cheapest_price": 31270,
     "chem_total": null,
     "description": "Earn the Serie A Player of the Month for November.",
     "hidden_reason": null,
@@ -142182,7 +142356,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 372,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 13950,
+    "cheapest_price": 13850,
     "chem_total": null,
     "description": "Earn a Showdown Brian Gutiérrez from the 2-legged Liga BBVA MX Final (Guadalajara vs Cruz Azul). Aggregate winner upgrades.",
     "hidden_reason": null,
@@ -142202,7 +142376,7 @@
     "awards_text": "[]",
     "challenge_ea_id": 373,
     "challenge_type": "ONE_CLICK_CHALLENGE",
-    "cheapest_price": 13950,
+    "cheapest_price": 13850,
     "chem_total": null,
     "description": "Earn a Showdown Erik Lira from the 2-legged Liga BBVA MX Final (Guadalajara vs Cruz Azul). Aggregate winner upgrades.",
     "hidden_reason": null,
@@ -143343,7 +143517,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn the Premier League Player of the Month for October.",
-    "end_time": "2026-12-11T12:00:00.611551Z",
+    "end_time": "2026-12-11T12:00:00.516219Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Premier League POTM October",
@@ -143357,7 +143531,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn a Showdown Steven Bergwijn from the ROSHN Saudi League match-up between Al Ittihad and Al Ahli.",
-    "end_time": "2026-12-11T17:00:00.761681Z",
+    "end_time": "2026-12-11T17:00:00.614521Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Steven Bergwijn",
@@ -143371,7 +143545,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn a Showdown Firas Al-Buraikan from the ROSHN Saudi League match-up between Al Ittihad and Al Ahli.",
-    "end_time": "2026-12-11T17:00:00.776758Z",
+    "end_time": "2026-12-11T17:00:00.645289Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Firas Al-Buraikan",
@@ -143385,7 +143559,7 @@
     "category": "4",
     "challenges_count": 1,
     "description": "Earn a special Thunderstruck Icon Dunga.",
-    "end_time": "2026-12-11T18:00:00.323878Z",
+    "end_time": "2026-12-11T18:00:00.363524Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Dunga",
@@ -143395,11 +143569,25 @@
     "url": "/sbc/icons/27-169-dunga/"
    },
    {
+    "awards_text": "[{\"name\": \"Small Gold Players Pack\", \"count\": 1, \"untradeable\": true}]",
+    "category": "challenges",
+    "challenges_count": 1,
+    "description": "Complete this challenge to earn a reward.",
+    "end_time": "2026-12-11T18:00:00.419615Z",
+    "is_expired": 0,
+    "is_repeatable": 0,
+    "name": "PL Barclaysmen Challenge 3",
+    "repeat_refresh_text": null,
+    "set_ea_id": 244,
+    "slug": "27-244-pl-barclaysmen-challenge-3",
+    "url": "/sbc/challenges/27-244-pl-barclaysmen-challenge-3/"
+   },
+   {
     "awards_text": "[{\"name\": \"82+ TOTW 1-12 Player Pack\", \"count\": 1, \"untradeable\": true}]",
     "category": "upgrades",
     "challenges_count": 1,
     "description": "Earn a pack containing 1 TOTW Player Item, rated 82 or higher, from TOTW 1 to 12.",
-    "end_time": "2026-12-11T18:00:00.500870Z",
+    "end_time": "2026-12-11T18:00:00.461965Z",
     "is_expired": 0,
     "is_repeatable": 1,
     "name": "82+ TOTW 1-12 Upgrade",
@@ -143413,7 +143601,7 @@
     "category": "upgrades",
     "challenges_count": 1,
     "description": "Earn 1 of 3 Destined for Glory, Future Stars, Ultimate Scream (not including Heroes), UEFA RTTK or Hall of FUT: Unleashed Player Item.",
-    "end_time": "2026-12-11T18:00:00.508788Z",
+    "end_time": "2026-12-11T18:00:00.470325Z",
     "is_expired": 0,
     "is_repeatable": 1,
     "name": "1 of 3 Campaign Mix Player Pick",
@@ -143427,7 +143615,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn a Flashback Paulo Dybala celebrating his remarkable season for Juventus in 2019-2020.",
-    "end_time": "2026-12-11T18:00:00.650503Z",
+    "end_time": "2026-12-11T18:00:00.550195Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Paulo Dybala",
@@ -143441,7 +143629,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn a special Thunderstruck Julián Álvarez.",
-    "end_time": "2026-12-11T18:00:00.679958Z",
+    "end_time": "2026-12-11T18:00:00.572253Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Julián Álvarez",
@@ -143451,25 +143639,11 @@
     "url": "/sbc/players/27-227-julian-alvarez/"
    },
    {
-    "awards_text": "[{\"name\": \"Small Gold Players Pack\", \"count\": 1, \"untradeable\": true}]",
-    "category": "challenges",
-    "challenges_count": 1,
-    "description": "Complete this challenge to earn a reward.",
-    "end_time": "2026-12-11T18:00:01.161371Z",
-    "is_expired": 0,
-    "is_repeatable": 0,
-    "name": "PL Barclaysmen Challenge 3",
-    "repeat_refresh_text": null,
-    "set_ea_id": 244,
-    "slug": "27-244-pl-barclaysmen-challenge-3",
-    "url": "/sbc/challenges/27-244-pl-barclaysmen-challenge-3/"
-   },
-   {
     "awards_text": "[{\"name\": \"Alphonso Davies\", \"count\": 1, \"untradeable\": true}]",
     "category": "players",
     "challenges_count": 1,
     "description": "Earn a special Thunderstruck Alphonso Davies.",
-    "end_time": "2026-12-12T18:00:00.638995Z",
+    "end_time": "2026-12-12T18:00:00.542819Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Alphonso Davies",
@@ -143483,7 +143657,7 @@
     "category": "4",
     "challenges_count": 5,
     "description": "Earn 1 of 2 Base Icon Player Item, between Marcel Desailly and Pepe. (see Reward Details)",
-    "end_time": "2026-12-13T18:00:00.335986Z",
+    "end_time": "2026-12-13T18:00:00.371226Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Base Icon Matchday Player Pick",
@@ -143497,7 +143671,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn a special Thunderstruck João Félix.",
-    "end_time": "2026-12-13T18:00:00.660810Z",
+    "end_time": "2026-12-13T18:00:00.557193Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "João Félix",
@@ -143511,7 +143685,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn a special PL Barclaysmen Hero Tomáš Rosický.",
-    "end_time": "2026-12-13T18:00:00.700177Z",
+    "end_time": "2026-12-13T18:00:00.579770Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Tomáš Rosický",
@@ -143525,7 +143699,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn a Showdown Brian Gutiérrez from the 2-legged Liga BBVA MX Final (Guadalajara vs Cruz Azul). Aggregate winner upgrades.",
-    "end_time": "2026-12-13T18:00:00.843061Z",
+    "end_time": "2026-12-13T18:00:00.696965Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Brian Gutiérrez",
@@ -143539,7 +143713,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn a Showdown Erik Lira from the 2-legged Liga BBVA MX Final (Guadalajara vs Cruz Azul). Aggregate winner upgrades.",
-    "end_time": "2026-12-13T18:00:00.856552Z",
+    "end_time": "2026-12-13T18:00:00.710362Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Erik Lira",
@@ -143553,7 +143727,7 @@
     "category": "upgrades",
     "challenges_count": 1,
     "description": "Earn 1 of 3 Base or Ultimate Scream Hero Player Item, rated 86 or higher.",
-    "end_time": "2026-12-14T18:00:00.527581Z",
+    "end_time": "2026-12-14T18:00:00.478265Z",
     "is_expired": 0,
     "is_repeatable": 1,
     "name": "1 of 3 86+ Base or Ultimate Scream Hero Player Pick",
@@ -143567,7 +143741,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn 7-day loan Base versions of Icon Sol Campbell and Hero Cesc Fàbregas, celebrating their recent induction into the Premier League Hall of Fame.",
-    "end_time": "2026-12-14T18:00:00.725384Z",
+    "end_time": "2026-12-14T18:00:00.600547Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Premier League Hall of Fame",
@@ -143581,7 +143755,7 @@
     "category": "upgrades",
     "challenges_count": 1,
     "description": "Earn a pack containing 3 Gold Player Items, rated 80 or higher.",
-    "end_time": "2026-12-14T18:00:01.260851Z",
+    "end_time": "2026-12-14T18:00:00.891037Z",
     "is_expired": 0,
     "is_repeatable": 1,
     "name": "3x 80+ Upgrade",
@@ -143595,7 +143769,7 @@
     "category": "upgrades",
     "challenges_count": 1,
     "description": "Earn a pack containing 2 Gold Player Items, rated 84 or higher.",
-    "end_time": "2026-12-15T18:00:00.548939Z",
+    "end_time": "2026-12-15T18:00:00.492940Z",
     "is_expired": 0,
     "is_repeatable": 1,
     "name": "2x 84+ Upgrade",
@@ -143609,7 +143783,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn a special Star Performer Aleksandar Pavlović, celebrating his hat-trick in his team’s latest dominant Cup win.",
-    "end_time": "2026-12-16T18:00:00.811315Z",
+    "end_time": "2026-12-16T18:00:00.659426Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Aleksandar Pavlović",
@@ -143623,7 +143797,7 @@
     "category": "challenges",
     "challenges_count": 4,
     "description": "Complete challenges themed around this week's key matchups.",
-    "end_time": "2026-12-17T18:00:01.172639Z",
+    "end_time": "2026-12-17T18:00:00.426966Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Marquee Matchups",
@@ -143637,7 +143811,7 @@
     "category": "4",
     "challenges_count": 3,
     "description": "Earn a special Thunderstruck Icon Roberto Baggio.",
-    "end_time": "2026-12-18T18:00:00.343420Z",
+    "end_time": "2026-12-18T18:00:00.389018Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Roberto Baggio",
@@ -143651,7 +143825,7 @@
     "category": "players",
     "challenges_count": 3,
     "description": "Build towards earning PL Barclaysmen Hero Kolo Touré, bundled with a 7-Match Loan PL Barclaysmen Icon Yaya Touré!",
-    "end_time": "2026-12-18T18:00:00.737424Z",
+    "end_time": "2026-12-18T18:00:00.607763Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Kolo Touré",
@@ -143665,7 +143839,7 @@
     "category": "4",
     "challenges_count": 4,
     "description": "Earn a special Thunderstruck Icon Philipp Lahm.",
-    "end_time": "2026-12-20T18:00:00.355518Z",
+    "end_time": "2026-12-20T18:00:00.396385Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Philipp Lahm",
@@ -143679,7 +143853,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn the Ligue 1 Player of the Month for October.",
-    "end_time": "2026-12-22T15:00:00.629721Z",
+    "end_time": "2026-12-22T15:00:00.530566Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Ligue 1 POTM October",
@@ -143693,7 +143867,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn the Liga F Player of the Month for October.",
-    "end_time": "2026-12-28T17:00:00.599562Z",
+    "end_time": "2026-12-28T17:00:00.508500Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Liga F POTM October",
@@ -143707,7 +143881,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn the LALIGA Player of the Month for November.",
-    "end_time": "2027-01-01T17:00:00.711942Z",
+    "end_time": "2027-01-01T17:00:00.588223Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "LALIGA POTM November",
@@ -143721,7 +143895,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn the Liga F Player of the Month for November.",
-    "end_time": "2027-01-05T18:00:00.798823Z",
+    "end_time": "2027-01-05T18:00:00.652551Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Liga F POTM November",
@@ -143735,7 +143909,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn the Serie A Player of the Month for November.",
-    "end_time": "2027-01-07T13:00:00.832437Z",
+    "end_time": "2027-01-07T13:00:00.680309Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Serie A POTM November",
@@ -143749,7 +143923,7 @@
     "category": "players",
     "challenges_count": 1,
     "description": "Earn the Bundesliga Player of the Month for November.",
-    "end_time": "2027-01-07T15:00:00.821719Z",
+    "end_time": "2027-01-07T15:00:00.672964Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Bundesliga POTM November",
@@ -143777,7 +143951,7 @@
     "category": "foundations",
     "challenges_count": 4,
     "description": "Complete these OVR-based challenges to earn rewards. ",
-    "end_time": "2035-08-20T17:00:00.187720Z",
+    "end_time": "2035-08-20T17:00:00.286593Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Intro to SBCs",
@@ -143791,7 +143965,7 @@
     "category": "foundations",
     "challenges_count": 3,
     "description": "Complete these Upgrade-based challenges to earn rewards. ",
-    "end_time": "2035-08-20T17:00:00.212907Z",
+    "end_time": "2035-08-20T17:00:00.299433Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Intro to Upgrade SBCs",
@@ -143805,7 +143979,7 @@
     "category": "foundations",
     "challenges_count": 4,
     "description": "Submit any players from your collection to earn rewards",
-    "end_time": "2035-08-20T17:00:00.222746Z",
+    "end_time": "2035-08-20T17:00:00.307412Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Intro to Streamlined SBCs",
@@ -143819,7 +143993,7 @@
     "category": "foundations",
     "challenges_count": 1,
     "description": "Submit 500 Score to earn Rewards.",
-    "end_time": "2035-08-20T17:00:00.235192Z",
+    "end_time": "2035-08-20T17:00:00.315451Z",
     "is_expired": 0,
     "is_repeatable": 1,
     "name": "Bronze and Silver Re-roll",
@@ -143833,7 +144007,7 @@
     "category": "foundations",
     "challenges_count": 1,
     "description": "Submit 1,250 Score to earn Rewards.",
-    "end_time": "2035-08-20T17:00:00.243961Z",
+    "end_time": "2035-08-20T17:00:00.322559Z",
     "is_expired": 0,
     "is_repeatable": 1,
     "name": "Gold Re-Roll",
@@ -143861,7 +144035,7 @@
     "category": "upgrades",
     "challenges_count": 1,
     "description": "Exchange Gold items for rewards.",
-    "end_time": "2035-08-20T17:00:00.646817Z",
+    "end_time": "2035-08-20T17:00:00.902249Z",
     "is_expired": 0,
     "is_repeatable": 1,
     "name": "Gold Upgrade",
@@ -143875,7 +144049,7 @@
     "category": "foundations",
     "challenges_count": 1,
     "description": "Complete the Intro to Player SBCs to earn Squad Foundations Cristian Espinoza.",
-    "end_time": "2035-08-31T17:00:00.252660Z",
+    "end_time": "2035-08-31T17:00:00.332423Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Intro to Player SBCs",
@@ -143889,7 +144063,7 @@
     "category": "challenges",
     "challenges_count": 3,
     "description": "Complete these Puzzle-based challenges to earn rewards.",
-    "end_time": "2035-08-31T17:00:00.395479Z",
+    "end_time": "2035-08-31T17:00:00.412286Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "League & Nation Advanced",
@@ -143903,7 +144077,7 @@
     "category": "foundations",
     "challenges_count": 7,
     "description": "Complete challenges to earn Squad Foundations Player Items, and a Squad Foundations Paula León as a group reward.",
-    "end_time": "2035-08-31T18:00:00.518782Z",
+    "end_time": "2035-08-31T18:00:00.792662Z",
     "is_expired": 0,
     "is_repeatable": 0,
     "name": "Gallery Milestone SBC",
@@ -143948,14 +144122,14 @@
   {
    "account_id": 1,
    "build_up_style_id": 5,
-   "custom_def_value": 53,
+   "custom_def_value": 50,
    "defensive_approach_id": 6,
-   "formation_id": "4",
-   "manager_league_id": 13,
-   "manager_nation_id": 45,
-   "source": "fut.gg GG Club /api/gg-club/ho6/active-squad/ (2026-12-10 저녁 club-sync 예약 실행 §3-3) · 활성 스쿼드 AVL 2000(12-09 기록)→AVL(2568732-0) 복귀 · activeTactic formationId 4(4-2-3-1 (2)) · 감독 국적 45 · 리그 13(동일) · 빌드업 5 · 수비접근 6 · 라인 53",
-   "synced_at": "2026-12-10",
-   "title": "AVL"
+   "formation_id": "9",
+   "manager_league_id": 350,
+   "manager_nation_id": 27,
+   "source": "fut.gg GG Club /api/gg-club/ho6/active-squad/ (2026-12-11 오전 club-sync 예약 실행 §3-3) · 활성 스쿼드 AVL(2568732-0)→SERIE A(2568732-5) 전환 · activeTactic formationId 9(4-3-3 (2)) · 감독 국적 27 · 리그 350(직전 45·13) · 빌드업 5 · 수비접근 6 · 라인 50",
+   "synced_at": "2026-12-11",
+   "title": "SERIE A"
   }
  ],
  "squad_slots": [
@@ -144126,78 +144300,78 @@
    "focus": "Build-Up",
    "position_id": 0,
    "position_name": "GK",
-   "role_ea_id": 441,
-   "role_name": "Sweeper Keeper"
+   "role_ea_id": 310,
+   "role_name": "Ball Playing Keeper"
   },
   {
-   "focus": "Balanced",
-   "position_id": 1,
-   "position_name": "RB",
-   "role_ea_id": 438,
-   "role_name": "Wingback"
-  },
-  {
-   "focus": "Aggressive",
-   "position_id": 2,
-   "position_name": "CB",
-   "role_ea_id": 430,
-   "role_name": "Ball-Playing Defender"
-  },
-  {
-   "focus": "Build-Up",
+   "focus": null,
    "position_id": 3,
+   "position_name": "RB",
+   "role_ea_id": 437,
+   "role_name": "Attacking Wingback"
+  },
+  {
+   "focus": "Defend",
+   "position_id": 4,
+   "position_name": "CB",
+   "role_ea_id": 432,
+   "role_name": "Defender"
+  },
+  {
+   "focus": "Defend",
+   "position_id": 6,
    "position_name": "CB",
    "role_ea_id": 430,
    "role_name": "Ball-Playing Defender"
   },
   {
-   "focus": "Support",
-   "position_id": 4,
+   "focus": null,
+   "position_id": 7,
    "position_name": "LB",
    "role_ea_id": 433,
    "role_name": "Attacking Wingback"
   },
   {
    "focus": "Roaming",
-   "position_id": 5,
-   "position_name": "CDM",
-   "role_ea_id": 429,
-   "role_name": "Holding"
-  },
-  {
-   "focus": "Roaming",
-   "position_id": 6,
+   "position_id": 10,
    "position_name": "CDM",
    "role_ea_id": 427,
    "role_name": "Deep-Lying Playmaker"
   },
   {
-   "focus": "Attack",
-   "position_id": 7,
-   "position_name": "RM",
-   "role_ea_id": 418,
-   "role_name": "Inside Forward"
+   "focus": "Ball-Winning",
+   "position_id": 13,
+   "position_name": "CM",
+   "role_ea_id": 426,
+   "role_name": "Box-To-Box"
   },
   {
    "focus": "Balanced",
-   "position_id": 8,
-   "position_name": "LM",
-   "role_ea_id": 414,
-   "role_name": "Inside Forward"
-  },
-  {
-   "focus": "Roaming",
-   "position_id": 9,
-   "position_name": "CAM",
-   "role_ea_id": 413,
-   "role_name": "Playmaker"
+   "position_id": 15,
+   "position_name": "CM",
+   "role_ea_id": 422,
+   "role_name": "Half-Winger"
   },
   {
    "focus": "Versatile",
-   "position_id": 10,
+   "position_id": 23,
+   "position_name": "RW",
+   "role_ea_id": 410,
+   "role_name": "Winger"
+  },
+  {
+   "focus": "Attack",
+   "position_id": 25,
    "position_name": "ST",
-   "role_ea_id": 404,
-   "role_name": "Advanced Forward"
+   "role_ea_id": 402,
+   "role_name": "False 9"
+  },
+  {
+   "focus": "Build-Up",
+   "position_id": 27,
+   "position_name": "LW",
+   "role_ea_id": 405,
+   "role_name": "Wide Playmaker"
   }
  ],
  "tactics": [
@@ -144205,19 +144379,19 @@
    "account_id": 1,
    "build_up_style": "Balanced",
    "chemistry": null,
-   "confidence": "HIGH(전술 코드·역할 id 11칸이 12-08 AVL 행과 완전 일치)",
+   "confidence": "HIGH(API activeTactic 원본 · 역할 id 11칸 · 포커스 9칸 / 2칸 결손)",
    "defensive_approach": "Balanced",
-   "formation": "4-2-3-1 (2)",
-   "formation_id": "4",
+   "formation": "4-3-3 (2)",
+   "formation_id": "9",
    "is_custom_def": 1,
-   "last_updated_at": "2026-12-10T11:42:49.776164Z",
-   "line_height": 53,
-   "pulled": "2026-12-10T21:00",
-   "setup_diff": "일치 7/11 · 불일치 4칸: GK gk_ballplaying/Build-Up→gk_sweeper/Build-Up · RDM dm_holding/Defend→dm_holding/Roaming · RM wm_winger/Attack→wm_insidefwd/Attack · ST st_advanced/Support→st_advanced/Versatile",
+   "last_updated_at": "2026-12-11T01:11:56.599875Z",
+   "line_height": 50,
+   "pulled": "2026-12-11T10:27",
+   "setup_diff": "11칸 대조 불가(4-3-3 (2) 슬롯 대응표/정본 없음)",
    "setup_kind": null,
-   "source": "fut.gg /api/gg-club/ho6/active-squad/ activeTactic(2026-12-10 저녁 club-sync 예약 실행 §3-3 · code iX6kp&NaeCXi · formationId 4 · buildUpStyleId 5 · defensiveApproachId 6 · custom 53 · 11칸 roleId 12-08 행과 동일 · lastUpdatedAt 2026-12-10T11:42:49Z) · 활성 스쿼드 AVL 2000(2568732-1)→AVL(2568732-0) 복귀 · 감독 nation 45·league 13 · 포커스 Unknown 2칸(LB·ST)은 같은 코드의 12-08 행 값을 따름",
-   "squad_name": "AVL",
-   "tactic_code": "iX6kp&NaeCXi",
+   "source": "fut.gg /api/gg-club/ho6/active-squad/ activeTactic(2026-12-11 오전 club-sync 예약 실행 §3-3 · Sync Club 직후 · code 3AQfJr7PDFV3 · formationId 9 · buildUpStyleId 5 · defensiveApproachId 6 · custom 50 · lastUpdatedAt 2026-12-11T01:11:56Z) + 전술 상세 페이지(/gg-club/ho6/tactics/2568732-5_tactic-0 · 본문 표기 Balanced • Balanced (50) · 4-3-3 (2)) · 활성 스쿼드 AVL(2568732-0)→SERIE A(2568732-5) 전환 · 역할 이름은 fut.gg /api/fut/roles/ id 대조 · 포커스 Unknown 2칸(RB·LB)은 API가 이름을 주지 않아 NULL(첫 관측 코드라 이어받을 행 없음)",
+   "squad_name": "SERIE A",
+   "tactic_code": "3AQfJr7PDFV3",
    "title": "Default Tactic"
   }
  ]
