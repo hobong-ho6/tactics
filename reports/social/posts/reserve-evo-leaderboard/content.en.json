@@ -1,0 +1,124 @@
+{
+ "header": "<b>VILLA TACTICS</b> · EA FC27 · Evo leaderboard",
+ "brand": "@astonvillainfc27",
+ "_how": "손으로 쓴 랭킹(2026-12-11) — 숫자 = fut_club_players.current_ovr − player_card_items.ovr(기본 카드) · 진화 횟수 = evo_count · python3 scripts/social_cards.py --post reports/social/posts/<폴더>",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "Evo leaderboard · our all-Villa squad",
+   "title": "<span class=\"y\">+21</span> from evos:<br>the biggest jumps<br>in our Villa squad",
+   "sub": "Base card → today. The top three are all born 2005 or later.",
+   "tiles": [
+    {
+     "l": "#1 Hemmings",
+     "n": "<span class=\"y\">65 → 86</span>",
+     "d": "born 2007 · 20 evos"
+    },
+    {
+     "l": "#2 Madjo",
+     "n": "65 → 84",
+     "d": "born 2009 · 29 evos"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">the #1 card · top 6 · what it tells you</span>"
+  },
+  {
+   "type": "clubcard_auto",
+   "cid": 31,
+   "name": "Hemmings",
+   "kicker": "#1 · +21",
+   "title": "From 65<br>to <span class=\"y\">86 CDM</span>",
+   "notes": [
+    {
+     "head": "Why him",
+     "body": "A 65-rated 2007-born card has the most room — evo caps stop high cards early."
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Top 3",
+   "title": "The <span class=\"y\">kids</span><br>climbed most",
+   "rows": [
+    {
+     "k": "#1 · +21",
+     "v": "Hemmings 65 → 86",
+     "why": "CDM · born 2007 · 20 evos."
+    },
+    {
+     "k": "#2 · +19",
+     "v": "Madjo 65 → 84",
+     "why": "ST · born 2009 · 29 evos — the most evos in our squad."
+    },
+    {
+     "k": "#3 · +18",
+     "v": "Cissé 68 → 86",
+     "why": "CB · born 2005 · 20 evos."
+    }
+   ],
+   "src": "Base card: EA item (fut.gg) · today: our club (fut.gg) · evo count: our evo log"
+  },
+  {
+   "type": "rows",
+   "kicker": "#4 – #6",
+   "title": "Then the<br><span class=\"y\">starters</span>",
+   "rows": [
+    {
+     "k": "#4 · +12",
+     "v": "Harwood-Bellis 75 → 87",
+     "why": "CB · 12 evos — now joint-highest OVR in the squad."
+    },
+    {
+     "k": "#5 · +9",
+     "v": "Ruggeri 78 → 87",
+     "why": "LB · 16 evos."
+    },
+    {
+     "k": "#6 · +9",
+     "v": "Mbaye 76 → 85",
+     "why": "RW · born 2008 · 8 evos."
+    }
+   ],
+   "src": "Special cards (e.g. Alysson's FC Pro Live) left out — they upgrade a different way"
+  },
+  {
+   "type": "rows",
+   "kicker": "What it tells you",
+   "title": "Low base,<br><span class=\"y\">long road</span>",
+   "rows": [
+    {
+     "k": "Biggest gains",
+     "v": "Low-rated young cards",
+     "why": "Top 3 started at 65–68. Most cards that started at 80+ gained +4 or +5."
+    },
+    {
+     "k": "The price",
+     "v": "20+ evos each",
+     "why": "Hemmings 20, Cissé 20, Madjo 29 — weeks of levelling."
+    },
+    {
+     "k": "Zero jumps",
+     "v": "Special cards",
+     "why": "Goretzka, Jackson, Manzambi, Buendía: no evos used — they came high."
+    },
+    {
+     "k": "Before you start",
+     "v": "Check what's live",
+     "why": "Evos rotate weekly — the same path may not be open now."
+    }
+   ],
+   "src": "Our club, 2026-12-11 · evos rotate weekly"
+  }
+ ],
+ "reels": {
+  "a": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "alt": "Aston Villa EA FC27 evo leaderboard: Hemmings 65 to 86, Madjo 65 to 84, Cissé 68 to 86 and the biggest evolution jumps in an all-Villa squad",
+ "caption": "Aston Villa in EA FC27: the biggest evo jumps in our all-Villa squad 📈\n\n1. Hemmings 65 → 86 (born 2007)\n2. Madjo 65 → 84 (born 2009)\n3. Cissé 68 → 86 (born 2005)\nThen Harwood-Bellis +12, Ruggeri +9, Mbaye +9.\n\nThe pattern: low-rated young cards climb the most — but it took 20+ evos each.\nWho would you level up next?\n\nCards: our club (fut.gg) · evo count: our evo log\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #UltimateTeam #FC27Evolutions"
+}

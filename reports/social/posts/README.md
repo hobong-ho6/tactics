@@ -2,6 +2,7 @@
 
 > 하루 1개 · 한국 16~21시(영국 오전~점심) · **사용자가 휴대폰 앱으로 직접** 올린다.
 > 폴더마다 `slide-NN.png`(캐러셀 4:5) · `reel-9x16-a.mp4`(릴스) · `caption.md`(캐러셀 캡션 + 대체 텍스트) · `caption-reel.md`(릴스 캡션)가 있다.
+> 🗑️ **게시한 게시물은 출력 폴더를 지운다**(2026-12-11 사용자 「등록한 컨텐츠는 폴더에서 삭제」) — 슬라이드·영상·캡션만 지우고 원본 `content.*.en.json`은 남긴다(git 이력으로 복원 가능).
 > ⚠️ **빌라 경기가 있으면 경기 빠른판이 그날을 가져가고**, 아래 게시물은 하루씩 뒤로 민다(경기 게시물이 우선이다).
 
 ## 일정
@@ -9,7 +10,7 @@
 | 날짜 | 시리즈 | 게시물 | **올릴 형식** | 폴더 | 상태 |
 |---|---|---|---|---|---|
 | 12-10 (목) | — | 쉼(인스타 프로필 확인 중 — 사용자가 PSG 릴스를 다음 날로 미룸) | — | — | — |
-| 12-11 (금) | A 경기 | PSG전 9:16 릴스(13초 · 12-10 프로필 확인으로 하루 미룸) | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `reports/match-watch/social/2026-12-08-avl-psg/quick/` | ✅ 준비됨 |
+| 12-11 (금) | A 경기 | PSG전 9:16 릴스(13초 · 12-10 프로필 확인으로 하루 미룸) | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | (게시 뒤 폴더 삭제) | ✅ 게시함(12-11 · PC 웹) |
 | 12-12 (토) | A 경기 | PSG전 FC27 세팅 캐러셀 · 전술 코드 sXEuD?Xkosas | 캐러셀 `slide-*.png` + `caption.md` (저장용) | `…/2026-12-08-avl-psg/setup/` | ✅ 준비됨 |
 | 12-13 (일) | B 선수 | 고레츠카: 수비형 미드필더 자리에서 박스까지 침투(Box Crasher) | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `…/2026-12-08-avl-psg/player/` | ✅ 준비됨 |
 | 12-14 (월) | 선수 한 명 | 마조 프로필 — 카드 · 세부 스탯 · PlayStyle · 진화 65→84 · 실제 시즌 | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2026-12-14-evo-madjo/` | ✅ 준비됨 |
@@ -17,18 +18,18 @@
 | 12-16 (수) | 스쿼드 | 빌라만으로 만든 스쿼드 소개 — 선발 11명 피치 · 포지션별 선수 소개 · 벤치 | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2026-12-16-squad-next-gen/` | ✅ 준비됨 |
 | 12-17 (목) | 선수 한 명 | 헤밍스 프로필 — 카드 · 세부 스탯 · PlayStyle · 진화 65→86 · 실제 시즌(에메리는 측면, 카드는 CDM) | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2026-12-17-evo-hemmings/` | ✅ 준비됨 |
 | 12-18 (금) | 시스템 해설 | 전술 — 전술 화면 4요소 · FC27 변경(압박·라인·역할) · 빌라 라인 52 · 체크리스트(전술 코드) | 캐러셀 `slide-*.png` + `caption.md` (저장용) | `posts/2026-12-18-system-tactics/` | ✅ 준비됨 |
-| 12-19 (토) | 선수 프로필 | 잭슨 — 86 ST · from an 81 base | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2026-12-19-profile-jackson/` | ✅ 준비됨 |
+| 12-19 (토) | 선수 프로필 | 잭슨 — 85 ST · POTM Premier League | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2026-12-19-profile-jackson/` | ✅ 준비됨 |
 | 12-20 (일) | 선수 프로필 | 음바예 — 85 RW · from a 76 base | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2026-12-20-profile-mbaye/` | ✅ 준비됨 |
 | 12-21 (월) | 선수 프로필 | 마트센 — 87 LB · from a 79 base | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2026-12-21-profile-maatsen/` | ✅ 준비됨 |
-| 12-22 (화) | 선수 프로필 | 알리송 — 85 RM · from a 70 base | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2026-12-22-profile-alysson/` | ✅ 준비됨 |
-| 12-23 (수) | 선수 프로필 | 맥긴 — 84 CAM · Team of the week | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2026-12-23-profile-mcginn/` | ✅ 준비됨 |
-| 12-24 (목) | 선수 프로필 | 만잠비 — 85 CM · from an 80 base | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2026-12-24-profile-manzambi/` | ✅ 준비됨 |
+| 12-22 (화) | 선수 프로필 | 알리송 — 87 RM · from a 73 base | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2026-12-22-profile-alysson/` | ✅ 준비됨 |
+| 12-23 (수) | 선수 프로필 | 맥긴 — 87 RM · from an 83 base | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2026-12-23-profile-mcginn/` | ✅ 준비됨 |
+| 12-24 (목) | 선수 프로필 | 만잠비 — 85 CM · Future Stars | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2026-12-24-profile-manzambi/` | ✅ 준비됨 |
 | 12-25 (금) | 선수 프로필 | 오나나 — 86 CDM · from an 81 base | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2026-12-25-profile-onana/` | ✅ 준비됨 |
 | 12-26 (토) | 선수 프로필 | 하우드-벨리스 — 87 CB · from a 75 base | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2026-12-26-profile-harwood-bellis/` | ✅ 준비됨 |
 | 12-27 (일) | 선수 프로필 | 린델뢰프 — 86 CB · from an 82 base | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2026-12-27-profile-lindelof/` | ✅ 준비됨 |
 | 12-28 (월) | 선수 프로필 | 고레츠카 — 86 CDM · FC Heritage | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2026-12-28-profile-goretzka/` | ✅ 준비됨 |
 | 12-29 (화) | 선수 프로필 | 부엔디아 — 84 CAM · UEFA Champions League RTTK | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2026-12-29-profile-buendia/` | ✅ 준비됨 |
-| 12-30 (수) | 선수 프로필 | 카마라 — 84 CDM | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2026-12-30-profile-kamara/` | ✅ 준비됨 |
+| 12-30 (수) | 선수 프로필 | 카마라 — 84 CDM · Rare | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2026-12-30-profile-kamara/` | ✅ 준비됨 |
 | 12-31 (목) | 선수 프로필 | 바클리 — 85 CM · from a 77 base | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2026-12-31-profile-barkley/` | ✅ 준비됨 |
 | 01-01 (금) | 선수 프로필 | 시세 — 86 CB · from a 68 base | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2027-01-01-profile-ciss/` | ✅ 준비됨 |
 | 01-02 (토) | 선수 프로필 | 스즈키 — 83 GK · from a 76 base | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2027-01-02-profile-suzuki/` | ✅ 준비됨 |
@@ -36,10 +37,20 @@
 | 01-04 (월) | 선수 프로필 | 캐시 — 85 RB · from an 81 base | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2027-01-04-profile-cash/` | ✅ 준비됨 |
 | 01-05 (화) | 선수 프로필 | 루제리 — 87 LB · from a 78 base | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2027-01-05-profile-ruggeri/` | ✅ 준비됨 |
 | 01-06 (수) | 선수 프로필 | 밍스 — 84 CB · from a 77 base | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2027-01-06-profile-mings/` | ✅ 준비됨 |
-| 01-07 (목) | 선수 프로필 | 완비사카 — 78 RB | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2027-01-07-profile-wan-bissaka/` | ✅ 준비됨 |
-| 01-08 (금) | 선수 프로필 | 비조 — 77 GK | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2027-01-08-profile-bizot/` | ✅ 준비됨 |
+| 01-07 (목) | 선수 프로필 | 완비사카 — 78 RB · Rare | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2027-01-07-profile-wan-bissaka/` | ✅ 준비됨 |
+| 01-08 (금) | 선수 프로필 | 비조 — 84 GK · from a 77 base | **릴스** `reel-9x16-a.mp4` + `caption-reel.md` | `posts/2027-01-08-profile-bizot/` | ✅ 준비됨 |
 
 ⭐ **릴스 우선(2026-12-10 사용자 「릴스 비중을 늘려보자」)**: 성장 스냅샷에서 비팔로워에게 닿은 건 릴스뿐이었다(팰리스 릴스 비팔로워 89.7% · 캐러셀 4편은 본인 조회 수준). ⇒ 저장할 이유가 분명한 날(전술 코드 12-12 · 시스템 해설 12-15·12-18)만 캐러셀, 나머지는 **릴스**. 릴스 = 카드 전부 3.5초씩(17~21초) · 표지의 「Swipe →」 줄은 뺀 릴스용 표지. 같은 날 둘 다 올리지 않는다(하루 1개). 12-22 첫 판정에서 릴스 vs 캐러셀 비팔로워%·공유율을 비교해 비율을 다시 정한다.
+
+## 예비 릴스 (2026-12-11 「다른 선수나 다른 방식의 컨텐츠도 릴스로」)
+
+날짜를 정하지 않은 릴스. 경기 없는 빈 날이나, 위 일정 사이에 끼워 넣을 때 쓴다(넣으면 그 뒤를 하루씩 민다).
+
+| 추천 시점 | 시리즈 | 게시물 | 형식 | 폴더 |
+|---|---|---|---|---|
+| 12-14 앞으로 당김 권장(PSG 열기) | B 선수 포커스 | 카마라: 골의 출발이 된 태클 · 태클 5 · 회수 9 · Holding / Roaming · 「One goes, one stays」 | **릴스** 17.5초 | `reports/match-watch/social/2026-12-08-avl-psg/player2/` |
+| 빈 날 아무 때 | D 진화(새 형식: 랭킹) | 진화 상승폭 랭킹 — 헤밍스 +21 · 마조 +19 · 시세 +18 · 하우드-벨리스 +12 · 루제리·음바예 +9 | **릴스** 17.5초 | `posts/reserve-evo-leaderboard/` |
+| 01-09 이후 | 선수 프로필 | 파우 토레스 — 85 CB · from an 81 base | **릴스** 21초 | `posts/reserve-profile-torres/` |
 
 ## 올리기 전 확인
 

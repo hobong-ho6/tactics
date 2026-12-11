@@ -1,0 +1,131 @@
+{
+ "brand": "@astonvillainfc27",
+ "ws_json": "reports/match-watch/data/2026-12-08-avl-ws-2029161.json",
+ "source": "Data: WhoScored (Opta) · FotMob · SofaScore",
+ "chart_events": {
+  "against": [
+   88
+  ],
+  "for": [
+   35
+  ]
+ },
+ "chart_title": "Deep before the goal, <span class=\"y\">high</span> at the end",
+ "_how": "두 번째 선수 포커스(2026-12-11) — python3 scripts/social_cards.py --report 76 --part player2 · 숫자는 playerheat_auto·fccard_auto가 DB에서",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "Player focus · Aston Villa 1-1 PSG",
+   "title": "Kamara:<br>the <span class=\"y\">shield</span><br>behind the goal",
+   "sub": "Goretzka got the headlines. The tackle that started it was Kamara's.",
+   "tiles": [
+    {
+     "l": "Tackles",
+     "n": "<span class=\"y\">5</span>",
+     "d": "Villa's most"
+    },
+    {
+     "l": "Recoveries",
+     "n": "9",
+     "d": "joint-most for Villa"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">where he played · his job · FC27 card · setup</span>"
+  },
+  {
+   "type": "playerheat_auto",
+   "player": "Kamara",
+   "kicker": "Real match · where he played",
+   "title": "RDM, <span class=\"y\">in front of</span><br>the back four",
+   "notes": [
+    {
+     "head": "The one who stays",
+     "body": "Goretzka ran, Kamara held. PSG: 0 on target until 88′."
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Tactics · his job in Emery's system",
+   "title": "Win it, keep it,<br><span class=\"y\">stay</span>",
+   "rows": [
+    {
+     "k": "34:46",
+     "v": "Tackle in his own half",
+     "why": "The start of Villa's 11-second counter: Goretzka carried, Manzambi played the one-two, goal."
+    },
+    {
+     "k": "Without the ball",
+     "v": "5 tackles · 9 recoveries",
+     "why": "Second line of the deep 4-4-2, screening the centre."
+    },
+    {
+     "k": "On the ball",
+     "v": "30/35 passes",
+     "why": "7 line-breaking passes — simple, forward, no risk in his own half."
+    },
+    {
+     "k": "The cost",
+     "v": "Dribbled past 3 times · 6/14 ground duels",
+     "why": "Late on he took a yellow to stop a PSG counter after the equaliser."
+    }
+   ],
+   "src": "WhoScored (Opta) events · FotMob · SofaScore · our match report"
+  },
+  {
+   "type": "fccard_auto",
+   "player": "Kamara",
+   "kicker": "FC27 · his card",
+   "title": "The FC27 version",
+   "notes": [
+    {
+     "head": "Role: Holding (CDM)",
+     "body": "EA role name. His top role from this match's data, with Roaming focus."
+    },
+    {
+     "head": "Why Block fits (our read)",
+     "body": "A screen in front of the back four wins it with the foot in, not the sprint."
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "FC27 · how to set it up",
+   "title": "One goes,<br><span class=\"y\">one stays</span>",
+   "rows": [
+    {
+     "k": "RDM",
+     "v": "Holding / Roaming",
+     "why": "Kamara's top role from this match — 2nd was Deep-Lying Playmaker / Roaming. Season plan: Holding / Defend."
+    },
+    {
+     "k": "LDM partner",
+     "v": "Box Crasher / Balanced",
+     "why": "Goretzka's role in this match — the runner needs someone behind him."
+    },
+    {
+     "k": "Team",
+     "v": "Counter · Balanced · line 52",
+     "why": "37% possession — Villa won it deep and went quickly."
+    },
+    {
+     "k": "Don't pair",
+     "v": "Two runners in the pivot",
+     "why": "If both go, nobody stops the counter — that's the job Kamara did."
+    }
+   ],
+   "src": "Role = EA role name · how it behaves in-game = our mapping (grade D, not EA-confirmed)"
+  }
+ ],
+ "reels": {
+  "a": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "alt": "Aston Villa vs PSG tactics: Boubacar Kamara as the holding midfielder behind Goretzka, heat map, defensive numbers and EA FC27 setup",
+ "caption": "Aston Villa vs PSG tactics: Kamara, the shield behind the goal 🛡️\n\nGoretzka scored. The tackle that started it — 34:46, in Villa's own half — was Kamara's.\n5 tackles, 9 recoveries, 30/35 passes. While Goretzka ran forward, he stayed — PSG had 0 shots on target until the 88th minute.\n\nHow to copy the job in EA FC27 👉 last cards: his card, Holding role and the pivot around him.\n\nData: WhoScored (Opta) · FotMob · SofaScore · FC27 card numbers: fut.gg\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #FC27Tactics #Kamara"
+}

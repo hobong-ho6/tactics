@@ -48,6 +48,7 @@ PARTS = {"quick": (QUICK_MAX_CARDS, False, False, True),
          "story": (10, True, True, False),
          "setup": (10, False, False, True),
          "player": (8, False, False, False),
+         "player2": (8, False, False, False),   # 같은 경기 두 번째 선수 포커스(2026-12-11 「다른 선수나 다른 방식의 컨텐츠도 릴스로」)
          "post": (10, False, False, False)}   # 경기 없는 날 게시물(--post · 2026-12-09 「미리 컨텐츠들 만들어두고 일자별로」) — 시리즈 C 스쿼드 · D 진화 · E 시스템   # 선수 카드 게시물(2026-12-09 「전술과 선수에 포커스」) — playerheat_auto · fccard_auto 필수(아래)
 IG_MAX_TAGS = 5   # 인스타 해시태그 상한(2025-12 · 6개 이상이면 게시 안 됨) — 영문판 캡션을 렌더 단계에서 막는다
 REEL_DEFAULT = [1, "anim-shape", "anim-flow"]   # 9:16 릴스 기본 = 표지(첫 2초 결론) + 형태·흐름 애니 ≈ 13초
@@ -653,7 +654,7 @@ def main():
                 print("⚠️ FC27 전술 공유 코드(content.tactic_code) 없음 — 저장·공유를 부르는 가장 강한 카드다. 사용자에게 게임에서 저장한 코드를 요청하고 종료 보고에 적는다")
             elif code not in content.get("caption", "") or not any(code in json.dumps(c, ensure_ascii=False) for c in content["cards"]):
                 sys.exit(f"⛔ 전술 코드 {code}가 캡션과 카드 양쪽에 있어야 한다(표지나 첫 세팅 카드 · 캡션 첫 단락)")
-    if part == "player" and not {"playerheat_auto", "fccard_auto"} <= {c["type"] for c in content["cards"]}:
+    if part in ("player", "player2") and not {"playerheat_auto", "fccard_auto"} <= {c["type"] for c in content["cards"]}:
         sys.exit("⛔ 선수 카드 게시물은 playerheat_auto(실경기 터치·숫자·역할)와 fccard_auto(FC27 카드)가 둘 다 있어야 한다 — 전술과 선수를 잇는 게시물")
     if need_roles and not any(c["type"] == "roles_auto" for c in content["cards"]):
         sys.exit("⛔ roles_auto 카드가 없다 — 선수 역할·이유 카드는 빠질 수 없다(2026-12-08 사용자 지시)")
