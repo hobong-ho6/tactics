@@ -845,3 +845,14 @@ INSERT INTO fut_tactic_roles VALUES(1,'2026-12-11T10:27',15,'CM',422,'Half-Winge
 INSERT INTO fut_tactic_roles VALUES(1,'2026-12-11T10:27',23,'RW',410,'Winger','Versatile');
 INSERT INTO fut_tactic_roles VALUES(1,'2026-12-11T10:27',25,'ST',402,'False 9','Attack');
 INSERT INTO fut_tactic_roles VALUES(1,'2026-12-11T10:27',27,'LW',405,'Wide Playmaker','Build-Up');
+INSERT INTO fut_tactic_roles VALUES(1,'2026-12-11T21:20',0,'GK',310,'Ball Playing Keeper','Build-Up');
+INSERT INTO fut_tactic_roles VALUES(1,'2026-12-11T21:20',1,'RB',438,'Wingback','Balanced');
+INSERT INTO fut_tactic_roles VALUES(1,'2026-12-11T21:20',2,'CB',430,'Ball-Playing Defender','Aggressive');
+INSERT INTO fut_tactic_roles VALUES(1,'2026-12-11T21:20',3,'CB',430,'Ball-Playing Defender','Build-Up');
+INSERT INTO fut_tactic_roles VALUES(1,'2026-12-11T21:20',4,'LB',304,'Inverted Wingback','Build-Up');
+INSERT INTO fut_tactic_roles VALUES(1,'2026-12-11T21:20',5,'CDM',429,'Holding','Roaming');
+INSERT INTO fut_tactic_roles VALUES(1,'2026-12-11T21:20',6,'CDM',427,'Deep-Lying Playmaker','Roaming');
+INSERT INTO fut_tactic_roles VALUES(1,'2026-12-11T21:20',7,'RM',418,'Inside Forward','Attack');
+INSERT INTO fut_tactic_roles VALUES(1,'2026-12-11T21:20',8,'LM',417,'Winger','Balanced');
+INSERT INTO fut_tactic_roles VALUES(1,'2026-12-11T21:20',9,'CAM',413,'Playmaker','Roaming');
+INSERT INTO fut_tactic_roles VALUES(1,'2026-12-11T21:20',10,'ST',404,'Advanced Forward','Versatile');
