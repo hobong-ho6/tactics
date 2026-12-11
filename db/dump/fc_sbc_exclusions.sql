@@ -88,3 +88,7 @@ INSERT INTO fc_sbc_exclusions VALUES('FC27',159,929,'사용자 지시 「카드�
 INSERT INTO fc_sbc_exclusions VALUES('FC27',159,936,'사용자 지시 「카드까지 아껴서 좀 더 많이 사도 되니 다시 해법찾아조」(2026-11-06) — 브론즈 이상·실버 3명 조건이라 OVR 80+ (75~79는 사용자 「80정도까지 카드 풀면」으로 해제) 카드는 쓰지 않는다','2026-11-06');
 INSERT INTO fc_sbc_exclusions VALUES('FC27',288,623,'사용자 지시 2026-12-03 — 주력 카드 보존(파비안 루이스·에키티케)','2026-12-03');
 INSERT INTO fc_sbc_exclusions VALUES('FC27',288,1150,'사용자 지시 2026-12-03 — 주력 카드 보존(파비안 루이스·에키티케)','2026-12-03');
+INSERT INTO fc_sbc_exclusions VALUES('FC27',345,357,'사용자가 이 챌린지에서 뺌(2026-12-11 대화 — 스크린샷의 4장)','2026-12-11');
+INSERT INTO fc_sbc_exclusions VALUES('FC27',345,791,'사용자가 이 챌린지에서 뺌(2026-12-11 대화 — 스크린샷의 4장)','2026-12-11');
+INSERT INTO fc_sbc_exclusions VALUES('FC27',345,1158,'사용자가 이 챌린지에서 뺌(2026-12-11 대화 — 스크린샷의 4장)','2026-12-11');
+INSERT INTO fc_sbc_exclusions VALUES('FC27',345,1409,'사용자가 이 챌린지에서 뺌(2026-12-11 대화 — 스크린샷의 4장)','2026-12-11');

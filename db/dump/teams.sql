@@ -32,7 +32,7 @@ INSERT INTO teams VALUES('ESP','Spain','스페인',NULL,NULL,'[2026-09-01] ⚠�
 INSERT INTO teams VALUES('SOU','Southampton','사우샘프턴',NULL,NULL,'[2026-09-01] ⚠️분석 대상 팀 아님 — player_matches.team_code 참조 어휘. 하우드-벨리스의 25/26 소속(빌라 영입은 아직 HIGH 단계다).',0);
 INSERT INTO teams VALUES('RBL','RB Leipzig','RB 라이프치히',NULL,NULL,'[2026-09-01] ⚠️분석 대상 팀 아님 — 참조 어휘. 네델코비치의 25/26 임대 소속.',0);
 INSERT INTO teams VALUES('MET','Metz','메스',NULL,NULL,'[2026-09-01] ⚠️분석 대상 팀 아님 — 참조 어휘. 마조의 25/26 소속(리그1).',0);
-INSERT INTO teams VALUES('ROM','AS Roma','AS 로마',NULL,NULL,'[2026-09-01] ⚠️분석 대상 팀 아님 — 참조 어휘. 베일리의 25/26 후반기 임대 소속.',0);
+INSERT INTO teams VALUES('ROM','AS Roma','AS 로마',NULL,8686,'[2026-09-01] ⚠️분석 대상 팀 아님 — 참조 어휘. 베일리의 25/26 후반기 임대 소속. [2026-12-11] 상대 팀 등록(부모 세션 경유 사용자 승인 · migration 149) — 가스페리니 체제 26/27 전술 + 베스트 11. fotmob_id 8686은 FotMob 팀 스쿼드 페이지 팀명(Roma)·감독(Gian Piero Gasperini)으로 검증. sofascore_id 미검증(NULL). 근거 reports/research/2026-12-11-opponent-roma-milan.md',0);
 INSERT INTO teams VALUES('WBA','West Bromwich Albion','웨스트브롬',NULL,NULL,'[2026-09-01] ⚠️분석 대상 팀 아님 — player_matches.team_code 참조 어휘. 일링-주니어의 25/26 전반기 임대 소속(챔피언십).',0);
 INSERT INTO teams VALUES('PIS','Pisa','피사',NULL,NULL,'[2026-09-01] ⚠️분석 대상 팀 아님 — 참조 어휘. 일링-주니어의 25/26 후반기 임대 소속(세리에A). ⚠️피사는 이후 세리에B로 강등됐다.',0);
 INSERT INTO teams VALUES('PAL','Palmeiras','파우메이라스',NULL,NULL,'[2026-09-12] 알랑(77) 25/26·26/27 실측 72행의 경기 시점 소속 — 이적 후보 수집(08-11) 기본값 AVL 오배정 정정용 등재(obs#617). sofascore_id 미확보.',0);
@@ -65,3 +65,4 @@ INSERT INTO teams VALUES('SCO','Scotland','스코틀랜드',NULL,NULL,'[2026-10-
 INSERT INTO teams VALUES('BOU','AFC Bournemouth','본머스',NULL,8678,'[2026-11-18] 상대 팀 등록(사용자 지시) — 로제 체제 전술 + 베스트 11만. fotmob_id 8678은 팀 페이지·스쿼드 API 팀명으로 검증. sofascore_id 미검증(NULL). 근거 reports/research/2026-11-18-opponents-bou-bha-che.md',0);
 INSERT INTO teams VALUES('MIL','AC Milan','AC 밀란',NULL,8564,'[2026-11-18] 상대 팀 등록(사용자 지시) — 아모림 체제 전술 + 베스트 11. fotmob_id 8564는 스쿼드 API 팀명(Milan)·감독(Ruben Amorim)으로 검증. sofascore_id 미검증(NULL). 근거 reports/research/2026-11-18-opponent-milan.md',0);
 INSERT INTO teams VALUES('NAP','SSC Napoli','나폴리',NULL,NULL,'[2026-12-10] 벤치마크 팀 등록(사용자 지시 「DB에 벤치마크로 남겨줘」) — 관리 4팀 밖 · 정기 수집 대상 아님. 목적: 사용자 FUT 세리에 A 스쿼드(맥토미니·라비오·로보트카·노아 랑)의 피지컬 미드 전술 기준선. sofascore_id 미검증(NULL — 12-10 팀 API 403).',0);
+INSERT INTO teams VALUES('COM','Como 1907','코모',NULL,10171,'[2026-12-11] 상대 팀 등록(부모 세션 경유 사용자 지시 · migration 150) — 파브레가스 체제 26/27 전술 + 베스트 11. fotmob_id 10171은 FotMob 팀 스쿼드 페이지 팀명(Como)·감독(Cesc Fàbregas)으로 검증. sofascore_id 미검증(NULL). 근거 reports/research/2026-12-11-opponent-como.md',0);
