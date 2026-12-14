@@ -36605,11 +36605,6 @@
   ],
   "음바예": [
    [
-    "2026-10-28",
-    6.7,
-    "EFL Cup"
-   ],
-   [
     "2026-10-31",
     6.8,
     "Premier League"
@@ -36653,6 +36648,11 @@
     "2026-12-08",
     7.4,
     "UEFA Champions League"
+   ],
+   [
+    "2026-12-13",
+    6.5,
+    "Premier League"
    ]
   ],
   "응구모하": [
@@ -70096,17 +70096,17 @@
    "xg_pg": 0.139
   },
   {
-   "avg_rating": 6.93,
-   "dw_pg": 1.8,
+   "avg_rating": 6.92,
+   "dw_pg": 1.81,
    "ic_pg": 0.17,
    "kp_pg": 0.7,
    "label": "음바예",
-   "minutes": 2526,
-   "n": 87,
+   "minutes": 2601,
+   "n": 88,
    "player_id": 86,
    "pos_group": "WM",
-   "tk_pg": 0.44,
-   "xa_pg": 0.09,
+   "tk_pg": 0.45,
+   "xa_pg": 0.088,
    "xg_pg": 0.187
   },
   {
@@ -73904,13 +73904,13 @@
   "음바예": [
    {
     "assists": 2,
-    "avg_rating": 6.86,
+    "avg_rating": 6.83,
     "competition": "Premier League",
     "goals": 1,
-    "minutes": 261,
-    "n": 11,
+    "minutes": 336,
+    "n": 12,
     "season": "2026-27",
-    "starts": 0
+    "starts": 1
    },
    {
     "assists": 2,

@@ -9717,3 +9717,4 @@ INSERT INTO player_market_values VALUES(9716,59,'2026-12-01',21458605,19312744,2
 INSERT INTO player_market_values VALUES(9717,76,'2026-12-01',54357205,48921484,59792925,'Aston Villa','fotmob.com/api/data (scisports, player 1197347)');
 INSERT INTO player_market_values VALUES(9718,86,'2026-12-01',80965790,72869211,89062369,'Aston Villa','fotmob.com/api/data (scisports, player 1593857)');
 INSERT INTO player_market_values VALUES(9719,4,'2026-12-01',19407075,17466367,21347782,'Aston Villa','fotmob.com/api/data (scisports, player 792645)');
+INSERT INTO player_market_values VALUES(9720,55,'2026-12-01',71390518,64251466,78529570,'Aston Villa','fotmob.com/api/data (scisports, player 1520063)');

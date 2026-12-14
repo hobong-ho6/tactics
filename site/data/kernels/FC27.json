@@ -4818,11 +4818,11 @@
   {
    "fit_sim": 0.96,
    "focus": "Aggressive",
-   "map25": "000000012100352015X301443",
+   "map25": "000000012100352015X401453",
    "player": "린델뢰프",
    "pos_label": "RCB",
    "role_id": "cb_bpd",
-   "sample_n": 20,
+   "sample_n": 21,
    "season": "2026-27",
    "team_code": "AVL"
   },
@@ -4838,15 +4838,26 @@
    "team_code": "AVL"
   },
   {
-   "fit_sim": 0.93,
+   "fit_sim": 0.94,
    "focus": "Aggressive",
-   "map25": "001000013101573125X401452",
-   "player": "자케",
+   "map25": "001100014201583028X301474",
+   "player": "하우드-벨리스",
    "pos_label": "RCB",
    "role_id": "cb_bpd",
+   "sample_n": 6,
+   "season": "2026-27",
+   "team_code": "AVL"
+  },
+  {
+   "fit_sim": 0.91,
+   "focus": "Build-Up",
+   "map25": "0010022100362003X41037400",
+   "player": "밍스",
+   "pos_label": "LCB",
+   "role_id": "cb_bpd",
    "sample_n": 9,
-   "season": "2025-26",
-   "team_code": "LIV"
+   "season": "2026-27",
+   "team_code": "AVL"
   },
   {
    "fit_sim": 0.89,
@@ -4981,13 +4992,13 @@
    "team_code": "AVL"
   },
   {
-   "fit_sim": 0.76,
+   "fit_sim": 0.78,
    "focus": "Roaming",
-   "map25": "1020158521574528X75212211",
+   "map25": "1020158421584519X75212211",
    "player": "주앙 고메스",
    "pos_label": "LDM",
    "role_id": "dm_holding",
-   "sample_n": 10,
+   "sample_n": 11,
    "season": "2026-27",
    "team_code": "AVL"
   },
@@ -5053,7 +5064,7 @@
    "player": "마트센",
    "pos_label": "LB",
    "role_id": "fb_wingback",
-   "sample_n": 17,
+   "sample_n": 18,
    "season": "2026-27",
    "team_code": "AVL"
   },

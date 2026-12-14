@@ -1,0 +1,518 @@
+{
+ "_how": "빠른판(경기 다음 날 · 수집 회차) — 8장 이하 · python3 scripts/social_cards.py --report 77 --quick",
+ "brand": "@astonvillainfc27",
+ "ws_json": "reports/match-watch/data/2026-12-13-avl-ws-1983668.json",
+ "source": "Data: WhoScored (Opta) · FotMob · SofaScore",
+ "chart_events": {
+  "against": [],
+  "for": [
+   13,
+   18,
+   49,
+   78,
+   80,
+   89
+  ]
+ },
+ "chart_title": "Villa sat <span class=\"y\">deep</span> — and still scored six",
+ "shapes": {
+  "villa": [
+   [
+    "Suzuki",
+    50,
+    5,
+    50,
+    5,
+    null,
+    "right"
+   ],
+   [
+    "Mings",
+    32,
+    24,
+    38,
+    18
+   ],
+   [
+    "Lindelöf",
+    66,
+    30,
+    62,
+    18
+   ],
+   [
+    "Harwood-Bellis",
+    78,
+    36,
+    84,
+    26
+   ],
+   [
+    "Maatsen",
+    14,
+    40,
+    18,
+    22
+   ],
+   [
+    "Kamara",
+    55,
+    44,
+    52,
+    30
+   ],
+   [
+    "Gomes",
+    34,
+    44,
+    38,
+    30
+   ],
+   [
+    "Mbaye",
+    72,
+    58,
+    86,
+    44
+   ],
+   [
+    "McGinn",
+    48,
+    58,
+    50,
+    46
+   ],
+   [
+    "Manzambi",
+    36,
+    62,
+    18,
+    38
+   ],
+   [
+    "Jackson",
+    34,
+    68,
+    42,
+    55
+   ]
+  ],
+  "opp": [
+   [
+    "",
+    50,
+    98,
+    50,
+    98
+   ],
+   [
+    "Thomas",
+    30,
+    84,
+    30,
+    86
+   ],
+   [
+    "Pinnock",
+    50,
+    86,
+    50,
+    88
+   ],
+   [
+    "Mfuni",
+    70,
+    84,
+    70,
+    86
+   ],
+   [
+    "van Ewijk",
+    8,
+    58,
+    12,
+    78
+   ],
+   [
+    "DaSilva",
+    92,
+    58,
+    88,
+    78
+   ],
+   [
+    "Torp",
+    40,
+    64,
+    40,
+    66
+   ],
+   [
+    "Hamer",
+    60,
+    64,
+    58,
+    66
+   ],
+   [
+    "Sakamoto",
+    22,
+    40,
+    24,
+    56
+   ],
+   [
+    "Rudoni",
+    70,
+    42,
+    72,
+    56
+   ],
+   [
+    "T-Asante",
+    60,
+    30,
+    68,
+    47
+   ]
+  ],
+  "villa_hl": [
+   "Manzambi",
+   "McGinn",
+   "Harwood-Bellis"
+  ],
+  "opp_hl": [
+   "Hamer",
+   "Torp",
+   "Pinnock"
+  ],
+  "opp_back": [
+   "van Ewijk",
+   "Thomas",
+   "Pinnock",
+   "Mfuni",
+   "DaSilva"
+  ]
+ },
+ "morph": {
+  "kicker": "Two shapes, one plan",
+  "a": "Villa on the ball <span class=\"v\">4-2-3-1</span> vs <span class=\"p\">Coventry 5-4-1</span>",
+  "b": "Coventry on the ball <span class=\"p\">3-4-2-1</span> vs <span class=\"v\">Villa 4-4-1-1 block</span>",
+  "note": "Shape diagram · highlight = Manzambi drops next to Maatsen · Harwood-Bellis tucks in at right-back"
+ },
+ "reels": {
+  "a": [
+   1,
+   "anim-shape",
+   "anim-flow"
+  ]
+ },
+ "caption": "Aston Villa vs Coventry tactics: 46% of the ball, 0 shots on target conceded, 6 goals. 😤\n\nVilla let Coventry have it and sat deep (defending height 34, PPDA 17). Then they punished every mistake: 6 big chances, 5 scored.\nFour of the six goals came within 30 seconds of winning the ball back — and Alysson scored twice in his first five minutes.\n\nHow to set it up in EA FC27 👉 last cards: team setup and player roles.\nFull breakdown later this week.\n\nData: WhoScored (Opta) · FotMob · SofaScore\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #FC27Tactics #Coventry",
+ "alt": "Aston Villa vs Coventry tactics: Villa's deep 4-4-1-1 block, six goals from quick regains, and the EA FC27 setup",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "Match analysis · Premier League",
+   "title": "<span class=\"y\">46%</span> of the ball.<br>Six goals.",
+   "sub": "Villa let Coventry have it — then <span class=\"v\">punished every mistake</span>.",
+   "tiles": [
+    {
+     "l": "Final",
+     "n": "<span class=\"p\">0</span> – <span class=\"v\">6</span>",
+     "d": "Jackson 3 · Alysson 2 · Manzambi"
+    },
+    {
+     "l": "Big chances",
+     "n": "<span class=\"v\">6</span> : <span class=\"p\">0</span>",
+     "d": "Villa scored 5 of 6"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">the timeline · the shapes · two pressing goals · how to build it in FC27</span>"
+  },
+  {
+   "type": "facts",
+   "kicker": "At a glance",
+   "title": "Coventry had the ball,<br>Villa had the goals",
+   "tiles": [
+    {
+     "l": "Possession",
+     "n": "<span class=\"v\">46</span> : <span class=\"p\">54</span>"
+    },
+    {
+     "l": "xG",
+     "n": "<span class=\"v\">3.30</span> : <span class=\"p\">0.87</span>",
+     "d": "Coventry shots on target <b class=\"r\">0</b>"
+    }
+   ],
+   "items": [
+    {
+     "min": "13′",
+     "cls": "g",
+     "t": "25 seconds of passing, one through ball",
+     "s": "Lindelöf interception → 10 passes → McGinn first time → Jackson"
+    },
+    {
+     "min": "whole game",
+     "cls": "v",
+     "t": "Deep block",
+     "s": "Villa defending height 34 (vs 42 against PSG) · PPDA 17"
+    },
+    {
+     "min": "78–80′",
+     "cls": "g",
+     "t": "Alysson ×2 in 5 minutes",
+     "s": "McGinn counter-press · then Alysson's own press forces Pinnock's error"
+    }
+   ]
+  },
+  {
+   "type": "timeline_auto",
+   "kicker": "The scoreline",
+   "title": "Ahead from the <span class=\"y\">13th</span> minute"
+  },
+  {
+   "type": "events",
+   "kicker": "Goal scored · 13′",
+   "title": "Patience first,<br>then <span class=\"y\">one touch</span>",
+   "arrows": [
+    {
+     "pts": [
+      [
+       38.9,
+       24.8
+      ],
+      [
+       33.4,
+       26.3
+      ],
+      [
+       56.0,
+       33.0
+      ],
+      [
+       62.7,
+       35.8
+      ],
+      [
+       55.8,
+       26.1
+      ],
+      [
+       30.6,
+       31.8
+      ],
+      [
+       35.4,
+       40.7
+      ],
+      [
+       27.0,
+       32.0
+      ]
+     ],
+     "color": "#95bfe5",
+     "dash": true,
+     "tag": "12:02",
+     "tagAt": [
+      46,
+      18
+     ]
+    },
+    {
+     "pts": [
+      [
+       27.0,
+       32.0
+      ],
+      [
+       52.4,
+       52.8
+      ],
+      [
+       40.1,
+       81.9
+      ],
+      [
+       46.0,
+       99.0
+      ]
+     ],
+     "color": "#5fd38a",
+     "tag": "12:27",
+     "tagAt": [
+      60,
+      70
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "pill": "12:02",
+     "color": "#95bfe5",
+     "head": "Lindelöf intercepts in his own third",
+     "body": "Coventry don't press — Mings gets the ball three times"
+    },
+    {
+     "pill": "12:24",
+     "color": "#ffd166",
+     "head": "McGinn, first time",
+     "body": "One-touch pass round the corner — 5 key passes in the game"
+    },
+    {
+     "pill": "12:27",
+     "color": "#5fd38a",
+     "head": "Jackson, near post",
+     "body": "xG 0.34 · first of his three goals"
+    }
+   ],
+   "note": "Scene diagram · Coventry's goal at the top",
+   "src": "Data: WhoScored (Opta) events · SofaScore xG"
+  },
+  {
+   "type": "shape",
+   "kicker": "The plan without the ball",
+   "title": "<span class=\"v\">4-4-1-1</span> block —<br>Manzambi drops",
+   "t": 1,
+   "cards": [
+    {
+     "who": "Villa",
+     "cls": "v",
+     "head": "McGinn behind Jackson",
+     "body": "Manzambi drops next to Maatsen — two layers on the left"
+    },
+    {
+     "who": "Coventry",
+     "cls": "p",
+     "head": "3-4-2-1 with wing-backs",
+     "body": "54% of the ball, 52 final-third entries"
+    },
+    {
+     "who": "Result",
+     "cls": "y",
+     "head": "0 shots on target",
+     "body": "Coventry's best chance: xG 0.13"
+    }
+   ],
+   "note": "Shape diagram (phase shape, not tracked positions)"
+  },
+  {
+   "type": "events",
+   "kicker": "Goals scored · 78′ and 80′",
+   "title": "Two goals<br>from <span class=\"y\">pressing</span>",
+   "arrows": [
+    {
+     "pts": [
+      [
+       82.3,
+       55.7
+      ],
+      [
+       57.6,
+       82.5
+      ],
+      [
+       64.4,
+       88.0
+      ],
+      [
+       59.1,
+       90.8
+      ],
+      [
+       52.0,
+       99.0
+      ]
+     ],
+     "color": "#5fd38a",
+     "tag": "78′",
+     "tagAt": [
+      80,
+      50
+     ]
+    },
+    {
+     "pts": [
+      [
+       71.7,
+       57.9
+      ],
+      [
+       69.7,
+       63.6
+      ],
+      [
+       63.8,
+       90.0
+      ],
+      [
+       50.0,
+       99.0
+      ]
+     ],
+     "color": "#ffd166",
+     "tag": "80′",
+     "tagAt": [
+      76,
+      62
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "pill": "77:29",
+     "color": "#95bfe5",
+     "head": "McGinn wins it straight back",
+     "body": "Block, recovery, pass — Jackson's shot saved, Alysson scores the rebound"
+    },
+    {
+     "pill": "79:44",
+     "color": "#ffd166",
+     "head": "Alysson blocks Pinnock's pass",
+     "body": "Two seconds later Pinnock's error — one-on-one, goal"
+    },
+    {
+     "pill": "75′",
+     "color": "#5fd38a",
+     "head": "On for five minutes",
+     "body": "Alysson came on for Mbaye · 2 goals from xG 0.49"
+    }
+   ],
+   "note": "Scene diagram · Coventry's goal at the top",
+   "src": "Data: WhoScored (Opta) events · SofaScore xG"
+  },
+  {
+   "type": "rows",
+   "kicker": "FC27 team setup — what and why",
+   "title": "Counter, balanced,<br><span class=\"y\">line 48</span>",
+   "rows": [
+    {
+     "k": "Formation",
+     "v": "4-2-3-1 Wide",
+     "why": "4-2-3-1 on the ball, 4-4-1-1 without it — McGinn behind Jackson."
+    },
+    {
+     "k": "Build-up",
+     "v": "Counter",
+     "why": "46% possession · four goals within 30 seconds of a regain."
+    },
+    {
+     "k": "Defensive approach",
+     "v": "Balanced",
+     "why": "No high press (PPDA 17) — but McGinn and Alysson pressed right after losing the ball."
+    },
+    {
+     "k": "Line height",
+     "v": "48",
+     "why": "Average defending height 34, nine lower than against PSG. How the slider moves the block in FC27 is not EA-confirmed (grade D)."
+    }
+   ],
+   "src": "Grade D = community wisdom / our own mapping · not EA official"
+  },
+  {
+   "type": "roles_auto",
+   "pitch_only": true,
+   "kicker": "FC27 player roles",
+   "title": "How to set up<br>each player"
+  }
+ ]
+}
