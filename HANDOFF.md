@@ -57,16 +57,6 @@
 - 2026-12-02 · Marcus Bettinelli ← Line of Sight [SP 7] 2단계 · OVR 72→83 · 완료 2026-12-02
 - 2026-12-01 · 비조 ← Lightning Reflexes 2단계 · OVR 77→83 · 제거 2026-12-08
 - 2026-11-30 · Amir Bouhamdi ← Struck by Lightning 5단계 · OVR 64→81 · 완료 2026-12-01
-- 2026-11-29 · Alysson ← Final Bolt 4단계 · OVR 83→85 · 완료 2026-11-29
-- 2026-11-29 · Alysson ← Rolling Thunder 3단계 · OVR 82→83 · 완료 2026-11-29
-- 2026-11-29 · Alysson ← Initial Spark 4단계 · OVR 80→82 · 완료 2026-11-29
-- 2026-11-29 · Alysson ← RM Roles++ 1단계 · OVR 80→80 · 완료 2026-11-29
-- 2026-11-29 · 린델뢰프 ← Semiconductor 5단계 · OVR 83→86 · 완료 2026-11-30
-- 2026-11-29 · 루제리 ← Galvanic Wing 5단계 · OVR 81→87 · 완료 2026-11-29
-- 2026-11-28 · Derry John Murkin ← Switchback Dynamo 5단계 · OVR 70→81 · 완료 2026-11-29
-- 2026-11-27 · Cash ← RB Roles++ 1단계 · OVR 85→85 · 완료 2026-11-27
-- 2026-11-27 · Cash ← Tempest Strike 5단계 · OVR 82→85 · 완료 2026-11-27
-- 2026-11-27 · Cash ← Static Surge 5단계 · OVR 81→82 · 완료 2026-11-27
 <!-- evo-ledger:end -->
 
 **분량**: 이 문서 약 14.2KB(목표 10~15 · 상한 20) — 12-11 압축 갱신(만료된 12-02~12-07 마감 진화 P1 4건 정리).
