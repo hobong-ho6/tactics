@@ -185,3 +185,58 @@
 - 램파드 전술 의도(사전 회견 1차 전사) · 코번트리 현지 전술 분석 · Tanswell 회견 verbatim — D+1~D+3 추적으로.
 - 네덜란드어(마트센) · 아르헨티나(부엔디아) 매체 0건 · 폴란드어(캐시 34분) 미검색.
 - 18′ 득점 경로(맥긴 연결 vs 고메스 헤더가 떨어진 것)는 WS 이벤트로 확정: 음바예 코너 → 맥긴 → 고메스 헤더(빗나감) → 토르프 터치 → 만잠비.
+
+## D+1 보강 (2026-12-14 저녁)
+
+> **한 줄**: 새 자료 5건(영상 3 · 회견 기사 1 · 부상 기사 1)은 **당일 해설을 뒤집지 않고 두 곳을 메운다** — ⑴ §1에서 「확인 못 함」이던 램파드의 의도가 확인됐다: **일부러 낮은 블록을 택하지 않았다** ⑵ 빌라의 「깊게 앉아 중앙으로 곧게」가 빌라 쪽 전술 분석(UTV)에서도 같은 그림으로 나왔다. 게임 구현 결론(경기 전용 Counter/Balanced/48 · 시즌 정본 유지 · 추가 관찰)은 **그대로**.
+
+### 1. 램파드 — 사전·사후 회견 1차 원문
+
+| 시점 | 원문 · 번역 | 해설에 주는 것 |
+|---|---|---|
+| 사전(12-11 · 코번트리 공식 영상 전체 · auto-caption) | 「clear ideas about what we want to do and what sort of team we want to be」(무엇을 하고 어떤 팀이 되고 싶은지 분명한 생각이 있다) | 홈 강세의 이유를 「정체성」으로 설명 — 상대에 맞춘 수비 전환은 예고하지 않았다 |
+| 사전 | 「some of their ideas do remain … the principles that they want to play … And they gave us some problems with that」(그들의 생각·원칙은 남아 있고, 컵 경기에서 그걸로 우리를 괴롭혔다) | 빌라의 원칙(깊은 블록 → 전진)을 알고도 맞붙는 쪽을 택했다 |
+| 사전 | 「They look like a very, very good team, well coached」(아주 잘 지도된 매우 좋은 팀) | §1의 검색 요약 인용이 **1차 원문과 일치**함을 확인 |
+| 사후(Coventry Observer 12-14 · 기사 인용) | 「we are not a team that's going to lay down and die and come here in a low block to the Premier League」(우리는 주저앉아 낮은 블록으로 프리미어리그를 버티러 온 팀이 아니다) | ⭐ **§1 빈칸이 메워졌다** — 점유 54%·짧은 빌드업은 일부러 고른 것 |
+| 사후 | 「the general play until the last bit was more individual mistakes as opposed to a strategy thing」(마지막 전까지는 전략 문제보다 개인 실수였다) | 피녹 실수(79:46)·회수 뒤 30초 득점 4개와 맞는 자기 진단. 다만 압박하지 않고 맞붙은 **선택이 그 실수가 바로 골이 되는 조건**이었다는 점은 말하지 않았다 |
+| 사후 | 「the second goal is a scruffy set-piece」(두 번째 골은 지저분한 세트피스였다) | §4의 18′ 경로(짧은 코너 → 고메스 헤더 빗나감 → 만잠비)와 일치 |
+
+- 사후 회견 원문 영상은 12-13 수집분(코번트리 공식 「Frank Lampard and Bobby Thomas Reaction」)이 이미 있다. Coventry Telegraph 「not going to sit in a low block」 기사는 이번에도 유료 관문(tollbit 302)이라 **못 봤다** — 위 Observer 인용이 같은 회견의 다른 1차 보도다.
+
+### 2. 빌라 쪽 영상 2편 — 당일 판단과 같은 방향
+
+**UTV 전술 디브리프(12-14 · auto-caption · 전사 원문을 읽음)**
+- 공격 경로 **중앙 39% · 오른쪽 32% · 왼쪽 29%** — 「We played so central against Coventry」(코번트리 상대로 아주 중앙으로 갔다). 패스 네트워크 중심 축은 카마라 → 맥긴 → 잭슨.
+- 「our defensive line was actually quite low. We wanted to just defend our box really well」(수비 라인이 꽤 낮았다. 박스를 잘 지키려 했다) — 당일 수비 액션 평균 높이 33.6(시즌 최저권)과 같은 그림. 경기 전용 라인 48의 근거가 하나 늘었다.
+- 밍스의 중앙 전진 패스(10번들에게)가 1-0의 출발 — 경기 전용 LCB cb_bpd/Build-Up과 같은 방향.
+- 카마라 「screening the back four」(포백 앞을 가렸다) — 고메스와 둘 다 높이 나갈 때보다 낫다. 경기 전용 RDM dm_holding/Defend와 같은 방향.
+- 마트센 지상 경합 9회 중 7승 · 태클 5회 중 4승(채널 인용 수치 — 실측 대조 전).
+
+**The Villans 패널 쇼(12-14 · auto-caption)**
+- 만잠비: 「he's far better on the left where he has to come back and track back」(내려와 추적해야 하는 왼쪽에서 훨씬 낫다) — 맥긴 10번 + 만잠비 왼쪽 조합 지지(쟁점 #21).
+- 잭슨: 「he helps out the defense far more so than uh Watkins used to do」(왓킨스보다 수비를 훨씬 많이 돕는다) — 쟁점 #55 표본.
+- 램파드 선택 평가: 「Lampard's tactics were wrong. He should have … played uh with a low block」(램파드의 전술이 틀렸다. 낮은 블록을 썼어야 했다) — 위 램파드 사후 발언과 정면으로 맞선다.
+
+### 3. 부상 — 검사 결과 아직 없음
+
+| 선수 | 12-14 저녁 현재 | 출처 |
+|---|---|---|
+| 고레츠카 | 구단 발표 없음. 에메리 12-13 「Normally the injury of Goretzka should be a hamstring, but tomorrow we will check him」(보통이면 햄스트링일 텐데 내일 검사한다)가 마지막 1차 발언. 독일어 보도도 제목에 「Oberschenkelzerrung」(허벅지 근육 염좌)을 쓰지만 진단이 아닌 추정(본문 미열람 · 검색 색인 제목) | Sports Mole · Premier League News Now(12-14) · headtopics.de(독일어 · 제목만) |
+| 린델뢰프 | 구단 발표 없음. 「Victor is a small injury, maybe. It is not clear」(작은 부상일 수도. 확실하지 않다) | 같은 곳 |
+| (팬 추정) | 「Grez's probably going to be out for a bit, but Lindelof might be out for just … a week or two」(고레츠카는 한동안, 린델뢰프는 1~2주일 듯 — The Villans) | 추정 — 근거로 쓰지 않음 |
+
+⇒ §9 「다음 경기에서 다시 볼 것 ⑴」은 열린 채로 D+2에 넘긴다. 12-21 첼시전 사전 회견이 사실상 첫 공식 업데이트가 될 가능성이 크다.
+
+### 4. 시도했지만 0건
+
+- **The Athletic(Tanswell) 경기 기사**: 영어 검색 2회(「The Athletic Tanswell Coventry Aston Villa 6-0」 · 「"Tanswell" Villa Coventry nytimes athletic」) → 기사 색인 없음. 확인된 것은 1874 출연 영상(12-13 수집분)뿐 → D+2.
+- **코번트리 상대 채널 새 업로드**: Joner Fat Cat(/videos·/streams) — 새 것은 경기 중 워치얼롱(Iv1iLEQ23x4)뿐이라 분석 대상 아님 · Sky Blue Fans TV — 새 업로드 없음 · Coventry City FC — 하이라이트(iuUZclR2xGM, 분석 없음) + **사전 회견(KlwZKj3fiVo, 위 1절에 적재)**.
+- **The Villans /streams**: 경기 관련 라이브 없음(CL 랭킹 회차뿐).
+- 언어: 영어 · 독일어(고레츠카). 네덜란드어(마트센)·스페인어(부엔디아)는 이번 회차에서 다시 검색하지 않았다 → D+2.
+
+### 5. 적재
+
+- `match_videos` 신규 3(report 77): 07gbwdSqqtI(The Villans · v · 경기반응) · IvbZhiQuIoc(UTV · v · 전술분석) · KlwZKj3fiVo(Coventry City FC · o · 감독회견). 요약+구현 주장 7행(HELD 6 — 쟁점 #1·#21·#22·#51·#55·#59 · 「주장 없음」 1).
+- 전사: UTV 디브리프는 yt-dlp가 429로 막혀 브라우저 경로(뮤트 · 자동재생 끄기 · 포착 즉시 정지 · 탭 닫기)로 받았다. 사전 회견은 oEmbed가 실패해 채널·제목·게시일을 전사 헤더에 yt-dlp 메타로 적었다.
+
+**출처**: [Coventry City FC — Frank Lampard Pre-Match Press Conference](https://www.youtube.com/watch?v=KlwZKj3fiVo) (12-11) · [Coventry Observer — Defiant Frank Lampard …](https://coventryobserver.co.uk/sport/football-defiant-frank-lampard-insists-coventry-city-will-not-lay-down-and-die-following-humiliating-aston-villa-defeat/) (12-14) · [UTV — ASTON VILLA DEMOLISH COVENTRY CITY ON THEIR BIG DAY OUT](https://www.youtube.com/watch?v=IvbZhiQuIoc) (12-14) · [The Villans — How Aston Villa Smashed Coventry City …](https://www.youtube.com/watch?v=07gbwdSqqtI) (12-14) · [Sports Mole 부상 업데이트](https://www.sportsmole.co.uk/football/aston-villa/injury-news/news/unai-emery-provides-aston-villa-injury-update-after-triple-blow-in-coventry-rout_611162.html) · [Premier League News Now — Goretzka](https://premierleaguenewsnow.com/2026/12/14/leon-goretzka-injury-aston-villa-hamstring/) (12-14) · [fussballnationalmannschaft.net — Goretzka verletzt](https://www.fussballnationalmannschaft.net/leon-goretzka-verletzt-aston-villa-coventry-123355064.html)
