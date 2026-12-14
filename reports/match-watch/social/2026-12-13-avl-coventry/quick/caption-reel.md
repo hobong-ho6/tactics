@@ -5,8 +5,7 @@ Aston Villa vs Coventry tactics: 46% of the ball, 0 shots on target conceded, 6 
 Villa let Coventry have it and sat deep (defending height 34, PPDA 17). Then they punished every mistake: 6 big chances, 5 scored.
 Four of the six goals came within 30 seconds of winning the ball back — and Alysson scored twice in his first five minutes.
 
-How to set it up in EA FC27 👉 full cards in the carousel post.
-Full breakdown later this week.
+Our EA FC27 setup for this match drops later this week.
 
 Data: WhoScored (Opta) · FotMob · SofaScore
 Unofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.

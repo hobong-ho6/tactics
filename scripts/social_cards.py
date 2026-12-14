@@ -800,8 +800,20 @@ def render_rest(a, part, slug, out, html, data, content, db):
                                     + " · 그림은 전부 자체 도식(중계 화면·로고·사진 없음)\n"
                                     + (f"> {POST_HINT}\n> 대체 텍스트: {content['alt']}\n" if LANG == "en" else ""))
     if LANG == "en" and any(out.glob("reel-9x16-*.mp4")):   # 릴스엔 넘길 카드가 없다 — 「last cards」 줄을 캐러셀 안내로(12-09 PSG 릴스에서 손으로 고친 것을 구조로)
-        rc = "\n".join("How to set it up in EA FC27 👉 full cards in the carousel post." if "last card" in ln.lower() else ln
-                       for ln in content["caption"].split("\n"))
+        # 2026-12-14 3회째(PSG 카마라 · 코번트리): 릴스 우선이라 캐러셀을 안 올리는 날이 많다 — 「캐러셀 참고」로 바꾸지 않는다.
+        #   릴스가 마지막 카드까지 담으면 「end of the reel」, 아니면 세팅 예고. 「carousel post」·「Full breakdown later」 줄도 같은 규칙으로.
+        last_in = len(content["cards"]) in [x for x in content.get("reels", {}).get("a", []) if isinstance(x, int)]
+        cta = "How to set it up in EA FC27 👉 end of the reel." if last_in else "Our EA FC27 setup for this match drops later this week."
+        rc, seen = [], False
+        for ln in content["caption"].split("\n"):
+            low = ln.lower()
+            if "last card" in low or "carousel post" in low or low.startswith("full breakdown later"):
+                if not seen:
+                    rc.append(cta)
+                seen = True
+                continue
+            rc.append(ln)
+        rc = "\n".join(rc)
         (out / "caption-reel.md").write_text(f"# 릴스 캡션 — {slug}\n\n{rc}\n\n> {POST_HINT}\n> 대체 텍스트: {content['alt']}\n")
 
     # 사이트 미러(site-nocache 서버)에 바로 얹는다 — 경기 분석 화면 「경기 해설 캐러셀」이 social/<slug>/를 읽는다(export.py·serve.py도 같은 복사)
