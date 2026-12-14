@@ -48,28 +48,35 @@ def main():
     a = ap.parse_args()
 
     rows = json.load(urllib.request.urlopen(urllib.request.Request(SRC, headers=UA), timeout=40))
-    by = {}
-    dup = []
+    # ⭐ 1차 조인 = EA id(futmind `id` = fut.gg eaId = fc_evolutions.ea_evo_id). 이름은 EA id가 없을 때만 쓴다
+    #   (2026-12-14 — 코스메틱 재발매로 영문명이 겹쳐 12-13 21시부터 3회차 연속 멈춤 · 불변규칙 13).
+    by_id = {o.get("id"): o for o in rows if o.get("id") is not None}
+    by, dup = {}, set()
     for o in rows:
         en = ((o.get("locales") or {}).get("names") or {}).get("en")
         if not en:
             continue
         k = strip(en)
         if k in by:
-            dup.append(k)
+            dup.add(k)
         by[k] = o
-    if dup:
-        raise SystemExit(f"⛔ 영문명이 중복이다 {dup} — 이름 조인이 성립하지 않는다. 멈춘다.")
-    print(f"futmind {len(rows)}종 · 영문명 중복 0")
 
     con = connect_db(DB)
     con.row_factory = sqlite3.Row
     pulled = con.execute("SELECT MAX(pulled) FROM fc_evolutions").fetchone()[0]
-    ours = con.execute("SELECT evo_id, name FROM fc_evolutions WHERE pulled=?", (pulled,)).fetchall()
+    ours = con.execute("SELECT evo_id, name, ea_evo_id FROM fc_evolutions WHERE pulled=?", (pulled,)).fetchall()
+
+    # ⛔ 이름으로 이어야 하는 행이 겹친 이름을 가리키면 멈춘다(EA id로 잇는 행은 영향 없다).
+    need_name = {strip(r["name"]) for r in ours if r["ea_evo_id"] not in by_id}
+    bad = sorted(dup & need_name)
+    if bad:
+        raise SystemExit(f"⛔ EA id 없이 이름으로 이어야 하는데 영문명이 중복이다 {bad} — 멈춘다.")
+    print(f"futmind {len(rows)}종 · EA id 조인 {sum(r['ea_evo_id'] in by_id for r in ours)}/{len(ours)}종"
+          f" · 영문명 중복 {len(dup)}종(조인 무관)")
 
     upd, miss, tasks, lvkr, rep = [], [], [], [], []
     for r in ours:
-        o = by.get(strip(r["name"]))
+        o = by_id.get(r["ea_evo_id"]) or by.get(strip(r["name"]))
         if not o:
             miss.append(r["name"])
             continue
