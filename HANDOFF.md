@@ -31,6 +31,7 @@
 <!-- evo-ledger:start -->
 **진화 원장 (자동 · 최근 14일 + 진행 중 · 정본 DB `fut_evolution_log` · `ship.py`가 갱신)**
 
+- 2026-12-15 · Samu ← Heavyweight Finisher [SP 7] 1단계 · OVR 80→84 · 진행 중
 - 2026-12-11 · Jamaldeen Jimoh-Aloba ← The Little Prince 5단계 · OVR 83→86 · 완료 2026-12-11
 - 2026-12-11 · Jamaldeen Jimoh-Aloba ← RM Roles++ 1단계 · OVR 83→83 · 완료 2026-12-11
 - 2026-12-11 · Jamaldeen Jimoh-Aloba ← LM Roles++ 1단계 · OVR 83→83 · 완료 2026-12-11
@@ -56,7 +57,7 @@
 - 2026-12-02 · 잭슨 ← Shock & Awe 5단계 · OVR 81→86 · 완료 2026-12-02
 - 2026-12-02 · Marcus Bettinelli ← Line of Sight [SP 7] 2단계 · OVR 72→83 · 완료 2026-12-02
 - 2026-12-01 · 비조 ← Lightning Reflexes 2단계 · OVR 77→83 · 제거 2026-12-08
-- 2026-11-30 · Amir Bouhamdi ← Struck by Lightning 5단계 · OVR 64→81 · 완료 2026-12-01
+- 2026-12-01 · Amir Bouhamdi ← Struck by Lightning 5단계 · OVR 81→81 · 완료 2026-12-01
 <!-- evo-ledger:end -->
 
 **분량**: 이 문서 약 14.2KB(목표 10~15 · 상한 20) — 12-11 압축 갱신(만료된 12-02~12-07 마감 진화 P1 4건 정리).
