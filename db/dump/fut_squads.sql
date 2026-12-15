@@ -1,1 +1,1 @@
-INSERT INTO fut_squads VALUES(1,'AVL','4',45,13,5,6,53,'2026-12-14','fut.gg GG Club /api/gg-club/ho6/active-squad/ (2026-12-14 오전 club-sync 예약 실행 §3-3) · 활성 스쿼드 AVL 2000(2568732-1)→AVL(2568732-0) 복귀 · activeTactic formationId 4(4-2-3-1 (2)) · 감독 국적 45 · 리그 13 · 빌드업 5 · 수비접근 6 · 라인 53');
+INSERT INTO fut_squads VALUES(1,'SERIE A','4',27,350,5,7,65,'2026-12-15','fut.gg GG Club /api/gg-club/ho6/active-squad/ (2026-12-15 club-sync 예약 실행 §3-3) · 활성 스쿼드 AVL(2568732-0)→SERIE A(2568732-5) 전환 · activeTactic formationId 4(4-2-3-1 (2)) · 감독 국적 27 · 리그 350 · 빌드업 5 · 수비접근 7 · 라인 65');
