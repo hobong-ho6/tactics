@@ -240,3 +240,75 @@
 - 전사: UTV 디브리프는 yt-dlp가 429로 막혀 브라우저 경로(뮤트 · 자동재생 끄기 · 포착 즉시 정지 · 탭 닫기)로 받았다. 사전 회견은 oEmbed가 실패해 채널·제목·게시일을 전사 헤더에 yt-dlp 메타로 적었다.
 
 **출처**: [Coventry City FC — Frank Lampard Pre-Match Press Conference](https://www.youtube.com/watch?v=KlwZKj3fiVo) (12-11) · [Coventry Observer — Defiant Frank Lampard …](https://coventryobserver.co.uk/sport/football-defiant-frank-lampard-insists-coventry-city-will-not-lay-down-and-die-following-humiliating-aston-villa-defeat/) (12-14) · [UTV — ASTON VILLA DEMOLISH COVENTRY CITY ON THEIR BIG DAY OUT](https://www.youtube.com/watch?v=IvbZhiQuIoc) (12-14) · [The Villans — How Aston Villa Smashed Coventry City …](https://www.youtube.com/watch?v=07gbwdSqqtI) (12-14) · [Sports Mole 부상 업데이트](https://www.sportsmole.co.uk/football/aston-villa/injury-news/news/unai-emery-provides-aston-villa-injury-update-after-triple-blow-in-coventry-rout_611162.html) · [Premier League News Now — Goretzka](https://premierleaguenewsnow.com/2026/12/14/leon-goretzka-injury-aston-villa-hamstring/) (12-14) · [fussballnationalmannschaft.net — Goretzka verletzt](https://www.fussballnationalmannschaft.net/leon-goretzka-verletzt-aston-villa-coventry-123355064.html)
+
+## D+2 추적 (2026-12-15)
+
+> **한 줄**: 새 자료 9건(영상 5 · 전술 칼럼 2 · 현장 X 경유 기사 1 · 모국어 기사 1)이 **당일 해설 한 곳을 부분 정정**한다 — 코번트리는 「압박하지 않은 팀」이 아니라 **초반에 전방 박스로 높게 압박한 팀**이었고, 빌라는 그 압박을 **일부러 끌어낸 뒤** 등 뒤로 곧게 뛰었다(FourFourTwo 「false counter」(가짜 역습)). 게임 구현 결론(경기 전용 Counter/Balanced/48 · 시즌 정본 유지 · 추가 관찰)은 **그대로** — Counter의 근거는 오히려 강해졌다.
+
+### 1. 당일 판정 정정 — 코번트리의 비점유 (부분 정정 · obs#1239)
+
+| | 당일(§2 · 상대 전술 칸) | D+2 |
+|---|---|---|
+| 서술 | 「압박 없음에 가까움」 · Aston Villa Review 「not applying a press」(압박하지 않았다) | **초반엔 높게 압박했다** — 5-2-3 형태에서 전방 박스 |
+| 근거 | 블로그 서술 1건 | 코번트리 팬 워치얼롱 「We need to keep pressing high like this. The press is working.」(이렇게 높게 계속 압박해야 한다. 압박이 통하고 있다 · 경기 6분 무렵) · 빌라 팬 워치얼롱 「Coventry have got a little box with their striker and Rodoni … it's a forward box」(코번트리가 스트라이커와 루도니로 작은 전방 박스를 만들었다 · 「Rodoni」는 루도니 오인식) · **실측 PPDA 8.97**(빌라 17.21보다 촘촘 · 0–7′ 9.75 · 30–45′ 8.25) |
+| 해설이 바뀌는 곳 | 「코번트리가 공을 갖고 압박은 안 했다」 | 「코번트리는 미드블록에서 튀어나와 압박했고, 빌라가 그 압박과 높은 라인을 유인했다」 |
+
+- FourFourTwo(Alex Keble · 12-14): 「Villa’s shape strategically pulling Coventry around – and pulling them into a press」(빌라의 형태가 코번트리를 전략적으로 끌고 다니며 압박으로 끌어들였다) · 「a Coventry defence that probably didn’t even realise it was too high」(너무 높다는 것조차 몰랐을 코번트리 수비).
+- 당일 §2 표의 PPDA 칸 메모 「실제 압박은 약했다는 서술」은 **서술 쪽이 틀렸고 숫자 쪽이 맞았다.** 당일 절은 고치지 않는다(불변규칙 2) — 상대 전술 칸(현재 판단)만 정정 문장을 더했다.
+- ⚠️ 두 워치얼롱은 auto-caption · 팬 실시간 관찰(등급 D)이다. 다만 **서로 다른 진영**(빌라 UTV · 코번트리 Joner)이라 독립된 두 관찰이고, 실측 PPDA와 방향이 같다.
+
+### 2. 빌라 공격 경로 — 「가짜 역습」 (obs#1240)
+
+| 자료 | 무엇을 말하나 | 당일 해설과 |
+|---|---|---|
+| **FourFourTwo · Alex Keble(12-14)** | 「Mings is stationary on the ball and Coventry look happy in a safe mid-block.」(밍스가 공을 멈춰 두고 코번트리는 안전한 미드블록에 만족한 듯 보인다) → 앞 4명이 동시에 뛰어 1-0. 맥긴이 내려와 잭슨 뒤로 넣고, 음바예가 잭슨을 돌아 원투로 「2단에서 5단으로」 | §4 1-0(회수 → 10연속 패스 → 맥긴 원터치 스루)과 같은 장면 — **「왜 10번이나 돌렸나」의 답**: 코번트리를 끌어내려고 |
+| **Dan Bardell(Roundtable · Yahoo 12-14 · 저자 서술)** | 코번트리가 평소 4-2-3-1에서 윙백 체제로 바꿔 윙백이 빌라 풀백에 붙으러 나왔고, 센터백이 빠른 공격수와 고립됐으며 중앙을 막지 않아 맥긴이 받을 공간이 생겼다 | §2 「중앙 39%」 · 패스 네트워크 중심 카마라 → 맥긴 → 잭슨에 **이유를 보탠다**(윙백 점프 → 센터백 고립) |
+| Tanswell(같은 기사 인용 · 2차) | 「very dynamic, very direct … when they play with pace and penetration and purpose」(아주 역동적이고 아주 직선적 … 속도·침투·목적을 갖고 뛸 때) | 같은 방향 |
+| **Tanswell 현장 X(Football Insider 12-13 경유 · obs#1241)** | 고메스 투입 직후 「Emery not happy with Gomes rushing a pass forward.」(에메리는 고메스가 전진 패스를 서두른 것에 불만이었다) | 빌라의 빠른 전진은 「아무 때나 빨리」가 아니라 **「끌어낸 뒤 빨리」** — 위 두 칼럼과 맞물린다 |
+
+⇒ **게임 함의(사용자 판단 대기 · 정본 변경 아님)**: 경기 전용 Counter 프리셋을 그대로 두되, 3선(고메스·카마라)은 짧게 머물러 상대를 끌어내는 쪽이 이 경기 의도에 가깝다 — 쟁점 #20 표본 1건. 단일 경기라 정본 근거로 쓰지 않는다.
+
+### 3. 영상 5편 — 필수 채널 전수(경기일 이후 · 이미 전사한 것 제외)
+
+| 영상 | 쪽 | 해설에 주는 것 |
+|---|---|---|
+| UTV 라이브 워치얼롱(12-13 · 2:23 · auto-caption) | 빌라 | ⑴ 빌드업 비대칭 백3 — 「I think it is a back three … Harvard Bell is probably going into central midfield slightly」(백3인 것 같다 … 하우드-벨리스가 살짝 중앙 미드필드로) → §2 「좁은 RB」(볼 터치 평균 위치 (37, 24))와 같은 그림 · 쟁점 #13 ⑵ 고메스 투입 뒤 카마라 「screening role … less engaging」(가리는 역할 … 덜 나간다) → D+1 UTV 디브리프와 **같은 채널의 같은 관찰**(독립 교차검증 아님) ⑶ 하프타임 자평 「Wouldn't say we're controlling it as much as I would like us to」(바라는 만큼 통제한다고 말 못 하겠다) → §0 「지배한 경기는 아니었다」와 일치 |
+| Joner Fat Cat 라이브 워치얼롱(12-13 · 2:10 · auto-caption) | 코번트리 | ⑴ 형태 「we are playing in a 523」(5-2-3이다) — §2 3-4-2-1/5-4-1과 같은 계열 ⑵ 초반 높은 압박(1절) ⑶ 실점 원인: 2-0 「not being able to clear our line」(라인을 걷어내지 못했다) · 3-0 보비 토머스 처리 ⑷ 「I blame Lambs. Five at the back. We can't play that system」(램파드 탓이다. 5백. 우린 그 시스템을 못 한다) — D+1 램파드 「낮은 블록으로 오지 않았다」와 맞서는 상대 팬 시각 |
+| 1874 · 이언 테일러 인터뷰(12-15 · 9:27 · 브라우저 경로) | 빌라 | 「I didn't think we were brilliant, but I think we were just more clinical. … Coventry had chances」(훌륭하진 않았고 더 냉정했을 뿐 … 코번트리도 기회가 있었다) — §0 「냉정한 경기」와 같은 판단. 교차 근거로만 |
+| 코번트리 공식 확장 하이라이트(12-15 · 5:09) | 코번트리 | 6골 경로가 §4와 일치(짧은 코너 → 맥긴 → 만잠비 2-0 · 맥긴 회수 → 알리송 4-0 · 캐시 롱패스 → 부엔디아가 판 에베이크를 이기고 컷백 → 잭슨 6-0) · 분석 없음 |
+| 코번트리 공식 짧은 하이라이트(12-13 · 2:11) | 코번트리 | 분석 없음(주장 없음 행) |
+
+- 채널별 확인 결과(/videos · /streams 둘 다): **UTV** 새 것 = 워치얼롱 1(나머지 12-10 재계약 · 11-28 하프타임은 경기 전) · **The Villans** 새 것 없음(/streams는 CL 랭킹뿐) · **1874** 새 것 = 이언 테일러 1(12-11 「Should Aston Villa Go UNCHANGED」은 경기 전 프리뷰) · **Coventry City FC** 새 것 = 하이라이트 2 · **Joner Fat Cat** 새 것 = 워치얼롱 1 · **Sky Blue Fans TV** 경기 뒤 새 것 없음(12-12 「Willie Carr」 역사 팟캐스트는 경기 전·무관).
+- D+1은 워치얼롱을 「분석 대상 아님」으로 건너뛰었으나, 이번 회차는 과제 규칙(제목으로 거르지 않음)대로 전수 전사했다 — 그 결과 1절의 정정 근거가 워치얼롱에서 나왔다.
+
+### 4. 부상 — 여전히 공식 검사 결과 없음
+
+| 선수 | 12-15 현재 | 출처 |
+|---|---|---|
+| 고레츠카 | 구단 발표 없음. 「at least a month」(최소 한 달)는 전 빌라 스카우트 믹 브라운의 **추정** — 근거로 쓰지 않음 | Football Insider · SportsJOE · RotoWire(12-14~15) |
+| 린델뢰프 · 밍스 | 변동 없음 — 에메리 「Tyrone Mings was tired, more than injured」(밍스는 부상이라기보다 지쳤다 · 검색 요약 경유 · 기사 본문 미열람)가 마지막 발언 | Yardbarker · Sports Mole |
+
+⇒ §9 「다음 경기에서 다시 볼 것 ⑴」은 열린 채로 D+3에 넘긴다. 12-19~20 첼시전 사전 회견이 첫 공식 업데이트일 가능성이 크다.
+
+### 5. 다국어(불변규칙 10) · 0건 기록
+
+| 언어 · 대상 | 검색어 | 결과 |
+|---|---|---|
+| 스페인어 · 부엔디아(아르헨티나) | 「Buendía Aston Villa Coventry goleada 6-0 asistencia」 | **Olé 1건**(Shango 재게재 · 제목·요지만): 캐시의 아주 긴 패스를 받아 등으로 상대를 버티고 박스로 들어가 잭슨에게 — 코번트리 공식 「won his duel with van Ewijk」(판 에베이크와의 경합에서 이겼다)와 같은 장면. 전술 분석은 아님 |
+| 포르투갈어 · 고메스(브라질) | 「João Gomes Aston Villa Coventry Emery bronca passe」 | 브라질 매체 0건 — 영어 Football Insider(2절)만 |
+| 네덜란드어 · 마트센 | 「Ian Maatsen Aston Villa Coventry wedstrijd」 · 「Maatsen Coventry Aston Villa 0-6 Emery Villa basis」 | 네덜란드어 매체 0건(영문 평점만 — WS 8.1 · 태클 5 · 터치 68). 참고: 마트센은 2021-22 코번트리 임대 출신 — 친정 상대 서사 기사도 없음 |
+| 영어 · Tanswell(The Athletic) | 「The Athletic Tanswell Aston Villa Coventry Jackson Emery analysis」 | Athletic 경기 분석 기사 **여전히 없음** — Bardell 기사 속 인용 2문장 · 현장 X 1건(Football Insider 경유)만 |
+| 영어 · 전술 블로그 | 「Aston Villa Coventry 6-0 tactical analysis Emery」 | **FourFourTwo 1건(2절의 핵심 자료)** · Bains Analysis 등 중립 분석 채널 영상은 아직 없음 → D+3 |
+| 폴란드어 · 캐시 | — | 이번 회차도 미검색(57′ 교체 투입 · 6-0 기점 롱패스 1회) → D+3 |
+
+- ⚠️ The Sun 「Lampard played five at the back with a high line」(5백에 높은 라인)은 검색 요약 경유라 1차 미열람 — 1절 정정 근거로 쓰지 않았다.
+
+### 6. 적재
+
+- `match_videos` 신규 5(report 77): eUS-g52c-Ec(UTV · v · 경기반응) · FxAXoyYD_Y8(1874 · v · 경기반응) · Iv1iLEQ23x4(Joner Fat Cat · o · 상대팀) · 4xpu-FtLC6o · iuUZclR2xGM(Coventry City FC · o · 상대팀). 요약 5 + 구현 주장 6행(HELD 3 — 쟁점 #13 · #51 · #2 · 「주장 없음」 3).
+- `observations` 3행: #1239(코번트리 압박 판정 부분 정정) · #1240(가짜 역습 · 칼럼 2편) · #1241(고메스 전진 패스 · 에메리 불만).
+- 상대 전술 칸(비점유)에 D+2 정정 문장 추가 — 당일 판정 행(`match_hypotheses`)은 이 경기에 없어 corrections는 쓰지 않았다.
+- 전사: 4편은 `scripts/yt_transcript.py` · 이언 테일러 인터뷰는 yt-dlp 429로 브라우저 json3 경로(뮤트 · 자동재생 끄기 · 포착 즉시 정지 · 탭 닫기). 6:53 이후 개인 근황 잡담은 전사에서 뺐다(헤더에 명기). 워치얼롱 전사 시각은 60분마다 0으로 돌아간다 — 요약 칸의 시각은 경과 시간으로 다시 적었다.
+- 정본(시즌 역할·팀 설정·opt 처방)과 인게임 코드는 **바꾸지 않았다**. 인스타는 열지 않았다.
+
+**출처**: [FourFourTwo — What is Unai Emery's 'false counter'?](https://www.fourfourtwo.com/competition/what-is-unai-emerys-false-counter-inside-the-unnamed-tactical-trick-aston-villa-might-have-perfected-after-15-years) (12-14) · [Yahoo Sports/Roundtable — Aston Villa's six-goal demolition of Coventry …](https://sports.yahoo.com/soccer/articles/aston-villas-six-goal-demolition-114350192.html) (12-14) · [Football Insider — Unai Emery furious with midfielder …](https://www.footballinsider247.com/aston-villa/unai-emery-furious-with-midfielder-three-things-you-may-have-missed-from-coventry-city-vs-aston-villa) (12-13) · [Football Insider — Goretzka 'worried'](https://www.footballinsider247.com/aston-villa/aston-villa-worried-about-leon-goretzka-as-true-extent-of-injury-revealed-expert) · [SportsJOE — Goretzka tests](https://www.sportsjoe.ie/football/aston-villa-leon-goretzka-hamstring-injury-emery-chelsea-367328) · [Yardbarker — Emery triple injury worry](https://www.yardbarker.com/soccer/articles/emery_on_ruthless_aston_villa_win_and_triple_injury_worry/s1_17903_44706979) · [Olé(Shango) — Buendía asistencia](https://www.shango.media/diario-ole-video-la-asistencia-de-emiliano-buendia-en-la-goleada-6-0-del-aston-villa-al-coventry-city-12144451) · [Coventry City FC 경기 리포트](https://www.ccfc.co.uk/news/2026/december/13/coventry-city-0-6-aston-villa/) · [UTV 워치얼롱](https://www.youtube.com/watch?v=eUS-g52c-Ec) · [Joner Fat Cat 워치얼롱](https://www.youtube.com/watch?v=Iv1iLEQ23x4) · [1874 — Ian Taylor](https://www.youtube.com/watch?v=FxAXoyYD_Y8) (12-15) · [Coventry City FC 확장 하이라이트](https://www.youtube.com/watch?v=4xpu-FtLC6o) (12-15) · [Coventry City FC 하이라이트](https://www.youtube.com/watch?v=iuUZclR2xGM) (12-13)

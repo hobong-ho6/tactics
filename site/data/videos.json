@@ -1,8 +1,93 @@
 {
  "all": [
   {
+   "channel": "1874 : The Aston Villa Channel",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-15] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 638,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "「I didn't think we were brilliant, but I think we were just more clinical. … Coventry had chances, but they just didn't put them away」(훌륭했다고는 생각 안 한다. 더 냉정했을 뿐 … 코번트리도 기회가 있었지만 넣지 못했다)",
+    "「it's guaranteed that he's going to bring subs on every single game. So it's not about just the first 11」(에메리는 매 경기 교체를 쓴다. 선발 11명만의 문제가 아니다) — 알리송 2골과 연결",
+    "「I didn't realise how good his link-up play was」(그의 연계가 이렇게 좋은 줄 몰랐다) — 잭슨",
+    "「I do think we need to um strengthen at center back」(센터백은 보강해야 한다고 본다)"
+   ],
+   "kind": "경기반응",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-15",
+   "published_approx": 0,
+   "report_id": 77,
+   "summary": "1874 라이브 쇼 직전 이언 테일러(전 빌라 미드필더) 짧은 인터뷰. 코번트리전은 「훌륭하진 않았지만 더 냉정했다 · 코번트리도 기회가 있었다」고 평가 — 당일 해설의 「지배가 아니라 냉정」과 같은 그림. 잭슨의 연계와 「스타·피니셔」 교체 운용, 센터백 보강 필요를 언급. 9:27 중 후반부는 개인 근황 잡담.",
+   "team_code": "AVL",
+   "title": "Ian Taylor On How Aston Villa Are Shaping Up & His Excitement For The Future (2026-12-15 게시, 9:27, 브라우저 json3 경로(뮤트·즉시 정지·탭 닫기 · yt-dlp 429) · 6:53 이후 아들 근황 잡담은 전사 생략 · Coventry 0-6 다음 날 인터뷰 · yt-dlp 메타)",
+   "transcript_path": "reports/transcripts/FxAXoyYD_Y8.en.md",
+   "url": "https://www.youtube.com/watch?v=FxAXoyYD_Y8",
+   "video_id": "FxAXoyYD_Y8"
+  },
+  {
+   "channel": "Coventry City FC",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-15] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 637,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "「Coventry have lost all eight games they've conceded first」(코번트리는 먼저 실점한 8경기를 모두 졌다) — 해설 인용 통계",
+    "「It was a short corner which was rolled to John McInn」(짧은 코너를 맥긴에게 굴렸다) — 2-0 세트피스 경로 확인",
+    "「McIn wins it back. Rolls it into the path of Jackson」(맥긴이 되찾아 잭슨 앞으로 굴려줬다) — 역압박 회수 확인(auto-caption 인명 오인식 있음)"
+   ],
+   "kind": "상대팀",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-15",
+   "published_approx": 0,
+   "report_id": 77,
+   "summary": "코번트리 공식 확장 하이라이트(5:09) 중계 해설. 6골 경로를 그대로 서술 — 맥긴 스루패스 → 잭슨 1-0, 짧은 코너 → 맥긴 크로스 → 만잠비 2-0, 클리어링 실패 → 만잠비 컷백 → 잭슨 3-0, 맥긴 회수 → 알리송 4-0·5-0, 캐시 롱패스 → 부엔디아가 판 에베이크를 이기고 컷백 → 잭슨 6-0. 코번트리의 전반 기회(아산테 빗나감·루도니)도 담겼다.",
+   "team_code": "AVL",
+   "title": "Coventry City 0-6 Aston Villa | Premier League Highlights",
+   "transcript_path": "reports/transcripts/4xpu-FtLC6o.en.md",
+   "url": "https://www.youtube.com/watch?v=4xpu-FtLC6o",
+   "video_id": "4xpu-FtLC6o"
+  },
+  {
    "channel": "The Villans",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-14] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 634,
    "impl_claims": [
     {
@@ -84,7 +169,7 @@
   },
   {
    "channel": "UTV | Aston Villa Fan Channel",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-14] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 635,
    "impl_claims": [
     {
@@ -465,6 +550,46 @@
    "video_id": "A2NQklzkeBo"
   },
   {
+   "channel": "Coventry City FC",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-15] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 641,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "골 6개 중계 해설만 — 분석 없음"
+   ],
+   "kind": "상대팀",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-13",
+   "published_approx": 0,
+   "report_id": 77,
+   "summary": "코번트리 공식 짧은 하이라이트(2:11). 골 장면 중계 해설뿐 — 전술 판단 없음. 확장판(4xpu-FtLC6o)이 같은 내용을 더 길게 담는다.",
+   "team_code": "AVL",
+   "title": "Coventry City 0-6 Aston Villa | Premier League Highlights",
+   "transcript_path": "reports/transcripts/iuUZclR2xGM.en.md",
+   "url": "https://www.youtube.com/watch?v=iuUZclR2xGM",
+   "video_id": "iuUZclR2xGM"
+  },
+  {
    "channel": "Joner Fat Cat",
    "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 628,
@@ -508,6 +633,59 @@
    "transcript_path": "reports/transcripts/PcIDrrkBc-g.en.md",
    "url": "https://www.youtube.com/watch?v=PcIDrrkBc-g",
    "video_id": "PcIDrrkBc-g"
+  },
+  {
+   "channel": "Joner Fat Cat",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-15] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 639,
+   "impl_claims": [
+    {
+     "axis": "limit",
+     "field": "opponent_press_shape",
+     "field_kr": "상대 압박 형태",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 2,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
+      "trigger": "2026-12-07 이후 공식전 5경기 (2/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "원문 「We need to keep pressing high like this. The press is working.」(이렇게 높게 계속 압박해야 한다. 압박이 통하고 있다)",
+     "role_id": null,
+     "team_code": null,
+     "value": "Coventry 5-2-3 pressing high early",
+     "value_kr": "코번트리 5-2-3 · 초반 높은 압박",
+     "verdict": "HELD",
+     "verdict_note": "상대 팬 실시간 관찰(등급 D) · 코번트리 PPDA 8.97(WS)과 같은 방향 — 당일 「압박 약함」 서술을 부분 정정(D+2 절) · 백3·고라인 상대 프리셋 후보 표본 1경기"
+    }
+   ],
+   "key_points": [
+    "[17:24] 「we are playing in a 523 … Bobby Thomas right center back」(우리는 5-2-3이다 … 보비 토머스가 오른쪽 센터백) — 당일 3-4-2-1/5-4-1과 같은 계열",
+    "[22:33] 「We need to keep pressing high like this. The press is working.」(이렇게 높게 계속 압박해야 한다. 압박이 통하고 있다) — 코번트리가 초반에 높게 압박했다는 상대 쪽 관찰",
+    "[45:02] 「just us kind of not being able to clear our line」(라인을 걷어내지 못했다) — 2-0 세트피스 세컨드 볼",
+    "[1:42:37] 「I blame Lambs. Five at the back. We can't play that system … he got hoodwinked」(램파드 탓이다. 5백. 우린 그 시스템을 못 한다 … 속았다) — 상대 팬의 형태 선택 비판"
+   ],
+   "kind": "상대팀",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-13",
+   "published_approx": 0,
+   "report_id": 77,
+   "summary": "코번트리 팬 Joner Fat Cat 라이브 워치얼롱(2:10). 코번트리 형태를 5-2-3(다실바 왼쪽 수비 · 보비 토머스 오른쪽 센터백)으로 읽었고, 초반 6분 무렵 「높게 압박하는 게 통한다」고 봤다. 실점 원인은 라인을 걷어내지 못한 것(2-0)·보비 토머스의 처리(3-0)로 짚고, 후반엔 램파드의 5백 선택을 탓했다. 하프타임 xG를 코번트리 0.5 대 빌라 1.15·유효 슈팅 0으로 인용.",
+   "team_code": "AVL",
+   "title": "MIDLANDS CLASH! Coventry vs Aston Villa",
+   "transcript_path": "reports/transcripts/Iv1iLEQ23x4.en.md",
+   "url": "https://www.youtube.com/watch?v=Iv1iLEQ23x4",
+   "video_id": "Iv1iLEQ23x4"
   },
   {
    "channel": "Sky Blue Fans TV",
@@ -765,6 +943,88 @@
   },
   {
    "channel": "UTV | Aston Villa Fan Channel",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-15] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 640,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "build_up_shape",
+     "field_kr": "빌드업 형태",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 13,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
+      "trigger": "2026-12-07 이후 캐시 RB 선발 5경기 (0/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "원문 「I think it is a back three … Harvard Bell is probably going into central midfield slightly」(백3인 것 같다 … 하우드-벨리스가 살짝 중앙 미드필드로 들어간다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "asymmetric back three — RB Harwood-Bellis tucks inside",
+     "value_kr": "비대칭 백3 — 오른쪽 풀백이 안으로 좁힌다",
+     "verdict": "HELD",
+     "verdict_note": "팬 실시간 관찰(등급 D) · WS 볼 터치 평균 위치 하우드-벨리스 (37, 24) 좁은 RB와 같은 방향 · 단일 경기라 정본 근거로 쓰지 않음 — 쟁점 #13 표본"
+    },
+    {
+     "axis": "role",
+     "field": null,
+     "field_kr": null,
+     "focus": "Defend",
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 51,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "카마라 RDM: dm_holding/Defend vs dm_dlp",
+      "trigger": "2026-12-14 이후 카마라 선발 3경기 (0/3)"
+     },
+     "player": "카마라",
+     "player_id": 12,
+     "points_kr": null,
+     "quote": "원문 「Is Kamar doing a bit more of a screening role? Probably. Yeah, I'd say he is. He's less engaging」(카마라가 좀 더 가리는 역할? 아마 그렇다. 덜 나간다)",
+     "role_id": "dm_holding",
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "HELD",
+     "verdict_note": "경기 전용 프리셋 RDM dm_holding/Defend와 같은 방향 · D+1 UTV 디브리프와 같은 채널의 같은 관찰(독립 교차검증 아님) · 단일 경기"
+    }
+   ],
+   "key_points": [
+    "[10:29] 「I think it is a back three … Harvard Bell is probably going into central midfield slightly」(백3인 것 같다 … 하우드-벨리스가 살짝 중앙 미드필드 쪽으로 들어간다) — 오른쪽 풀백이 안으로 좁히는 비대칭 빌드업",
+    "[30:40] 「Coventry have got a little box with their striker and Rodoni … it's a forward box」(코번트리가 스트라이커와 루도니로 작은 박스를 만들었다 — 전방 박스다) — 코번트리 초반 압박 형태(「Rodoni」는 루도니 오인식)",
+    "[1:20:15] 「Wouldn't say we're controlling it as much as I would like us to … got to get a grip of these second balls」(바라는 만큼 통제한다고 말 못 하겠다 … 세컨드 볼을 잡아야 한다) — 하프타임 자평",
+    "[1:27:54] 「Is Kamar doing a bit more of a screening role? Probably … He's less engaging」(카마라가 좀 더 가리는 역할을 하나? 아마도 … 덜 나간다) — 고메스 투입 뒤 피벗 분업",
+    "[1:45:35] 린델뢰프 부상 → 하우드-벨리스 센터백 이동 · 캐시 투입 — 교체 구조 해설"
+   ],
+   "kind": "경기반응",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-13",
+   "published_approx": 0,
+   "report_id": 77,
+   "summary": "UTV 라이브 워치얼롱(경기 중 실시간 해설 · 2:23). 빌드업은 하우드-벨리스가 안으로 좁혀 센터백 셋이 뒤에 남는 비대칭 백3로 보였고, 코번트리는 스트라이커와 루도니 등으로 「작은 전방 박스」를 만들어 압박했다. 고레츠카 교체 뒤 카마라가 고메스 옆에서 덜 전진하는 스크린 역할로 바뀌었다는 관찰. 하프타임 자평은 「두 골 앞서지만 통제하지는 못했다 — 세컨드 볼을 잡아야 한다」. 린델뢰프 부상 뒤 하우드-벨리스를 센터백으로 옮기고 캐시를 넣었다.",
+   "team_code": "AVL",
+   "title": "COVENTRY CITY v ASTON VILLA | LIVE PREMIER LEAGUE WATCHALONG",
+   "transcript_path": "reports/transcripts/eUS-g52c-Ec.en.md",
+   "url": "https://www.youtube.com/watch?v=eUS-g52c-Ec",
+   "video_id": "eUS-g52c-Ec"
+  },
+  {
+   "channel": "UTV | Aston Villa Fan Channel",
    "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 629,
    "impl_claims": [
@@ -810,7 +1070,7 @@
   },
   {
    "channel": "Coventry City FC",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-14] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 636,
    "impl_claims": [
     {
@@ -46008,13 +46268,18 @@
    610
   ],
   "77": [
+   638,
+   637,
    634,
    635,
    633,
    627,
+   641,
    628,
+   639,
    632,
    630,
+   640,
    629,
    636
   ]
