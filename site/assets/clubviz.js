@@ -991,7 +991,7 @@ function evolvedAttrs(p, ctx) {
 export const WOMEN_LEAGUES = new Set([
   "National Women's Soccer League", 'Google Pixel Frauen-Bundesliga', 'Liga F', 'Barclays Women’s Super League',
   'Liga Portugal Feminino', 'Arkema Première Ligue', 'Nederland Vrouwen Liga', 'Ísland Kvennadeild',
-  'Calcio A Femminile', 'Norge Kvinner Liga',
+  'Calcio A Femminile', 'Norge Kvinner Liga', "Scottish Women's League",
 ]);
 export function acceleRate(at, heightCm, league = null){
   const ag = at?.['민첩성'], st = at?.['힘'], ac = at?.['가속'];
