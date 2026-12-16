@@ -1,0 +1,945 @@
+{
+  "_how": "scripts/social_cards.py --report 77 가 이 파일 + DB(역할·구간 지표) + WhoScored JSON(히트맵·패스맵)으로 카드를 만든다. 한국어판(사이트·PC용) — 2026-12-16 D+3 종결 회차.",
+  "brand": "tactics 매치 해설",
+  "ws_json": "reports/match-watch/data/2026-12-13-avl-ws-1983668.json",
+  "names_ko": {
+    "Zion Suzuki": "스즈키",
+    "Taylor Harwood-Bellis": "하우드-벨리스",
+    "Victor Lindelof": "린델뢰프",
+    "Tyrone Mings": "밍스",
+    "Ian Maatsen": "마트센",
+    "Boubacar Kamara": "카마라",
+    "Leon Goretzka": "고레츠카",
+    "Ibrahim Mbaye": "음바예",
+    "John McGinn": "맥긴",
+    "Johan Manzambi": "만잠비",
+    "Nicolas Jackson": "잭슨",
+    "João Gomes": "고메스",
+    "Emiliano Buendia": "부엔디아",
+    "Matty Cash": "캐시",
+    "Pau Torres": "토레스",
+    "Alysson": "알리송",
+    "Carl Rushworth": "러시워스",
+    "Ethan Pinnock": "피녹",
+    "Bobby Thomas": "토머스",
+    "Stephen Mfuni": "음푸니",
+    "Milan van Ewijk": "판 에베이크",
+    "Jay Dasilva": "다실바",
+    "Victor Torp": "토르프",
+    "Gustavo Hamer": "하머",
+    "Tatsuhiro Sakamoto": "사카모토",
+    "Jack Rudoni": "루도니",
+    "Brandon Thomas-Asante": "토머스-아산테",
+    "Sidiki Cherif": "셰리프",
+    "Caleb Yirenkyi": "이레키",
+    "Ephron Mason-Clark": "메이슨-클라크",
+    "Yann Gboho": "그보호",
+    "Victor Lindelöf": "린델뢰프",
+    "Emiliano Buendía": "부엔디아",
+    "Suzuki": "스즈키",
+    "Harwood-Bellis": "하우드-벨리스",
+    "Lindelof": "린델뢰프",
+    "Mings": "밍스",
+    "Maatsen": "마트센",
+    "Kamara": "카마라",
+    "Goretzka": "고레츠카",
+    "Mbaye": "음바예",
+    "McGinn": "맥긴",
+    "Manzambi": "만잠비",
+    "Jackson": "잭슨",
+    "Gomes": "주앙 고메스",
+    "Buendia": "부엔디아",
+    "Cash": "캐시",
+    "Torres": "파우 토레스",
+    "Rushworth": "러시워스",
+    "Pinnock": "피녹",
+    "Thomas": "토머스",
+    "Mfuni": "음푸니",
+    "Ewijk": "판 에베이크",
+    "Dasilva": "다실바",
+    "Torp": "토르프",
+    "Hamer": "하머",
+    "Sakamoto": "사카모토",
+    "Rudoni": "루도니",
+    "Thomas-Asante": "토머스-아산테",
+    "Cherif": "셰리프",
+    "Yirenkyi": "이레키",
+    "Mason-Clark": "메이슨-클라크",
+    "Gboho": "그보호",
+    "Lindelöf": "린델뢰프",
+    "Buendía": "부엔디아"
+  },
+  "chart_events": {
+    "against": [],
+    "for": [
+      13,
+      18,
+      49,
+      78,
+      80,
+      89
+    ]
+  },
+  "chart_title": "빌라는 <span class=\"y\">깊게</span> 앉고도 여섯 골을 넣었다",
+  "shapes": {
+    "villa": [
+      [
+        "스즈키",
+        50,
+        5,
+        50,
+        5,
+        null,
+        "right"
+      ],
+      [
+        "밍스",
+        32,
+        24,
+        38,
+        18
+      ],
+      [
+        "린델뢰프",
+        66,
+        30,
+        62,
+        18
+      ],
+      [
+        "하우드-벨리스",
+        78,
+        36,
+        84,
+        26
+      ],
+      [
+        "마트센",
+        14,
+        40,
+        18,
+        22
+      ],
+      [
+        "카마라",
+        55,
+        44,
+        52,
+        30
+      ],
+      [
+        "고메스",
+        34,
+        44,
+        38,
+        30
+      ],
+      [
+        "음바예",
+        72,
+        58,
+        86,
+        44
+      ],
+      [
+        "맥긴",
+        48,
+        58,
+        50,
+        46
+      ],
+      [
+        "만잠비",
+        36,
+        62,
+        18,
+        38
+      ],
+      [
+        "잭슨",
+        34,
+        68,
+        42,
+        55
+      ]
+    ],
+    "opp": [
+      [
+        "",
+        50,
+        98,
+        50,
+        98
+      ],
+      [
+        "토머스",
+        30,
+        84,
+        30,
+        86
+      ],
+      [
+        "피녹",
+        50,
+        86,
+        50,
+        88
+      ],
+      [
+        "음푸니",
+        70,
+        84,
+        70,
+        86
+      ],
+      [
+        "판 에베이크",
+        8,
+        58,
+        12,
+        78
+      ],
+      [
+        "다실바",
+        92,
+        58,
+        88,
+        78
+      ],
+      [
+        "토르프",
+        40,
+        64,
+        40,
+        66
+      ],
+      [
+        "하머",
+        60,
+        64,
+        58,
+        66
+      ],
+      [
+        "사카모토",
+        22,
+        40,
+        24,
+        56
+      ],
+      [
+        "루도니",
+        70,
+        42,
+        72,
+        56
+      ],
+      [
+        "토머스-아산테",
+        60,
+        30,
+        68,
+        47
+      ]
+    ],
+    "villa_hl": [
+      "만잠비",
+      "맥긴",
+      "하우드-벨리스"
+    ],
+    "opp_hl": [
+      "하머",
+      "토르프",
+      "피녹"
+    ],
+    "opp_back": [
+      "판 에베이크",
+      "토머스",
+      "피녹",
+      "음푸니",
+      "다실바"
+    ]
+  },
+  "morph": {
+    "kicker": "두 개의 형태, 하나의 계획",
+    "a": "빌라 보유 <span class=\"v\">4-2-3-1</span> vs <span class=\"p\">코번트리 5-4-1</span>",
+    "b": "코번트리 보유 <span class=\"p\">3-4-2-1</span> vs <span class=\"v\">빌라 4-4-1-1 블록</span>",
+    "note": "형태 도식(국면 형태 · 실측 평균 위치 아님) · 노란 테두리 = 만잠비가 마트센 옆으로 내려옴 · 하우드-벨리스 안쪽 RB"
+  },
+  "why": {
+    "Zion Suzuki": "선방 0 · 패스 24/44로 롱킥 위주. 시즌 정본은 빌드업 골키퍼지만 이 경기는 공을 내주고 길게 찼다 — 실측 1·2위 격차 0.007이라 무결정.",
+    "Taylor Harwood-Bellis": "터치라인이 아니라 안쪽에 선 RB(볼 터치 평균 위치 좌우 24). 빌드업 때 백3로 좁혀 섰고 공중볼 4/5. 격차 0.006 무결정 — 정본 윙백/Balanced를 바꾸는 근거는 아니다.",
+    "Victor Lindelof": "12:02 인터셉트가 1-0의 출발 · 걷어냄 6. 반대로 26:53 패스 실수(WS Error)가 사카모토 1대1로 — 매체 평점 5~8점으로 가장 크게 갈렸다. 57′ 부상 교체.",
+    "Tyrone Mings": "압박이 약한 순간마다 왼쪽 출발점 — 패스 38/43(팀 최다). 1-0 전 25초 순환에서 공을 세 번 잡았다. 정본과 같은 볼 플레잉 센터백/빌드업.",
+    "Ian Maatsen": "태클 5 · 경합 8/11로 왼쪽 수비 기둥. 앞의 만잠비가 안으로 들어가니 높이 오르기보다 남아 막았다 — 정본 공격형 윙백과 달리 풀백/Balanced(격차 0.020 무결정).",
+    "Boubacar Kamara": "포백 앞을 가렸다(UTV 「screening the back four」(포백 앞을 가렸다)). 인터셉트 2 · 리커버리 6. 정본과 같은 홀딩/Defend.",
+    "Leon Goretzka": "7′ 햄스트링 의심 교체 — 표본 없음. 커널만 홀딩/볼 위닝. 12-16 현재 검사 결과 미발표.",
+    "Ibrahim Mbaye": "볼 터치 평균 위치가 안쪽·낮게(58, 35) — 수비 가담이 많은 와이드 미드필더/Defend(격차 0.121). 정본 윙어/Attack과 다르지만 단일 경기라 감시 표본으로만.",
+    "John McGinn": "키패스 5 · 리커버리 8. 12:24 원터치 스루패스(1-0) · 77:29 역압박 회수(4-0). 잭슨 뒤 10번으로 공수 연결 — 플레이메이커/Balanced(정본 Roaming · 격차 0.033).",
+    "Johan Manzambi": "1골 1도움 · 평점 8.7. 공격 땐 안쪽(인사이드 포워드), 수비 땐 마트센 앞까지 내려와 왼쪽 두 겹. 48′엔 오른쪽까지 넘어와 컷백 — 정본과 같은 인사이드 포워드/Balanced.",
+    "Nicolas Jackson": "3골 · xG 2.24 · 경합 3/13 — 연계가 아니라 박스 마무리. 왼쪽 채널(볼 터치 평균 위치 좌우 66)에서 뛰었다. 포처/Versatile(정본 어드밴스드 포워드 · 격차 0.046 무결정).",
+    "João Gomes": "7′ 긴급 투입 · 태클 4. 18′ 헤더가 2-0의 고리. 다만 전진 패스를 서둘러 에메리가 불만(Tanswell 현장 X 경유) — 이 경기 의도는 「끌어낸 뒤 빨리」.",
+    "Emiliano Buendia": "56′ 만잠비 대신 LM — 만잠비보다 바깥(좌우 73)에 서서 폭을 냈다. 88′ 잭슨 세 번째 골 도움. 와이드 미드필더/Support.",
+    "Matty Cash": "57′ 린델뢰프 부상 → RB(하우드-벨리스는 RCB로). 패스 11/11 · 88′ 골의 롱패스 출발. 폴스백/Defend.",
+    "Pau Torres": "75′ 지친 밍스 대신 LCB — 리드 관리. 볼 플레잉 센터백/Aggressive.",
+    "Alysson": "75′ 투입 2분 만에 1골, 4분 만에 2골(xG 0.49). 두 번째는 자기 압박이 피녹 실수를 끌어냈다 — 인사이드 포워드/Attack(격차 0.25)."
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "kicker": "경기 해설 · 프리미어리그 15라운드",
+      "title": "공 <span class=\"y\">46%</span>로<br>여섯 골",
+      "sub": "코번트리에게 공을 주고 — <span class=\"v\">실수마다 찔렀다</span>",
+      "tiles": [
+        {
+          "l": "최종",
+          "n": "<span class=\"p\">0</span> – <span class=\"v\">6</span>",
+          "d": "잭슨 3 · 알리송 2 · 만잠비"
+        },
+        {
+          "l": "빅찬스",
+          "n": "<span class=\"v\">6</span> : <span class=\"p\">0</span>",
+          "d": "빌라 6개 중 5개 득점"
+        }
+      ],
+      "next": "계획 → 가장 위험했던 장면 → 히트맵·패스맵 → 흐름 → 득점 → 램파드 팩트체크 → FC27 설정"
+    },
+    {
+      "type": "facts",
+      "kicker": "한눈에",
+      "title": "공은 코번트리가,<br>골은 빌라가",
+      "tiles": [
+        {
+          "l": "점유",
+          "n": "<span class=\"v\">46</span> : <span class=\"p\">54</span>"
+        },
+        {
+          "l": "xG",
+          "n": "<span class=\"v\">3.30</span> : <span class=\"p\">0.87</span>",
+          "d": "코번트리 유효 슈팅 <b class=\"r\">0</b>"
+        }
+      ],
+      "items": [
+        {
+          "min": "13′",
+          "cls": "g",
+          "t": "25초 순환, 스루패스 한 번",
+          "s": "린델뢰프 인터셉트 → 10연속 패스 → 맥긴 원터치 → 잭슨"
+        },
+        {
+          "min": "전체",
+          "cls": "v",
+          "t": "깊은 블록",
+          "s": "수비 액션 평균 높이 33.6(PSG전 42.3) · PPDA 17.2"
+        },
+        {
+          "min": "78–80′",
+          "cls": "g",
+          "t": "알리송 5분 2골",
+          "s": "맥긴 역압박 · 알리송 자신의 압박이 피녹 실수를 끌어냄"
+        }
+      ]
+    },
+    {
+      "type": "shape",
+      "kicker": "1 · 두 감독의 계획",
+      "title": "에메리는 <span class=\"v\">내주고</span>,<br>램파드는 <span class=\"p\">맞붙었다</span>",
+      "t": 0,
+      "cards": [
+        {
+          "who": "빌라",
+          "cls": "v",
+          "head": "4-2-3-1 · 공을 내주고 회수 → 전진",
+          "body": "PSG전 선발에서 한 자리(토레스 → 밍스)만 바꿨다"
+        },
+        {
+          "who": "코번트리",
+          "cls": "p",
+          "head": "3-4-2-1 · 점유 54%",
+          "body": "램파드 「낮은 블록으로 오지 않았다」 — 일부러 맞붙는 쪽을 골랐다"
+        },
+        {
+          "who": "결과",
+          "cls": "y",
+          "head": "윙백이 튀어나간 뒤",
+          "body": "센터백이 고립되고 중앙이 비었다 — 맥긴이 받을 공간(Bardell 서술)"
+        }
+      ],
+      "note": "형태 도식(국면 형태 · 실측 평균 위치 아님)"
+    },
+    {
+      "type": "events",
+      "kicker": "2 · 실점 0 — 가장 위험했던 장면 27′",
+      "title": "린델뢰프의 <span class=\"r\">한 번의 패스</span>,<br>사카모토 1대1",
+      "arrows": [
+        {
+          "pts": [
+            [
+              56.6,
+              14.5
+            ],
+            [
+              37.9,
+              17.2
+            ]
+          ],
+          "color": "#ff6b6b",
+          "tag": "26:53",
+          "tagAt": [
+            62,
+            22
+          ],
+          "dash": true
+        },
+        {
+          "pts": [
+            [
+              34.3,
+              15.7
+            ],
+            [
+              35.4,
+              18.1
+            ],
+            [
+              48,
+              1
+            ]
+          ],
+          "color": "#ffb36b",
+          "tag": "26:56",
+          "tagAt": [
+            22,
+            26
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "pill": "26:53",
+          "color": "#ff6b6b",
+          "head": "린델뢰프 패스 실수(WS Error)",
+          "body": "자기 박스 앞에서 공을 내줬다 — GiveMeSport 「blind pass」(안 보고 준 패스)"
+        },
+        {
+          "pill": "26:55",
+          "color": "#ffb36b",
+          "head": "사카모토가 줍고 바로 슈팅",
+          "body": "2초 만에 1대1 — 크로스바 위로"
+        },
+        {
+          "pill": "실점 0",
+          "color": "#5fd38a",
+          "head": "빅찬스 0 · 최고 xG 0.13",
+          "body": "빌라 실수 → 슈팅 3건. 무실점은 코번트리 마무리 부족에도 빚졌다"
+        }
+      ],
+      "note": "장면 도식 · 빌라 골문이 아래",
+      "src": "데이터 WhoScored(Opta) 이벤트 · SofaScore"
+    },
+    {
+      "type": "quote",
+      "person": "emery",
+      "kicker": "인터뷰 · 「냉정했다」",
+      "when": "경기 후 회견",
+      "auto_caption": false,
+      "quotes": [
+        {
+          "ko": "공격 3분의 1에서 냉정하게 마무리하려 했다.",
+          "orig": "「They were trying to be ruthless in the attacking third.」"
+        },
+        {
+          "ko": "2-0이었지만 그들이 득점에 가까웠다. 후반엔 다시 시작해 밀어붙여야 했다.",
+          "orig": "「At 2-0 … they were close to scoring. So in the second half we needed to start again and push」"
+        }
+      ],
+      "ctx": "빅찬스 6개 중 5개 득점 — 그리고 후반 시작 3분 만에 <b>48′ 3-0</b>. 「다시 시작」의 답이 바로 나왔다.",
+      "src": "에메리 경기 후 회견 · 빌라 공식 · BBC"
+    },
+    {
+      "type": "heat_auto",
+      "team": "v",
+      "kicker": "3 · 빌라 히트맵 — 어디서 공을 만졌나",
+      "title": "자기 진영에서 <span class=\"y\">받고</span>,<br>왼쪽 채널로 나갔다",
+      "notes": [
+        {
+          "head": "가장 진한 칸이 자기 진영",
+          "body": "깊은 블록(수비 액션 평균 높이 33.6)의 흔적 — 공을 되찾는 곳이 낮았다."
+        },
+        {
+          "head": "상대 박스 앞은 왼쪽",
+          "body": "잭슨(볼 터치 평균 좌우 66)·만잠비가 왼쪽 채널에서 박스로 — 잭슨 3골 모두 이 길."
+        }
+      ]
+    },
+    {
+      "type": "pass_auto",
+      "team": "v",
+      "kicker": "4 · 빌라 패스맵 — 누가 누구에게",
+      "title": "카마라 → 맥긴 → 잭슨,<br><span class=\"y\">중앙 한 줄</span>",
+      "min_events": 8,
+      "min_pass": 3,
+      "notes": [
+        {
+          "head": "밍스가 출발점",
+          "body": "패스 38/43(팀 최다) — 코번트리가 공을 갖고 있지 않을 때 왼쪽 센터백에서 시작했다."
+        },
+        {
+          "head": "맥긴이 연결 고리",
+          "body": "UTV 디브리프: 공격 경로 중앙 39% — 패스 네트워크 중심 축은 카마라 → 맥긴 → 잭슨."
+        }
+      ]
+    },
+    {
+      "type": "heat_auto",
+      "team": "o",
+      "kicker": "5 · 코번트리 히트맵",
+      "title": "공은 많이 만졌지만<br><span class=\"r\">박스 앞에서</span> 멈췄다",
+      "notes": [
+        {
+          "head": "점유 54% · 파이널 서드 진입 52회",
+          "body": "그러나 유효 슈팅 0 · 최고 xG 0.13(63′ 토르프)."
+        },
+        {
+          "head": "윙백이 폭을 냈다",
+          "body": "판 에베이크 볼 손실 25 — 오른쪽 폭은 냈지만 공을 가장 많이 잃었다."
+        }
+      ]
+    },
+    {
+      "type": "pass_auto",
+      "team": "o",
+      "kicker": "6 · 코번트리 패스맵",
+      "title": "하머 중심으로 돌렸지만<br><span class=\"r\">앞으로는</span> 못 나갔다",
+      "min_events": 8,
+      "min_pass": 3,
+      "notes": [
+        {
+          "head": "하머 패스 46/54",
+          "body": "점유의 중심. 그러나 키패스 0 · 볼 손실 14 — 맥긴(리커버리 8)에게 막혔다."
+        },
+        {
+          "head": "센터백 셋이 많이 주고받았다",
+          "body": "3백 순환은 안전했지만 빌라 블록 안으로 들어가는 선은 가늘었다."
+        }
+      ]
+    },
+    {
+      "type": "shape",
+      "kicker": "7 · 비보유 형태",
+      "title": "<span class=\"v\">4-4-1-1</span> 블록 —<br>만잠비가 내려온다",
+      "t": 1,
+      "cards": [
+        {
+          "who": "빌라",
+          "cls": "v",
+          "head": "맥긴이 잭슨 뒤",
+          "body": "만잠비가 마트센 옆까지 내려와 왼쪽 두 겹(수비 액션 평균 (33, 74))"
+        },
+        {
+          "who": "코번트리",
+          "cls": "p",
+          "head": "초반엔 높게 눌렀다",
+          "body": "PPDA 8.97 · 팬 「The press is working.」(압박이 통하고 있다) — D+2 정정"
+        },
+        {
+          "who": "결과",
+          "cls": "y",
+          "head": "유효 슈팅 0",
+          "body": "빌라는 그 압박을 끌어낸 뒤 등 뒤로 — 「false counter」(가짜 역습 · FourFourTwo)"
+        }
+      ],
+      "note": "형태 도식(국면 형태 · 실측 평균 위치 아님)"
+    },
+    {
+      "type": "chart",
+      "kicker": "8 · 경기 흐름",
+      "title": "빌라는 <span class=\"y\">깊게</span> 앉고도 여섯 골을 넣었다",
+      "tiles": [
+        {
+          "l": "63–69′ 모멘텀",
+          "n": "<span class=\"p\">−26</span>",
+          "d": "빌라가 가장 눌린 구간 — 실점 없음"
+        },
+        {
+          "l": "75–78′ 빌라 높이",
+          "n": "<span class=\"v\">55.5</span>",
+          "d": "알리송·토레스 투입 직후 앞에서 막았다"
+        }
+      ],
+      "src": "데이터 WhoScored(Opta) 이벤트 · SofaScore 모멘텀 · 5분 미만 구간은 생략"
+    },
+    {
+      "type": "timeline_auto",
+      "kicker": "9 · 스코어 흐름",
+      "title": "<span class=\"y\">13′</span>부터 끝까지 앞섰다"
+    },
+    {
+      "type": "events",
+      "kicker": "10 · 득점 13′",
+      "title": "먼저 <span class=\"y\">기다리고</span>,<br>원터치 한 번",
+      "arrows": [
+        {
+          "pts": [
+            [
+              38.9,
+              24.8
+            ],
+            [
+              33.4,
+              26.3
+            ],
+            [
+              56.0,
+              33.0
+            ],
+            [
+              62.7,
+              35.8
+            ],
+            [
+              55.8,
+              26.1
+            ],
+            [
+              30.6,
+              31.8
+            ],
+            [
+              35.4,
+              40.7
+            ],
+            [
+              27.0,
+              32.0
+            ]
+          ],
+          "color": "#95bfe5",
+          "dash": true,
+          "tag": "12:02",
+          "tagAt": [
+            46,
+            18
+          ]
+        },
+        {
+          "pts": [
+            [
+              27.0,
+              32.0
+            ],
+            [
+              52.4,
+              52.8
+            ],
+            [
+              40.1,
+              81.9
+            ],
+            [
+              46.0,
+              99.0
+            ]
+          ],
+          "color": "#5fd38a",
+          "tag": "12:27",
+          "tagAt": [
+            60,
+            70
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "pill": "12:02",
+          "color": "#95bfe5",
+          "head": "린델뢰프가 자기 진영에서 끊었다",
+          "body": "밍스가 25초 동안 세 번 공을 잡으며 코번트리를 끌어냈다"
+        },
+        {
+          "pill": "12:24",
+          "color": "#ffd166",
+          "head": "맥긴 원터치 스루패스",
+          "body": "램파드 「world-class goal」(월드클래스 골)"
+        },
+        {
+          "pill": "12:27",
+          "color": "#5fd38a",
+          "head": "잭슨 가까운 포스트",
+          "body": "xG 0.34 · 세 골 중 첫 골"
+        }
+      ],
+      "note": "장면 도식 · 코번트리 골문이 위",
+      "src": "데이터 WhoScored(Opta) 이벤트 · SofaScore xG"
+    },
+    {
+      "type": "events",
+      "kicker": "11 · 득점 78′ · 80′",
+      "title": "압박에서 나온<br><span class=\"y\">두 골</span>",
+      "arrows": [
+        {
+          "pts": [
+            [
+              82.3,
+              55.7
+            ],
+            [
+              57.6,
+              82.5
+            ],
+            [
+              64.4,
+              88.0
+            ],
+            [
+              59.1,
+              90.8
+            ],
+            [
+              52.0,
+              99.0
+            ]
+          ],
+          "color": "#5fd38a",
+          "tag": "78′",
+          "tagAt": [
+            80,
+            50
+          ]
+        },
+        {
+          "pts": [
+            [
+              71.7,
+              57.9
+            ],
+            [
+              69.7,
+              63.6
+            ],
+            [
+              63.8,
+              90.0
+            ],
+            [
+              50.0,
+              99.0
+            ]
+          ],
+          "color": "#ffd166",
+          "tag": "80′",
+          "tagAt": [
+            76,
+            62
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "pill": "77:29",
+          "color": "#95bfe5",
+          "head": "맥긴이 잃은 자리에서 되찾았다",
+          "body": "블록 → 회수 → 잭슨 슈팅 선방 → 알리송 리바운드"
+        },
+        {
+          "pill": "79:44",
+          "color": "#ffd166",
+          "head": "알리송이 피녹 패스를 막았다",
+          "body": "2초 뒤 피녹 실수(Opta Error) → 1대1 골"
+        },
+        {
+          "pill": "75′",
+          "color": "#5fd38a",
+          "head": "투입 5분",
+          "body": "음바예 대신 들어와 xG 0.49로 2골"
+        }
+      ],
+      "note": "장면 도식 · 코번트리 골문이 위",
+      "src": "데이터 WhoScored(Opta) 이벤트 · SofaScore xG"
+    },
+    {
+      "type": "quote",
+      "person": "lampard",
+      "kicker": "인터뷰 · 상대 감독의 눈",
+      "when": "경기 후 회견(12-13)",
+      "auto_caption": false,
+      "quotes": [
+        {
+          "ko": "우리는 주저앉아 낮은 블록으로 프리미어리그를 버티러 온 팀이 아니다.",
+          "orig": "「we are not a team that's going to lay down and die and come here in a low block to the Premier League」"
+        },
+        {
+          "ko": "마지막 20분은 무너졌다.",
+          "orig": "「The last 20 minutes we went under.」"
+        }
+      ],
+      "ctx": "맞붙는 선택은 의도였다. 그러나 윙백이 튀어나간 뒤 <b>센터백이 고립</b>됐고, 3-0 뒤 라인 간격이 벌어져 <b>77′ 이후 3실점</b>.",
+      "src": "램파드 경기 후 회견 · Coventry Observer(12-14) · BBC"
+    },
+    {
+      "type": "rows",
+      "match_special": true,
+      "special_why": "램파드의 경기 후 진단(「3-0까지는 대등했다」·「전략이 아니라 개인 실수」)이 숫자와 어긋난다 — 상대 감독의 말을 이벤트 시각·지표로 채점하는 카드는 이 경기에만 필요하다.",
+      "kicker": "이 경기만의 이야기 · 램파드 팩트체크",
+      "title": "「3-0까지 <span class=\"p\">70분</span>은 대등했다」?",
+      "rows": [
+        {
+          "k": "「3-0까지 70분 남짓」",
+          "v": "실제 3-0은 <span class=\"r\">48′</span>",
+          "tag": "틀림",
+          "tagc": "#ff6b6b",
+          "why": "「Until 3-0 in the game, which was 70 minutes or so」(3-0까지, 70분 남짓) — 3-0은 후반 3분 잭슨. 70분대는 4-0(77′)이다."
+        },
+        {
+          "k": "「중앙에서는 괜찮았다」",
+          "v": "중앙 공격 경로 <span class=\"v\">39%</span>",
+          "tag": "부분",
+          "tagc": "#ffb36b",
+          "why": "「in the general aspects in the middle of the pitch we were OK」(전체적으로 중앙은 괜찮았다) — 점유 54%는 맞지만, 빌라 공격의 최다 경로가 바로 중앙(UTV)."
+        },
+        {
+          "k": "「전략이 아니라 개인 실수」",
+          "v": "회수 뒤 30초 안 골 <span class=\"v\">4</span>",
+          "tag": "부분",
+          "tagc": "#ffb36b",
+          "why": "「more individual mistakes as opposed to a strategy thing」(전략보다 개인 실수) — 피녹 Error는 사실. 하지만 높이 맞붙은 선택이 실수를 곧바로 골로 만든 조건이었다."
+        },
+        {
+          "k": "「첫 골은 월드클래스」",
+          "v": "25초 · 10연속 패스",
+          "tag": "맞음",
+          "tagc": "#5fd38a",
+          "why": "「Their first goal is a world-class goal.」(첫 골은 월드클래스 골이었다) — 회수부터 골까지 25초, 마지막은 맥긴 원터치."
+        }
+      ],
+      "src": "램파드 BBC 인터뷰 · Coventry Observer · WhoScored(Opta) · UTV"
+    },
+    {
+      "type": "list",
+      "match_special": true,
+      "special_why": "D+3에서 매체 기자 평점 5곳을 모았다 — 팰리스전과 달리 기자와 SofaScore가 거의 일치했고, 매체끼리 가장 크게 갈린 선수(린델뢰프)가 27′ 장면 하나로 설명된다.",
+      "kicker": "이 경기만의 이야기 · 기자 평점 5곳",
+      "title": "기자와 SofaScore가 <span class=\"y\">거의 같았다</span> —<br>린델뢰프만 빼고",
+      "items": [
+        {
+          "min": "9.5",
+          "cls": "g",
+          "t": "잭슨 — 5곳 평균 1위",
+          "s": "SofaScore 8.4보다 +1.1 · 「Three goals from three shots on target」(유효슈팅 세 개로 세 골 · Dave.sport)"
+        },
+        {
+          "min": "5~8",
+          "cls": "r",
+          "t": "린델뢰프 — 매체끼리 3점 차",
+          "s": "The False9 5 「Booked, then off injured, lowest rated」(경고 뒤 부상 교체, 최저 평점) ↔ AV News & Views 8. 갈린 이유 = 26:53 패스 실수(WS Error)"
+        },
+        {
+          "min": "8.0",
+          "cls": "g",
+          "t": "맥긴 — 7~9점",
+          "s": "「The pass that broke Coventry」(코번트리를 무너뜨린 패스 · The False9)"
+        },
+        {
+          "min": "±0.7",
+          "cls": "v",
+          "t": "나머지 12명은 차이 0.7 이내",
+          "s": "고레츠카(7분) 제외 · 팰리스전(만잠비 −1.8 · 캐시 −1.7)과 정반대 — 대승에선 책임 소재 논쟁이 없다"
+        }
+      ],
+      "note": "10점 만점 · 5곳 단순 평균 · AV News & Views는 팬 블로그 성격",
+      "src": "평점 4th Official · Dave.sport · MOMS · False9 · AVNV"
+    },
+    {
+      "type": "rows",
+      "kicker": "12 · FC27 팀 설정 — 무엇을 왜",
+      "title": "판정 <span class=\"y\">추가 관찰</span> · 정본은 그대로",
+      "rows": [
+        {
+          "k": "포메이션",
+          "v": "4-2-3-1 Wide",
+          "tag": "정본과 같음",
+          "tagc": "#5fd38a",
+          "why": "보유 4-2-3-1 · 비보유 4-4-1-1 — 맥긴이 잭슨 뒤."
+        },
+        {
+          "k": "빌드업",
+          "v": "Counter <span class=\"m\" style=\"font-size:24px\">(이 경기 전용 · 정본 Balanced)</span>",
+          "tag": "경기 전용",
+          "tagc": "#95bfe5",
+          "why": "점유 46% · 패스 379 · 골 4개가 회수 뒤 30초 안. 규칙 산출(점유·패스·롱볼·PPDA)도 Counter — 규칙과 같다."
+        },
+        {
+          "k": "수비 접근",
+          "v": "Balanced",
+          "why": "PPDA 17 — 높은 압박은 아니었다. 다만 맥긴·알리송은 잃은 직후 바로 눌렀다."
+        },
+        {
+          "k": "라인 높이",
+          "v": "48 <span class=\"m\" style=\"font-size:24px\">(정본 52)</span>",
+          "tag": "등급 D",
+          "tagc": "#ffb36b",
+          "why": "수비 액션 평균 높이 33.6 — PSG전보다 9 낮다. 슬라이더가 수비 액션 높이를 그대로 만든다는 대응은 판단값(등급 D) — EA는 「수비 라인 위치」로만 설명한다."
+        }
+      ],
+      "src": "근거 등급: A = EA 1차 · D = 통설/우리 대응 · 시즌 정본(slot·팀 설정)은 바꾸지 않았다"
+    },
+    {
+      "type": "roles_auto"
+    },
+    {
+      "type": "rows",
+      "kicker": "FC27 · 리드 중 프리셋 (시험 후보)",
+      "title": "앞서면 <span class=\"y\">더 내리고</span>,<br>잃은 직후만 누른다",
+      "rows": [
+        {
+          "k": "3선",
+          "v": "홀딩/Defend 둘 <span class=\"m\" style=\"font-size:24px\">(고메스 Roaming → 시험)</span>",
+          "why": "카마라가 포백 앞을 가렸다. 고메스의 서두른 전진 패스에 에메리 불만 — 「끌어낸 뒤 빨리」가 이 경기 의도."
+        },
+        {
+          "k": "RM 교체",
+          "v": "인사이드 포워드/Attack",
+          "why": "알리송 75′ 투입 → 5분 2골. 지친 상대 측면에 압박하는 윙어."
+        },
+        {
+          "k": "LM 교체",
+          "v": "와이드 미드필더/Support",
+          "why": "부엔디아가 만잠비보다 바깥(좌우 73) — 88′ 도움."
+        },
+        {
+          "k": "라인 높이",
+          "v": "48 유지",
+          "tag": "주의",
+          "tagc": "#ff6b6b",
+          "why": "63~69′ 모멘텀 −26 구간에도 실점 없음 — 눌릴 때 라인을 올리지 않는다."
+        }
+      ],
+      "src": "단일 경기 시험 후보 · 정본 변경 아님(쟁점 #20 표본 1)"
+    },
+    {
+      "type": "list",
+      "kicker": "다음 경기 · 첼시 원정 (12-21)",
+      "title": "이 세 가지를<br>다시 본다",
+      "items": [
+        {
+          "min": "01",
+          "t": "압박하는 상대에도 깊은 블록 + Counter가 통하나",
+          "s": "Tanswell 「열어젖히는 팀은 찌른다」 — 첼시는 코번트리보다 더 세게 누른다"
+        },
+        {
+          "min": "02",
+          "t": "고레츠카·린델뢰프 공백",
+          "s": "12-16 현재 검사 결과 미발표 — 피벗·RCB 인선(하우드-벨리스 RCB?)"
+        },
+        {
+          "min": "03",
+          "t": "잭슨 왼쪽 채널 고정",
+          "s": "포처처럼 박스 안에 머무나, 연계로 내려오나"
+        }
+      ],
+      "note": "<b style=\"color:#f3f1ea\">한계</b> · 대승 한 경기는 구조 증거가 아니다 — 빌라 실수 → 슈팅 3건, 무실점은 상대 마무리 부족에도 빚졌다."
+    }
+  ],
+  "caption": "공 46%로 여섯 골. 코번트리 0-6 아스톤 빌라 해설 ⚽\n\n빌라는 공을 내주고 깊게 앉았다(수비 액션 평균 높이 33.6 · PPDA 17). 코번트리는 초반 높게 눌렀지만, 빌라는 그 압박을 끌어낸 뒤 등 뒤로 곧게 찔렀다 — FourFourTwo의 표현으로 「가짜 역습」.\n\n골 6개 중 4개가 공을 되찾은 지 30초 안. 빅찬스 6개 중 5개 득점 · 코번트리 유효 슈팅 0.\n\n⚠️ 단, 지배한 경기는 아니었다 — 27′ 린델뢰프 패스 실수 → 사카모토 1대1처럼 빌라 실수에서 나온 슈팅이 3번.\n\nFC27에서는? 시즌 정본은 그대로, 이 경기 전용은 Counter / Balanced / 라인 48 — 선수별 역할과 이유는 뒤쪽 카드에서 👉\n\n데이터: WhoScored(Opta) · FotMob · SofaScore · 매체 평점 5곳\n\n#아스톤빌라 #AstonVilla #코번트리 #프리미어리그 #EPL #에메리 #전술분석 #축구전술 #FC27 #FC27전술",
+  "opp_ko": "코번트리"
+}

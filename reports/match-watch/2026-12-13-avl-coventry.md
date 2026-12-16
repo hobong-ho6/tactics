@@ -312,3 +312,101 @@
 - 정본(시즌 역할·팀 설정·opt 처방)과 인게임 코드는 **바꾸지 않았다**. 인스타는 열지 않았다.
 
 **출처**: [FourFourTwo — What is Unai Emery's 'false counter'?](https://www.fourfourtwo.com/competition/what-is-unai-emerys-false-counter-inside-the-unnamed-tactical-trick-aston-villa-might-have-perfected-after-15-years) (12-14) · [Yahoo Sports/Roundtable — Aston Villa's six-goal demolition of Coventry …](https://sports.yahoo.com/soccer/articles/aston-villas-six-goal-demolition-114350192.html) (12-14) · [Football Insider — Unai Emery furious with midfielder …](https://www.footballinsider247.com/aston-villa/unai-emery-furious-with-midfielder-three-things-you-may-have-missed-from-coventry-city-vs-aston-villa) (12-13) · [Football Insider — Goretzka 'worried'](https://www.footballinsider247.com/aston-villa/aston-villa-worried-about-leon-goretzka-as-true-extent-of-injury-revealed-expert) · [SportsJOE — Goretzka tests](https://www.sportsjoe.ie/football/aston-villa-leon-goretzka-hamstring-injury-emery-chelsea-367328) · [Yardbarker — Emery triple injury worry](https://www.yardbarker.com/soccer/articles/emery_on_ruthless_aston_villa_win_and_triple_injury_worry/s1_17903_44706979) · [Olé(Shango) — Buendía asistencia](https://www.shango.media/diario-ole-video-la-asistencia-de-emiliano-buendia-en-la-goleada-6-0-del-aston-villa-al-coventry-city-12144451) · [Coventry City FC 경기 리포트](https://www.ccfc.co.uk/news/2026/december/13/coventry-city-0-6-aston-villa/) · [UTV 워치얼롱](https://www.youtube.com/watch?v=eUS-g52c-Ec) · [Joner Fat Cat 워치얼롱](https://www.youtube.com/watch?v=Iv1iLEQ23x4) · [1874 — Ian Taylor](https://www.youtube.com/watch?v=FxAXoyYD_Y8) (12-15) · [Coventry City FC 확장 하이라이트](https://www.youtube.com/watch?v=4xpu-FtLC6o) (12-15) · [Coventry City FC 하이라이트](https://www.youtube.com/watch?v=iuUZclR2xGM) (12-13)
+
+## D+3 추적 · 종결 (2026-12-16)
+
+> **한 줄**: 새 자료 8건(기자 평점 5곳 · 램파드 BBC 발언 재인용 1 · 린델뢰프 실수 기사 1 · 영상 1)은 **해설을 뒤집지 않고 두 곳을 메운다** — ⑴ 당일 §5 「27′ 빌라 패스 실수」의 주인이 **린델뢰프**로 확정됐다(WS Error 26:53) ⑵ 램파드의 「3-0까지 70분은 대등했다」는 **시각이 틀렸다**(3-0은 48′). 게임 구현 결론(경기 전용 Counter/Balanced/48 · 시즌 정본 유지 · **추가 관찰**)은 **그대로**. 리포트를 **종결(complete)** 한다.
+
+### 1. 기자 평점 5곳 — 기자와 SofaScore가 거의 같았다 (obs#1244)
+
+| 선수(분) | 4th Official | Dave.sport | My Old Man Said | The False9 | AV News & Views | 기자 평균 | SofaScore | 차이 |
+|---|---|---|---|---|---|---|---|---|
+| 잭슨(90) | 9.5 | 10 | 9 | 9 | 10 | **9.5** | 8.4 | **+1.1** |
+| 만잠비(56) | 8.5 | 9 | 8 | 8 | 9 | 8.5 | 8.7 | −0.2 |
+| 알리송(15) | 8 | 9 | 7.5 | 8 | 9 | 8.3 | 8.8 | −0.5 |
+| 맥긴(90) | 9 | 8 | 8 | 8 | 7 | 8.0 | 7.8 | +0.2 |
+| 마트센(90) | 8 | 8 | 7.5 | 7 | 6.5 | 7.4 | 8.1 | −0.7 |
+| 하우드-벨리스(90) | 8 | 7 | 7 | 7 | 8 | 7.4 | 7.7 | −0.3 |
+| 부엔디아(34) | 7 | 8 | 6 | 7 | 7.5 | 7.1 | 7.5 | −0.4 |
+| 카마라(90) | 7.5 | 7 | 7 | 6 | 7 | 6.9 | 7.1 | −0.2 |
+| 고메스(83) | 7 | 7 | 7 | 7 | 6.5 | 6.9 | 6.6 | +0.3 |
+| 밍스(75) | 7 | 7 | 7 | 6 | 7 | 6.8 | 7.2 | −0.4 |
+| 스즈키(90) | 7 | 7 | 6 | 6 | 7.5 | 6.7 | 6.3 | +0.4 |
+| **린델뢰프(57)** | 7 | 6 | 7 | **5** | **8** | 6.6 | 6.7 | −0.1 |
+| 음바예(75) | 6.5 | 6 | 6 | 6 | 8 | 6.5 | 6.5 | 0.0 |
+| 캐시(33) | 6.5 | 7 | 6 | 6 | 7 | 6.5 | 7.2 | −0.7 |
+| 토레스(15) | 6.5 | 6 | 6 | 미평가 | 7 | 6.4 | 6.6 | −0.2 |
+| 고레츠카(7) | 6 | 미평가 | N/A | 미평가 | N/A | — | — | — |
+
+- **팰리스전과 정반대**: 팰리스전은 기자가 실점 책임을 깎아 만잠비 −1.8 · 캐시 −1.7이 나왔다. 이번엔 잭슨(+1.1)만 크고 나머지 12명은 ±0.7 이내 — **대승 경기에선 기자 평점이 책임 소재를 가르지 않는다.** 평점 괴리를 역할 판단 신호로 쓰는 건 실점 경기에서만 의미가 있다(관찰 · 2경기 표본).
+- **매체끼리 가장 크게 갈린 선수 = 린델뢰프(5~8)**: The False9 「Booked, then off injured, lowest rated」(경고 뒤 부상 교체, 최저 평점) ↔ My Old Man Said 「Did plenty of the dirty work, with seven clearances and two interceptions」(걷어내기 7회·가로채기 2회로 궂은일을 많이 했다). 갈린 이유는 아래 2절의 장면 하나다.
+- 한 줄 평 대표: 맥긴 「The pass that broke Coventry」(코번트리를 무너뜨린 패스 · The False9) · 카마라 「Kept the midfield in order after losing his partner so early」(짝을 일찍 잃고도 중원을 정돈했다 · MOMS) · 음바예 「A quieter outing than most around him」(주변 동료들보다 조용한 경기 · MOMS).
+- ⚠️ AV News & Views는 팬 블로그 성격(선수별 평 없음 · 「Hatricks are always 10 for me」(해트트릭은 내게 언제나 10점)). Express & Star 평점 기사는 403으로 **못 봤다**(검색 요약 값은 쓰지 않음). SportNewsAfrica·Birmingham Live·90min·Sports Mole·GiveMeSport는 이 경기 평점 기사 없음.
+
+### 2. 당일 §5 보강 — 27′ 「빌라 패스 실수」의 주인 = 린델뢰프 (obs#1242)
+
+| 시각 | WS 이벤트 | 뜻 |
+|---|---|---|
+| 26:52 | 스즈키 → 린델뢰프 패스 | 자기 박스 앞 빌드업 |
+| 26:53 | 린델뢰프 Pass Unsuccessful + **Error** | 빌라 진영 (14.5, 43.4)에서 공을 내줌 |
+| 26:55 | 사카모토 BallRecovery | 2초 만에 주움 |
+| 26:56 | 사카모토 MissedShots | 1대1 — 크로스바 위로 |
+
+- GiveMeSport(12-14) 「A blind pass from the Sweden international fell to Sakamoto」(스웨덴 국가대표의 안 보고 준 패스가 사카모토에게 떨어졌다) — WS 이벤트와 같은 장면. 당일 §5의 Football Zone 「相手のパスミスを拾い」(상대 패스 실수를 주워)도 같은 장면이다.
+- 게임 함의: 없음(단일 장면 · RCB 경기 처방 cb_wideback/Aggressive는 그대로). 첼시전 RCB 인선(린델뢰프 부상)과 함께 본다.
+
+### 3. 램파드 BBC 발언 — 팩트체크 (obs#1243)
+
+| 발언(원문 · 번역) | 실측 | 판정 |
+|---|---|---|
+| 「Until 3-0 in the game, which was 70 minutes or so, I thought we competed in every aspect of the game」(3-0까지, 70분 남짓까지는 모든 면에서 대등했다) | 3-0은 **48:08**(후반 3분). 70분대는 4-0(77:36) | **틀림** — 4-0을 말하려던 말실수일 가능성 |
+| 「in the general aspects in the middle of the pitch we were OK」(전체적으로 중앙은 괜찮았다) | 점유 54%는 맞다. 그러나 빌라 공격 최다 경로가 **중앙 39%**(UTV 디브리프) | 부분 |
+| 「Their first goal is a world-class goal.」(첫 골은 월드클래스 골이었다) | 회수부터 25초 · 10연속 패스 · 맥긴 원터치 | 맞음 |
+| 「one game out of 38 can't define us」(38경기 중 한 경기가 우리를 정의할 수 없다) | — | 판정 대상 아님 |
+
+- 출처는 SoccerNews(12-14)의 BBC 인터뷰 재인용이다 — BBC 원문 기사는 이번에 열지 않았다. Coventry Telegraph 후속(「how to recover」 12-15)은 이번에도 유료 관문(tollbit 302)이라 **못 봤다**.
+- 해설에 주는 것: D+1의 램파드 「전략이 아니라 개인 실수」 진단은 **시각 감각부터 어긋난 자기 진단**이다. 「맞붙는 선택이 실수를 곧바로 골로 만든 조건」이라는 당일·D+2 해설이 유지된다.
+
+### 4. 부상 — 12-16 현재도 공식 검사 결과 없음
+
+| 선수 | 12-16 현재 | 출처 |
+|---|---|---|
+| 고레츠카 | 구단 발표 없음. FPL 자료 「75% chance of playing」(출전 가능성 75% · 12-13 갱신)뿐 — 진단 아님 | The False9 12-16 뉴스(「no medical update」(의료 업데이트 없음)) · 독일어 매체(t-online·90min.de) 제목 확인 — 새 진단 없음 |
+| 린델뢰프 | 구단 발표 없음. FPL은 「hamstring」(햄스트링)으로 표기 — 에메리는 햄스트링을 고레츠카에게만 말했다(충돌 · 근거로 쓰지 않음) | 같은 곳 |
+| 밍스 | 변동 없음(「tired, more than injured」(부상보다 피로)) | — |
+
+⇒ 첫 공식 업데이트는 **첼시전(12-21) 사전 회견**(12-19~20 예상). 다음 경기 리포트 「경기 전 회견」 절에서 닫는다 — 이 리포트의 §9 ⑴은 「다음 경기로 넘김」으로 종결.
+
+### 5. 영상 — 필수 6채널 재확인(경기일 이후 · 이미 적재한 것 제외)
+
+| 채널 | 새 업로드 | 처리 |
+|---|---|---|
+| UTV | 「HOW GOOD ACTUALLY IS ASTON VILLA'S NEW ATTACK?」(12-15 · 31:20) | 전사(브라우저 json3 · 뮤트 · 즉시 정지 · 탭 닫기 — yt-dlp 자막 요청 실패) · 적재 · 주장 없음 1행. 시즌 지표·이적 가치 토론이 대부분 — 이 경기는 「Could have been seven, could have been eight」(7골·8골도 될 수 있었다 · auto-caption) 정도 |
+| The Villans | 「How Media Narratives Paint Wrong Pictures」(12-15 · 12:32) | 자막 확인 — **이 경기 내용 없음**(언론 서사·시즌 세트피스 득점 7·실점 6 이야기) → 적재 안 함 |
+| 1874 · Joner Fat Cat · Coventry City FC | 경기 뒤 새 것 없음(D+2 적재분이 최신) | — |
+| Sky Blue Fans TV | 12-17 예정 라이브(본머스 원정 프리뷰 추정) | 경기 뒤 분석 아님 |
+
+### 6. 다국어(불변규칙 10) · 0건 기록
+
+| 언어 · 대상 | 검색어 | 결과 |
+|---|---|---|
+| 폴란드어 · 캐시 | 「Matty Cash Aston Villa Coventry 6:0 Cash asysta」 | 폴란드어 매체 **0건**(영문 평점 페이지만) |
+| 독일어 · 고레츠카 | 「Goretzka Verletzung Aston Villa Diagnose Oberschenkel Ausfall」 | 새 진단 없음 — 12-14 기사들(Yahoo DE · t-online · 90min.de)이 최신 · 「mindestens einen Monat」(최소 한 달)은 믹 브라운 추정 |
+| 영어 · 기자 평점 | 매체 7곳 | 5곳 적재 · 2곳(Express & Star 403 · Sky 평점 없음) 실패 |
+
+### 7. 종결 판정
+
+- **게임 구현 결론: 유지** — 시즌 정본(4-2-3-1 Wide · Balanced/Balanced/52) 변경 없음 · 경기 전용 Counter/Balanced/48 · 판정 **추가 관찰**. D+1~D+3 어느 자료도 이를 뒤집지 않았다(D+2 정정은 상대 쪽 서술 · Counter 근거는 오히려 강해짐).
+- **관전 가설**: 이 경기는 사용자 관전 메모가 없다(`reports/match-watch/notes/`에 파일 없음) → 판정 행 0 · 해당 없음.
+- **다음 경기로 넘기는 것**: ⑴ 고레츠카·린델뢰프 진단(첼시전 사전 회견) ⑵ 압박하는 상대에게도 깊은 블록 + Counter가 통하나 ⑶ 잭슨 왼쪽 채널 ⑷ 3선 「끌어낸 뒤 빨리」(쟁점 #20 표본 1 · 사용자 판단 대기).
+- **경기 해설 캐러셀(한국어판)**: `reports/match-watch/social/2026-12-13-avl-coventry/` 28장 — 경기 특화 2장(램파드 팩트체크 · 기자 평점 5곳) + 27′ 위험 장면 카드 · 인터뷰 2장(에메리 · 램파드 — 램파드 사진 Wikimedia Commons `File:Frank_Lampard_2019.jpg` · Mehdi Bolourian · CC BY 4.0 · 가공).
+- 정본(시즌 역할·팀 설정·opt 처방)과 인게임 코드는 **바꾸지 않았다**. 인스타는 열지 않았다.
+
+### 8. 적재
+
+- `match_media_ratings` 75행(match 141 · 5곳 · 페이지 2회 열람 검산 차이 0).
+- `observations` 3행: #1242(린델뢰프 26:53 Error) · #1243(램파드 팩트체크) · #1244(기자 평점 vs SofaScore).
+- `match_videos` 1행(tlhufnEFu2g · UTV · v) + 요약 · 구현 주장 「주장 없음」 1행.
+- `match_reports` #77 → **complete**.
+
+**출처**: [The 4th Official — Aston Villa players rated](https://the4thofficial.net/2026/12/jackson-gets-9-5-mcginn-with-9-aston-villa-players-rated-in-dominant-win-vs-coventry-city/) (12-13) · [Dave.sport 평점](https://dave.sport/news/coventry-aston-villa-player-ratings/) (12-13) · [My Old Man Said 평점](https://myoldmansaid.com/coventry-0-6-aston-villa-player-ratings/) (12-14) · [The False9 평점](https://thefalse9.com/2026/12/aston-villa-player-ratings-vs-coventry-13-december.html) (12-13) · [Aston Villa News & Views](https://www.astonvillanewsandviews.co.uk/coventry-city-0-6-aston-villa-an-absolute-mauling/) (12-14) · [GiveMeSport — Lindelöf](https://givemesport.com/astonvilla-emery-coventry-lindelof) (12-14) · [SoccerNews — Lampard](https://www.soccernews.com/lampard-coventrys-home-humbling-a-reminder-of-premier-league-levels/410037/) (12-14) · [The False9 — 12-16 뉴스](https://thefalse9.com/2026/12/aston-villa-news-today-16-december-2026.html) · [UTV — Villa's new attack](https://www.youtube.com/watch?v=tlhufnEFu2g) (12-15) · [The Villans — Media Narratives](https://www.youtube.com/watch?v=FHLky9ovnOw) (12-15) · [Wikimedia Commons — Frank Lampard 2019](https://commons.wikimedia.org/wiki/File:Frank_Lampard_2019.jpg)
