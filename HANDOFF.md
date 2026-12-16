@@ -58,8 +58,6 @@
 - 2026-12-02 · Hemmings ← Ground Wire 5단계 · OVR 82→86 · 제거 2026-12-11
 - 2026-12-02 · 잭슨 ← Shock & Awe 5단계 · OVR 81→86 · 완료 2026-12-02
 - 2026-12-02 · Marcus Bettinelli ← Line of Sight [SP 7] 2단계 · OVR 72→83 · 완료 2026-12-02
-- 2026-12-01 · 비조 ← Lightning Reflexes 2단계 · OVR 77→83 · 제거 2026-12-08
-- 2026-12-01 · Amir Bouhamdi ← Struck by Lightning 5단계 · OVR 81→81 · 완료 2026-12-01
 <!-- evo-ledger:end -->
 
 **분량**: 이 문서 약 14.2KB(목표 10~15 · 상한 20) — 12-11 압축 갱신(만료된 12-02~12-07 마감 진화 P1 4건 정리).
