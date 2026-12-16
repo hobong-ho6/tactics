@@ -37,7 +37,7 @@ export function chemCounts(xi){
  * ⭐ 아이콘·히어로·`full_chem` 카드(뛰어난 위치 선정 등 · 판정 정본 core/chem.py full_chem_sql)는 자리만 맞으면 **무조건 3**이다.
  * ⛔ **포지션이 맞아야 카운트에 든다** — 자리 안 맞는 선수는 본인이 0일 뿐 아니라 남의 링크에도
  *    기여하지 않는다. ⇒ **자리 맞는 XI만 넘긴다**(호출부가 거른다).
- * ⚠️⚠️ 이 값은 **하한이다 — 감독 케미를 넣지 않았다.** 감독은 국적·리그가 같은 선발에게 +1을 준다.
+ * ⚠️⚠️ **감독은 세지 않는다.** 「감독 +1」 설명은 EA 싱크 실측과 어긋났다(game_system_changes #136 · core/chem.py chem_total 주석).
  */
 export function chemOf(xi, tiers){
   const cnt = chemCounts(xi);
