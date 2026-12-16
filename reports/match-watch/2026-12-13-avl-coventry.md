@@ -410,3 +410,58 @@
 - `match_reports` #77 → **complete**.
 
 **출처**: [The 4th Official — Aston Villa players rated](https://the4thofficial.net/2026/12/jackson-gets-9-5-mcginn-with-9-aston-villa-players-rated-in-dominant-win-vs-coventry-city/) (12-13) · [Dave.sport 평점](https://dave.sport/news/coventry-aston-villa-player-ratings/) (12-13) · [My Old Man Said 평점](https://myoldmansaid.com/coventry-0-6-aston-villa-player-ratings/) (12-14) · [The False9 평점](https://thefalse9.com/2026/12/aston-villa-player-ratings-vs-coventry-13-december.html) (12-13) · [Aston Villa News & Views](https://www.astonvillanewsandviews.co.uk/coventry-city-0-6-aston-villa-an-absolute-mauling/) (12-14) · [GiveMeSport — Lindelöf](https://givemesport.com/astonvilla-emery-coventry-lindelof) (12-14) · [SoccerNews — Lampard](https://www.soccernews.com/lampard-coventrys-home-humbling-a-reminder-of-premier-league-levels/410037/) (12-14) · [The False9 — 12-16 뉴스](https://thefalse9.com/2026/12/aston-villa-news-today-16-december-2026.html) · [UTV — Villa's new attack](https://www.youtube.com/watch?v=tlhufnEFu2g) (12-15) · [The Villans — Media Narratives](https://www.youtube.com/watch?v=FHLky9ovnOw) (12-15) · [Wikimedia Commons — Frank Lampard 2019](https://commons.wikimedia.org/wiki/File:Frank_Lampard_2019.jpg)
+
+## D+3 추적 (2026-12-16) — 저녁 정기 회차 보강
+
+> **한 줄**: 17시 종결 뒤 새로 나온 자료 5건(영상 2 · 포르투갈어 기사 2 · BBC 칼럼 1)은 **판정을 하나도 뒤집지 않는다.** The Athletic Tanswell의 「상대가 앞으로 나오면 빌라가 더 쉽게 뚫는다」가 이 경기의 Counter 해설과 같은 방향일 뿐이다. 게임 구현 결론(경기 전용 Counter/Balanced/48 · 시즌 정본 유지 · 추가 관찰) **그대로** · 종결 상태 유지. 이번 회차의 새 산출물은 **영문 FC27 세팅 캐러셀 5장**이다.
+
+### 1. 재판정 — 유지
+
+| 판정 | 이번 자료 | 결과 |
+|---|---|---|
+| 경기 전용 Counter/Balanced/48 | Tanswell(아래 2절) — 스타일 상성 일반 진단 | **유지**(같은 방향 · 이 경기 수치 아님 → 쟁점 #1에 HELD 1행) |
+| 코번트리 초반 높은 압박(D+2 정정) | 새 반박 자료 없음 | 유지 |
+| 알리송 2골 장면 서술(§4) | Trivela 「fazendo um drible de corpo no primeiro para tirar a marcação」(첫 골은 몸 페인트로 마크를 떼어 냈다) · 「arrancando pela ponta antes de finalizar」(측면을 치고 달려 마무리했다) | 일치 — 정정 없음 |
+
+- corrections 없음(`load_match_extras.py` 호출 안 함 — 뒤집힌 판정 0).
+
+### 2. 영상 — 필수 6채널 재확인(17시 회차 이후 새 업로드)
+
+| 채널 | 새 업로드 | 처리 |
+|---|---|---|
+| 1874 | 「Jacob Tanswell On Aston Villa's Festive Fixtures …」(12-16 · 12:37) | **전사**(브라우저 json3 · 뮤트 · 자동재생 끄기 · 즉시 정지 · 탭 닫기 — yt-dlp 429) · 적재 · 요약 + 구현 주장 1행(HELD · 쟁점 #1) |
+| UTV | 「HOW RIQUELME FELIPE IS THE PERFECT JANUARY SIGNING …」(12-16 · 18:36) | 자막 전체를 검색 — 이 경기 언급 **없음**(이적 후보 영상) → 적재 안 함 |
+| The Villans · Coventry City FC · Joner Fat Cat | 새 것 없음(/videos · /streams) | — |
+| Sky Blue Fans TV | 「Oh What Fun It Would Be To See City Win Away!」 — **12-17 밤 라이브 예정**(아직 시작 전) | D+4 회차에서 확인 |
+
+Tanswell 영상에서 이 경기와 닿는 것(전부 auto-caption):
+
+- 「they're actually better playing against bigger teams … other teams are more on the front foot. Villa are allowed to play through the lines a bit easier」(빌라는 오히려 강팀 상대로 더 잘한다 — 상대가 앞으로 나오면 라인 사이로 더 쉽게 뚫는다) → D+2 「가짜 역습」과 같은 그림. 다만 **일반 진단**이라 정본 근거로 쓰지 않는다.
+- 「it's only one game or one league game against Coventry … We can't go over the top with our praise」(코번트리전 리그 한 경기일 뿐 … 칭찬을 과하게 하면 안 된다) → §0 「지배한 경기는 아니었다」와 같은 유보.
+- 진행자 「Villa have kept most of their clean sheets when he's been on the pitch」(밍스가 뛸 때 무실점이 대부분) — 쟁점 #22(밍스 선발 시 CB 역할) 감시 메모로만.
+
+### 3. 기사 · 다국어(불변규칙 10)
+
+| 언어 · 대상 | 검색어 | 결과 |
+|---|---|---|
+| 포르투갈어 · 알리송(브라질) | 「Alysson Aston Villa Coventry gol goleada 6 a 0 brasileiro」 | **Trivela(12-14)** · Placar — 장면 서술은 1절 · 에메리 「Tem um potencial enorme, mas precisa de tempo para se sentir confortável em campo」(엄청난 잠재력이 있지만 경기장에서 편해지려면 시간이 필요하다) → 이미 영어 매체에 있던 같은 회견의 번역이라 **교차검증 아님** |
+| 프랑스어 · 음바예(세네갈) | 「Ibrahim Mbaye Aston Villa Coventry 6-0 Sénégal」 | SportNewsAfrica 주말 아프리카 선수 평점 1건(음바예 5점 · 선수별 서술 없음) — 전술 자료 아님 |
+| 영어 · 중립 분석 | 「Aston Villa Coventry 6-0 tactical analysis Emery」 | **BBC Danny Murphy 칼럼**(12-13 · 원문 유료 미열람 · 재게재 요약 경유) — 「Inconsistent but electric」(들쭉날쭉하지만 짜릿하다) · 잭슨·음바예·만잠비 첫 동시 선발 · 시즌 흐름 평 → 전술 판정 재료 없음. Khel Now 「Five key takeaways」는 경기 요약 수준 |
+| 영어 · Tanswell | 1874 채널 | 2절 영상만 — Athletic 경기 분석 기사는 **여전히 없음** |
+
+### 4. 인스타 ④ FC27 세팅 캐러셀(영문 · 게시 대기)
+
+- 파일: `reports/match-watch/social/2026-12-13-avl-coventry/content.setup.en.json` → `setup/slide-01..05.png` · `reel-9x16-a.mp4`(10.5초 · 카드 1·2·4) · `caption.md` · `caption-reel.md`.
+- 구성 5장: 표지 「How to build Emery's 6-0 Villa in FC27」(Counter · 라인 48) → 팀 설정 3줄 → 선발 11명 역할 그림(경기 처방) → 핵심 역할 4명(하우드-벨리스 Falseback · 맥긴 Playmaker · 음바예 Wide Midfielder · 잭슨 Poacher) → 「기본 코드에서 이것만 바꿔라」(빌드업 · 라인 · 오른쪽 두 자리 · 경기 중 변경 금지(A등급)).
+- 카드 5장을 한 장씩 열어 확인 — 5번 카드 「오른쪽」 줄이 가장자리에 닿아 짧게 고쳐 다시 렌더했다. 나머지 넘침 없음.
+- ⚠️ **전술 코드**: 코번트리전 전용 코드는 없다 → 사용자가 저장한 기본 빌라 코드 `sXEuD?Xkosas`(AVL 2000 · 12-11 확인)를 쓰고 「바꿀 것」 카드로 차이를 보였다. 같은 코드가 PSG 세팅 게시물(12-15 예정)에도 나온다 — 코번트리판 코드를 게임에서 저장해 주면 바꿔 넣는다.
+- 게시하지 않았다(사용자가 직접).
+
+### 5. 적재
+
+- `match_videos` 신규 1(hnLTMYXT4pk · 1874 · v · report 77) + 요약 + 구현 주장 1행(HELD · 쟁점 #1).
+- 전사 `reports/transcripts/hnLTMYXT4pk.en.md`(페이지에서 30초 문단으로 묶어 옮김 · 헤더에 명기).
+- `observations` 신규 없음(판정을 바꾸거나 새로 세우는 사실 없음).
+- 정본(시즌 역할·팀 설정·opt 처방)과 인게임 코드는 **바꾸지 않았다**.
+
+**출처**: [1874 — Jacob Tanswell On Aston Villa's Festive Fixtures](https://www.youtube.com/watch?v=hnLTMYXT4pk) (12-16) · [UTV — Riquelme Felipe](https://www.youtube.com/watch?v=-ejuQAehgls) (12-16 · 이 경기 내용 없음) · [Trivela — Alysson](https://trivela.com.br/inglaterra/alysson-ex-gremio-unai-emery-discurso-conservador/) (12-14) · [Placar — Emery elogia Alysson](https://placar.com.br/campeonato-ingles/alysson-brilha-no-aston-villa-mas-unai-emery-pede-cautela/) · [Yahoo/BBC — 'Inconsistent but electric'](https://sports.yahoo.com/soccer/articles/inconsistent-electric-why-future-looks-231913262.html) (12-13) · [SportNewsAfrica — 주말 아프리카 선수](https://sportnewsafrica.com/actualites/konate-jackson-et-nagida-en-tete-des-africains-du-week-end-diakite-exclu-a-beveren) · [Khel Now — Five key takeaways](https://khelnow.com/football/coventry-city-aston-villa-key-takeaways-premier-league-202612)

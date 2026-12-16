@@ -1,0 +1,127 @@
+{
+ "brand": "@astonvillainfc27",
+ "ws_json": "reports/match-watch/data/2026-12-13-avl-ws-1983668.json",
+ "source": "Data: WhoScored (Opta) · FotMob · SofaScore",
+ "_how": "FC27 세팅 캐러셀 — python3 scripts/social_cards.py --report 77 --part setup · 코드 = 사용자 인게임 기본 전술(fut_tactics 2026-12-11 21:20 · AVL 2000 · optimal) · 코번트리전 전용 코드는 아직 없다(사용자 저장 대기) → 기본 코드 + 「vs Coventry 변경」 카드 · 경기 처방 = match_game_setups·match_player_prescriptions(report 77)",
+ "tactic_code": "sXEuD?Xkosas",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "EA FC27 · Aston Villa at Coventry (0-6)",
+   "title": "How to build<br>Emery's <span class=\"y\">6-0</span> Villa<br>in FC27",
+   "sub": "Sit deep, let them press, then go straight at the space behind.",
+   "tiles": [
+    {
+     "l": "Build-up",
+     "n": "<span class=\"y\">Counter</span>",
+     "d": "46% of the ball"
+    },
+    {
+     "l": "Line height",
+     "n": "<span class=\"y\">48</span>",
+     "d": "our base code: 52"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">team settings · every role · what to change</span>"
+  },
+  {
+   "type": "rows",
+   "kicker": "Team settings · vs Coventry",
+   "title": "Let them come,<br>then <span class=\"y\">go</span>",
+   "rows": [
+    {
+     "k": "Formation",
+     "v": "4-2-3-1 (2)",
+     "why": "On the ball 4-2-3-1 · without it 4-4-1-1."
+    },
+    {
+     "k": "Build-up",
+     "v": "Counter",
+     "why": "4 of the 6 goals came within 30 seconds of winning the ball."
+    },
+    {
+     "k": "Defence",
+     "v": "Balanced · line 48",
+     "why": "Villa defended lower than vs PSG — and Coventry pressed high into the trap."
+    }
+   ],
+   "src": "WhoScored · SofaScore · slider values = our reading of the real data (grade D)"
+  },
+  {
+   "type": "roles_auto",
+   "pitch_only": true,
+   "kicker": "vs Coventry · every role",
+   "title": "Emery's XI at Coventry<br>in FC27 roles",
+   "roles": "match"
+  },
+  {
+   "type": "rows",
+   "kicker": "The roles that made it work",
+   "title": "Four players,<br>four <span class=\"y\">jobs</span>",
+   "rows": [
+    {
+     "k": "Harwood-Bellis · RB",
+     "v": "Falseback (Defend)",
+     "why": "A centre-back at right-back — tucks in to make a back three."
+    },
+    {
+     "k": "McGinn · CAM",
+     "v": "Playmaker (Balanced)",
+     "why": "Drops in to receive, then one touch in behind — the pass for 1-0."
+    },
+    {
+     "k": "Mbaye · RM",
+     "v": "Wide Midfielder (Defend)",
+     "why": "Tracks back to make a flat four without the ball."
+    },
+    {
+     "k": "Jackson · ST",
+     "v": "Poacher (Versatile)",
+     "why": "Lives on the last line — hat-trick."
+    }
+   ],
+   "src": "Roles = our match analysis (real heatmaps + stats → FC27 roles · grade D)"
+  },
+  {
+   "type": "rows",
+   "kicker": "Start from our code",
+   "title": "Load <span class=\"y\">sXEuD?Xkosas</span>,<br>change these",
+   "rows": [
+    {
+     "k": "Build-up",
+     "v": "Balanced → Counter",
+     "tag": "D",
+     "why": "For teams that come out and press you."
+    },
+    {
+     "k": "Line height",
+     "v": "52 → 48",
+     "tag": "D",
+     "why": "Leave space behind them, not behind you."
+    },
+    {
+     "k": "Right side",
+     "v": "RB → Falseback · RM → Wide Midfielder",
+     "tag": "D",
+     "why": "Safer right side, so the left can attack."
+    },
+    {
+     "k": "Change it before kick-off",
+     "v": "Not mid-match",
+     "tag": "A",
+     "why": "EA confirmed a bug: switching custom tactics during a match can move players out of position."
+    }
+   ],
+   "src": "D = our match analysis · A = EA FUT Q&A (Oct)"
+  }
+ ],
+ "reels": {
+  "a": [
+   1,
+   2,
+   4
+  ]
+ },
+ "alt": "Aston Villa 6-0 at Coventry tactics: EA FC27 setup with Counter build-up, line 48, 4-2-3-1 and every player's role, starting from tactic code sXEuD?Xkosas",
+ "caption": "Aston Villa's 6-0 at Coventry in EA FC27: Counter build-up, line 48 — and the code to start from: sXEuD?Xkosas 📋\n\nVilla had 46% of the ball and still scored six. Coventry pressed high; Villa sat deep and went straight in behind — 4 of the 6 goals came within 30 seconds of winning the ball.\nLoad our base code, then change build-up to Counter, line to 48, and make the right side safer (Falseback + Wide Midfielder).\n\nTactic code: sXEuD?Xkosas\nData: WhoScored (Opta) · SofaScore · roles = our match analysis\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #FC27Tactics #PremierLeague"
+}

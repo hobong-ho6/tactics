@@ -2,6 +2,60 @@
  "all": [
   {
    "channel": "1874 : The Aston Villa Channel",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-16] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 643,
+   "impl_claims": [
+    {
+     "axis": "team_axis",
+     "field": "build_up_style",
+     "field_kr": "빌드업 스타일",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 1,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
+      "trigger": "2026-11-30 이후 리그 5경기 (3/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "「other teams are more on the front foot. Villa are allowed to play through the lines a bit easier」(상대가 앞으로 나오면 빌라가 라인 사이로 더 쉽게 뚫는다 · auto-caption)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "Counter",
+     "value_kr": "역습(앞으로 나오는 상대에게)",
+     "verdict": "HELD",
+     "verdict_note": "기자의 일반 진단(이 경기 수치 아님) — 코번트리전 경기 전용 Counter/Balanced/48과 같은 방향이지만 시즌 정본(Balanced/Balanced/52) 변경 근거로 쓰지 않는다. 재판정 조건: 첼시전(12-21) 점유·PPDA·회수 뒤 30초 득점 실측"
+    }
+   ],
+   "key_points": [
+    "「they're actually better playing against bigger teams and because of their just stylistic matchup, then other teams are more on the front foot. Villa are allowed to play through the lines a bit easier」(빌라는 오히려 강팀 상대로 더 잘한다 — 스타일 상성상 상대가 앞으로 나오면 라인 사이로 더 쉽게 뚫는다 · Tanswell · auto-caption)",
+    "「it's only one game or one league game against Coventry … We can't go over the top with our praise」(코번트리전 리그 한 경기일 뿐 … 칭찬을 과하게 하면 안 된다 · Tanswell · auto-caption)",
+    "밍스: 「Villa have kept most of their clean sheets when he's been on the pitch」(밍스가 뛸 때 무실점 경기가 대부분이었다 · 진행자 · auto-caption) — 재계약은 양측 옵션 · 결정 미정",
+    "1월: 센터백 보강이 Tanswell 개인 의견 — 「I know Harvard is doing very well, but he plays at right back, center midfield as well」(하우드-벨리스가 아주 잘하지만 그는 라이트백·중앙 미드필더로도 뛴다 · 「Harvard」는 하우드 오인식 · auto-caption)",
+    "세트피스 코치는 스페인 측근 밖 인물 · 최근 공격 세트피스가 더 창의적이고 수비도 조금 나아졌다는 기자 관찰(구체 수치 없음)"
+   ],
+   "kind": "경기반응",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-16",
+   "published_approx": 0,
+   "report_id": 77,
+   "summary": "1874 진행자 Dan Bardell이 코번트리 6-0 다음 날(월) 밤 The Athletic 빌라 담당 Jacob Tanswell과 연말 일정(첼시 원정 MNF · 리즈 박싱데이 · 리버풀 홈)과 1월 이적을 짧게 이야기한다. 이 경기 자체의 전술 분석은 없고, 「한 경기로 과대평가하지 말라」는 유보와 「빌라는 상대가 앞으로 나올 때 라인 사이로 더 쉽게 뚫는다」는 스타일 상성 진단이 이 경기 해설(가짜 역습·Counter)과 같은 방향이다. 나머지는 세트피스 코치 영입 배경·밍스 재계약·1월 센터백 보강 의견.",
+   "team_code": "AVL",
+   "title": "Jacob Tanswell On Aston Villa's Festive Fixtures & What To Expect In The Transfer Window (2026-12-16 게시, 12:37, 브라우저 json3 경로(뮤트·자동재생 끄기·즉시 정지·탭 닫기 · yt-dlp 429) · 진행 Dan Bardell · The Athletic 빌라 담당 기자 출연분(1~2티어) · Coventry 0-6 다음 날(월) 밤 녹화 · yt-dlp 메타)",
+   "transcript_path": "reports/transcripts/hnLTMYXT4pk.en.md",
+   "url": "https://www.youtube.com/watch?v=hnLTMYXT4pk",
+   "video_id": "hnLTMYXT4pk"
+  },
+  {
+   "channel": "1874 : The Aston Villa Channel",
    "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 638,
    "impl_claims": [
@@ -87,7 +141,7 @@
   },
   {
    "channel": "UTV | Aston Villa Fan Channel",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-16] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 642,
    "impl_claims": [
     {
@@ -46322,6 +46376,7 @@
    610
   ],
   "77": [
+   643,
    638,
    637,
    642,
