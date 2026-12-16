@@ -10,3 +10,4 @@ INSERT INTO card_position_changes VALUES(9,'FC27',67355954,'CM/CDM/CAM','CM/CDM/
 INSERT INTO card_position_changes VALUES(10,'FC27',50577839,'ST/CAM','ST/CAM/RW/LW','2026-12-03','fut.gg /api/fut/players/v2/all-versions/246191/ (2026-12-03 수집, collect_futgg_cards.py)');
 INSERT INTO card_position_changes VALUES(11,'FC27',50583218,'CAM/RM/CM/RW','CAM/RM/CM/LM/RW/LW','2026-12-03','fut.gg /api/fut/players/v2/all-versions/251570/ (2026-12-03 수집, collect_futgg_cards.py)');
 INSERT INTO card_position_changes VALUES(12,'FC27',50569722,'RB/CDM/CM','RB/CB/CDM/RM/CM','2026-12-03','fut.gg /api/fut/players/v2/all-versions/238074/ (2026-12-03 수집, collect_futgg_cards.py)');
+INSERT INTO card_position_changes VALUES(13,'FC27',50596512,'LW/RM/LM/RW','LW/RM/LM/CAM/RW/ST','2026-12-16','fut.gg /api/fut/players/v2/all-versions/264864/ (2026-12-16 수집, collect_futgg_cards.py)');
