@@ -1,1 +1,1 @@
-INSERT INTO fut_squads VALUES(1,'FORTO','4',38,308,5,6,60,'2026-12-15','fut.gg GG Club /api/gg-club/ho6/active-squad/ (2026-12-15 오후 club-sync 예약 실행 §3-3) · 활성 스쿼드 SERIE A(2568732-5)→FORTO(2568732-6) 전환 · activeTactic formationId 4(4-2-3-1 (2)) · 감독 국적 38 · 리그 308 · 빌드업 5 · 수비접근 6 · 라인 60');
+INSERT INTO fut_squads VALUES(1,'FORTO','3',38,308,4,6,60,'2026-12-17','fut.gg GG Club /api/gg-club/ho6/active-squad/ (2026-12-17 club-sync 예약 실행 §3-3) · 활성 스쿼드 FORTO 유지 · activeTactic formationId 4(4-2-3-1 (2))→3(4-2-3-1) · 감독 국적 38 · 리그 308 · 빌드업 5→4 · 수비접근 6 · 라인 60');
