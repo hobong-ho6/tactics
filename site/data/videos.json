@@ -2,7 +2,7 @@
  "all": [
   {
    "channel": "1874 : The Aston Villa Channel",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-16] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 643,
    "impl_claims": [
     {
@@ -53,6 +53,60 @@
    "transcript_path": "reports/transcripts/hnLTMYXT4pk.en.md",
    "url": "https://www.youtube.com/watch?v=hnLTMYXT4pk",
    "video_id": "hnLTMYXT4pk"
+  },
+  {
+   "channel": "Joner Fat Cat",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-17] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 644,
+   "impl_claims": [
+    {
+     "axis": "limit",
+     "field": "opponent_shape",
+     "field_kr": "상대 형태",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 2,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
+      "trigger": "2026-12-07 이후 공식전 5경기 (2/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "「I technically understand why you would bring in another center back when you're running a midfield of Gustavo Hamer and Victor Torp … Those two cannot coexist together」(하머·토르프 중원이라 센터백을 하나 더 넣은 건 이해하지만 … 둘은 공존할 수 없다 · auto-caption)",
+     "role_id": null,
+     "team_code": null,
+     "value": "Coventry back five with Hamer-Torp double pivot left space in front of back line",
+     "value_kr": "코번트리 5백 + 하머–토르프 공격형 두 미드 — 백라인 앞이 비었다",
+     "verdict": "HELD",
+     "verdict_note": "상대 팬 관찰(등급 D) · D+2 Bardell 「윙백 점프 → 센터백 고립 · 중앙 미차단」·UTV 중앙 39%와 같은 방향 — 백3 상대 경기 프리셋 후보 표본 1경기(쟁점 #2). 재판정: 백3 상대 공식전 3경기 누적 시"
+    }
+   ],
+   "key_points": [
+    "[00:00] 「Frank Lampard got the tactics wrong … That disgusting, disgusting back five … was brought in and used in that match and it led to us bleeding six goals」(램파드가 전술을 틀렸다 … 그 끔찍한 5백을 이 경기에 꺼냈고 6골을 흘렸다 · auto-caption)",
+    "[00:00] 「Players' heads were down. Players weren't tracking back.」(선수들이 고개를 숙였고 추적하지 않았다 · auto-caption) — 75′ 뒤 3실점 구간",
+    "[04:04] 「not conceding two goals in the span of 5 minutes」(5분 사이 두 골을 내주지 말 것 · auto-caption) — 알리송 77:36·79:50",
+    "[05:05] 「Gustavo Hamer and Victor Torp … Those two cannot coexist together … more attacking minded than defensive minded」(하머와 토르프는 공존 못 한다 … 수비보다 공격 성향 · auto-caption) → 「You need someone who can sit in front of that back line」(백라인 앞에 앉을 선수가 필요하다)",
+    "[08:40] 보비 토머스 「that third goal, he didn't properly clear the ball」(세 번째 골은 제대로 걷어내지 못했다 · auto-caption) — §4 48′ 장면과 일치"
+   ],
+   "kind": "상대팀",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-16",
+   "published_approx": 0,
+   "report_id": 77,
+   "summary": "코번트리 팬 Joner Fat Cat의 본머스 원정 프리뷰(12-16 · 14:04). 첫 1분과 5~7분에 코번트리 0-6을 회고한다 — 램파드가 시즌 내내 팬들이 없애라던 5백을 이 경기에 다시 꺼냈고, 하머–토르프 중원은 둘 다 공격형이라 공존할 수 없으며, 센터백을 하나 더 넣는 것은 해법이 아니라 백라인 앞을 지킬 6번(이레키)이 필요했다고 진단. 후반은 경쟁조차 안 됐고 선수들이 추적하지 않았다고 말한다. 빌라 쪽 함의: 당일·D+2 해설(5-4-1/5-2-3 · 중앙을 막지 않아 맥긴이 받을 공간 · 알리송 5분 2골)과 같은 방향의 상대 팬 시각(등급 D).",
+   "team_code": "AVL",
+   "title": "SHOW SOME GRIT! Coventry vs Bournemouth Match Preview (2026-12-16 게시, 14:04, 코번트리 팬 채널 · 본머스 원정 프리뷰 — 첫 1분·5~7분·13분에 Coventry 0-6 Aston Villa 회고 · 브라우저 json3 경로(뮤트·자동재생 끄기·즉시 정지·탭 닫기 · yt-dlp 429) · 페이지 microformat 메타)",
+   "transcript_path": "reports/transcripts/uhXGf_CEjo0.en.md",
+   "url": "https://www.youtube.com/watch?v=uhXGf_CEjo0",
+   "video_id": "uhXGf_CEjo0"
   },
   {
    "channel": "1874 : The Aston Villa Channel",
@@ -46377,6 +46431,7 @@
   ],
   "77": [
    643,
+   644,
    638,
    637,
    642,

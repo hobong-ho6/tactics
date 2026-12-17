@@ -465,3 +465,93 @@ Tanswell 영상에서 이 경기와 닿는 것(전부 auto-caption):
 - 정본(시즌 역할·팀 설정·opt 처방)과 인게임 코드는 **바꾸지 않았다**.
 
 **출처**: [1874 — Jacob Tanswell On Aston Villa's Festive Fixtures](https://www.youtube.com/watch?v=hnLTMYXT4pk) (12-16) · [UTV — Riquelme Felipe](https://www.youtube.com/watch?v=-ejuQAehgls) (12-16 · 이 경기 내용 없음) · [Trivela — Alysson](https://trivela.com.br/inglaterra/alysson-ex-gremio-unai-emery-discurso-conservador/) (12-14) · [Placar — Emery elogia Alysson](https://placar.com.br/campeonato-ingles/alysson-brilha-no-aston-villa-mas-unai-emery-pede-cautela/) · [Yahoo/BBC — 'Inconsistent but electric'](https://sports.yahoo.com/soccer/articles/inconsistent-electric-why-future-looks-231913262.html) (12-13) · [SportNewsAfrica — 주말 아프리카 선수](https://sportnewsafrica.com/actualites/konate-jackson-et-nagida-en-tete-des-africains-du-week-end-diakite-exclu-a-beveren) · [Khel Now — Five key takeaways](https://khelnow.com/football/coventry-city-aston-villa-key-takeaways-premier-league-202612)
+
+## D+4 종결 (2026-12-17)
+
+> **한 줄**: 마지막 추적에서 새 자료 3건(코번트리 팬 프리뷰 영상 1 · Bardell/Tanswell 기사 2 — 12-14·15 게시분 중 앞 회차 미수집)이 나왔고 **판정을 하나도 뒤집지 않는다.** 게임 구현 결론(경기 전용 Counter/Balanced/48 · 시즌 정본 유지 · **추가 관찰**) **그대로** · 리포트는 D+3에 이미 **complete**(조건 재확인 통과). 캐러셀에 경기 특화 카드 1장(「공을 얻고 30초 — 여섯 골 중 넷」)을 더해 **29장**으로 다시 렌더했다.
+
+### 1. 결론 먼저
+
+| 항목 | 판정 |
+|---|---|
+| 게임 구현 결론 | **유지** — 시즌 정본(4-2-3-1 Wide · Balanced/Balanced/52) 변경 없음 · 경기 전용 Counter/Balanced/48 |
+| 당일 판정 정정 | **0건**(D+2의 코번트리 압박 부분 정정이 마지막) → `load_match_extras.py` corrections 호출 안 함 |
+| 리포트 상태 | complete 유지(D+3 전환) — 필수 절 0~10 · 빌라 16명 선수 리포트 · 경기 전용 셋업 · 선발 11 처방 · 상대 쪽 영상 확인 |
+| 캐러셀 | 한국어판 29장(경기 특화 3장 · 인터뷰 2장) · 영문 20장판은 만들지 않음(v2) |
+
+### 2. 지연 게시 확인 — 필수 6채널(/videos · /streams) + Tanswell
+
+| 채널 | D+3 저녁 이후 새 업로드 | 처리 |
+|---|---|---|
+| UTV | 없음 | — |
+| The Villans | 없음 | — |
+| 1874 | 「George Elek on Luka Lynch's Loan Progress & Brian Madjo's England Future」(12-17 · 25:02) | 자막 전체 검색 — 이 경기는 **한 줄**뿐: 마조가 코번트리전에 교체로 안 나온 이유를 진행자가 「I think they wanted Jackson to get the hat trick」(잭슨 해트트릭을 위해 남겨둔 것 같다 · auto-caption · 추정)이라 말함 → 전술 재료 아님 · **적재 안 함** |
+| Joner Fat Cat(코번트리) | 「SHOW SOME GRIT! Coventry vs Bournemouth Match Preview」(12-16 · 14:04) | **전사 · 적재**(아래 3절) |
+| Sky Blue Fans TV(코번트리) | 「Oh What Fun It Would Be To See City Win Away!」 — 12-17 20시(KST) 현재 **아직 예정 상태**(본머스 원정 프리뷰 라이브) | 이 리포트는 여기서 닫는다 — 본머스전 프리뷰라 이 경기 해설 재료일 가능성 낮음 |
+| Coventry City FC | 없음(하이라이트 2 · 회견 2가 최신 — 모두 적재분) | — |
+| **Tanswell** | X 직접 열람은 여전히 막힘 → 검색 색인. Athletic 이 경기 분석 기사는 **끝내 없었다**. 대신 Bardell 기사 2편에 Tanswell 1874 출연분 인용이 있다(아래 4절) | 기사 직접 열람 |
+
+### 3. 코번트리 쪽 — 「5백이 틀렸다」 (상대 팬 · 등급 D)
+
+Joner Fat Cat 프리뷰 첫 1분·5~7분이 이 경기 회고다(전부 auto-caption).
+
+- 「Frank Lampard got the tactics wrong … That disgusting, disgusting back five … was brought in and used in that match and it led to us bleeding six goals」(램파드가 전술을 틀렸다 … 그 끔찍한 5백을 꺼냈고 6골을 흘렸다)
+- 「Gustavo Hamer and Victor Torp … Those two cannot coexist together … more attacking minded than defensive minded」(하머와 토르프는 공존 못 한다 … 둘 다 수비보다 공격 성향) → 「You need someone who can sit in front of that back line」(백라인 앞에 앉을 선수가 필요하다)
+- 「not conceding two goals in the span of 5 minutes」(5분 사이 두 골을 내주지 말 것) — 알리송 77:36·79:50
+- 보비 토머스 「that third goal, he didn't properly clear the ball」(세 번째 골은 제대로 걷어내지 못했다) — §4 48′ 장면과 일치
+
+| 당일·D+2 해설 | 이 자료 | 관계 |
+|---|---|---|
+| 코번트리 5-4-1/5-2-3 · 윙백 점프 → 센터백 고립 · 중앙 미차단(Bardell · D+2) | 5백 + 공격형 두 미드 → 백라인 앞 공백 | **같은 방향** — 맥긴(키패스 5)이 받은 공간의 이유를 상대 팬도 같게 본다 |
+| 램파드 「전략이 아니라 개인 실수」(D+1) | 「tactics wrong」 | 상대 감독 자기 진단과 **맞선다**(D+2 Joner 워치얼롱 「I blame Lambs」와 같은 채널 — 독립 교차검증 아님) |
+
+- 적재: `match_videos` 1행(uhXGf_CEjo0 · Joner Fat Cat · o · report 77 · `_video_overrides.json`로 경기 귀속) + 요약 + 구현 주장 1행(limit · HELD · 쟁점 #2 「상대 유형별 경기 프리셋 — 백3」 표본 1).
+
+### 4. 잭슨 — 「긴 질주를 반복」 (Tanswell · obs#1245)
+
+Roundtable/Yahoo · Dan Bardell(12-14)이 Tanswell의 1874 출연분을 인용한다.
+
+- 「These are not sprints where they're 20 metres … These could be 40, 50, 60 metres. They're long runs and you blow afterwards. And he wants them to repeat all the time.」(20m 스프린트가 아니라 40~60m 긴 질주이고, 에메리는 그걸 계속 반복하길 원한다 — Tanswell)
+- 「Villa don't generally press particularly high up the pitch under Emery」(에메리 빌라는 보통 높이 압박하지 않는다 — Bardell) → 깊게 수비하다 회수 순간 「an attacking outlet」(공격 출구)이 되는 것이 ST 요구.
+- 이 경기: 경기 처방 st_poacher/Versatile(Δ0.046 무결정) ↔ 정본 st_advanced/Support. 「긴 반복 질주」는 역할보다 **선수 스탯(스태미나·가속) 축** 서술이라 판정은 바꾸지 않는다 — 쟁점 #4·#5 표본으로만.
+- 같은 필자의 알리송 기사(12-15)는 「it's how Emery's taught him what to do out of possession」(에메리가 비보유 때 할 일을 가르친 것이 핵심 — Tanswell)과 「left-footed right winger」(왼발 오른쪽 윙어)를 적는다. §4 「압박이 만든 실수」(79:44 블록) 서술과 같은 방향 · 새 판정 없음.
+- 경기 중 Tanswell X(동치우디 요약 경유 · 1차 미열람): 「ruthless from Alysson」(알리송의 냉정함) — 에메리 회견 「ruthless」와 같은 단어. 근거로는 쓰지 않음.
+
+### 5. 해설 최종본 점검 (TEMPLATE 절 0~10)
+
+| 절 | D+3까지 자료와 맞나 | 메모 |
+|---|---|---|
+| 0 한눈에 · 1 계획 | 맞음 | §1 램파드 의도 빈칸 → D+1에서 메움(「low block로 오지 않았다」) |
+| 2 구조 | **부분 정정 유지**(D+2) | 코번트리 「압박 없음」 → 초반 전방 박스 압박 · 숫자(PPDA 8.97)가 맞았다 |
+| 3 흐름 · 4 득점 · 6 전술 변화 | 맞음 | 이번 3·4절 자료가 같은 방향 |
+| 5 실점 | 보강 유지(D+3) | 27′ 패스 실수 = 린델뢰프(WS Error 26:53) |
+| 7 맞대결 · 8 선수 | 맞음 | 기자 평점 5곳(D+3) · 잭슨 obs#1245 추가 |
+| 9 게임 구현 | **유지** | 뒤집힌 판정 0 |
+| 10 근거·한계 | 닫힘 | Athletic 분석 기사 · Coventry Telegraph(유료) **끝내 미확보** — 한계로 남긴다 |
+
+### 6. 경기 해설 캐러셀 — 최종 (G46)
+
+- 경기 특화 카드 1장 추가 → **3장**: ⑴ **「공을 얻고 30초 — 여섯 골 중 넷」**(이번 회차 · 12:02→12:27 25초 · 77:29→77:36 7초 · 79:44→79:50 6초 · 87:50→88:06 16초 — 6-0은 회수가 아니라 자기 진영 프리킥 재개라 노란색으로 구분 · 나머지 18′ 코너·48′ 지공) ⑵ 램파드 팩트체크 ⑶ 기자 평점 5곳.
+- 인터뷰 카드 2장(에메리 「ruthless」 · 램파드 — 사진 Commons CC BY 4.0) · 선수 「왜」 전원 · TODO 0 — 렌더 거부 조건 통과.
+- `python3 scripts/social_cards.py --report 77` → 카드 **29장** · 애니 2 · 릴스 `reel-4x5.mp4` · caption.md. 새 카드(15번)와 마지막 카드(29번)를 열어 확인 — 넘침·겹침 없음(나머지는 내용 그대로 번호만 밀림).
+- 영문 20장판(--lang en)은 만들지 않았다(v2). **인스타는 열지 않았다** — 게시는 사용자가 직접.
+
+### 7. 다음 경기(12-21 첼시 원정)로 넘기는 것
+
+1. 고레츠카·린델뢰프 진단 — 12-17 현재도 구단 발표 없음(The False9 12-17 FPL 「75%」 표기만 · Read Aston Villa 「한동안 결장」은 추정). 첼시전 사전 회견(12-19~20)에서 닫는다.
+2. 압박하는 상대에게도 깊은 블록 + Counter가 통하나(Tanswell 「상대가 앞으로 나오면 더 쉽게 뚫는다」).
+3. 잭슨 왼쪽 채널 · 긴 반복 질주(obs#1245).
+4. 3선 「끌어낸 뒤 빨리」(쟁점 #20 · 사용자 판단 대기).
+
+### 8. 적재
+
+- `match_videos` 신규 1(uhXGf_CEjo0) + 요약 + 구현 주장 1행(HELD · 쟁점 #2) · 전사 `reports/transcripts/uhXGf_CEjo0.en.md`(브라우저 json3 · 뮤트 · 즉시 정지 · 탭 닫기 · yt-dlp 429 · 30초 문단으로 묶어 옮김).
+- `observations` 1행: #1245(잭슨 긴 반복 질주 · Tanswell/Bardell).
+- 캐러셀 `content.json` 카드 1장 추가 · 재렌더 29장.
+- 정본(시즌 역할·팀 설정·opt 처방)과 인게임 코드는 **바꾸지 않았다**.
+
+### 9. 다국어(불변규칙 10)
+
+- 이번 회차 새 검색은 영어만(Tanswell · 부상) — 앞 회차까지 스페인어·포르투갈어·독일어·폴란드어·네덜란드어·프랑스어·일본어·스웨덴어를 훑었고 D+4에 남은 언어권 결손은 없다(네덜란드어·폴란드어는 0건으로 종결).
+
+**출처**: [Joner Fat Cat — SHOW SOME GRIT! Coventry vs Bournemouth](https://www.youtube.com/watch?v=uhXGf_CEjo0) (12-16) · [1874 — George Elek](https://www.youtube.com/watch?v=lVVT17bkG0k) (12-17 · 이 경기 내용 한 줄) · [Roundtable — Nicolas Jackson is everything Unai Emery needs](https://roundtable.io/sports/soccer/premier-league/aston-villa/news/nicolas-jackson-is-everything-unai-emery-needs-from-an-aston-villa-centre-forward) (12-14) · [Roundtable — The inside story of Alysson's emergence](https://roundtable.io/sports/soccer/premier-league/aston-villa/news/the-inside-story-of-alyssons-emergence-at-aston-villa) (12-15) · [The False9 — 12-17 뉴스](https://thefalse9.com/2026/12/aston-villa-news-today-17-december-2026.html) · [Read Aston Villa — injury update](https://readastonvilla.com/2026/12/16/aston-villa-injury-update-goretzka-lindelof-mings/) (12-16) · [Dongqiudi — Tanswell 경기 중 X 요약](https://m.dongqiudi.com/en/news/419945)
