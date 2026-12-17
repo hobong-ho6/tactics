@@ -31,6 +31,8 @@
 <!-- evo-ledger:start -->
 **진화 원장 (자동 · 최근 14일 + 진행 중 · 정본 DB `fut_evolution_log` · `ship.py`가 갱신)**
 
+- 2026-12-17 · Mbaye ← Galvanic Wing 1단계 · OVR 76→87 · 진행 중
+- 2026-12-17 · Mbaye ← Forked Lightning 4단계 · OVR 76→80 · 진행 중
 - 2026-12-17 · Pedro Gonçalves ← Tight-Space Terror 4단계 · OVR 82→85 · 진행 중
 - 2026-12-17 · Fredrik Aursnes ← Flank Festivities 1단계 · OVR 81→85 · 진행 중
 - 2026-12-15 · João Gomes ← CDM Roles++ 1단계 · OVR 81→81 · 진행 중
