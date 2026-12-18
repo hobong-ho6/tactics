@@ -31,6 +31,8 @@
 <!-- evo-ledger:start -->
 **진화 원장 (자동 · 최근 14일 + 진행 중 · 정본 DB `fut_evolution_log` · `ship.py`가 갱신)**
 
+- 2026-12-18 · Mbaye ← RM Roles++ 1단계 · OVR 87→87 · 완료 2026-12-18
+- 2026-12-18 · Mbaye ← LM Roles++ 1단계 · OVR 87→87 · 완료 2026-12-18
 - 2026-12-18 · Mbaye ← Galvanic Wing 5단계 · OVR 80→87 · 완료 2026-12-18
 - 2026-12-17 · Mbaye ← Forked Lightning 4단계 · OVR 76→80 · 완료 2026-12-17
 - 2026-12-17 · Pedro Gonçalves ← Tight-Space Terror 4단계 · OVR 82→85 · 진행 중
