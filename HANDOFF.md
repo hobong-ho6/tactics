@@ -31,6 +31,7 @@
 <!-- evo-ledger:start -->
 **진화 원장 (자동 · 최근 14일 + 진행 중 · 정본 DB `fut_evolution_log` · `ship.py`가 갱신)**
 
+- 2026-12-18 · Hemmings ← Static Charge 4단계 · OVR 81→82 · 완료 2026-12-18
 - 2026-12-18 · Mbaye ← RM Roles++ 1단계 · OVR 87→87 · 완료 2026-12-18
 - 2026-12-18 · Mbaye ← LM Roles++ 1단계 · OVR 87→87 · 완료 2026-12-18
 - 2026-12-18 · Mbaye ← Galvanic Wing 5단계 · OVR 80→87 · 완료 2026-12-18
@@ -44,7 +45,7 @@
 - 2026-12-11 · Jamaldeen Jimoh-Aloba ← RM Roles++ 1단계 · OVR 83→83 · 완료 2026-12-11
 - 2026-12-11 · Jamaldeen Jimoh-Aloba ← LM Roles++ 1단계 · OVR 83→83 · 완료 2026-12-11
 - 2026-12-11 · Jamaldeen Jimoh-Aloba ← CAM Roles++ 1단계 · OVR 83→83 · 완료 2026-12-11
-- 2026-12-11 · Hemmings ← The Little Prince 5단계 · OVR 82→86 · 완료 2026-12-11
+- 2026-12-11 · Hemmings ← The Little Prince 5단계 · OVR 82→86 · 제거 2026-12-18
 - 2026-12-11 · Ibrahim Sulemana ← Glow-Up General 1단계 · OVR 73→82 · 진행 중
 - 2026-12-08 · 비조 ← Safe as Houses 2단계 · OVR 77→84 · 완료 2026-12-09
 - 2026-12-08 · 오나나 ← La Pausa 5단계 · OVR 81→86 · 완료 2026-12-08
@@ -58,7 +59,7 @@
 - 2026-12-06 · Ruben Loftus-Cheek ← Lightning in a Bottle 1단계 · OVR 79→86 · 완료 2026-12-06
 - 2026-12-06 · 곤살루 하무스 ← Studge Shuffle 1단계 · OVR 80→85 · 진행 중
 - 2026-12-05 · 맥긴 ← CAM Roles++ 1단계 · OVR 87→87 · 완료 2026-12-05
-- 2026-12-05 · Hemmings ← CDM Roles++ 1단계 · OVR 86→86 · 제거 2026-12-11
+- 2026-12-05 · Hemmings ← CDM Roles++ 1단계 · OVR 86→86 · 제거 2026-12-18
 - 2026-12-05 · Hemmings ← CAM Roles++ 1단계 · OVR 86→86 · 제거 2026-12-11
 - 2026-12-05 · 하우드-벨리스 ← Cold Tuesday Night 5단계 · OVR 83→87 · 완료 2026-12-07
 <!-- evo-ledger:end -->
