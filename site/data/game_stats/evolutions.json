@@ -2658,16 +2658,6 @@
    "verdict": "applied"
   },
   {
-   "alt_style": "Engine",
-   "club_player_id": 16,
-   "reason_kr": "속도형(가속 92→98)·실축 xG 0.14·전진 운반 83m/90. 커널 1위 Finisher는 결정력 가중 탓 — 철회. 오래 몰고 크로스까지면 Engine",
-   "report": "reports/research/2026-11-05-xi-chem-review.md",
-   "reviewed": "2026-11-05",
-   "role_id": "wm_insidefwd",
-   "style": "Hunter",
-   "verdict": "keep"
-  },
-  {
    "alt_style": "Artist",
    "club_player_id": 683,
    "reason_kr": "실축 슈팅 3.7·크로스 0(90분당) · 볼컨트롤 첫 터치·공 밀착(A). LM 와이드 플레이메이커로 쓰면 Artist",
@@ -2875,6 +2865,16 @@
    "reviewed": "2026-12-08",
    "role_id": "w_insidefwd",
    "style": "Hunter",
+   "verdict": "applied"
+  },
+  {
+   "alt_style": "Engine",
+   "club_player_id": 16,
+   "reason_kr": "사용자 적용 2026-12-18 「음바예 피니셔로 바꿨어」 — 갈바닉 윙·LM/RM Roles++ 완료(OVR 87) 뒤 재검토로 Hunter(#9)를 대체. 케미 3 계산: RW 89.6(Hunter 87.7) · 드리블 97·민첩 96·결정력 93 · 갈바닉 Finesse Shot+와 맞물림. 기본 가속 92·질주 91이라 Hunter +6의 한계 이득 감소. 176cm·민첩 96−힘 76=20 → Explosive 유지(공식 A · 키 상한 B). 대안 Engine(크로스·커브 93 · 가속 95 — 측면 크로스형일 때)",
+   "report": null,
+   "reviewed": "2026-12-18",
+   "role_id": "wm_insidefwd",
+   "style": "Finisher",
    "verdict": "applied"
   }
  ],
@@ -89636,7 +89636,7 @@
     "card_ovr": 76,
     "chem_extra": "{\"club\": 0, \"league\": 0, \"nation\": 0}",
     "chem_points": 0,
-    "chem_style_ea": 266,
+    "chem_style_ea": 252,
     "club": "Aston Villa",
     "current_attrs": "{\"가속\": 92, \"질주 속도\": 91, \"공격 위치 선정\": 84, \"결정력\": 84, \"슈팅력\": 85, \"중거리슛\": 83, \"발리 슛\": 56, \"페널티킥\": 56, \"시야\": 85, \"크로스\": 87, \"프리킥 정확도\": 57, \"짧은 패스\": 80, \"긴 패스\": 87, \"커브\": 87, \"민첩성\": 90, \"균형 감각\": 88, \"반응력\": 86, \"볼컨트롤\": 88, \"드리블\": 88, \"침착\": 84, \"차단력\": 24, \"헤딩 정확도\": 39, \"수비 위치 선정\": 26, \"스탠딩 태클\": 29, \"슬라이딩 태클\": 25, \"점프\": 59, \"체력\": 82, \"힘\": 76, \"공격성\": 47, \"다이빙\": 15, \"핸들링\": 14, \"킥\": 7, \"포지셔닝\": 9, \"반사신경\": 9}",
     "current_ovr": 87,
@@ -151036,7 +151036,7 @@
     "card_art": "{\"frames\": [\"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/rarities-level-1-large/0.79b2a5aa3902a8b057f4acb6326065a1ec863510cce00fc702328e28451cb6c7.png\", \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/rarities-level-2-large/0.c17401f46193bac8fa70fc57cf2b3cfd322bf982152ec613f327934236667fb1.png\", \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/rarities-level-3-large/0.2bc4206d6031a959b4077ff2003606fe684cdf8f9de7138063ea96999d762785.png\"], \"render\": \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/player-item/27-50406097.399f54819c80c6613ad5a6b1b3e29dc585301b21020a7dcc0f4f25c78244597e.webp\", \"nation\": \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=80/2027/nation/136.dbcccf7cc0d334b3b58ea20bf43448e05e565fe48823415de64a32af5781a459.png\", \"league\": \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=80/2027/league/13.c4f460c893b66c36c0bcd7b29919107d36f618772343eaedb21f946f16d80c96.png\", \"club\": \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=80/2027/club/2.0bf2cc2dd4effd284372989a5c226c74773c10050fcee391a5244c53dd7bc123.png\", \"text\": [\"3e281c\", \"1e252a\", \"2d2410\"], \"line\": [\"e6a46b\", \"c1c4cf\", \"e1be5d\"], \"rarity_ea\": 0, \"rarity\": \"Rare\", \"name\": \"Ibrahim Mbaye\", \"pos\": \"RW\", \"dyn\": false, \"card\": \"https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/player-item-card/27-50406097.9a575b4ac44cfc1a4bc5e5ab393097e2d1f540226e577779e4acbb8b41a2fb55.webp\"}",
     "card_image_url": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50406097.1e3c64c4bb469a86c1e2535a0592ee9e736fe1e88a885090c155c14ebd0fb414.webp",
     "chem_points": 0,
-    "chem_style_ea": 266,
+    "chem_style_ea": 252,
     "club_player_id": 16,
     "evo_levels": 11,
     "evo_names": "Forked Lightning,Galvanic Wing,LM Roles++,RM Roles++",
@@ -171694,6 +171694,15 @@
   },
   "done": [
    {
+    "card_ids": "[908, 506, 1216, 241, 538, 369, 742, 353, 1301, 1565, 844, 1556, 1699, 520, 1222]",
+    "completed_at": "2026-12-18",
+    "grade": "S",
+    "id": 44,
+    "notes": null,
+    "score": 3815,
+    "set_id": 5
+   },
+   {
     "card_ids": null,
     "completed_at": "2026-11-04",
     "grade": "C",
@@ -171802,6 +171811,15 @@
     "set_id": 61
    },
    {
+    "card_ids": "[1709, 802, 364, 496, 165, 320, 437, 1049, 1717, 1723, 1621, 890, 1679, 703, 1662]",
+    "completed_at": "2026-12-18",
+    "grade": "C",
+    "id": 45,
+    "notes": null,
+    "score": 7690,
+    "set_id": 65
+   },
+   {
     "card_ids": "[885, 341, 790, 355, 650, 637, 516, 583, 560, 1229, 713, 719, 610, 882, -1000048, 319, 407, 937, 214, 1316]",
     "completed_at": "2026-12-01",
     "grade": "C",
@@ -171889,6 +171907,15 @@
     "id": 16,
     "notes": null,
     "score": 16030,
+    "set_id": 103
+   },
+   {
+    "card_ids": "[1408, 636, 1135, 1702, 1703, 151, 689, 886, 1217, -1000216, 285, 1407, 953, 331, 799, 1179, 1450, 112, 632, 977, 1705, 1624, 1394, 1711, 329, 602, 685, 1413, 917, 1482]",
+    "completed_at": "2026-12-18",
+    "grade": "B",
+    "id": 46,
+    "notes": null,
+    "score": 73028,
     "set_id": 103
    },
    {
@@ -176920,11 +176947,10 @@
     "tag_detail": null
    }
   ],
-  "higher": [
-   103
-  ],
+  "higher": [],
   "min_list": "D",
   "mine": {
+   "5": "S",
    "8": "C",
    "16": "C",
    "22": "S",
@@ -176936,12 +176962,13 @@
    "52": "C",
    "53": "C",
    "61": "C",
+   "65": "C",
    "68": "C",
    "74": "D",
    "92": "C",
    "95": "C",
    "100": "C",
-   "103": "C",
+   "103": "B",
    "108": "C",
    "109": "C",
    "111": "C",
@@ -179950,10 +179977,7 @@
   ],
   "placed_id0": 1000000,
   "pulled": "2026-12-18",
-  "reach": [
-   5,
-   65
-  ],
+  "reach": [],
   "sets": [
    {
     "category_name": "Rarities",
