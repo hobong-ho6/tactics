@@ -261,8 +261,11 @@ def cmd_evolve(con, a):
                 if u.get("upgrade") != "play_style" or ps_names[u["value"]] in ps_after:
                     continue
                 cap = u.get("maxValue")
-                if cap and len(ps_after) >= int(cap):
-                    print(f"ℹ️ PlayStyle {ps_names[u['value']]}는 받지 못한다 — 보유 {len(ps_after)}개 ≥ 상한 {cap}")
+                # ⭐ 상한은 **기본 PS만** 센다 — PS+는 빼고(2026-12-21 부엔디아 윈터 리트리트: 기본 3 + 자키+ 상태에서
+                #    핑드 패스 (^4)가 EA 카드에 붙었다 · game_system_changes #137).
+                n_plain = sum(not x.endswith("+") for x in ps_after)
+                if cap and n_plain >= int(cap):
+                    print(f"ℹ️ PlayStyle {ps_names[u['value']]}는 받지 못한다 — 기본 PS {n_plain}개 ≥ 상한 {cap}")
                     continue
                 ps_after.append(ps_names[u["value"]])
             # ⭐ PlayStyle+ 보상(2026-10-22) — 같은 칸에 「이름+」로 둔다(EA 싱크 표기와 같다). 기본 PS가 있으면 +로 올린다.

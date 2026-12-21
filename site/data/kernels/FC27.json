@@ -7087,6 +7087,17 @@
    "recorded": "2026-12-17",
    "source": "fut.gg GG Club /api/gg-club/ho6/active-squad/ · /players/ (2026-12-16 club-sync 캡처 · EA 싱크 chem_points) + 사용자 인게임 관찰(2026-12-17 대화)",
    "title": "감독 케미 — 국적이 같은 선발에게 +1이 직접 붙지 않는다(EA 싱크 실측)"
+  },
+  {
+   "area": "evolution",
+   "change": "진화 PlayStyle 보상의 「(^N)」 상한은 **기본 PlayStyle 개수만** 센다 — PlayStyle+는 세지 않는다. 기본 3개 + PS+ 1개인 카드가 (^4) 보상을 받아 기본 4개 + PS+ 1개가 됐다. #41(보유 PS 상한)을 좁혀 읽는 근거다.",
+   "confidence": "C — 인게임 실측 1건(카드 1장 · 진화 1종)",
+   "evidence": "사용자 인게임 확인 2026-12-21 「핑드패스 휩패스 견제+ 테크니컬 퀵 스텝있음」(핑드 패스·휩드 패스·자키+·테크니컬·퀵 스텝) — 부엔디아 금카(226162) Winter Retreat(2769) 4단계 Pinged Pass (^4). 3단계 직후 보유: Technical·Whipped Pass·Quick Step + Jockey+ = 전부 세면 4개, 기본만 세면 3개. EA 카드에 Pinged Pass가 붙었다.",
+   "id": 137,
+   "impact": "scripts/fut_club.py evolve의 PS 상한 판정을 기본 PS 개수로 바꿨다(종전엔 PS+까지 세서 핑드 패스를 누락).",
+   "recorded": "2026-12-21",
+   "source": "사용자 인게임 관찰(2026-12-21 대화) + fut.gg 진화 카탈로그 2769 upgrades(play_style maxValue=4)",
+   "title": "진화 PS 상한 (^N)은 PS+를 세지 않는다"
   }
  ],
  "tactic_params": [
