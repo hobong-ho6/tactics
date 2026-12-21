@@ -27,3 +27,4 @@ INSERT INTO fut_hidden_items VALUES(26,'FC27','sbc_set',293,'사용자가 수행
 INSERT INTO fut_hidden_items VALUES(27,'FC27','sbc_set',294,'사용자가 수행하지 않기로 함','2026-12-18','사용자가 화면에서 숨김');
 INSERT INTO fut_hidden_items VALUES(28,'FC27','sbc_set',269,'사용자가 수행하지 않기로 함','2026-12-18','사용자가 화면에서 숨김');
 INSERT INTO fut_hidden_items VALUES(29,'FC27','sbc_set',274,'사용자가 수행하지 않기로 함','2026-12-21','사용자가 화면에서 숨김');
+INSERT INTO fut_hidden_items VALUES(30,'FC27','sbc_set',321,'사용자가 수행하지 않기로 함','2026-12-22','사용자가 화면에서 숨김');
