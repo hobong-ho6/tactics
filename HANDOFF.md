@@ -58,9 +58,7 @@
 - 2026-12-08 · 오나나 ← CDM Roles++ 1단계 · OVR 81→81 · 완료 2026-12-08
 - 2026-12-08 · 알리송 ← Get It in the Mixer 5단계 · OVR 73→87 · 완료 2026-12-08
 - 2026-12-08 · Josh King ← Proper Glow Up 4단계 · OVR 74→82 · 완료 2026-12-08
-- 2026-12-07 · Maatsen ← Grafter 5단계 · OVR 83→87 · 완료 2026-12-08
-- 2026-12-07 · 밍스 ← Kop Captain 3단계 · OVR 77→82 · 완료 2026-12-07
-- 2026-12-07 · 하우드-벨리스 ← Cold Tuesday Night 5단계 · OVR 87→87 · 완료 2026-12-07
+- 2026-12-08 · Maatsen ← Grafter 5단계 · OVR 87→87 · 완료 2026-12-08
 - 2026-12-06 · 곤살루 하무스 ← Studge Shuffle 1단계 · OVR 80→85 · 진행 중
 <!-- evo-ledger:end -->
 
