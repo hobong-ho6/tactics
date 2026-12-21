@@ -75,7 +75,8 @@ def main():
     #   시즌 처방 ↔ 경기 전용 프리셋 ↔ fit_role은 **층이 다르다**(고정 작업 규칙 5).
     season_role, match_role, fit_role = defaultdict(set), defaultdict(set), defaultdict(set)
     for q, c, bucket in (
-            ("SELECT player_id, role_id FROM prescriptions WHERE role_id IS NOT NULL", "role_id", season_role),
+            # ⛔ 폐기 처방(kind '…-deprecated')은 대조하지 않는다 — gates.py와 같은 기준(2026-12-21 · MIL migration 149 뒤 CONFLICT 3건 오탐)
+            ("SELECT player_id, role_id FROM prescriptions WHERE role_id IS NOT NULL AND kind NOT LIKE '%-deprecated'", "role_id", season_role),
             ("SELECT player_id, role_id FROM match_player_prescriptions WHERE role_id IS NOT NULL", "role_id", match_role),
             ("SELECT player_id, fit_role FROM squad_entries WHERE fit_role IS NOT NULL", "fit_role", fit_role)):
         for r in con.execute(q):
