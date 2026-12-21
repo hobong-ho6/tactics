@@ -146,7 +146,7 @@ def main():
         return ", ".join(out)
 
     ins = upd = same = 0
-    conflicts, applied_styles, done, protected, ps_fixed, restored, held = [], [], [], [], [], [], []
+    conflicts, applied_styles, done, protected, ps_fixed, restored, held, reacquired = [], [], [], [], [], [], [], []
     stats_n = 0
     b = lambda v: None if v is None else int(bool(v))       # noqa: E731
     # ⭐ EA 진화 이력(migration 090) — 키가 없으면(구 캡처) NULL로 두어 「이력 없음」과 「미수집」을 가른다.
@@ -215,6 +215,25 @@ def main():
         elif cur["status"] != "owned":
             con.execute("UPDATE fut_club_players SET status='owned', updated=? WHERE id=?", (TODAY, cur["id"]))
             restored.append((cur["name"], cur["status"]))
+        # ⛔⛔ **처분한 카드를 다시 사면 「다른 실물」이다**(2026-12-21 부엔디아 금카).
+        #    원장 키가 카드 id(ea_item_id)라 재구매 카드가 옛 행을 이어받고, 옛 카드의 진화 로그까지 붙는다 →
+        #    진화 보호가 낡은 OVR(81)을 지키고 새 진화의 시작점도 틀어진다.
+        #    ⇒ GG id(접미 제외)가 바뀌었고 EA가 「진화 이력 없음」(evh == [])이라고 하면, 걸려 있던 진화를
+        #      removed(card_disposed)로 돌리고 이 회차 EA 값을 그대로 받는다. 로그는 지우지 않는다(소진은 계속 센다).
+        if (cur["id"] in evolved and r.get("evh") == [] and r.get("gg") and cur["gg_player_id"]
+                and gg_base(r["gg"]) != gg_base(cur["gg_player_id"])):
+            gone_day = cur["updated"] if cur["status"] != "owned" else a.pulled
+            con.execute("""UPDATE fut_evolution_log SET removed_at=?, removed_how='card_disposed',
+                             notes=COALESCE(notes || ' · ', '') || ? WHERE id IN
+                             (SELECT id FROM v_evo_log_active WHERE club_player_id=?)""",
+                        (gone_day, f"{a.pulled} 싱크: 옛 카드(gg {cur['gg_player_id']})의 진화 — "
+                                   f"재구매 카드(gg {r['gg']})에는 걸려 있지 않다", cur["id"]))
+            con.execute("""UPDATE fut_club_players SET acquired=?, acquired_how=?,
+                             notes=COALESCE(notes || ' · ', '') || ? WHERE id=?""",
+                        (r.get("added") or a.pulled, f"구매 {r.get('paid')}코인(재구매)" if r.get("paid") else "재구매",
+                         f"{a.pulled} 재구매 감지(gg {r['gg']}) — 옛 카드 진화는 removed(card_disposed)", cur["id"]))
+            evolved.discard(cur["id"])
+            reacquired.append((cur["name"], cur["current_ovr"], r["ovr"]))
         # ③ 어긋남 검출 — 원장이 기록한 현재 OVR과 EA 실제값이 다르면 보고한다(진화 기록 오류 신호)
         if cur["current_ovr"] is not None and cur["current_ovr"] != r["ovr"]:
             conflicts.append((cur["name"], cur["current_ovr"], r["ovr"], cur["evo_count"]))
@@ -393,6 +412,10 @@ def main():
         print(f"\n⭐ 처분 표시를 되돌린 카드 {len(restored)}장 — EA 목록에 있으므로 보유다:")
         for n_, st in restored:
             print(f"   {n_:<22} {st} → owned")
+    if reacquired:
+        print(f"\n⭐ 재구매 카드 {len(reacquired)}장 — 옛 카드의 진화를 removed(card_disposed)로 돌리고 EA 값을 받았다:")
+        for n_, o_, n2 in reacquired:
+            print(f"   {n_:<22} 원장 {o_} → EA {n2}")
     if ps_fixed:
         print("\n⭐ PlayStyle을 EA 실측으로 정정 — 종전 값은 fut.gg 계산 카드에서 온 것이라 틀릴 수 있었다:")
         for n_, before, after in ps_fixed:
