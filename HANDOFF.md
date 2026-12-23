@@ -33,8 +33,8 @@
 
 - 2026-12-21 · Alberto Costa ← Overlap Express 1단계 · OVR 78→84 · 진행 중
 - 2026-12-21 · 부엔디아 ← Winter Retreat 4단계 · OVR 80→86 · 완료 2026-12-21
-- 2026-12-20 · Demba Thiam ← Clean Sheet Lab 2단계 · OVR 72→82 · 완료 2026-12-22
-- 2026-12-19 · Hemmings ← Full Overload 5단계 · OVR 83→85 · 완료 2026-12-22
+- 2026-12-20 · Demba Thiam ← Clean Sheet Lab 2단계 · OVR 72→82 · 완료 2026-12-21
+- 2026-12-19 · Hemmings ← Full Overload 5단계 · OVR 83→85 · 완료 2026-12-19
 - 2026-12-19 · Hemmings ← High Voltage 3단계 · OVR 82→83 · 완료 2026-12-19
 - 2026-12-18 · Hemmings ← Static Charge 4단계 · OVR 81→82 · 완료 2026-12-18
 - 2026-12-18 · Mbaye ← RM Roles++ 1단계 · OVR 87→87 · 완료 2026-12-18
@@ -53,12 +53,7 @@
 - 2026-12-11 · Hemmings ← CDM Roles++ 1단계 · OVR 86→86 · 제거 2026-12-18
 - 2026-12-11 · Hemmings ← The Little Prince 5단계 · OVR 82→86 · 제거 2026-12-18
 - 2026-12-11 · Ibrahim Sulemana ← Glow-Up General 1단계 · OVR 73→82 · 진행 중
-- 2026-12-08 · 비조 ← Safe as Houses 2단계 · OVR 77→84 · 완료 2026-12-09
-- 2026-12-08 · 오나나 ← La Pausa 5단계 · OVR 81→86 · 완료 2026-12-08
-- 2026-12-08 · 오나나 ← CDM Roles++ 1단계 · OVR 81→81 · 완료 2026-12-08
-- 2026-12-08 · 알리송 ← Get It in the Mixer 5단계 · OVR 73→87 · 완료 2026-12-08
-- 2026-12-08 · Josh King ← Proper Glow Up 4단계 · OVR 74→82 · 완료 2026-12-08
-- 2026-12-08 · Maatsen ← Grafter 5단계 · OVR 87→87 · 완료 2026-12-08
+- 2026-12-09 · 비조 ← Safe as Houses 2단계 · OVR 84→84 · 완료 2026-12-09
 - 2026-12-06 · 곤살루 하무스 ← Studge Shuffle 1단계 · OVR 80→85 · 진행 중
 <!-- evo-ledger:end -->
 
