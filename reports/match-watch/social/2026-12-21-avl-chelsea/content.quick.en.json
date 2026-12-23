@@ -1,0 +1,504 @@
+{
+ "_how": "빠른판(수집 회차 · 경기 D+2) — 8장 이하 · python3 scripts/social_cards.py --report 78 --quick",
+ "brand": "@astonvillainfc27",
+ "ws_json": "reports/match-watch/data/2026-12-21-avl-ws-1983703.json",
+ "source": "Data: WhoScored (Opta) · FotMob · SofaScore",
+ "chart_events": {
+  "against": [],
+  "for": [
+   9,
+   37
+  ]
+ },
+ "chart_title": "Villa sat <span class=\"y\">deep</span> — 10 men for 35 minutes",
+ "shapes": {
+  "villa": [
+   [
+    "Suzuki",
+    53,
+    13,
+    50,
+    5,
+    null,
+    "right"
+   ],
+   [
+    "Cash",
+    86,
+    42,
+    82,
+    18
+   ],
+   [
+    "Harwood-Bellis",
+    73,
+    28,
+    62,
+    15
+   ],
+   [
+    "Torres",
+    26,
+    27,
+    38,
+    15
+   ],
+   [
+    "Maatsen",
+    13,
+    46,
+    18,
+    19
+   ],
+   [
+    "Kamara",
+    63,
+    35,
+    57,
+    27
+   ],
+   [
+    "Gomes",
+    23,
+    41,
+    41,
+    27
+   ],
+   [
+    "Alysson",
+    77,
+    66,
+    84,
+    33
+   ],
+   [
+    "McGinn",
+    53,
+    54,
+    50,
+    40
+   ],
+   [
+    "Manzambi",
+    20,
+    59,
+    16,
+    33
+   ],
+   [
+    "Jackson",
+    38,
+    66,
+    48,
+    50
+   ]
+  ],
+  "opp": [
+   [
+    "",
+    50,
+    98,
+    52,
+    86
+   ],
+   [
+    "Gusto",
+    14,
+    78,
+    12,
+    48
+   ],
+   [
+    "Acheampong",
+    38,
+    84,
+    28,
+    63
+   ],
+   [
+    "Colwill",
+    62,
+    84,
+    60,
+    65
+   ],
+   [
+    "Chavarría",
+    86,
+    78,
+    80,
+    40
+   ],
+   [
+    "Caicedo",
+    42,
+    66,
+    44,
+    46
+   ],
+   [
+    "Lavia",
+    58,
+    66,
+    63,
+    52
+   ],
+   [
+    "Estêvão",
+    14,
+    58,
+    21,
+    35
+   ],
+   [
+    "Rogers",
+    55,
+    52,
+    78,
+    29
+   ],
+   [
+    "Neto",
+    86,
+    58,
+    66,
+    34
+   ],
+   [
+    "Welbeck",
+    45,
+    46,
+    48,
+    25
+   ]
+  ],
+  "villa_hl": [
+   "Manzambi",
+   "Alysson"
+  ],
+  "opp_hl": [],
+  "opp_back": []
+ },
+ "morph": {
+  "kicker": "Two shapes, one plan",
+  "a": "Villa on the ball <span class=\"v\">4-2-3-1</span> vs <span class=\"p\">Chelsea block</span>",
+  "b": "Chelsea on the ball <span class=\"p\">full-backs high</span> vs <span class=\"v\">Villa 4-4-1-1 block</span>",
+  "note": "Shape diagram · highlight = Manzambi (both assists) and Alysson (both goals)"
+ },
+ "reels": {
+  "a": [
+   1,
+   "anim-shape",
+   "anim-flow"
+  ]
+ },
+ "caption": "Aston Villa vs Chelsea tactics: 32% of the ball, 10 men for 35 minutes, 0-2 at Stamford Bridge. 😤\n\nVilla sat deep (defending height 32, lowest this season) and hit Chelsea twice within 30 seconds of a Chelsea attack: Cash block → Suzuki throw → Manzambi cross → Alysson header, then a cleared corner → Jackson switch → Manzambi cut-back → Alysson again.\nJoão Gomes was sent off on 55′, VAR ruled out two Chelsea goals, and Villa closed it out with a back five.\n\nHow to set it up in EA FC27 👉 last cards: team setup and player roles.\nFull breakdown later this week.\n\nData: WhoScored (Opta) · FotMob · SofaScore\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #FC27Tactics #ChelseaFC",
+ "alt": "Aston Villa vs Chelsea tactics: Villa's deep 4-4-1-1 block, two counter-attack goals from Alysson, and the EA FC27 setup",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "Match analysis · Premier League",
+   "title": "<span class=\"y\">32%</span> of the ball.<br>Two goals in 30 seconds.",
+   "sub": "Villa let Chelsea have it — then <span class=\"v\">countered twice</span>.",
+   "tiles": [
+    {
+     "l": "Final",
+     "n": "<span class=\"p\">0</span> – <span class=\"v\">2</span>",
+     "d": "Alysson 2 · Manzambi 2 assists"
+    },
+    {
+     "l": "Men",
+     "n": "<span class=\"v\">10</span> : <span class=\"p\">11</span>",
+     "d": "Gomes sent off 55′"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">the timeline · two counters · the block · how to build it in FC27</span>"
+  },
+  {
+   "type": "facts",
+   "kicker": "At a glance",
+   "title": "Chelsea had the ball,<br>Villa had the goals",
+   "tiles": [
+    {
+     "l": "Possession",
+     "n": "<span class=\"v\">32</span> : <span class=\"p\">68</span>"
+    },
+    {
+     "l": "xG",
+     "n": "<span class=\"v\">1.42</span> : <span class=\"p\">1.40</span>",
+     "d": "Chelsea crosses 40 · completed <b class=\"r\">6</b>"
+    }
+   ],
+   "items": [
+    {
+     "min": "9′ · 37′",
+     "cls": "g",
+     "t": "Two counters, 30 seconds each",
+     "s": "Both started from a Chelsea attack — a blocked shot and a cleared corner"
+    },
+    {
+     "min": "55′",
+     "cls": "r",
+     "t": "Gomes sent off",
+     "s": "Second yellow — Villa play 35+ minutes with ten"
+    },
+    {
+     "min": "50′ · 75′",
+     "cls": "v",
+     "t": "VAR rules out two Chelsea goals",
+     "s": "Welbeck and João Pedro · Suzuki made 5 saves"
+    }
+   ]
+  },
+  {
+   "type": "timeline_auto",
+   "kicker": "The scoreline",
+   "title": "Ahead from the <span class=\"y\">9th</span> minute"
+  },
+  {
+   "type": "events",
+   "kicker": "Goal scored · 9′",
+   "title": "Block, throw,<br><span class=\"y\">31 seconds</span>",
+   "arrows": [
+    {
+     "pts": [
+      [
+       65.4,
+       11.2
+      ],
+      [
+       58.8,
+       5.0
+      ],
+      [
+       12.1,
+       22.8
+      ],
+      [
+       11.8,
+       62.2
+      ]
+     ],
+     "color": "#95bfe5",
+     "dash": true,
+     "tag": "8:03",
+     "tagAt": [
+      60,
+      20
+     ]
+    },
+    {
+     "pts": [
+      [
+       11.8,
+       62.2
+      ],
+      [
+       27.0,
+       72.8
+      ],
+      [
+       46.8,
+       81.6
+      ],
+      [
+       20.1,
+       96.6
+      ],
+      [
+       57.9,
+       97.4
+      ],
+      [
+       52,
+       99
+      ]
+     ],
+     "color": "#5fd38a",
+     "tag": "8:34",
+     "tagAt": [
+      64,
+      84
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "pill": "8:03",
+     "color": "#95bfe5",
+     "head": "Cash blocks Neto's shot",
+     "body": "Suzuki picks it up and throws straight to Maatsen (8:15)"
+    },
+    {
+     "pill": "8:21",
+     "color": "#ffd166",
+     "head": "Maatsen plays it forward",
+     "body": "Jackson → McGinn → Manzambi on the byline"
+    },
+    {
+     "pill": "8:34",
+     "color": "#5fd38a",
+     "head": "Alysson, far-post header",
+     "body": "Wins the duel with Chavarría · Manzambi's first assist"
+    }
+   ],
+   "note": "Scene diagram · Chelsea's goal at the top",
+   "src": "Data: WhoScored (Opta) events · SofaScore xG"
+  },
+  {
+   "type": "events",
+   "kicker": "Goal scored · 37′",
+   "title": "From a Chelsea corner<br>to <span class=\"y\">0-2</span>",
+   "arrows": [
+    {
+     "pts": [
+      [
+       79.3,
+       21.0
+      ],
+      [
+       91.5,
+       46.4
+      ],
+      [
+       91.5,
+       57.5
+      ],
+      [
+       85.3,
+       76.8
+      ]
+     ],
+     "color": "#95bfe5",
+     "dash": true,
+     "tag": "36:05",
+     "tagAt": [
+      80,
+      40
+     ]
+    },
+    {
+     "pts": [
+      [
+       85.3,
+       76.8
+      ],
+      [
+       12.0,
+       83.1
+      ],
+      [
+       17.6,
+       87.2
+      ],
+      [
+       26.0,
+       95.4
+      ],
+      [
+       43.6,
+       92.9
+      ],
+      [
+       48.2,
+       90.7
+      ],
+      [
+       50,
+       99
+      ]
+     ],
+     "color": "#5fd38a",
+     "tag": "36:17",
+     "tagAt": [
+      40,
+      80
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "pill": "35:47",
+     "color": "#95bfe5",
+     "head": "Chelsea corner cleared",
+     "body": "Caicedo's pass goes astray at 36:01 — Kamara plays it right"
+    },
+    {
+     "pill": "36:09",
+     "color": "#ffd166",
+     "head": "Jackson switches it",
+     "body": "Right to left in one ball — Chelsea's right-back is still upfield"
+    },
+    {
+     "pill": "36:17",
+     "color": "#5fd38a",
+     "head": "Manzambi beats Estêvão, cuts back",
+     "body": "Alysson, left foot · second assist for Manzambi"
+    }
+   ],
+   "note": "Scene diagram · Chelsea's goal at the top",
+   "src": "Data: WhoScored (Opta) events · SofaScore xG"
+  },
+  {
+   "type": "shape",
+   "kicker": "The plan without the ball",
+   "title": "<span class=\"v\">4-4-1-1</span> block —<br>then a back five",
+   "t": 1,
+   "cards": [
+    {
+     "who": "Villa",
+     "cls": "v",
+     "head": "McGinn behind Jackson",
+     "body": "Defending height 32 · 36 clearances · 7 blocked shots"
+    },
+    {
+     "who": "Chelsea",
+     "cls": "p",
+     "head": "Full-backs high, 40 crosses",
+     "body": "68% of the ball · only 6 crosses found a teammate"
+    },
+    {
+     "who": "With 10",
+     "cls": "y",
+     "head": "4-4-1 → back five",
+     "body": "Mings 78′, Wan-Bissaka 88′ · Chelsea xG 1.05 after 78′, 0 goals"
+    }
+   ],
+   "note": "Shape diagram (phase shape, not tracked positions) · back five after 78′ estimated from event positions"
+  },
+  {
+   "type": "rows",
+   "kicker": "FC27 team setup — what and why",
+   "title": "Counter, balanced,<br><span class=\"y\">line 48</span>",
+   "rows": [
+    {
+     "k": "Formation",
+     "v": "4-2-3-1 Wide",
+     "why": "4-2-3-1 on the ball, 4-4-1-1 without it — McGinn behind Jackson."
+    },
+    {
+     "k": "Build-up",
+     "v": "Counter",
+     "why": "32% possession · both goals within 30 seconds of winning the ball."
+    },
+    {
+     "k": "Defensive approach",
+     "v": "Balanced",
+     "why": "Villa pressed in spells (15–37′) but mostly sat in a block."
+    },
+    {
+     "k": "Line height",
+     "v": "48",
+     "why": "Average defending height 32 — even lower than Coventry away. How the slider moves the block in FC27 is not EA-confirmed (grade D)."
+    }
+   ],
+   "src": "Grade D = community wisdom / our own mapping · not EA official"
+  },
+  {
+   "type": "roles_auto",
+   "pitch_only": true,
+   "kicker": "FC27 player roles",
+   "title": "How to set up<br>each player"
+  }
+ ]
+}
