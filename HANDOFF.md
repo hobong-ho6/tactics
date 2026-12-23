@@ -2,7 +2,7 @@
 
 <!-- 구조 규칙(2026-10-14 v2): 헤더 15줄 안에 착수 조건 · 현재 상태 표 10행 이내 · 다음 할 일은 열린 항목만(항목당 2줄) · 세션 기록 최대 5개 · 목표 10~15KB · 상한 20KB(`wc -c`). 넘치면 지우지 말고 docs/handoff-context.md · docs/decisions.md로 포인터 압축. 절차 정본: .claude/skills/handoff/SKILL.md -->
 
-- **담당자** 김호근 · **갱신** 2026-12-23 · **세션** 스케줄 match-watch-weekly(첼시전 수집 · 채널 스윕) · **작업 PC** `AD03230205ui-iMac.local` · **브랜치** main · **WIP** ⚠️ 첼시전 회차 미커밋(G34 — 아래 WIP)
+- **담당자** 김호근 · **갱신** 2026-12-23 · **세션** 스케줄 match-watch-weekly(첼시전 수집 · 채널 스윕) → 대화에서 예약 확인·커밋 · **작업 PC** `AD03230205ui-iMac.local` · **브랜치** main · **WIP** 없음
 - **마지막 커밋** = `git log -1`(이 문서를 갱신한 커밋) · 직전 `986b0cf` · **문서 버전** v2 · **분량** 아래 「분량」 줄
 - 실축 감독 전술(**AVL/에메리(주) · CHE/알론소 · LIV/이라올라 · ATM/시메오네**)을 실측으로 분해해 FC26·FC27 전술로 재현. 규약 정본 `CLAUDE.md`(불변규칙 1~14) · `docs/00-overview.md`.
 
@@ -18,8 +18,8 @@
 
 | 영역 | 상태 | 정본 |
 |---|---|---|
-| 게이트 | **G34 하나 실패**(첼시전 D+3 예약 없음 — 예약 생성이 사람 승인 필요로 거부) · 나머지 통과(12-23) | `gates.py` |
-| 경기 수집 | **12-21 PL 첼시 원정 0-2** 수집(matches #142 · 리포트 #78 draft · D+2 절 · 빠른판 8장+릴스 9:16 렌더 · 게시 대기) — 알리송 2골(만잠비 2도움 · 둘 다 첼시 공격 직후 30초 안 역습) · 고메스 55′ 경고 누적 퇴장 → 5백(추정) · VAR 첼시 골 취소 2 · 경기 전용 Counter/Balanced/48(DIVERGE) · 정본 유지 · **후속 예약 미등록** → `reports/match-watch/followups/2026-12-23-pending-schedules.md`(d3 12-24 · d4 종결 12-25) · 12-13 코번트리 D+4 종결 · ⚠️ 고레츠카 3~4주·린델뢰프 약 2주(에메리 12-18) · 고메스 출전 정지(1~2경기 보도 갈림) | `reports/match-watch/` |
+| 게이트 | 전항 통과(12-23 첼시전 회차) | `gates.py` |
+| 경기 수집 | **12-21 PL 첼시 원정 0-2** 수집(matches #142 · 리포트 #78 draft · D+2 절 · 빠른판 8장+릴스 9:16 렌더 · 게시 대기) — 알리송 2골(만잠비 2도움 · 둘 다 첼시 공격 직후 30초 안 역습) · 고메스 55′ 경고 누적 퇴장 → 5백(추정) · VAR 첼시 골 취소 2 · 경기 전용 Counter/Balanced/48(DIVERGE) · 정본 유지 · 후속 예약 `mw-avl-chelsea-d3`(12-24 19시)·`mw-avl-chelsea-d4` 종결(12-25 19시 · 해설 캐러셀·setup) · 12-13 코번트리 D+4 종결 · ⚠️ 고레츠카 3~4주·린델뢰프 약 2주(에메리 12-18) · 고메스 출전 정지(1~2경기 보도 갈림) | `reports/match-watch/` |
 | 전술 정본 | AVL optimal #46(4-2-3-1 Wide · Balanced/Balanced/52) 유지 · [12-09 시즌 재판정](reports/research/2026-12-09-avl-season-tactic-review.md): **변경 제안 1건(CAM 맥긴 고정 시 하프 윙어/균형) 사용자 판단 대기** · 보류 3(라인 55 · ST 폴스 나인 · 리드 프리셋) | `team_tactic_setups` · `slot_canon_roles` |
 | 상대·벤치마크 팀 | 12-10 **NAP 나폴리(콘테) 24/25 벤치마크**(`41e774c` · regime 8 · `measured:benchmark` 10행) · 12-11 **ROM 로마(가스페리니 · 3-4-2-1 · High 70)** · **MIL 밀란 정본 3-4-2-1 갱신** · **COM 코모(파브레가스 · 4-2-3-1 · Short/High/65)** = migration 149·150(`005d020`) | [로마·밀란](reports/research/2026-12-11-opponent-roma-milan.md) · [코모](reports/research/2026-12-11-opponent-como.md) |
 | FUT 구단 | 12-16 저녁 싱크 [전체](`03c891a` · 보유 552장) · 활성 스쿼드 **포르투 「FORTO」 4-2-3-1(2)**(감독 포르투갈 · 사용자가 팔리냐·이나시우 구매 — 다음 싱크 반영) · **감독 케미 +1 없음**(#136 등급 C · `986b0cf`) · 진화 내역은 아래 원장 블록 | `fut_*` · [club-sync](.claude/skills/club-sync/SKILL.md) |
@@ -61,7 +61,7 @@
 
 ## 진행 중 작업 (WIP)
 
-⚠️ **12-23 첼시전 회차가 미커밋 상태로 작업 트리·DB에 있다** — G34가 D+3 예약 없이는 ship을 막는다. 대화 세션에서 `followups/2026-12-23-pending-schedules.md` 두 예약(mw-avl-chelsea-d3·d4)을 등록한 뒤 `python3 scripts/ship.py -m "data(match-watch): AVL at Chelsea (PL R16) 0-2 수집 + D+2 · 주간 채널 스윕 …" reports/match-watch/ reports/transcripts/` 한 줄. DB 변경: matches #142 · player_matches 16 · match_opp_players 14 · team_match_stats · match_events 20 · match_period_stats 2 · match_shots 28 · match_momentum 92 · match_set_pieces 22 · match_phase_metrics 94 · match_reports #78 · match_game_setups · match_player_prescriptions 16 · match_player_reports 16 · match_videos 3(요약·주장 16 · 새 쟁점 1) · 쟁점 #20·#78·#86 HELD 재감시 · measured 22행 갱신 · manager_profiles AVL situational 덧붙임. `.claude/tmp_*` 3개는 다른 세션 임시 파일 — 커밋하지 않는다.
+없음. `.claude/tmp_*` 3개는 다른 세션 임시 파일 — 커밋하지 않고 둔다.
 
 ## 다음 할 일
 
