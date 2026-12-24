@@ -53,7 +53,6 @@
 - 2026-12-11 · Hemmings ← CDM Roles++ 1단계 · OVR 86→86 · 제거 2026-12-18
 - 2026-12-11 · Hemmings ← The Little Prince 5단계 · OVR 82→86 · 제거 2026-12-18
 - 2026-12-11 · Ibrahim Sulemana ← Glow-Up General 1단계 · OVR 73→82 · 진행 중
-- 2026-12-09 · 비조 ← Safe as Houses 2단계 · OVR 84→84 · 완료 2026-12-09
 - 2026-12-06 · 곤살루 하무스 ← Studge Shuffle 1단계 · OVR 80→85 · 진행 중
 <!-- evo-ledger:end -->
 
