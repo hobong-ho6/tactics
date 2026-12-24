@@ -1,8 +1,142 @@
 {
  "all": [
   {
+   "channel": "Raio-X Tático",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-24] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 657,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "ten_men_block",
+     "field_kr": "10명 수세 형태",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 16,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "리드·수세 시 하강 형태: 편중 백5 vs 백6",
+      "trigger": "2026-11-30 이후 리그 5경기 (4/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "[03:33] 「Duas linhas baixas e compactas, todo mundo atrás da linha da bola, fechando o meio e empurrando o Chelsea para cruzar da ponta」(낮고 촘촘한 두 줄, 전원이 공 뒤에서 중앙을 닫고 첼시를 측면 크로스로 내몰았다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "two low compact lines forcing crosses",
+     "value_kr": "낮은 두 줄로 중앙을 닫고 크로스 유도",
+     "verdict": "HELD",
+     "verdict_note": "첼시 크로스 40회 중 22회가 55′ 이후(WS)라 방향은 맞다. 10명 상황이라 11명 리드 하강과 분리해 센다 — #16 조건에서 재판정."
+    },
+    {
+     "axis": "team_axis",
+     "field": "build_up_style",
+     "field_kr": "빌드업 스타일",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 1,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "AVL 빌드업 스타일: Balanced·Counter·Short",
+      "trigger": "2026-11-30 이후 리그 5경기 (4/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "[01:02] 「Bloco compacto, sem pressa com a bola e ataque direto nas costas dos laterais」(촘촘한 블록, 서두르지 않는 볼 소유, 풀백 뒤로 직접 공격)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "Counter",
+     "value_kr": "역습 — 풀백 뒤 직접 공격(이 경기 한정)",
+     "verdict": "HELD",
+     "verdict_note": "경기 전용 Counter 설정과 일치(점유 32%). 첼시 PPDA 5.9는 #1이 세는 저압박(11 이상) 경기가 아니다 — 시즌 정본은 #1 조건에서 재판정."
+    }
+   ],
+   "key_points": [
+    "[01:02] 계획 — 「Bloco compacto, sem pressa com a bola e ataque direto nas costas dos laterais.」(촘촘한 블록, 서두르지 않는 볼 소유, 풀백 뒤로 직접 공격)",
+    "[03:33] 10명 — 「Duas linhas baixas e compactas」(낮고 촘촘한 두 줄): 중앙을 닫고 크로스를 유도",
+    "[04:35] 첼시 공격 — 「Sem passe por dentro, sem tabela, sem infiltração.」(안쪽 패스도, 원투도, 침투도 없었다) — 크로스 40회 중 성공 6(WS와 일치)",
+    "⚠️ xG 1.56 대 1.12는 다른 제공사 값 — 리포트는 FotMob 1.42 대 1.40을 유지"
+   ],
+   "kind": "전술분석",
+   "lang": "pt",
+   "obs_points": [],
+   "published": "2026-12-23",
+   "published_approx": 0,
+   "report_id": 78,
+   "summary": "브라질 채널의 포르투갈어 전술 해설. 빌라의 계획을 촘촘한 블록, 서두르지 않는 볼 소유, 풀백 뒤 직접 공격으로 요약하고, 만잠비가 한쪽을 열고 알리송이 반대편 먼 포스트로 들어오는 그림이 경기를 결정했다고 본다. 10명이 된 뒤에는 낮은 두 줄로 중앙을 닫아 첼시를 크로스로 내몰았다고 설명한다. 첼시의 취소된 두 골은 모두 오프사이드로 전한다.",
+   "team_code": "AVL",
+   "title": "Brasileiro decide, Chelsea perde com um a mais: incompetência ou aula do Emery? (게시 2026-12-23 · auto-caption · D+3 2026-12-24 · 브라우저 json3 경로(원어 트랙 · 뮤트·즉시 정지·탭 닫기 · yt-dlp 429))",
+   "transcript_path": "reports/transcripts/ZE3dz-AtoSk.pt.md",
+   "url": "https://www.youtube.com/watch?v=ZE3dz-AtoSk",
+   "video_id": "ZE3dz-AtoSk"
+  },
+  {
+   "channel": "UTV | Aston Villa Fan Channel",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-24] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 659,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "ldm_replacement",
+     "field_kr": "고메스 정지 시 LDM",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 50,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "대체 피벗 짝: 바클리·보가르드",
+      "trigger": "2026-10-21 이후 바클리 LDM,RDM,CDM 선발 2경기 (0/2)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "[28:10] 「if we were playing McGinn on the right, then it has to be Barkley, right?」(맥긴을 오른쪽에 쓴다면 바클리여야 하지 않나)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "Barkley next to Kamara for Leeds, McGinn or Bogarde as fallback",
+     "value_kr": "카마라 옆 바클리, 예비는 맥긴·보가르드",
+     "verdict": "HELD",
+     "verdict_note": "선발 예상일 뿐이다. 12-26 리즈전 실제 선발로 확인하고, 바클리 피벗 선발 2경기에서 #50을 재판정."
+    }
+   ],
+   "key_points": [
+    "[29:10] 정지 — 「Gomez misses the next game as well against Liverpool」(고메스는 다음 리버풀전도 못 나온다)",
+    "[28:10] LDM — 「it has to be Barkley, right?」(바클리여야 하지 않나): 맥긴이 오른쪽일 때",
+    "[30:44] 대안 — 「maybe John McGinn could sit in there in the sort of eight position」(맥긴이 8번 자리에 앉을 수도 있다)",
+    "[29:10] 맥긴 — 리즈전에서 경고를 받으면 리버풀전에 빠진다고 언급(공식 확인 없음)"
+   ],
+   "kind": "경기반응",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-23",
+   "published_approx": 0,
+   "report_id": null,
+   "summary": "UTV의 리즈전(12-26) 프리뷰. 고메스가 리즈·리버풀 두 경기에 빠진다고 보고 카마라 옆 LDM으로 바클리를 예상한다. 바클리가 60~70분에 지치면 맥긴이 중원으로 내려오거나 보가르드가 들어가는 안을 말한다. 왼쪽은 루헤리와 음바예, 오른쪽은 맥긴이라는 로테이션도 제안한다. 모두 팬 채널의 예상이며 구단 발표가 아니다.",
+   "team_code": "AVL",
+   "title": "ASTON VILLA v LEEDS UNITED | MATCH PREVIEW (게시 2026-12-23 · auto-caption · D+3 2026-12-24 · 브라우저 json3 경로(뮤트·즉시 정지·탭 닫기 · yt-dlp 429))",
+   "transcript_path": "reports/transcripts/uwJQGlMFdjU.en.md",
+   "url": "https://www.youtube.com/watch?v=uwJQGlMFdjU",
+   "video_id": "uwJQGlMFdjU"
+  },
+  {
    "channel": "1874 : The Aston Villa Channel",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-23] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 651,
    "impl_claims": [
     {
@@ -131,8 +265,295 @@
    "video_id": "XjqMPi22VBk"
   },
   {
+   "channel": "1874 : The Aston Villa Channel",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-24] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 654,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "late_block_shape",
+     "field_kr": "막판 수세 형태",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 16,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "리드·수세 시 하강 형태: 편중 백5 vs 백6",
+      "trigger": "2026-11-30 이후 리그 5경기 (4/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "[24:08] 「He's playing more on the ball as a as a centre back in a in the centre of a of a back three」(그는 백3의 가운데 센터백으로 뛰었다) · [26:41] 「a back five at times」(때때로 백5)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "back three centre with Mings, back five at times",
+     "value_kr": "밍스가 가운데인 중앙 수비 3명, 때때로 백5",
+     "verdict": "HELD",
+     "verdict_note": "78′ 이후 WS 수비 액션 평균 위치 — 밍스 가운데·파우 왼쪽·하우드-벨리스 오른쪽·완비사카 오른쪽 끝으로 백5와 맞는다(각 3~8건). 10명 상황이라 11명 리드 하강과 분리 — #16에서 재판정."
+    },
+    {
+     "axis": "instruction",
+     "field": "ldm_stability",
+     "field_kr": "LDM 인선",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 50,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "대체 피벗 짝: 바클리·보가르드",
+      "trigger": "2026-10-21 이후 바클리 LDM,RDM,CDM 선발 2경기 (0/2)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "[20:36] 「I think Barkley's fit. I'd rather have him in there to be honest」(바클리는 몸 상태가 됐다고 본다. 솔직히 그를 쓰는 편이 낫다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "Barkley preferred over Gomes for stability",
+     "value_kr": "안정감 때문에 고메스보다 바클리 선호",
+     "verdict": "HELD",
+     "verdict_note": "팬 채널 의견이며 실측 근거는 없다. 고메스 정지로 리즈·리버풀전에서 바클리 피벗 선발이 나올 가능성이 크다 — #50 바클리 피벗 선발 2경기에서 재판정."
+    }
+   ],
+   "key_points": [
+    "[24:08] 밍스 — 「in the centre of a of a back three」(백3의 가운데에서): 78′ 이후 중앙 수비 3명 추정과 일치",
+    "[26:41] 수세 — 「a back five at times」(때때로 백5): 카마라가 내려오고 윙어·풀백이 함께 좁힌다",
+    "[18:03] 간격 — 「The distances between the players was good tonight, kind of vertically and horizontally.」(오늘은 선수 간격이 앞뒤로도 좌우로도 좋았다)",
+    "[19:34] 고메스 — 「he's not stable enough to play in Villa's midfield at this point」(지금은 빌라 중원에서 뛸 만큼 안정적이지 않다)",
+    "[03:20] VAR — 「should have been disallowed because they were offside」(오프사이드였으니 취소가 맞다)"
+   ],
+   "kind": "경기반응",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-22",
+   "published_approx": 0,
+   "report_id": 78,
+   "summary": "1874 Dan Bardell의 경기 직후 라이브. 빌라는 11명일 때도 라인과 선수 간격이 좋았고, 밍스 투입 뒤 중앙 수비 3명의 가운데를 맡겨 긴 공을 걷어냈다고 본다. 고메스는 두 번째 경고감은 아니었지만 에메리의 중원에서 안정감을 주지 못한다며 바클리를 선호한다고 말한다. 첼시의 취소된 두 골은 모두 오프사이드로 맞는 판정이라고 했다.",
+   "team_code": "AVL",
+   "title": "Aston Villa stick it to Martinez & Rogers and win at Chelsea AGAIN! (게시 2026-12-22 · auto-caption · D+3 2026-12-24 · 브라우저 json3 경로(뮤트·즉시 정지·탭 닫기 · yt-dlp 429))",
+   "transcript_path": "reports/transcripts/3felo-os4D0.en.md",
+   "url": "https://www.youtube.com/watch?v=3felo-os4D0",
+   "video_id": "3felo-os4D0"
+  },
+  {
+   "channel": "CHELSEA FAN TV",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-24] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 658,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "left_side_double_team",
+     "field_kr": "좌측 협력 수비",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 49,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "만잠비 비CAM 배치(피벗·측면) 역할",
+      "trigger": "2026-12-14 이후 공식전 3경기 (1/3)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "[09:44] 「Emery got the game plan correct in the sense of double up Estevao. When he gets the ball, double him up」(에메리는 이스테방에게 두 명을 붙인다는 점에서 계획이 정확했다. 그가 공을 잡으면 두 명이 붙는다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "double up on the opposition right winger",
+     "value_kr": "상대 오른쪽 윙어에게 두 명이 붙는다",
+     "verdict": "HELD",
+     "verdict_note": "이스테방 볼 손실 21 · D+2 SI 서술(레프트백 둘을 넘어야 했다)과 일치 — 상대 관점의 독립 근거. 만잠비 LM 수비형 서술을 받치나 단일 경기 — #49 측면 선발 누적으로 재판정."
+    }
+   ],
+   "key_points": [
+    "[09:44] 이스테방 봉쇄 — 「When he gets the ball, double him up.」(그가 공을 잡으면 두 명이 붙는다)",
+    "[02:03] 귀스토 — 오버랩·안쪽 이동·오른쪽 센터백을 오간 역할 혼란 지적",
+    "[01:33] 웰벡 — 「his whole foot was offside」(발 전체가 오프사이드였다)"
+   ],
+   "kind": "상대팀",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-22",
+   "published_approx": 0,
+   "report_id": 78,
+   "summary": "CHELSEA FAN TV 팬캠(KCFCAnalysis). 대부분 선수 비판과 팬 논쟁이지만, 에메리가 이스테방에게 두 명을 붙인 계획은 정확했다고 인정한다. 귀스토가 오버랩과 안쪽 이동, 센터백 자리를 오가며 역할이 불분명했다고 비판한다. 웰벡의 취소된 골은 분명한 오프사이드였다고 말한다.",
+   "team_code": "AVL",
+   "title": "Estevao Needs Patience! | Chelsea 0 - 2 Aston Villa | Fan Cam @KCFCAnalysis (게시 2026-12-22 · auto-caption · D+3 2026-12-24 · 브라우저 json3 경로(뮤트·즉시 정지·탭 닫기 · yt-dlp 429))",
+   "transcript_path": "reports/transcripts/k_HkLp2SeoM.en.md",
+   "url": "https://www.youtube.com/watch?v=k_HkLp2SeoM",
+   "video_id": "k_HkLp2SeoM"
+  },
+  {
+   "channel": "Football from Above",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-24] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 656,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "pressing_switch",
+     "field_kr": "압박 전환",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 17,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "압박 트리거: 1선→2선 패스 순간",
+      "trigger": "2026-12-31 이후"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "[03:34] 「Aston Villa abandoned their high press and started applying man oriented pressure on Chelsea's two holding midfielders」(빌라는 높은 압박을 접고 첼시 수비형 미드필더 둘을 대인 압박하기 시작했다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "high press dropped, McGinn and Gomes man-mark pivots",
+     "value_kr": "높은 압박을 접고 상대 피벗 대인 마크로 전환",
+     "verdict": "HELD",
+     "verdict_note": "수비 액션 평균 높이(def_x)는 15–30′ 35.8 → 30–37′ 24.4로 내려가 방향이 맞지만, PPDA는 같은 구간 7.4 → 4.3으로 오히려 더 강해졌다(30–37′ 표본 3). 부분 일치 — #17 조건(압박 트리거 설정 효과 실측)이 차면 재판정."
+    },
+    {
+     "axis": "instruction",
+     "field": "rm_tracks_fullback",
+     "field_kr": "우측 미드 수비 가담",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 14,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "알리송 측면 기용: 수비 복귀형 vs 윙어",
+      "trigger": "2026-12-14 이후 알리송 선발 3경기 (1/3)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "[02:34] 「Aston Villa's right winger followed him. In these situations, Villa's defensive shape became a five two three」(빌라의 오른쪽 윙어가 그를 따라갔다. 이때 빌라의 수비 형태는 5-2-3이 됐다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "RM follows advanced LB, 5-2-3 out of possession",
+     "value_kr": "상대 풀백 전진을 따라가 비보유 5-2-3",
+     "verdict": "HELD",
+     "verdict_note": "실측은 지지하지 않는다 — 알리송의 전반 수비 액션은 3건뿐이고 평균 높이가 70이다(WS). 공 없는 추적은 이벤트에 안 잡혀 기각도 못 한다. #14 알리송 선발 3경기에서 재판정."
+    },
+    {
+     "axis": "instruction",
+     "field": "lm_hybrid",
+     "field_kr": "좌측 미드 혼합 역할",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 49,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "만잠비 비CAM 배치(피벗·측면) 역할",
+      "trigger": "2026-12-14 이후 공식전 3경기 (1/3)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "[01:01] 「as soon as the ball was played out wide, Manzami would immediately drop deeper, creating a five v five situation」(공이 측면으로 나가면 만잠비가 곧바로 내려와 5대5를 만들었다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "LM tucks in, drops to back five when ball goes wide",
+     "value_kr": "안쪽에 서다 측면 전개 시 내려가 5대5",
+     "verdict": "HELD",
+     "verdict_note": "만잠비 전반 수비 액션 9건 평균 높이 31로 이 경기 LM 1위 wm_widemid/Defend(Δ.067)와 같은 방향. 단일 경기 — #49 측면 선발 누적으로 재판정."
+    }
+   ],
+   "key_points": [
+    "[02:34] 빌라 비보유 — 「Villa's defensive shape became a five two three.」(빌라의 수비 형태는 5-2-3이 됐다): 차바리아 전진을 알리송이 따라갈 때",
+    "[03:34] 압박 전환 — 「Aston Villa abandoned their high press」(빌라는 높은 압박을 접었다): 맥긴·고메스가 첼시 피벗을 맡고 콜윌은 비워 뒀다",
+    "[04:35] 첼시 우위 — 「Chelsea always managed to create a free player in midfield」(첼시는 늘 중원에서 자유로운 선수를 만들어 냈다)",
+    "⚠️ 실측 충돌 — 이스테방이 「중앙에서 자유로웠다」는 서술과 달리 WS 전반 볼 소유 이벤트 27건 중 중앙 3분의 1은 0건, 오른쪽 하프스페이스가 8건",
+    "[10:15] 2실점 — 「completely unmarked inside the penalty area」(박스 안에서 완전히 놓쳤다): 알리송"
+   ],
+   "kind": "전술분석",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-22",
+   "published_approx": 0,
+   "report_id": 78,
+   "summary": "첼시 관점 전술 분석. 첼시는 3-2-5로 빌드업해 중원 수적 우위를 만들었고, 빌라는 압박 구조를 여러 번 바꿨지만 자유로운 한 명을 지우지 못했다고 본다. 빌라 비보유 형태는 차바리아가 올라오면 알리송이 따라가 5-2-3이 되고, 만잠비는 안쪽과 측면을 오가는 혼합 역할이었다. 전반 중반부터 빌라가 높은 압박을 접고 맥긴·고메스로 첼시 피벗을 맡겼다고 설명한다. 실점 두 장면은 차바리아의 간격과 알리송을 놓친 박스 수비를 원인으로 꼽는다.",
+   "team_code": "AVL",
+   "title": "Xabi Alonso's Tactics Were Brilliant, But Not the Result | Chelsea vs Aston Villa Tactical Analysis (게시 2026-12-22 · auto-caption · D+3 2026-12-24 · 브라우저 json3 경로(뮤트·즉시 정지·탭 닫기 · yt-dlp 429))",
+   "transcript_path": "reports/transcripts/N8bnmLrCaW8.en.md",
+   "url": "https://www.youtube.com/watch?v=N8bnmLrCaW8",
+   "video_id": "N8bnmLrCaW8"
+  },
+  {
+   "channel": "Rory Jennings",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-24] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 652,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "[25:09] 첼시 실패 — 「packing the area instead of instead of just trying to take the game, win the game in the midfield with an extra man」(한 명 많은 중원에서 이기려 하지 않고 박스만 채웠다)",
+    "[26:10] 대안 — 「what we needed to do was stretch it, make them move」(폭을 넓혀 그들을 움직이게 해야 했다)",
+    "[13:49] 빌라 — 두 줄 수비와 파우 토레스를 칭찬",
+    "[13:49] 부엔디아 — 마지막 10~20분에 「everywhere」(어디에나 있었다) · 교체를 전술적 선택으로 평가"
+   ],
+   "kind": "상대팀",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-22",
+   "published_approx": 0,
+   "report_id": 78,
+   "summary": "첼시 팬 논객 Rory Jennings의 경기 직후 라이브. 전술 세부보다 감독 비교가 중심으로, 에메리가 두 줄 수비와 교체로 이겼고 알론소는 11대10에서 박스에 사람만 채웠다고 비판한다. 첼시가 폭을 넓혀 빌라를 움직였어야 했다고 주장한다. 첫 실점은 알리송과의 공중 경합에서 첼시 수비가 밀린 장면으로 본다.",
+   "team_code": "AVL",
+   "title": "CHELSEA LOSE TO ASTON VILLA! (게시 2026-12-22 · auto-caption · D+3 2026-12-24 · 브라우저 json3 경로(뮤트·즉시 정지·탭 닫기 · yt-dlp 429))",
+   "transcript_path": "reports/transcripts/-YzGLAOBH48.en.md",
+   "url": "https://www.youtube.com/watch?v=-YzGLAOBH48",
+   "video_id": "-YzGLAOBH48"
+  },
+  {
    "channel": "The Villans",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-23] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 649,
    "impl_claims": [
     {
@@ -290,7 +711,7 @@
   },
   {
    "channel": "UTV | Aston Villa Fan Channel",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-23] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 650,
    "impl_claims": [
     {
@@ -511,6 +932,130 @@
    "transcript_path": "reports/transcripts/M7TySMZrrBQ.en.md",
    "url": "https://www.youtube.com/watch?v=M7TySMZrrBQ",
    "video_id": "M7TySMZrrBQ"
+  },
+  {
+   "channel": "UTV | Aston Villa Fan Channel",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-24] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 653,
+   "impl_claims": [
+    {
+     "axis": "role",
+     "field": null,
+     "field_kr": null,
+     "focus": "Defend",
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 19,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "카마라 RDM 역할: 홀딩 Defend vs DLP Build-Up",
+      "trigger": "2026-12-14 이후 카마라 선발 3경기 (1/3)"
+     },
+     "player": "카마라",
+     "player_id": 12,
+     "points_kr": null,
+     "quote": "[13:10] 「Kamara is now back to screening the defense and he looks more comfortable」(카마라는 다시 수비 앞을 가리고 있고 더 편해 보인다)",
+     "role_id": "dm_holding",
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "HELD",
+     "verdict_note": "이 경기 RDM 처방 dm_holding/Defend(Δ.083)와 일치. 같은 채널의 디브리프(claim #1140)와 같은 화자라 독립 근거로 세지 않는다 — #19 카마라 선발 3경기에서 재판정."
+    },
+    {
+     "axis": "role",
+     "field": null,
+     "field_kr": null,
+     "focus": "Build-Up",
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 24,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "하우드-벨리스 CB: 슬롯별 포커스와 공중볼",
+      "trigger": "2026-12-14 이후 하우드-벨리스 선발 3경기 (1/3)"
+     },
+     "player": "하우드-벨리스",
+     "player_id": 178,
+     "points_kr": null,
+     "quote": "[12:08] 「pinging balls and doing those little cutter balls into central midfield」(공을 강하게 찔러 주고 중원으로 짧게 끊어 넣는 패스를 했다)",
+     "role_id": "cb_bpd",
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "HELD",
+     "verdict_note": "이 경기 RCB 처방 cb_bpd/Build-Up은 Δ.005 무결정이라 영상이 지지 근거가 된다. 같은 화자의 claim #1142와 중복 — #24 선발 3경기에서 재판정."
+    }
+   ],
+   "key_points": [
+    "[13:10] 카마라 — 「Kamara is now back to screening the defense and he looks more comfortable.」(카마라는 다시 수비 앞을 가리고 있고 더 편해 보인다)",
+    "[12:39] 하우드-벨리스 — 전반 패스 성공률 100%라고 말하며 중원으로 찌르는 패스를 칭찬",
+    "[13:41] 고메스 — 「In between the first challenge and the second one is his problem.」(첫 도전과 두 번째 도전 사이가 그의 문제다)",
+    "[06:58] 수비 — 「Bodies on the line, defend the box, block the crosses, double up」(몸을 던지고, 박스를 지키고, 크로스를 막고, 둘이 붙는다)"
+   ],
+   "kind": "경기반응",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-22",
+   "published_approx": 0,
+   "report_id": 78,
+   "summary": "UTV 경기 직후 라이브 평점. 스즈키·파우 토레스·마트센·하우드-벨리스·카마라·만잠비·알리송에게 10점, 주앙 고메스에게 5.5점을 줬다. 카마라가 수비 앞을 가리는 자리로 돌아온 점과 하우드-벨리스의 중원 연결 패스를 전술 포인트로 꼽는다. 고메스는 퇴장 전까지 좋았지만 첫 도전 직후 다시 달려든 것이 문제였다고 본다.",
+   "team_code": "AVL",
+   "title": "ASTON VILLA BEAT 12 MAN CHELSEA | JOHN BROOKES INVESTIGATE HIM! (게시 2026-12-22 · auto-caption · D+3 2026-12-24 · 브라우저 json3 경로(뮤트·즉시 정지·탭 닫기 · yt-dlp 429))",
+   "transcript_path": "reports/transcripts/2WySdUzmae0.en.md",
+   "url": "https://www.youtube.com/watch?v=2WySdUzmae0",
+   "video_id": "2WySdUzmae0"
+  },
+  {
+   "channel": "ピッチの答え",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-24] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 655,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "[00:00] 추가시간 연속 선방 — 「わずか0.8秒ほどです」(불과 0.8초 정도다): 첫 접촉부터 다음 접촉까지",
+    "[03:36] 웰벡 취소 — 「わずかな差です」(근소한 차이다): 중계 판정 화면에서 발이 먼저 나와 있었다",
+    "[02:35] 1골 — 알리송이 바깥에서 들어와 마지막 경합 상대가 한 명뿐이었다",
+    "⚠️ 75′ 취소 장면의 헤더 연결을 네투로 말하지만 WS·ESPN 브라질은 차바리아 — 실측 채택"
+   ],
+   "kind": "전술분석",
+   "lang": "ja",
+   "obs_points": [],
+   "published": "2026-12-22",
+   "published_approx": 0,
+   "report_id": 78,
+   "summary": "일본어 스즈키 분석. 전반 로저스 슈팅은 공을 골라인 밖으로 내보냈고, 추가시간에는 팔머 슈팅을 막은 뒤 약 0.8초 만에 웰벡의 재차 슈팅까지 막았다고 장면별로 비교한다. 빌라의 두 골은 만잠비가 왼쪽 깊이 들어간 뒤 첫 번째는 키퍼를 넘기는 크로스, 두 번째는 낮은 컷백으로 달랐다고 설명한다. 취소된 두 골은 모두 오프사이드이며 웰벡 장면은 발이 근소하게 앞섰다고 전한다.",
+   "team_code": "AVL",
+   "title": "【鈴木彩艶】なぜ10人のヴィラはチェルシーを完封できたのか？ 後半ATの奇跡の連続セーブを3D解説 (게시 2026-12-22 · auto-caption · D+3 2026-12-24 · 브라우저 json3 경로(원어 트랙 · 뮤트·즉시 정지·탭 닫기 · yt-dlp 429))",
+   "transcript_path": "reports/transcripts/BN_LQjpIl-k.ja.md",
+   "url": "https://www.youtube.com/watch?v=BN_LQjpIl-k",
+   "video_id": "BN_LQjpIl-k"
   },
   {
    "channel": "UTV | Aston Villa Fan Channel",
@@ -47210,9 +47755,16 @@
    636
   ],
   "78": [
+   657,
    651,
+   654,
+   658,
+   656,
+   652,
    649,
    650,
+   653,
+   655,
    647,
    648
   ]

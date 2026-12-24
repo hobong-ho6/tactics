@@ -190,3 +190,73 @@
 ### 출처
 
 빌라 공식 [사전 회견](https://www.avfc.co.uk/news/2026/december/18/prematch-emery-looks-ahead-to-blues-battle/) · [에메리 사후](https://www.avfc.co.uk/news/2026/december/21/postmatch-interview-unai-emery-post-chelsea) · [Sky 리포트](https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598) · [BBC(AOL 재게시)](https://www.aol.co.uk/articles/chelsea-0-2-aston-villa-083123000.html) · [NBC 라이브](https://www.nbcsports.com/soccer/live/chelsea-vs-aston%20villa-live-updates-score-goals-highlights-stats-2026-december-21) · [Sports Mole 알론소 사전](https://www.sportsmole.co.uk/football/chelsea/news/we-will-have-a-word-alonso-admits-concern-over-chelsea-duos-availability_611376.html) · [FootballHacking](https://www.footballhacking.com/p/chelsea-aston-villa-tactical-analysis-premier-league-2627) · [Trivela](https://trivela.com.br/inglaterra/premier-league/alysson-castiga-chelsea-villa-estevao-joao-pedro-ofusca/) · [FOOTBALL ZONE](https://www.football-zone.net/archives/691832) · [kicker](https://www.kicker.de/chelsea-gegen-villa-2026-premier-league-5213424/spielbericht) · [watson.ch](https://watson.ch/fr/sport/football/395603777-manzambi-brille-face-a-chelsea) · 영상 `XjqMPi22VBk` · `M7TySMZrrBQ` · `22MTcJ-6NK0`.
+
+## D+3 추적 (2026-12-24)
+
+**결론: 당일 판정이 뒤집힌 것은 없다(정정 0건). 비어 있던 칸 셋을 채웠다.**
+
+| 열려 있던 것 | D+3 답 | 확실한 정도 |
+|---|---|---|
+| VAR 취소 사유(§5) | **두 골 모두 오프사이드** — 47:52 네투 → 웰벡 · 73:44 차바리아 → 주앙 페드루 | 높음 — WhoScored 오프사이드 이벤트와 NBC·ESPN 브라질 일치. 리그 공식 설명은 못 찾음 |
+| 고메스 징계(D+2에서 1경기 vs 2경기) | **2경기 정지 유력** — 리즈(12-26)·리버풀(12-30) 결장, 본머스(1-2) 복귀. 8월 브라이턴전에 이은 시즌 두 번째 퇴장이라 1경기가 더해진다 | 중간~높음 — RotoWire·Trivela·The False 9 일치, Read Aston Villa만 1경기. 구단·FA 공식 발표 미확인 |
+| 다음 경기 LDM | **바클리 예상**(카마라 옆) · 예비안은 맥긴 하강, 보가르드 | 낮음 — RotoWire·The False 9·UTV의 예상일 뿐, 에메리 발언 없음 |
+
+### 당일 판정과 대조
+
+- **78′ 이후 5백(추정) → 유지, 근거 보강.** 독립 서술 3건이 같은 방향이다.
+  - 1874: 밍스가 「in the centre of a of a back three」(백3의 가운데 · [24:08])에서 뛰었고, 팀은 「a back five at times」(때때로 백5 · [26:41])였다.
+  - Goal: 78′ 밍스 투입으로 백5가 됐고 이것이 「effectively killed the game」(사실상 경기를 끝냈다).
+  - Football Overthinker(12-22): 「a 5-3-1 formation」(5-3-1 대형).
+  - 실측: 78′ 이후 WS 수비 액션 평균 위치(앞뒤, 좌우 · 0~100 · 좌우 0 = 빌라 오른쪽)는 밍스 (10, 46) · 파우 (24, 69) · 하우드-벨리스 (9, 34) · 완비사카 (13, 15). 각 3~8건이라 표본은 작다.
+- **좌측 두 겹 수비 → 상대 쪽에서도 확인.** CHELSEA FAN TV 팬캠은 이스테방에 대해 「When he gets the ball, double him up.」(그가 공을 잡으면 두 명이 붙는다 · [09:44])이 에메리의 계획이었다고 본다.
+- **크로스 유도 → 보강.** 첼시 크로스 40회 중 22회가 55′ 이후다(WS). 브라질 채널은 10명 빌라를 「Duas linhas baixas e compactas」(낮고 촘촘한 두 줄 · [03:33])로 설명한다.
+
+### 영상과 실측이 부딪힌 곳 — 실측 채택
+
+| 주장(Football from Above) | 실측 | 처리 |
+|---|---|---|
+| 이스테방이 중앙에서 「completely free」(완전히 자유로웠다 · [02:04]) | 전반 볼 소유 이벤트 27건 중 중앙 3분의 1 **0건** · 오른쪽 하프스페이스 8건 | 중앙 서술은 채택하지 않음 |
+| 전반 중반부터 「abandoned their high press」(높은 압박을 접었다 · [03:34]) | 수비 액션 평균 높이(def_x)는 35.8 → 24.4로 하락, PPDA는 7.4 → 4.3으로 더 강해짐 | 부분 일치 — 쟁점 #17 |
+| 차바리아가 올라오면 알리송이 따라가 5-2-3 [02:34] | 알리송 전반 수비 액션 3건 · 수비 액션 평균 높이(def_x) 70 | 이벤트로는 지지되지 않음 — 쟁점 #14 |
+
+### 영상 — 새로 전사·요약한 8편(구현 주장 11행 전부 유지·감시 · 주장 없음 2편)
+
+| 채널 | 제목 | 게시 | 핵심 |
+|---|---|---|---|
+| UTV | ASTON VILLA BEAT 12 MAN CHELSEA | 12-22 | 카마라 「back to screening the defense」(다시 수비 앞을 가린다 · [13:10]) · 고메스 5.5점 |
+| 1874 | Aston Villa stick it to Martinez & Rogers | 12-22 | 고메스는 「not stable enough」(충분히 안정적이지 않다 · [19:34]) · 바클리 선호 |
+| UTV | ASTON VILLA v LEEDS UNITED 프리뷰 | 12-23 | LDM은 「it has to be Barkley, right?」(바클리여야 하지 않나 · [28:10]) — 다음 경기 자료라 이 경기에는 묶지 않음 |
+| Football from Above(첼시) | Xabi Alonso's Tactics Were Brilliant | 12-22 | 첼시 3-2-5의 중원 수적 우위 · 빌라 압박 구조 변화 |
+| Rory Jennings(첼시) | CHELSEA LOSE TO ASTON VILLA! | 12-22 | 알론소가 폭을 넓히지 않고 「packing the area」(박스만 채웠다 · [25:09]) |
+| CHELSEA FAN TV(첼시) | Estevao Needs Patience! | 12-22 | 이스테방 두 명 수비 · 귀스토 역할 혼란 |
+| Raio-X Tático(포르투갈어) | Brasileiro decide, Chelsea perde com um a mais | 12-23 | 풀백 뒤 직접 공격 · 두 줄 수비 |
+| ピッチの答え(일본어) | なぜ10人のヴィラはチェルシーを完封できたのか？ | 12-22 | 추가시간 연속 선방 간격 「わずか0.8秒ほど」(불과 0.8초 정도 · [00:00]) |
+
+- 전부 전사 원문 기준이며 영상 자체는 보지 않았다(auto-caption — 오인식 가능).
+- The Villans는 12-22 이후 새 영상이 없다.
+
+### 글 · 다국어
+
+- **Goal 전술판**: 맥긴·만잠비를 「narrow attacking midfielders」(좁게 선 공격형 미드필더)로 보고, 전환 때 카이세도·라비아를 수적으로 눌렀다고 설명한다. 차바리아를 오른쪽 풀백으로 적는 등 오류가 있어 세부 위치는 채택하지 않았다.
+- **Jacob Tanswell**: 12-23 Yahoo(Dan Bardell 글)에 만잠비 평가 「His ceiling is so high」(그의 한계는 아주 높다)만 새로 나왔다.
+- **스페인어**: Goal España·ysscores만 나왔고 영어 인터뷰의 번역으로 보인다 — 새 정보 0건.
+- **포르투갈어**: ESPN 브라질·Trivela가 오프사이드와 2경기 정지를 전한다. 알리송·고메스 본인 인터뷰는 0건.
+- **일본어**: sakanowa는 스즈키 평가가 FotMob 7.4와 Football Insider 5점으로 갈렸다고 정리하고, 첼시 세트피스 코치가 코너에서 스즈키를 에워싸는 대책을 썼다고 전한다.
+- **프랑스어(스위스)**: RTS·Le Matin은 만잠비가 리그 도움 1위(7개)라고 전한다. 경기 후 인터뷰는 0건. **네덜란드어**: 마트센 반응 0건.
+
+### 게임 구현 · 다음에 볼 것
+
+- 판정은 **추가 관찰** 그대로다. 시즌 정본과 경기 전용 설정은 바꾸지 않았다.
+- 5백 수세 프리셋 후보는 근거가 늘었지만 10명 상황이라, 11명 리드 때의 하강 형태(쟁점 #16)와 나눠서 센다.
+- 12-26 리즈전에서 볼 것: 실제 LDM 선발(쟁점 #50) · 카마라의 수비 앞 위치 유지(쟁점 #19).
+
+### 미수행 · 시도한 검색
+
+- **Tanswell X**: 열람 실패(HTTP 402). **The Athletic**: 이 경기 새 글을 검색에서 찾지 못했다.
+- **첼시 공식 리포트**: 로그인 리다이렉트. **에메리 리즈전 사전 회견**: 12-24 검색 시점에 없음.
+- 첼시 채널은 1편씩만 전사했다. CHELSEA FAN TV의 1시간 토론(`-2shXmo_a88`)과 Rory Jennings의 알론소 평가(`ZIgeLVbpMdM`)는 전사하지 않았다.
+- 검색어: 영어(전술 분석 · VAR 취소 사유 · 고메스 정지 · Emery Leeds 회견) · 스페인어(análisis táctico · declaraciones Emery) · 포르투갈어(Alysson entrevista · João Gomes suspenso) · 일본어(鈴木彩艶 採点 分析) · 프랑스어(Manzambi interview) · 네덜란드어(Maatsen reactie). 독일어는 새로 검색하지 않았다(D+2에서 kicker 확인).
+
+### 출처
+
+[NBC 라이브](https://www.nbcsports.com/soccer/live/chelsea-vs-aston%20villa-live-updates-score-goals-highlights-stats-2026-december-21) · [ESPN 브라질](https://www.espn.com.br/futebol/premier-league/artigo/_/id/17666444/aston-villa-vence-chelsea-na-premier-league-com-brilho-alysson-ofusca-estevao) · [RotoWire 정지](https://www.rotowire.com/soccer/headlines/joao-gomes-news-receives-two-match-suspension-555039) · [RotoWire 리즈전](https://www.rotowire.com/soccer/article/aston-villa-vs-leeds-prediction-predicted-lineups-team-news-152949) · [The False 9](https://thefalse9.com/2026/12/joao-gomes-red-card-ban-leeds-liverpool-aston-villa-chelsea-21-december.html) · [Read Aston Villa](https://readastonvilla.com/2026/12/22/joao-gomes-aston-villa-red-card-suspension/) · [Trivela](https://trivela.com.br/inglaterra/chelsea-aston-villa-emery-critica-expulsao-injusta-joao-gomes-vitoria/) · [Goal 전술판](https://www.goal.com/en-us/news/chelsea-aston-villa-tactics-board-alysson-double/blt242808e4cff301a8) · [Football Overthinker](https://footballoverthinker.substack.com/p/how-to-win-with-10-men) · [Yahoo](https://sports.yahoo.com/soccer/articles/jacob-tanswell-johan-manzambis-frightening-194939381.html) · [Goal España](https://goal.com/es/noticias/este-es-mi-dia-de-navidad-unai-emery-pide-perdon-a-joao-gomes-por-su-airada-reaccion-en-la-banda-durante-la-victoria-ante-el-chelsea/blt4510e4cd561e6a73) · [sakanowa](https://sakanowa.jp/topics/115613) · [RTS](https://www.rts.ch/articles/2026/article/johan-manzambi-devient-le-meilleur-passeur-de-premier-league-29456285.html) · 영상 `2WySdUzmae0` · `3felo-os4D0` · `uwJQGlMFdjU` · `N8bnmLrCaW8` · `-YzGLAOBH48` · `k_HkLp2SeoM` · `ZE3dz-AtoSk` · `BN_LQjpIl-k`. RotoWire·Trivela·Read Aston Villa·RTS·Goal España는 검색 발췌로만 확인했다.
