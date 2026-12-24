@@ -978,6 +978,11 @@ def cmd_evo_remove(con, a):
     con.execute(f"UPDATE fut_evolution_log SET removed_at=?, removed_how=? WHERE id IN ({','.join('?' * len(ids))})",
                 (a.date, scope, *ids))
     keep = [r for run in runs[:len(runs) - len(gone)] for r in run if r["completed_at"]]
+    # ⭐ 코스메틱(배지·외형) 로그는 attrs_after가 비어 있다 — 스탯을 바꾸지 않으니 건너뛰고 그 앞 진화의 상태를 쓴다
+    #    (2026-12-24 스즈키 — 배지 2행이 마지막이라 펠라인 플렉스를 빼고도 OVR 83이 남았다). 스탯이 변한 행은 건너뛰지 않는다.
+    while len(keep) > 1 and not keep[-1]["attrs_after"] and keep[-1]["ovr_before"] == keep[-1]["ovr_after"] \
+            and keep[-1]["six_before"] and keep[-1]["six_before"] == keep[-1]["six_after"] and not keep[-1]["playstyles_after"]:
+        keep.pop()
     base = con.execute("""SELECT ovr, attrs, playstyles, positions FROM player_card_items
                            WHERE ea_item_id=? AND game_version='FC27'""", (cp["ea_item_id"],)).fetchone()
     if keep and keep[-1]["attrs_after"]:

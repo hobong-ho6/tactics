@@ -31,6 +31,7 @@
 <!-- evo-ledger:start -->
 **진화 원장 (자동 · 최근 14일 + 진행 중 · 정본 DB `fut_evolution_log` · `ship.py`가 갱신)**
 
+- 2026-12-24 · Suzuki ← Avalanche 1단계 · OVR 80→86 · 진행 중
 - 2026-12-21 · Alberto Costa ← Overlap Express 1단계 · OVR 78→84 · 진행 중
 - 2026-12-21 · 부엔디아 ← Winter Retreat 4단계 · OVR 80→86 · 완료 2026-12-21
 - 2026-12-20 · Demba Thiam ← Clean Sheet Lab 2단계 · OVR 72→82 · 완료 2026-12-21
