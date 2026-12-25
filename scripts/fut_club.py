@@ -352,6 +352,9 @@ def cmd_evolve(con, a):
     if cp["current_ovr"] is not None and (ovr_after or 0) < cp["current_ovr"]:
         lower["OVR"] = (cp["current_ovr"], ovr_after)
     keep_current = bool(lower) and getattr(a, "keep_current", False)
+    # ⭐ EA 이력에 이 단계까지 이미 있으면 플래그 없이도 카드를 덮지 않는다(ea_covers 주석).
+    if a.completed and not getattr(a, "in_progress", False) and ea_covers(con, cp, a.evo, done_levels(con, cp, a.evo) + 1):
+        keep_current = True
     if lower and not keep_current and not getattr(a, "in_progress", False):
         sys.exit(f"⛔ 이 기록을 적용하면 EA 실측 현재 카드가 내려간다 — (EA, 기록 후) {dict(list(lower.items())[:8])}. "
                  "원장 사슬(마지막 로그 attrs_after)이 낡았을 가능성이 크다 — `python3 scripts/evo_detect.py --verify`로 사슬을 먼저 볼 것. "
@@ -454,6 +457,24 @@ def bump_stars(con, cp, evo_id, level, pick=None):
                 print(f"⭐ {'개인기' if key == 'skill_moves' else '약발'} {now}★ → {new}★")
 
 
+def ea_covers(con, cp, evo_id, done):
+    """EA 싱크 이력(ea_evo_history)에 이 진화가 `done`단계 이상 완료돼 있나 — 그렇다면 current_*는 이미 진화 후 EA 실측이다.
+    ⭐ 2026-12-25 마조 Frozen Fury 실측 사고(3회차 — 고메스·루헤리에 이어 · 불변규칙 13 ①): 싱크가 1단계 완료 카드를 받은 뒤
+       `complete`가 시작 때의 **계산값**으로 29속성을 덮었다(헤딩 99→88). 6대 스탯은 그대로라 기존 게이트가 못 봤다.
+    ⛔ 싱크 당일 이후 같은 진화를 제거한 적이 있으면 이력이 제거 전 것일 수 있다 → 믿지 않는다."""
+    ea = {r[0] for r in con.execute("SELECT ea_evo_id FROM fc_evolutions WHERE evo_id=? AND ea_evo_id IS NOT NULL", (evo_id,))}
+    if con.execute("SELECT 1 FROM v_evo_log WHERE club_player_id=? AND evo_id=? AND removed_at>=?",
+                   (cp["id"], evo_id, str(cp["synced_at"] or "")[:10])).fetchone():
+        return False
+    return sum(h["lv"] or 0 for h in json.loads(cp["ea_evo_history"] or "[]") if h["ea"] in ea) >= done
+
+
+def done_levels(con, cp, evo_id):
+    """지금 카드에 걸린 이 진화의 완료 단계 수(원장)."""
+    return con.execute("SELECT COUNT(*) FROM v_evo_log_active WHERE club_player_id=? AND evo_id=? AND completed_at IS NOT NULL",
+                       (cp["id"], evo_id)).fetchone()[0]
+
+
 def cmd_complete(con, a):
     """진행 중이던 진화를 완료 처리 — 그때 비로소 current_* 를 로그의 after 값으로 올린다."""
     acc = account(con, a.account)
@@ -465,6 +486,10 @@ def cmd_complete(con, a):
     if not log:
         raise SystemExit(f"⛔ {cp['name']}에게 진행 중인 진화가 없다")
     con.execute("UPDATE fut_evolution_log SET completed_at=? WHERE id=?", (a.date, log["id"]))
+    if ea_covers(con, cp, log["evo_id"], done_levels(con, cp, log["evo_id"])):
+        print(f"진화 완료: {cp['name']} ← {log['evo_name']} {log['level']}단계 · 완료일 {a.date} — "
+              f"⏭️ EA 싱크({str(cp['synced_at'])[:10]}) 이력에 이미 있다 → 카드 스탯은 EA 실측 그대로 둔다 (OVR {cp['current_ovr']})")
+        return
     six_new = a.six_after or log["six_after"]
     ovr_new = a.ovr_after or log["ovr_after"]
     # 게이트 — `evolve`와 같은 규칙이다. 진화는 스탯을 내리지 않는다.
@@ -489,7 +514,13 @@ def cmd_complete(con, a):
     #    **`complete` 경로로 그대로 재현**됐다. 같은 버그를 두 문에 남겨 두지 않는다(불변규칙 13).
     #    ⚠️ 옛 행은 `attrs_after`가 NULL이다 — 그때는 29속성을 못 올리니 **말없이 넘기지 않고 경고한다**.
     if log["attrs_after"]:
-        con.execute("UPDATE fut_club_players SET current_attrs=? WHERE id=?", (log["attrs_after"], cp["id"]))
+        # ⭐ 진화는 스탯을 내리지 않는다 — 계산값이 현재 카드보다 낮은 속성은 현재값을 지킨다(2026-12-25 마조 헤딩 99→88).
+        new, cur = json.loads(log["attrs_after"]), json.loads(cp["current_attrs"] or "{}")
+        low = {k: (v, new[k]) for k, v in cur.items() if v is not None and new.get(k) is not None and new[k] < v}
+        if low:
+            print(f"ℹ️ 계산값이 현재 카드보다 낮은 속성은 현재값을 지킨다 — (현재, 계산) {low}")
+        new.update({k: v for k, (v, _) in low.items()})
+        con.execute("UPDATE fut_club_players SET current_attrs=? WHERE id=?", (json.dumps(new, ensure_ascii=False), cp["id"]))
     else:
         print("⚠️ 이 로그 행에는 적용 후 29속성이 없다(migration 082 이전 기록) — `current_attrs`를 올리지 못했다. "
               "다음 클럽 싱크의 EA 실측이 맞춰 줄 때까지 6대 스탯과 29속성이 갈린 상태다.")
