@@ -33,7 +33,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from core import DB                                     # noqa: E402
 from core.db import connect as connect_db  # noqa: E402  ⭐ DB 연결 정본(대기·작성 중 표시)
-from scripts.fut_club import done_levels, ea_covers  # noqa: E402  ⭐ 「EA 이력이 이 단계를 덮나」 판정 정본
+from scripts.fut_club import done_levels, ea_covers, ea_levels  # noqa: E402  ⭐ 「EA 이력이 이 단계를 덮나」 판정 정본
 
 TODAY = dt.date.today().isoformat()
 SIX_K = ["PAC", "SHO", "PAS", "DRI", "DEF", "PHY"]
@@ -118,7 +118,7 @@ def main():
     # ⛔⛔ 진화 보호(2026-09-21 신설, 사용자 지시 「진화 선수들은 싱크 시 덮이지 않도록」).
     #    fut.gg는 EA 싱크를 눌러야 갱신되므로 **우리 원장보다 낡을 수 있다**. 그 상태로 덮으면
     #    방금 기록한 진화가 통째로 되돌아간다(실증: 지모알로바 78 → 73).
-    #    ⇒ 진화 로그가 있는 선수는 **EA가 원장보다 낡았을 때만**(진화 단계 부족 · OVR 낮음) 스탯을 보호한다.
+    #    ⇒ 진화 로그가 있는 선수는 **EA가 원장보다 낡았을 때만**(진화 단계 부족 · 제거한 진화가 남음 · OVR 낮음) 스탯을 보호한다.
     #       (EA가 더 높으면 fut.gg가 최신이라는 뜻이므로 그대로 받는다 — 진화 완주 반영 경로를 막지 않는다.)
     #    ⚠️ 보호는 `current_ovr`·`current_six`에만 건다. 케미 스타일·개인 케미는 진화와 무관하고
     #       EA가 정본이라 항상 갱신한다.
@@ -260,8 +260,14 @@ def main():
                 """SELECT DISTINCT evo_id FROM v_evo_log_active WHERE club_player_id=? AND completed_at>=?
                      AND evo_id IN (SELECT evo_id FROM fc_evolutions WHERE ea_evo_id IS NOT NULL)""",
                 (cur["id"], data_day)).fetchall())
-        protect = (not a.force_overwrite and cur["id"] in evolved
-                   and (behind or (cur["current_ovr"] is not None and r["ovr"] < cur["current_ovr"])))
+        #    ⭐ 제거도 같다(2026-12-25 사용자 지시) — EA 데이터 날짜 이후 제거한 진화가 EA 이력에 원장보다 많이 남아 있으면
+        #    제거 전 목록이다. 전부 제거하면 걸린 진화가 없으므로 `evolved`를 조건으로 두지 않는다. 재구매 카드는 다른 실물이라 뺀다.
+        unremoved = "evh" in r and any(
+            ea_levels(con, incoming, e) > done_levels(con, incoming, e) for (e,) in con.execute(
+                """SELECT DISTINCT evo_id FROM v_evo_log WHERE club_player_id=? AND removed_at>=?
+                     AND removed_how<>'card_disposed'""", (cur["id"], data_day)).fetchall())
+        protect = not a.force_overwrite and (unremoved or (cur["id"] in evolved and (
+            behind or (cur["current_ovr"] is not None and r["ovr"] < cur["current_ovr"]))))
         if protect:
             protected.append((cur["name"], cur["current_ovr"], r["ovr"]))
             changed = (cur["chem_style_ea"] != r.get("cs") or cur["chem_points"] != r.get("cp"))
@@ -442,7 +448,7 @@ def main():
         for n_, evo, before, after, expect in done:
             print(f"   {n_:<16} {evo:<32} 원장 {before} → EA {after}" + (f" (기록상 완주 시 {expect})" if expect else ""))
     if protected:
-        print(f"\n🛡️ 진화 보호 {len(protected)}명 — EA가 원장보다 낡아(진화 단계·OVR) **스탯을 덮지 않았다**(케미만 갱신):")
+        print(f"\n🛡️ 진화 보호 {len(protected)}명 — EA가 원장보다 낡아(진화 단계·제거·OVR) **스탯을 덮지 않았다**(케미만 갱신):")
         for n, mine, ea in protected:
             print(f"   {n:<16} 원장 {mine} ← 유지 · EA {ea} ← 무시")
         print("   ⇒ fut.gg가 아직 EA를 싱크하지 않은 상태다. 「Sync Club」 후 다시 돌리면 값이 맞춰진다.")

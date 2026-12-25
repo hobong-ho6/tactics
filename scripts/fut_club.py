@@ -457,16 +457,21 @@ def bump_stars(con, cp, evo_id, level, pick=None):
                 print(f"⭐ {'개인기' if key == 'skill_moves' else '약발'} {now}★ → {new}★")
 
 
+def ea_levels(con, cp, evo_id):
+    """EA 싱크 이력(ea_evo_history)에 남은 이 진화의 단계 수(반복 회차 합). ⭐ EA는 제거한 진화를 이력에서 뺀다(2026-12-25 실측 40건)."""
+    ea = {r[0] for r in con.execute("SELECT ea_evo_id FROM fc_evolutions WHERE evo_id=? AND ea_evo_id IS NOT NULL", (evo_id,))}
+    return sum(h["lv"] or 0 for h in json.loads(cp["ea_evo_history"] or "[]") if h["ea"] in ea)
+
+
 def ea_covers(con, cp, evo_id, done):
     """EA 싱크 이력(ea_evo_history)에 이 진화가 `done`단계 이상 완료돼 있나 — 그렇다면 current_*는 이미 진화 후 EA 실측이다.
     ⭐ 2026-12-25 마조 Frozen Fury 실측 사고(3회차 — 고메스·루헤리에 이어 · 불변규칙 13 ①): 싱크가 1단계 완료 카드를 받은 뒤
        `complete`가 시작 때의 **계산값**으로 29속성을 덮었다(헤딩 99→88). 6대 스탯은 그대로라 기존 게이트가 못 봤다.
     ⛔ 싱크 당일 이후 같은 진화를 제거한 적이 있으면 이력이 제거 전 것일 수 있다 → 믿지 않는다."""
-    ea = {r[0] for r in con.execute("SELECT ea_evo_id FROM fc_evolutions WHERE evo_id=? AND ea_evo_id IS NOT NULL", (evo_id,))}
     if con.execute("SELECT 1 FROM v_evo_log WHERE club_player_id=? AND evo_id=? AND removed_at>=?",
                    (cp["id"], evo_id, str(cp["synced_at"] or "")[:10])).fetchone():
         return False
-    return sum(h["lv"] or 0 for h in json.loads(cp["ea_evo_history"] or "[]") if h["ea"] in ea) >= done
+    return ea_levels(con, cp, evo_id) >= done
 
 
 def done_levels(con, cp, evo_id):
