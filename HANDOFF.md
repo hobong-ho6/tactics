@@ -31,13 +31,17 @@
 <!-- evo-ledger:start -->
 **진화 원장 (자동 · 최근 14일 + 진행 중 · 정본 DB `fut_evolution_log` · `ship.py`가 갱신)**
 
+- 2026-12-25 · Mbaye ← Relentless [SP 11] 1단계 · OVR 87→87 · 완료 2026-12-25
+- 2026-12-25 · Madjo ← Frozen Fury 1단계 · OVR 81→86 · 완료 2026-12-25
 - 2026-12-25 · Madjo ← Magnetic Boot 1단계 · OVR 81→81 · 완료 2026-12-25
 - 2026-12-25 · Madjo ← ST Roles++ 1단계 · OVR 81→81 · 완료 2026-12-25
-- 2026-12-25 · 밍스 ← Frozen Backline II 2단계 · OVR 85→86 · 완료 2026-12-25
+- 2026-12-25 · 밍스 ← Frozen Backline II 3단계 · OVR 85→86 · 완료 2026-12-25
 - 2026-12-25 · 밍스 ← CB Roles++ 1단계 · OVR 85→85 · 완료 2026-12-25
-- 2026-12-24 · 밍스 ← Frozen Backline I 5단계 · OVR 82→85 · 완료 2026-12-25
+- 2026-12-24 · 밍스 ← Frozen Backline I 5단계 · OVR 82→85 · 완료 2026-12-24
 - 2026-12-24 · Suzuki ← Avalanche 2단계 · OVR 80→86 · 완료 2026-12-24
-- 2026-12-21 · Alberto Costa ← Overlap Express 3단계 · OVR 78→84 · 완료 2026-12-25
+- 2026-12-23 · Palhinha ← Winter Coat 1단계 · OVR 82→82 · 완료 2026-12-23
+- 2026-12-21 · Kamara ← Blizzard Architect 5단계 · OVR 84→87 · 완료 2026-12-21
+- 2026-12-21 · Alberto Costa ← Overlap Express 3단계 · OVR 78→84 · 완료 2026-12-22
 - 2026-12-21 · 부엔디아 ← Winter Retreat 4단계 · OVR 80→86 · 완료 2026-12-21
 - 2026-12-20 · Demba Thiam ← Clean Sheet Lab 2단계 · OVR 72→82 · 완료 2026-12-21
 - 2026-12-19 · Hemmings ← Full Overload 5단계 · OVR 83→85 · 완료 2026-12-19
@@ -47,19 +51,20 @@
 - 2026-12-18 · Mbaye ← LM Roles++ 1단계 · OVR 87→87 · 완료 2026-12-18
 - 2026-12-18 · Mbaye ← Galvanic Wing 5단계 · OVR 80→87 · 완료 2026-12-18
 - 2026-12-17 · Mbaye ← Forked Lightning 4단계 · OVR 76→80 · 완료 2026-12-17
-- 2026-12-17 · Pedro Gonçalves ← Tight-Space Terror 4단계 · OVR 82→85 · 진행 중
-- 2026-12-17 · Fredrik Aursnes ← Flank Festivities 1단계 · OVR 81→85 · 진행 중
-- 2026-12-15 · João Gomes ← CDM Roles++ 1단계 · OVR 81→81 · 진행 중
-- 2026-12-15 · João Gomes ← Midfield Maestro 5단계 · OVR 81→87 · 진행 중
-- 2026-12-15 · Samu ← Heavyweight Finisher [SP 7] 1단계 · OVR 80→84 · 진행 중
+- 2026-12-17 · Fredrik Aursnes ← Flank Festivities 4단계 · OVR 81→85 · 완료 2026-12-25
+- 2026-12-15 · Pedro Gonçalves ← Tight-Space Terror 4단계 · OVR 82→85 · 완료 2026-12-15
+- 2026-12-15 · João Gomes ← CDM Roles++ 1단계 · OVR 81→81 · 완료 2026-12-15
+- 2026-12-15 · Samu ← Heavyweight Finisher [SP 7] 5단계 · OVR 80→84 · 완료 2026-12-15
+- 2026-12-14 · Souza ← Wingback Workshop 5단계 · OVR 72→82 · 완료 2026-12-14
+- 2026-12-14 · João Gomes ← Midfield Maestro 5단계 · OVR 81→87 · 완료 2026-12-14
+- 2026-12-12 · 바클리 ← CAM Roles++ 1단계 · OVR 85→85 · 완료 2026-12-12
 - 2026-12-11 · Jamaldeen Jimoh-Aloba ← The Little Prince 5단계 · OVR 83→86 · 완료 2026-12-11
 - 2026-12-11 · Jamaldeen Jimoh-Aloba ← RM Roles++ 1단계 · OVR 83→83 · 완료 2026-12-11
 - 2026-12-11 · Jamaldeen Jimoh-Aloba ← LM Roles++ 1단계 · OVR 83→83 · 완료 2026-12-11
 - 2026-12-11 · Jamaldeen Jimoh-Aloba ← CAM Roles++ 1단계 · OVR 83→83 · 완료 2026-12-11
 - 2026-12-11 · Hemmings ← CDM Roles++ 1단계 · OVR 86→86 · 제거 2026-12-18
 - 2026-12-11 · Hemmings ← The Little Prince 5단계 · OVR 82→86 · 제거 2026-12-18
-- 2026-12-11 · Ibrahim Sulemana ← Glow-Up General 1단계 · OVR 73→82 · 진행 중
-- 2026-12-06 · 곤살루 하무스 ← Studge Shuffle 1단계 · OVR 80→85 · 진행 중
+- 2026-12-11 · Ibrahim Sulemana ← Glow-Up General 5단계 · OVR 73→82 · 완료 2026-12-11
 <!-- evo-ledger:end -->
 
 **분량**: 이 문서 약 14.6KB(목표 10~15 · 상한 20) — 12-17 갱신(지모알로바 어린 왕자 완료 P1 제거 · 번개 체인 P1 추가).
