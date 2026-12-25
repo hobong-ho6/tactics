@@ -32,7 +32,7 @@
 **진화 원장 (자동 · 최근 14일 + 진행 중 · 정본 DB `fut_evolution_log` · `ship.py`가 갱신)**
 
 - 2026-12-25 · Mbaye ← Relentless [SP 11] 1단계 · OVR 87→87 · 완료 2026-12-25
-- 2026-12-25 · Madjo ← Frozen Fury 1단계 · OVR 81→86 · 완료 2026-12-25
+- 2026-12-25 · Madjo ← Frozen Fury 5단계 · OVR 81→86 · 완료 2026-12-25
 - 2026-12-25 · Madjo ← Magnetic Boot 1단계 · OVR 81→81 · 완료 2026-12-25
 - 2026-12-25 · Madjo ← ST Roles++ 1단계 · OVR 81→81 · 완료 2026-12-25
 - 2026-12-25 · 밍스 ← Frozen Backline II 3단계 · OVR 85→86 · 완료 2026-12-25
