@@ -31,8 +31,11 @@
 <!-- evo-ledger:start -->
 **진화 원장 (자동 · 최근 14일 + 진행 중 · 정본 DB `fut_evolution_log` · `ship.py`가 갱신)**
 
+- 2026-12-25 · 밍스 ← Frozen Backline II 2단계 · OVR 85→86 · 완료 2026-12-25
+- 2026-12-25 · 밍스 ← CB Roles++ 1단계 · OVR 85→85 · 완료 2026-12-25
+- 2026-12-24 · 밍스 ← Frozen Backline I 5단계 · OVR 82→85 · 완료 2026-12-25
 - 2026-12-24 · Suzuki ← Avalanche 2단계 · OVR 80→86 · 완료 2026-12-24
-- 2026-12-21 · Alberto Costa ← Overlap Express 1단계 · OVR 78→84 · 진행 중
+- 2026-12-21 · Alberto Costa ← Overlap Express 3단계 · OVR 78→84 · 완료 2026-12-25
 - 2026-12-21 · 부엔디아 ← Winter Retreat 4단계 · OVR 80→86 · 완료 2026-12-21
 - 2026-12-20 · Demba Thiam ← Clean Sheet Lab 2단계 · OVR 72→82 · 완료 2026-12-21
 - 2026-12-19 · Hemmings ← Full Overload 5단계 · OVR 83→85 · 완료 2026-12-19

@@ -1,8 +1,161 @@
 {
  "all": [
   {
+   "channel": "1874 : The Aston Villa Channel",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-25] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 664,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "double_pivot_distance",
+     "field_kr": "더블 피벗 간격",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 20,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "더블 피벗 분업: 고메스 궂은일 vs 카마라 전진",
+      "trigger": "2026-12-23 이후 주앙 고메스 LDM 선발 3경기 (0/3)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "[10:00] 「has been told to stick closer to Kamara against Chelsea」(첼시전에서 카마라에게 더 붙으라는 주문을 받았다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "Gomes sticks close to Kamara",
+     "value_kr": "고메스를 카마라 가까이 붙인다",
+     "verdict": "HELD",
+     "verdict_note": "0~36′ WS 볼 터치 평균 위치는 카마라 (33, 44) · 고메스 (42, 78)로 좌우 34 떨어져 있어 주장을 지지하지 않는다. 비보유 간격은 이벤트에 안 잡힌다 — #20 조건에서 재판정."
+    },
+    {
+     "axis": "instruction",
+     "field": "cam_drop_link",
+     "field_kr": "공격형 미드 연결",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 97,
+      "phase": "decide",
+      "resolution": null,
+      "status": "open",
+      "title": "맥긴 CAM 포커스: Roaming vs Build-Up",
+      "trigger": "2026-12-23 이후 맥긴 CAM 선발 3경기 (0/3)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "[08:30] 「one quick ball around the corner on his left foot, and we're away」(왼발로 돌려 주는 빠른 패스 한 번이면 우리는 달려 나간다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "McGinn drops toward pivot, first-time ball in behind",
+     "value_kr": "맥긴이 내려와 원터치로 뒤를 찌른다",
+     "verdict": "PENDING",
+     "verdict_note": "9′ 골에서 맥긴이 만잠비에게 연결한 장면과 같은 방향 — Roaming·Build-Up 어느 쪽인지는 가르지 못한다. #97에서 판정."
+    },
+    {
+     "axis": "instruction",
+     "field": "late_block_shape",
+     "field_kr": "막판 수비 형태",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 16,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "리드·수세 시 하강 형태: 편중 백5 vs 백6",
+      "trigger": "2026-11-30 이후 리그 5경기 (4/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "[06:30] 「that's how Villa ended the game against Chelsea」(첼시전도 빌라는 그렇게 끝냈다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "back three with Mings and Pau, Harwood-Bellis right",
+     "value_kr": "밍스를 넣고 하우드-벨리스를 오른쪽에 둔 백3",
+     "verdict": "HELD",
+     "verdict_note": "78′ 이후 수비 액션 평균 위치와 맞는다(리포트 D+3). 10명 상황이라 11명 리드 하강과 분리 — #16에서 재판정."
+    }
+   ],
+   "key_points": [
+    "[10:00] 피벗 — 「That double pivot were really, really strong」(그 더블 피벗은 정말 강했다) · 고메스가 카마라 가까이 서도록 주문받은 듯하다고 추정",
+    "[08:30] 맥긴 — 「one quick ball around the corner on his left foot, and we're away」(왼발로 돌려 주는 빠른 패스 한 번이면 우리는 달려 나간다) — 코번트리·첼시 두 경기 공통",
+    "[06:30] 하우드-벨리스 RB + 밍스 CB로 셋이 짓는 안 — 첼시전 마지막 형태와 같다고 말함",
+    "[11:30] 바클리 — 첼시전 투입 뒤 중원을 차분하게 했다",
+    "⚠️ 자막은 하우드-벨리스를 Harvey Barnes로 잘못 적는다"
+   ],
+   "kind": "경기반응",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-24",
+   "published_approx": 1,
+   "report_id": 78,
+   "summary": "1874의 리즈전 프리뷰(22:34). 앞부분에서 첼시전을 돌아본다: 카마라·고메스 피벗 간격, 맥긴이 내려와 원터치로 연결하는 길, 밍스 투입 뒤 마무리 형태. 바클리가 고메스 자리를 메울 것으로 본다.",
+   "team_code": "AVL",
+   "title": "Aston Villa v Leeds United: A Boxing Day battle between two top teams (게시 2026-12-24경 · auto-caption · D+4 2026-12-25 · 브라우저 json3 경로(뮤트·즉시 정지·탭 닫기 · yt-dlp 실패))",
+   "transcript_path": "reports/transcripts/mCLV7DTh9cE.en.md",
+   "url": "https://www.youtube.com/watch?v=mCLV7DTh9cE",
+   "video_id": "mCLV7DTh9cE"
+  },
+  {
+   "channel": "Chelsea Football Club",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-25] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 662,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "[02:00] 실점 — 「We are conceding from not so difficult and so not so dangerous situations」(어렵지도 위험하지도 않은 상황에서 실점하고 있다)",
+    "[04:30] 자리 교환 — 「especially at the end of the first half when when they switch」(특히 전반 막판 둘이 자리를 바꿨을 때) — WS 터치 위치로 36~42′ 확인(이스테방 왼쪽·네투 오른쪽)",
+    "[10:00] 기자가 0-2 장면 이스테방 수비를 묻자 알론소는 배우고 나아지는 과정이라고 답했다",
+    "⚠️ 자막은 이스테방을 Estupinan으로, 만잠비를 Matty로 잘못 적는다"
+   ],
+   "kind": "감독회견",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-23",
+   "published_approx": 0,
+   "report_id": 78,
+   "summary": "알론소의 코번트리전 사전 회견(12-23). 빌라전에 대해서는 위험하지 않은 상황에서 실점한다는 진단과, 전반 막판 이스테방·네투 자리 교환, 이스테방 수비 문답이 나온다. 나머지는 다음 경기·이적 질문이다.",
+   "team_code": "AVL",
+   "title": "Alonso Press Conference 23/12/26 Coventry City vs Chelsea (게시 2026-12-23 · auto-caption · D+4 2026-12-25 · 브라우저 json3 경로(뮤트·즉시 정지·탭 닫기 · yt-dlp 실패))",
+   "transcript_path": "reports/transcripts/X7lyWABa-iw.en.md",
+   "url": "https://www.youtube.com/watch?v=X7lyWABa-iw",
+   "video_id": "X7lyWABa-iw"
+  },
+  {
    "channel": "Raio-X Tático",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-24] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 657,
    "impl_claims": [
     {
@@ -83,7 +236,7 @@
   },
   {
    "channel": "UTV | Aston Villa Fan Channel",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-24] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 659,
    "impl_claims": [
     {
@@ -266,7 +419,7 @@
   },
   {
    "channel": "1874 : The Aston Villa Channel",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-24] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 654,
    "impl_claims": [
     {
@@ -348,7 +501,7 @@
   },
   {
    "channel": "CHELSEA FAN TV",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-24] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 658,
    "impl_claims": [
     {
@@ -399,8 +552,51 @@
    "video_id": "k_HkLp2SeoM"
   },
   {
+   "channel": "CHELSEA FAN TV",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-25] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 660,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "[04:30] 두 실점 — 「both times we get done for the goals on height and physicality」(두 번 다 높이와 몸싸움에서 당했다)",
+    "[29:30] 0-2 직후 알론소가 이스테방과 네투의 자리를 바꿨다고 지적 — WS로 확인",
+    "[50:00] 「sit deep and you make us cross the ball … we can't do it」(내려앉아 크로스하게 만들면 … 우리는 못 뚫는다)",
+    "⚠️ [15:00] 「41~92분 xG 0」 주장은 틀렸다 — SofaScore 기준 41~89분 첼시 슈팅 7개·xG 0.50(취소 골 제외)"
+   ],
+   "kind": "상대팀",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-22",
+   "published_approx": 0,
+   "report_id": 78,
+   "summary": "CHELSEA FAN TV 다음 날 패널(1:03:31 · 전반부 27분은 전문, 나머지는 빌라전 관련 대목만 읽음). 신체 싸움에서 밀렸고, 내려앉은 상대에게 크로스 말고 답이 없었다고 본다.",
+   "team_code": "AVL",
+   "title": "THE DAY AFTER CHELSEA 0-2 ASTON VILLA (게시 2026-12-22 · auto-caption · D+4 2026-12-25 · 브라우저 json3 경로(뮤트·즉시 정지·탭 닫기 · yt-dlp 실패))",
+   "transcript_path": "reports/transcripts/-2shXmo_a88.en.md",
+   "url": "https://www.youtube.com/watch?v=-2shXmo_a88",
+   "video_id": "-2shXmo_a88"
+  },
+  {
    "channel": "Football from Above",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-24] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 656,
    "impl_claims": [
     {
@@ -510,7 +706,7 @@
   },
   {
    "channel": "Rory Jennings",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-24] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 652,
    "impl_claims": [
     {
@@ -550,6 +746,48 @@
    "transcript_path": "reports/transcripts/-YzGLAOBH48.en.md",
    "url": "https://www.youtube.com/watch?v=-YzGLAOBH48",
    "video_id": "-YzGLAOBH48"
+  },
+  {
+   "channel": "Rory Jennings",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-25] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 663,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "[09:30] 「He launched cross after crossing, which is exactly what Aston Villa wanted us to do」(크로스를 거듭 올렸고 그건 빌라가 바라던 바였다)",
+    "[09:30] 대안 — 폭을 벌리고 중원 수적 우위를 쓰라는 주장",
+    "[14:00] 첫 실점 — 먼 포스트 차바리아 수비 비판"
+   ],
+   "kind": "상대팀",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-22",
+   "published_approx": 0,
+   "report_id": 78,
+   "summary": "첼시 팬 논객 Rory Jennings가 경기 다음 날 알론소를 평가한 영상(19:23). 빌라전은 10명이 된 상대에게 크로스만 반복한 경기로 든다.",
+   "team_code": "AVL",
+   "title": "Is Xabi Alonso Actually Good? (게시 2026-12-22 · auto-caption · D+4 2026-12-25 · 브라우저 json3 경로(뮤트·즉시 정지·탭 닫기 · yt-dlp 실패))",
+   "transcript_path": "reports/transcripts/ZIgeLVbpMdM.en.md",
+   "url": "https://www.youtube.com/watch?v=ZIgeLVbpMdM",
+   "video_id": "ZIgeLVbpMdM"
   },
   {
    "channel": "The Villans",
@@ -935,7 +1173,7 @@
   },
   {
    "channel": "UTV | Aston Villa Fan Channel",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-24] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 653,
    "impl_claims": [
     {
@@ -1016,7 +1254,7 @@
   },
   {
    "channel": "ピッチの答え",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-24] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 655,
    "impl_claims": [
     {
@@ -1056,6 +1294,49 @@
    "transcript_path": "reports/transcripts/BN_LQjpIl-k.ja.md",
    "url": "https://www.youtube.com/watch?v=BN_LQjpIl-k",
    "video_id": "BN_LQjpIl-k"
+  },
+  {
+   "channel": "Chelsea Football Club",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-25] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 661,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "[00:00] 실점 — 「punished hard from situations that we can defend better」(더 잘 막을 수 있는 상황에서 크게 벌을 받았다)",
+    "10명 상대 계획 — 「we will have to uh to to create crosses」(크로스를 만들어야 할 것이다) — 크로스 40회(성공 6)는 우연이 아니라 의도였다",
+    "하프타임 주문 — 「it was about not losing shape」(형태를 잃지 않는 것이 핵심이었다)",
+    "취소 골 — 「really fine margins」(정말 한 끗 차이)"
+   ],
+   "kind": "감독회견",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-21",
+   "published_approx": 0,
+   "report_id": 78,
+   "summary": "첼시 공식 채널의 알론소 경기 직후 인터뷰(1:57). 전반 두 실점은 더 잘 막을 수 있던 상황이었고, 10명 상대로는 크로스를 만들어야 한다고 봤다고 말한다. 취소된 두 골은 한 끗 차이였다고 정리한다.",
+   "team_code": "AVL",
+   "title": "ALONSO reacts post-Villa | Chelsea 0-2 Aston Villa (게시 2026-12-21 · auto-caption · D+4 2026-12-25 · 브라우저 json3 경로(뮤트·즉시 정지·탭 닫기 · yt-dlp 실패))",
+   "transcript_path": "reports/transcripts/AZZ38j2r0Gg.en.md",
+   "url": "https://www.youtube.com/watch?v=AZZ38j2r0Gg",
+   "video_id": "AZZ38j2r0Gg"
   },
   {
    "channel": "UTV | Aston Villa Fan Channel",
@@ -47755,16 +48036,21 @@
    636
   ],
   "78": [
+   664,
+   662,
    657,
    651,
    654,
    658,
+   660,
    656,
    652,
+   663,
    649,
    650,
    653,
    655,
+   661,
    647,
    648
   ]
