@@ -1,0 +1,150 @@
+{
+ "brand": "@astonvillainfc27",
+ "ws_json": "reports/match-watch/data/2026-12-21-avl-ws-1983703.json",
+ "source": "Data: WhoScored (Opta) · FotMob · SofaScore",
+ "_how": "FC27 세팅 캐러셀 — python3 scripts/social_cards.py --report 78 --part setup · 코드 = 사용자 인게임 기본 전술(fut_tactics 2026-12-24 · AVL · 4-2-3-1 (2) · Balanced/Balanced/53) · 첼시전 전용 코드는 없다(사용자 저장 대기) → 기본 코드 + 변경 카드",
+ "tactic_code": "iX6kp&NaeCXi",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "EA FC27 · Aston Villa at Chelsea (0-2)",
+   "title": "How to build<br>Villa's <span class=\"y\">10-man</span> win<br>in FC27",
+   "sub": "32% of the ball, two counters, no goals conceded.",
+   "tiles": [
+    {
+     "l": "Build-up",
+     "n": "<span class=\"y\">Counter</span>",
+     "d": "both goals ~30 sec after a Chelsea attack"
+    },
+    {
+     "l": "Line height",
+     "n": "<span class=\"y\">48</span>",
+     "d": "our base code: 53"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">team settings · every role · what to do with ten</span>"
+  },
+  {
+   "type": "rows",
+   "kicker": "Team settings · vs Chelsea",
+   "title": "Give them the ball,<br>take the <span class=\"y\">space</span>",
+   "rows": [
+    {
+     "k": "Formation",
+     "v": "4-2-3-1 (2)",
+     "why": "4-2-3-1 on the ball, 4-4-1-1 without it — McGinn behind Jackson."
+    },
+    {
+     "k": "Build-up",
+     "v": "Counter",
+     "why": "32% possession, 49 long balls — and two goals straight after Chelsea attacks."
+    },
+    {
+     "k": "Defence",
+     "v": "Balanced · line 48",
+     "why": "Villa mostly waited in a deep block. Chelsea hit 40 crosses, 6 found a teammate."
+    }
+   ],
+   "src": "WhoScored · SofaScore · slider values = our reading of the real data (grade D)"
+  },
+  {
+   "type": "roles_auto",
+   "pitch_only": true,
+   "kicker": "vs Chelsea · every role",
+   "title": "Emery's XI at Chelsea<br>in FC27 roles",
+   "roles": "match"
+  },
+  {
+   "type": "rows",
+   "kicker": "The roles that made it work",
+   "title": "Four players,<br>two <span class=\"y\">goals</span>",
+   "rows": [
+    {
+     "k": "Maatsen · LB",
+     "v": "Fullback (Versatile)",
+     "why": "Stays home, then plays it forward — 20 line-breaking passes, a team high."
+    },
+    {
+     "k": "Manzambi · LM",
+     "v": "Wide Midfielder (Defend)",
+     "why": "Doubles up on Estêvão, then runs the other way — both assists."
+    },
+    {
+     "k": "Jackson · ST",
+     "v": "False 9 (Build-Up)",
+     "why": "Drops and links — his long switch opened the second goal."
+    },
+    {
+     "k": "Alysson · RM",
+     "v": "Inside Forward (Attack)",
+     "why": "14 touches, 2 goals — arrives in the box from the far side."
+    }
+   ],
+   "src": "Roles = our match analysis (real heatmaps + stats → FC27 roles · grade D)"
+  },
+  {
+   "type": "rows",
+   "kicker": "Sent off? What Villa did",
+   "title": "Ten men,<br><span class=\"y\">0.09 xG</span> in 32 minutes",
+   "rows": [
+    {
+     "k": "55′ · straight after the red",
+     "v": "4-4-1",
+     "why": "McGinn drops next to Kamara. Only Jackson stays up."
+    },
+    {
+     "k": "78′ · crosses keep coming",
+     "v": "Full-back off, centre-back on",
+     "why": "Mings for Cash — more height in the box."
+    },
+    {
+     "k": "88′ · last minutes",
+     "v": "Back five",
+     "why": "Wan-Bissaka for Jackson. Not bulletproof: Chelsea still had 4 shots in 14 seconds."
+    }
+   ],
+   "src": "xG: SofaScore, 55′–87′, one offside goal not counted · back five estimated from event positions"
+  },
+  {
+   "type": "rows",
+   "kicker": "Start from our code",
+   "title": "Load <span class=\"y\">iX6kp&NaeCXi</span>,<br>change these",
+   "rows": [
+    {
+     "k": "Build-up",
+     "v": "Balanced → Counter",
+     "tag": "D",
+     "why": "For teams that push their full-backs high."
+    },
+    {
+     "k": "Line height",
+     "v": "53 → 48",
+     "tag": "D",
+     "why": "Keep the space in front of you, not behind."
+    },
+    {
+     "k": "Left side",
+     "v": "LM → Wide Midfielder (Defend)",
+     "tag": "D",
+     "why": "Two bodies on their best dribbler."
+    },
+    {
+     "k": "Change it before kick-off",
+     "v": "Not mid-match",
+     "tag": "A",
+     "why": "EA confirmed a bug: switching custom tactics during a match can move players out of position."
+    }
+   ],
+   "src": "D = our match analysis · A = EA FUT Q&A (Oct)"
+  }
+ ],
+ "reels": {
+  "a": [
+   1,
+   2,
+   4
+  ]
+ },
+ "alt": "Aston Villa 2-0 win at Chelsea tactics: EA FC27 setup with Counter build-up, line 48, 4-2-3-1 and every player's role, starting from tactic code iX6kp&NaeCXi",
+ "caption": "Aston Villa's 2-0 win at Chelsea in EA FC27: Counter build-up, line 48 — and the code to start from: iX6kp&NaeCXi 📋\n\nVilla had 32% of the ball and scored twice, each about 30 seconds after a Chelsea attack. Then they went down to ten men, and Chelsea created just 0.09 xG in the next 32 minutes (one offside goal not counted).\nLoad our base code, switch build-up to Counter, drop the line to 48 and set your left midfielder to defend.\n\nTactic code: iX6kp&NaeCXi\nData: WhoScored (Opta) · SofaScore · roles = our match analysis\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #FC27Tactics #ChelseaFC"
+}

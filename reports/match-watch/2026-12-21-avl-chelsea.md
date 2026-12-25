@@ -1,6 +1,6 @@
 # 2026-12-21 AVL at Chelsea — 0-2
 
-> 수집일 2026-12-23 · SofaScore event `16363726` · Premier League R16 · 원정(스탬퍼드 브리지 · 20:00 UTC) · 포메이션 빌라 4-2-3-1 / 첼시 4-2-3-1 · FotMob `5795569` · WhoScored `1983703` · `match_reports` #78 · 상태 **draft**(D+1~D+3 추적 예약)
+> 수집일 2026-12-23 · SofaScore event `16363726` · Premier League R16 · 원정(스탬퍼드 브리지 · 20:00 UTC) · 포메이션 빌라 4-2-3-1 / 첼시 4-2-3-1 · FotMob `5795569` · WhoScored `1983703` · `match_reports` #78 · 상태 **complete**(2026-12-25 D+4 종결)
 
 ## 0. 한눈에
 
@@ -260,3 +260,94 @@
 ### 출처
 
 [NBC 라이브](https://www.nbcsports.com/soccer/live/chelsea-vs-aston%20villa-live-updates-score-goals-highlights-stats-2026-december-21) · [ESPN 브라질](https://www.espn.com.br/futebol/premier-league/artigo/_/id/17666444/aston-villa-vence-chelsea-na-premier-league-com-brilho-alysson-ofusca-estevao) · [RotoWire 정지](https://www.rotowire.com/soccer/headlines/joao-gomes-news-receives-two-match-suspension-555039) · [RotoWire 리즈전](https://www.rotowire.com/soccer/article/aston-villa-vs-leeds-prediction-predicted-lineups-team-news-152949) · [The False 9](https://thefalse9.com/2026/12/joao-gomes-red-card-ban-leeds-liverpool-aston-villa-chelsea-21-december.html) · [Read Aston Villa](https://readastonvilla.com/2026/12/22/joao-gomes-aston-villa-red-card-suspension/) · [Trivela](https://trivela.com.br/inglaterra/chelsea-aston-villa-emery-critica-expulsao-injusta-joao-gomes-vitoria/) · [Goal 전술판](https://www.goal.com/en-us/news/chelsea-aston-villa-tactics-board-alysson-double/blt242808e4cff301a8) · [Football Overthinker](https://footballoverthinker.substack.com/p/how-to-win-with-10-men) · [Yahoo](https://sports.yahoo.com/soccer/articles/jacob-tanswell-johan-manzambis-frightening-194939381.html) · [Goal España](https://goal.com/es/noticias/este-es-mi-dia-de-navidad-unai-emery-pide-perdon-a-joao-gomes-por-su-airada-reaccion-en-la-banda-durante-la-victoria-ante-el-chelsea/blt4510e4cd561e6a73) · [sakanowa](https://sakanowa.jp/topics/115613) · [RTS](https://www.rts.ch/articles/2026/article/johan-manzambi-devient-le-meilleur-passeur-de-premier-league-29456285.html) · 영상 `2WySdUzmae0` · `3felo-os4D0` · `uwJQGlMFdjU` · `N8bnmLrCaW8` · `-YzGLAOBH48` · `k_HkLp2SeoM` · `ZE3dz-AtoSk` · `BN_LQjpIl-k`. RotoWire·Trivela·Read Aston Villa·RTS·Goal España는 검색 발췌로만 확인했다.
+
+## D+4 종결 (2026-12-25)
+
+**결론: 게임 구현 판정(추가 관찰)은 그대로다. 당일 서술 두 곳을 정정하고, 빠져 있던 첼시의 전반 변화 하나를 채웠다.**
+
+| 항목 | 판정 |
+|---|---|
+| 게임 구현 | **유지** — 시즌 정본 변경 없음 · 경기 전용 Counter/Balanced/48 |
+| 당일 판정 정정 | **2건**(아래) — 둘 다 「언제 위험했나」에 관한 서술 |
+| 리포트 상태 | draft → **complete** — 필수 절 0~10 · 선수 리포트 16명 · 경기 전용 셋업 · 선발 11 처방 · 상대 쪽 영상 확인 |
+
+### 당일 판정 정정
+
+| 당일 서술 | 실제 | 근거 |
+|---|---|---|
+| §0·§3 「78′부터 첼시가 xG를 쌓기 시작했다」 | **87′부터다.** 55′~87′ 첼시 슈팅은 3개, xG 합계 0.09(오프사이드로 취소된 73:44 골 제외). 78′ 이후 xG 1.05 중 0.92가 두 장면이다 | SofaScore 슈팅 · 시각은 WhoScored |
+| §5 「실점에 가까운 장면이 모두 10명 이후」 | **아니다.** 웰벡의 취소된 골은 47:52로, 퇴장(54:45) 전 11명일 때 나왔다 | WhoScored 오프사이드 이벤트 |
+
+위험했던 두 장면:
+
+1. **87:03 바르코(xG 0.29)** — 스즈키 롱킥을 콜윌이 끊은 지 14초 뒤. 완비사카·바클리 투입(87:42·87:52) **전**이다.
+2. **91:02~91:16 연속 슈팅 4개(xG 합계 0.63)** — 이스테방 블록 → 팔머 선방 → 웰벡 선방 → 네투 빗나감. 5백으로 바꾼 **뒤**다.
+
+- 따라서 「5백이 버텼다」보다 **「4-4-1과 중앙 수비 3명이 32분을 막았고, 5백 뒤에는 스즈키가 막았다」**가 더 정확하다.
+- 5백 수세 프리셋은 시험 후보로 남기되 근거를 낮춰 잡는다.
+- 이 경기에는 가설 판정 행이 없어 정정은 관찰 기록(obs#1247)으로 남겼다.
+
+### 새로 채운 것
+
+- **첼시의 전반 변화(§6에 없던 것)**: 0-2 뒤 알론소가 이스테방과 네투의 좌우를 잠깐 바꿨다. 36~42′ 이스테방은 왼쪽에서도 공을 만져 40:38에 그쪽에서 슈팅했고, 네투는 오른쪽에서 만졌다. 후반에는 원래 자리였다.
+  - 알론소: 「especially at the end of the first half when when they switch」(특히 전반 막판 둘이 자리를 바꿨을 때 · 12-23 회견 · auto-caption)
+- **크로스는 알론소의 계획이었다**: 「Even against 10 men, we knew that it was going to be really important that we will have to uh to to create crosses」(10명을 상대하더라도 크로스를 만들어야 한다는 걸 알고 있었다 · 첼시 공식 채널 · auto-caption). 40회 중 6회만 닿았다.
+- **실점 진단**: 「We are conceding from not so difficult and so not so dangerous situations」(어렵지도 위험하지도 않은 상황에서 실점하고 있다 · 12-23 회견 · auto-caption).
+- **맥긴**: Tanswell은 맥긴이 공과 떨어진 곳에서도 라비아를 계속 건드렸다고 본다 — 「McGinn was just pushing him」(맥긴이 계속 그를 밀어붙였다 · Bardell 기사 12-23).
+
+### 지연 게시 확인
+
+| 채널 | 새 업로드 | 처리 |
+|---|---|---|
+| 1874 | 리즈전 프리뷰(12-24) · 성탄 인사 | 프리뷰에 첼시전 회고가 있어 전사·요약 |
+| UTV | 리즈전 분석(25:49) | 첼시전은 세트피스 한 줄뿐 — 적재 안 함 |
+| The Villans | 리즈전 프리뷰(14:13) | 첼시전은 맥긴이 카마라 옆으로 내려왔다는 한 줄뿐 — 적재 안 함(자막이 일본어 번역본으로만 잡힘) |
+| Chelsea FC(공식) | 알론소 경기 직후(12-21) · 코번트리전 사전 회견(12-23) | 앞 회차 미수집분 — 전사·요약 |
+| Rory Jennings | 「Is Xabi Alonso Actually Good?」(12-22) | D+3에 미룬 영상 — 전사·요약 |
+| CHELSEA FAN TV | 다음 날 패널(12-22 · 1:03:31) | D+3에 미룬 영상 — 전사·요약(앞 27분 전문, 나머지는 빌라전 대목만 읽음) |
+| Football from Above | 없음 | — |
+| Tanswell | The Athletic 새 글은 검색에 없음 | Bardell 기사 경유 인용만 |
+
+### 자료와 실측이 부딪힌 곳 — 실측 채택
+
+| 주장 | 실측 |
+|---|---|
+| CHELSEA FAN TV 「between minutes 41 and 92, we generated zero XG」(41분부터 92분까지 우리는 xG를 하나도 만들지 못했다 · auto-caption) | 41~89분 첼시 슈팅 7개 · xG 0.50(SofaScore) |
+| 1874: 고메스가 「has been told to stick closer to Kamara against Chelsea」(첼시전에서 카마라에게 더 붙으라는 주문을 받았다 · auto-caption) | 0~36′ 볼 터치 평균 좌우 위치가 카마라 44 · 고메스 78로 떨어져 있다. 공 없는 간격은 이벤트로 알 수 없다 — 쟁점 #20 |
+| Tribuna: 10명 빌라는 끝까지 4-4-1 | 78′ 밍스 투입 뒤 중앙 수비 3명(추정) — 매체 서술 3건과도 다르다 |
+
+- Tribuna(12-24)의 「높은 풀백 뒤가 비었고, 답은 크로스뿐이었다」는 이 리포트 §2·§4와 같은 방향이다. 첼시 크로스를 41회로 적어 우리 값(40회)과 1회 다르다.
+- Last Word on Sports(12-22)는 두 실점을 E. 마르티네스와 콜윌의 개인 실수로 본다. §4의 구조 설명과 함께 둔다.
+
+### 해설 최종본 점검
+
+| 절 | 판정 |
+|---|---|
+| 0 · 3 · 5 | 위 정정 2건을 함께 읽는다. §5의 VAR 사유는 D+3에서 채웠다(둘 다 오프사이드) |
+| 1 | 맞음 — 예고 ↔ 실제: 빌라 일치 · 첼시 부분 일치 |
+| 2 · 4 · 7 · 8 | 맞음 |
+| 6 | 이스테방·네투 자리 교환을 더한다 |
+| 9 | 유지 — 5백 프리셋 근거만 낮춘다 |
+
+### 다음 경기(12-26 리즈 홈)로 넘기는 것
+
+1. 고메스 자리 — 바클리 예상이 많지만 에메리 발언은 없다(쟁점 #50).
+2. 고레츠카는 며칠 안에 팀 훈련 합류 예상, 린델뢰프는 리즈전 결장(에메리 12-24 회견 · SportsJOE 전달).
+3. 뒤를 덜 비우는 팀에게도 Counter가 통하나.
+
+### 캐러셀
+
+- 한국어판: 경기 특화 2장(10명의 수비 · VAR 취소 2골) · 인터뷰 2장(에메리 · 알론소) · 선수 16명 「왜」.
+- 영문 세팅판(`setup/`): 6장. 첼시전 전용 전술 코드가 없어 기본 코드 `iX6kp&NaeCXi`에서 바꾸는 방식으로 썼다.
+- 알론소 사진: Wikimedia Commons 「Los Caminos del fútbol. Xabi Alonso (39666778464) (cropped).jpg」 · DONOSTIA KULTURA · CC BY-SA 2.0.
+- 영문 20장판은 만들지 않았고 인스타는 열지 않았다.
+
+### 미수행 · 한계
+
+- Tanswell X는 이번에 열지 않았다(D+3에서 HTTP 402). The Athletic 분석 기사와 고메스 정지의 구단·FA 공식 발표는 끝내 확보하지 못했다.
+- 이번 회차 새 검색은 영어만 했다. 스페인어·포르투갈어·일본어·프랑스어·네덜란드어는 D+3, 독일어는 D+2에서 확인했다.
+- 영상은 전사만 읽었다. 78′ 이후 형태는 이벤트 위치 추정이다.
+
+### 출처
+
+[Tribuna](https://tribuna.com/en/blogs/why-chelsea-cant-convert-a-man-advantage/) · [Yahoo — Tanswell의 맥긴 평](https://sports.yahoo.com/soccer/articles/jacob-tanswell-john-mcginn-set-173148092.html) · [Last Word on Sports](https://lastwordonsports.com/football/2026/12/22/chelsea-vs-aston-villa-2-reasons-loss/) · [SportsJOE](https://www.sportsjoe.ie/football/unai-emery-villa-park-367995) · [빌라 공식 리즈전 사전 회견](https://www.avfc.co.uk/news/2026/december/24/prematch-emery-on-boxing-day-bout-against-leeds/) · 영상 `AZZ38j2r0Gg` · `X7lyWABa-iw` · `mCLV7DTh9cE` · `ZIgeLVbpMdM` · `-2shXmo_a88`
