@@ -27,11 +27,13 @@ import re
 import sqlite3
 import sys
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from core import DB                                     # noqa: E402
 from core.db import connect as connect_db  # noqa: E402  ⭐ DB 연결 정본(대기·작성 중 표시)
+from scripts.fut_club import done_levels, ea_covers  # noqa: E402  ⭐ 「EA 이력이 이 단계를 덮나」 판정 정본
 
 TODAY = dt.date.today().isoformat()
 SIX_K = ["PAC", "SHO", "PAS", "DRI", "DEF", "PHY"]
@@ -88,6 +90,7 @@ def main():
     meta = Path(a.path + ".meta.json")
     ts = json.loads(meta.read_text(encoding="utf-8")).get("lastDataSyncAt") if meta.exists() else None
     data_at = dt.datetime.fromisoformat(ts.replace("Z", "+00:00")) if ts else None
+    data_day = data_at.astimezone(ZoneInfo("Asia/Seoul")).date().isoformat() if data_at else cap_day
     styles = {r["ea_id"]: r["name"] for r in con.execute("SELECT ea_id, name FROM fc_chemistry_styles WHERE ea_id IS NOT NULL")}
     have = {r["ea_item_id"]: dict(r) for r in
             con.execute("SELECT * FROM fut_club_players WHERE account_id=?", (acc["id"],))}
@@ -115,7 +118,7 @@ def main():
     # ⛔⛔ 진화 보호(2026-09-21 신설, 사용자 지시 「진화 선수들은 싱크 시 덮이지 않도록」).
     #    fut.gg는 EA 싱크를 눌러야 갱신되므로 **우리 원장보다 낡을 수 있다**. 그 상태로 덮으면
     #    방금 기록한 진화가 통째로 되돌아간다(실증: 지모알로바 78 → 73).
-    #    ⇒ 진화 로그가 있는 선수는 **EA 값이 원장보다 낮을 때만** 스탯을 보호한다.
+    #    ⇒ 진화 로그가 있는 선수는 **EA가 원장보다 낡았을 때만**(진화 단계 부족 · OVR 낮음) 스탯을 보호한다.
     #       (EA가 더 높으면 fut.gg가 최신이라는 뜻이므로 그대로 받는다 — 진화 완주 반영 경로를 막지 않는다.)
     #    ⚠️ 보호는 `current_ovr`·`current_six`에만 건다. 케미 스타일·개인 케미는 진화와 무관하고
     #       EA가 정본이라 항상 갱신한다.
@@ -246,9 +249,19 @@ def main():
         if pend and (r["ovr"] > (cur["current_ovr"] or 0) or "-" in str(r.get("gg") or "").rsplit("-", 1)[-1][:1]
                      or str(r.get("gg") or "").count("-") > 1):
             done.append((cur["name"], pend["evo_name"], cur["current_ovr"], r["ovr"], pend["ovr_after"]))
-        # ⛔ 진화 보호 — 위 `evolved` 주석 참조. EA가 낮으면 스탯을 지키고 케미만 갱신한다.
+        # ⛔ 진화 보호 — 위 `evolved` 주석 참조. EA가 낡았으면 스탯을 지키고 케미만 갱신한다.
+        # ⭐ 판정은 **진화 단계**가 먼저다(2026-12-25 마조 — 1단계와 5단계 OVR이 86으로 같아 OVR 비교로는 못 막았다):
+        #    EA 데이터 날짜 이후 완료로 적힌 진화가 EA 이력에 그 단계까지 없으면 EA가 낡은 것이다.
+        #    ⛔ 날짜로 한정한다 — EA에 없는 옛 로그(코스메틱·미매핑)까지 보면 그 카드가 영영 갱신되지 않는다.
+        #    OVR 비교는 남긴다(이력이 없는 캡처·EA id를 모르는 진화용).
+        incoming = {"id": cur["id"], "synced_at": data_day, "ea_evo_history": json.dumps(r.get("evh") or [])}
+        behind = "evh" in r and cur["id"] in evolved and any(
+            not ea_covers(con, incoming, e, done_levels(con, incoming, e)) for (e,) in con.execute(
+                """SELECT DISTINCT evo_id FROM v_evo_log_active WHERE club_player_id=? AND completed_at>=?
+                     AND evo_id IN (SELECT evo_id FROM fc_evolutions WHERE ea_evo_id IS NOT NULL)""",
+                (cur["id"], data_day)).fetchall())
         protect = (not a.force_overwrite and cur["id"] in evolved
-                   and cur["current_ovr"] is not None and r["ovr"] < cur["current_ovr"])
+                   and (behind or (cur["current_ovr"] is not None and r["ovr"] < cur["current_ovr"])))
         if protect:
             protected.append((cur["name"], cur["current_ovr"], r["ovr"]))
             changed = (cur["chem_style_ea"] != r.get("cs") or cur["chem_points"] != r.get("cp"))
@@ -429,7 +442,7 @@ def main():
         for n_, evo, before, after, expect in done:
             print(f"   {n_:<16} {evo:<32} 원장 {before} → EA {after}" + (f" (기록상 완주 시 {expect})" if expect else ""))
     if protected:
-        print(f"\n🛡️ 진화 보호 {len(protected)}명 — EA가 원장보다 낮아 **스탯을 덮지 않았다**(케미만 갱신):")
+        print(f"\n🛡️ 진화 보호 {len(protected)}명 — EA가 원장보다 낡아(진화 단계·OVR) **스탯을 덮지 않았다**(케미만 갱신):")
         for n, mine, ea in protected:
             print(f"   {n:<16} 원장 {mine} ← 유지 · EA {ea} ← 무시")
         print("   ⇒ fut.gg가 아직 EA를 싱크하지 않은 상태다. 「Sync Club」 후 다시 돌리면 값이 맞춰진다.")
