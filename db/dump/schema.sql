@@ -852,7 +852,7 @@ CREATE TABLE fut_sbc_log(
   challenge_ea_id INTEGER NOT NULL,
   completed_at    TEXT,                 -- 사용자가 알려 준 완료일(모르면 보고받은 날)
   squad_note      TEXT,                 -- 어떤 카드로 냈는지(알면) — 카드 소모 추적의 단서
-  source TEXT, confidence TEXT, notes TEXT,
+  source TEXT, confidence TEXT, notes TEXT, logged_at TEXT,
   UNIQUE(account_id, game_version, challenge_ea_id)
 );
 CREATE TABLE fc_sbc_formations(

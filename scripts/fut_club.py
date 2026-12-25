@@ -672,15 +672,15 @@ def cmd_sbc_submit(con, a):
     #    소모된 카드는 다음 클럽 싱크가 「EA 목록에 없음」으로 잡아 준다.
     if not getattr(a, "cards", True):
         con.execute("""INSERT INTO fut_sbc_log(account_id, game_version, set_ea_id, challenge_ea_id,
-                         completed_at, squad_note, source, confidence, notes)
-                       VALUES((SELECT id FROM fut_accounts ORDER BY id LIMIT 1),?,?,?,?,NULL,?,?,?)
+                         completed_at, squad_note, source, confidence, notes, logged_at)
+                       VALUES((SELECT id FROM fut_accounts ORDER BY id LIMIT 1),?,?,?,?,NULL,?,?,?,?)
                        ON CONFLICT(account_id, game_version, challenge_ea_id) DO UPDATE SET
-                         completed_at=excluded.completed_at""",
+                         completed_at=excluded.completed_at, logged_at=excluded.logged_at""",
                     (a.game, row["set_ea_id"], ch, TODAY,
                      f"사용자가 화면에서 완료 처리({TODAY}) — 우리 제안과 **다른 조합**으로 제출",
                      "MEASURED(사용자 행위). ⚠️ 제출 카드는 **모른다** — 우리 해법과 다른 조합이라 "
                      "squad_note를 비운다. 소모된 카드는 다음 클럽 싱크가 잡는다.",
-                     row["name"]))
+                     row["name"], dt.datetime.now(dt.timezone.utc).isoformat()))
         con.commit()
         # ⭐ 재계산하지 않는다(2026-10-16) — 낸 카드를 모르니 다시 풀어도 같은 풀이라 같은 답이다(카드가 아직 「보유」다).
         print(f"🏁 {row['name']} 완료 처리(기록만) — 낸 카드는 모르므로 구단은 건드리지 않았다. "
@@ -738,10 +738,10 @@ def cmd_sbc_submit(con, a):
                          + "\n   먼저 다시 풀 것(화면의 「이 포메이션으로 풀기」).")
     note = " · ".join(f"{p['slot']} {'🛒' if p.get('buy') else ''}{p['name']}({p['ovr']})" for p in sq)
     con.execute("""INSERT INTO fut_sbc_log(account_id, game_version, set_ea_id, challenge_ea_id,
-                     completed_at, squad_note, source, confidence, notes)
-                   VALUES((SELECT id FROM fut_accounts ORDER BY id LIMIT 1),?,?,?,?,?,?,?,?)
+                     completed_at, squad_note, source, confidence, notes, logged_at)
+                   VALUES((SELECT id FROM fut_accounts ORDER BY id LIMIT 1),?,?,?,?,?,?,?,?,?)
                    ON CONFLICT(account_id, game_version, challenge_ea_id) DO UPDATE SET
-                     completed_at=excluded.completed_at, squad_note=excluded.squad_note""",
+                     completed_at=excluded.completed_at, squad_note=excluded.squad_note, logged_at=excluded.logged_at""",
                 (a.game, row["set_ea_id"], ch, TODAY, note,
                  f"사용자가 화면에서 완료 처리({TODAY}) — EA·fut.gg가 주지 않는 축이라 사람이 적는다",
                  ("MEASURED(사용자 행위). ⚠️ 제출 카드는 **우리가 처방한 구매 카드(🛒) + 남긴 내 카드**로 적었다 — "
@@ -749,7 +749,7 @@ def cmd_sbc_submit(con, a):
                   if bought else
                   "MEASURED(사용자 행위). ⚠️ 제출 카드는 **우리가 제안한 11장**으로 적었다 — "
                   "다른 조합으로 내셨다면 사실과 다르다(되돌리려면 완료 취소)."),
-                 row["name"]))
+                 row["name"], dt.datetime.now(dt.timezone.utc).isoformat()))
     n = con.execute("UPDATE fut_club_players SET status='sbc', sbc_challenge_ea_id=?, updated=? "
                     "WHERE id IN (%s)" % ",".join("?" * len(ids)), [ch, TODAY] + ids).rowcount if ids else 0
     if sids:
