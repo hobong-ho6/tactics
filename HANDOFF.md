@@ -58,13 +58,6 @@
 - 2026-12-14 · Souza ← Wingback Workshop 5단계 · OVR 72→82 · 완료 2026-12-14
 - 2026-12-14 · João Gomes ← Midfield Maestro 5단계 · OVR 81→87 · 완료 2026-12-14
 - 2026-12-12 · 바클리 ← CAM Roles++ 1단계 · OVR 85→85 · 완료 2026-12-12
-- 2026-12-11 · Jamaldeen Jimoh-Aloba ← The Little Prince 5단계 · OVR 83→86 · 완료 2026-12-11
-- 2026-12-11 · Jamaldeen Jimoh-Aloba ← RM Roles++ 1단계 · OVR 83→83 · 완료 2026-12-11
-- 2026-12-11 · Jamaldeen Jimoh-Aloba ← LM Roles++ 1단계 · OVR 83→83 · 완료 2026-12-11
-- 2026-12-11 · Jamaldeen Jimoh-Aloba ← CAM Roles++ 1단계 · OVR 83→83 · 완료 2026-12-11
-- 2026-12-11 · Hemmings ← CDM Roles++ 1단계 · OVR 86→86 · 제거 2026-12-18
-- 2026-12-11 · Hemmings ← The Little Prince 5단계 · OVR 82→86 · 제거 2026-12-18
-- 2026-12-11 · Ibrahim Sulemana ← Glow-Up General 5단계 · OVR 73→82 · 완료 2026-12-11
 <!-- evo-ledger:end -->
 
 **분량**: 이 문서 약 14.6KB(목표 10~15 · 상한 20) — 12-17 갱신(지모알로바 어린 왕자 완료 P1 제거 · 번개 체인 P1 추가).
