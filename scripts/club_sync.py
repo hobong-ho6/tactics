@@ -193,7 +193,7 @@ def fmt_sec(s):
 
 def run_lanes(lanes, dry):
     """② 가운데 구간 — 줄마다 스레드 하나, 줄 안은 순서대로. 출력은 줄별 로그 파일로 받아 **끝나고 줄 순서대로** 다시 찍는다
-       (섞여 찍히면 무엇이 무엇의 출력인지 못 읽는다). 반환: (실패한 줄 [(줄, 단계)], 잠금 때문에 다시 돌릴 단계)."""
+       (섞여 찍히면 무엇이 무엇의 출력인지 못 읽는다). 반환: (실패한 줄 [(줄, 단계)], 잠금 때문에 다시 돌릴 단계 + 그 줄의 남은 단계)."""
     if not lanes:
         return [], []
     print(f"\n■ 병렬 구간 — {len(lanes)}줄 동시 실행: " + " · ".join(f"{k}({len(v)})" for k, v in lanes.items()), flush=True)
@@ -230,7 +230,8 @@ def run_lanes(lanes, dry):
             if rc == 0:
                 continue
             if "database is locked" in text:
-                retry.append((b, label, cmd))
+                # ⛔ 넘어진 단계만 돌리면 같은 줄의 **뒷단계가 조용히 빠진다**(2026-12-26: 진화 줄의 과제·한국어·이력 대조 5단계) → 남은 줄을 통째로 넘긴다.
+                retry += lanes[name][next(i for i, x in enumerate(lanes[name]) if x[1] == label):]
             elif b not in OPTIONAL:
                 failed.append((name, label))
     return failed, retry
@@ -365,8 +366,8 @@ def main():
 
     seq(pre)
     failed, retry = run_lanes(lanes, a.dry_run)
-    for b, label, cmd in retry:                  # 잠금으로 넘어진 단계 — 혼자 한 번 더
-        print(f"\n🔁 「database is locked」로 실패 — 혼자 다시 돈다: [{b}] {label}")
+    for b, label, cmd in retry:                  # 잠금으로 넘어진 단계와 그 줄의 남은 단계 — 혼자 순서대로
+        print(f"\n🔁 「database is locked」로 끊긴 줄 — 혼자 이어 돈다: [{b}] {label}")
         if not run(f"[{b}] {label} (재시도)", cmd, a.dry_run, optional=b in OPTIONAL) and b not in OPTIONAL:
             failed.append((b, label))
     if failed:
