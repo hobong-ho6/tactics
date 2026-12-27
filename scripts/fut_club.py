@@ -874,7 +874,7 @@ def _ensure_card(con, ea, game):
     if not d.get("overall"):
         raise SystemExit(f"⛔ fut.gg에 카드 {ea} 정의가 없다 — 지어내지 않는다")
     x = ((get(f"{API}/players/v2/27/?ea_ids={ea}") or {}).get("data") or [{}])[0]
-    cl, lg, na = x.get("club") or d.get("club") or {}, x.get("league") or d.get("league") or {}, x.get("nation") or d.get("nation") or {}
+    cl, lg, na = x.get("club") or d.get("club") or ({"name": "HERO"} if d.get("isHero") else {}), x.get("league") or d.get("league") or {}, x.get("nation") or d.get("nation") or {}
     name = d.get("commonName") or f"{d.get('firstName','')} {d.get('lastName','')}".strip()
     pos = POS.get(d.get("position"))
     alts = [POS.get(p) for p in (d.get("alternativePositionIds") or []) if POS.get(p)]
