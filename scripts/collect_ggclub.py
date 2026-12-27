@@ -400,16 +400,30 @@ def main():
     headers.setdefault("User-Agent", "Mozilla/5.0")
     headers.setdefault("Origin", "https://www.fut.gg")
 
-    players, page = [], 1
-    while page <= 100:                                    # 폭주 방지
-        d = get(base + PLAYERS_URL.format(game=a.game, page=page), headers, end_on_404=page > 1)
-        if d is None:                                     # ⭐ 마지막 페이지 다음의 404 = 정상 종료
-            page -= 1
+    # ⛔⛔ 정렬이 동점 카드의 순서를 고정하지 않아 페이지 사이에서 카드가 밀린다 — 한 번 훑으면 20여 장이 두 번 오고
+    #    그만큼 빠진다(2026-12-27 실측: 응답 1073행 · 고유 1052). 빠진 카드를 fut_club_sync가 「EA에 없다」로 읽어 처분했다.
+    #    ⇒ 보유 id로 모으며 API가 준 total을 채울 때까지 **정렬을 바꿔** 다시 훑고, 못 채우면 쓰지 않고 멈춘다.
+    #    ⚠️ 같은 URL은 캐시된 같은 응답이 온다(12회 반복해도 1043장 그대로) — 정렬이 달라야 결과가 달라진다.
+    by_id, total, page = {}, None, 1
+    for sort in ("name", "-overall", "overall", "-created_at", "created_at"):
+        page = 1
+        while page <= 100:                                # 폭주 방지
+            url = PLAYERS_URL.format(game=a.game, page=page).replace("sorts=-overall", f"sorts={sort}")
+            d = get(base + url, headers, end_on_404=page > 1)
+            if d is None:                                 # ⭐ 마지막 페이지 다음의 404 = 정상 종료
+                page -= 1
+                break
+            total = d["total"]
+            by_id.update((p["id"], p) for p in d.get("data") or [])
+            if not d.get("next"):
+                break
+            page = d["next"]
+        print(f"  정렬 {sort}: 고유 {len(by_id)}/{total}장")
+        if len(by_id) >= total:
             break
-        players += d.get("data") or []
-        if not d.get("next"):
-            break
-        page = d["next"]
+    else:
+        sys.exit(f"⛔ 보유 {total}장 중 {len(by_id)}장만 받았다 — 빠진 카드가 처분으로 읽히므로 쓰지 않는다")
+    players = list(by_id.values())
 
     squad = []
     try:
