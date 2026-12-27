@@ -1,0 +1,484 @@
+{
+ "_how": "빠른판(수집 회차 · 경기 D+1) — 8장 이하 · python3 scripts/social_cards.py --report 79 --quick",
+ "brand": "@astonvillainfc27",
+ "ws_json": "reports/match-watch/data/2026-12-26-avl-ws-1983722.json",
+ "source": "Data: WhoScored (Opta) · FotMob · SofaScore",
+ "chart_events": {
+  "against": [],
+  "for": [
+   16,
+   28
+  ]
+ },
+ "chart_title": "Villa pushed <span class=\"y\">up</span> after the opener",
+ "shapes": {
+  "villa": [
+   [
+    "Suzuki",
+    53,
+    11,
+    50,
+    5,
+    null,
+    "right"
+   ],
+   [
+    "Cash",
+    83,
+    52,
+    82,
+    24
+   ],
+   [
+    "Harwood-Bellis",
+    64,
+    32,
+    62,
+    19
+   ],
+   [
+    "Mings",
+    28,
+    33,
+    38,
+    18
+   ],
+   [
+    "Maatsen",
+    14,
+    53,
+    18,
+    24
+   ],
+   [
+    "Kamara",
+    64,
+    50,
+    60,
+    38
+   ],
+   [
+    "Barkley",
+    37,
+    50,
+    40,
+    37
+   ],
+   [
+    "McGinn",
+    76,
+    64,
+    80,
+    44
+   ],
+   [
+    "Buendía",
+    50,
+    63,
+    60,
+    58
+   ],
+   [
+    "Manzambi",
+    27,
+    61,
+    20,
+    43
+   ],
+   [
+    "Jackson",
+    50,
+    74,
+    42,
+    60
+   ]
+  ],
+  "opp": [
+   [
+    "",
+    50,
+    98,
+    52,
+    88
+   ],
+   [
+    "Bogle",
+    16,
+    64,
+    14,
+    42
+   ],
+   [
+    "Justin",
+    30,
+    80,
+    26,
+    62
+   ],
+   [
+    "Elvedi",
+    50,
+    82,
+    48,
+    66
+   ],
+   [
+    "Muharemović",
+    70,
+    80,
+    70,
+    62
+   ],
+   [
+    "Bard",
+    86,
+    64,
+    86,
+    42
+   ],
+   [
+    "",
+    38,
+    69,
+    42,
+    50
+   ],
+   [
+    "",
+    62,
+    69,
+    58,
+    48
+   ],
+   [
+    "",
+    38,
+    57,
+    36,
+    34
+   ],
+   [
+    "",
+    64,
+    57,
+    66,
+    34
+   ],
+   [
+    "",
+    50,
+    44,
+    50,
+    28
+   ]
+  ],
+  "villa_hl": [
+   "Barkley",
+   "Manzambi"
+  ],
+  "opp_hl": [],
+  "opp_back": []
+ },
+ "morph": {
+  "kicker": "Two shapes, one plan",
+  "a": "Villa on the ball <span class=\"v\">4-2-3-1</span> vs <span class=\"p\">Leeds block</span>",
+  "b": "Leeds on the ball <span class=\"p\">3-4-2-1</span> vs <span class=\"v\">Villa 4-4-2</span>",
+  "note": "Shape diagram · highlight = Barkley (88/91 passes) and Manzambi (assist)"
+ },
+ "reels": {
+  "a": [
+   1,
+   "anim-shape",
+   "anim-flow"
+  ]
+ },
+ "caption": "Aston Villa vs Leeds tactics: win the ball, 15 seconds later it's 1-0. ⚡\n\nBarkley won it on the edge of his own box, Kamara hit one long diagonal, Manzambi played it first time and Jackson finished. Leeds had pushed their line highest of the whole game right then.\nAn own goal made it 2-0, Leeds had one shot before half-time, then Villa had to ride out a rough spell after the hour.\n\nHow to set it up in EA FC27 👉 last cards: team setup and player roles.\nFull breakdown later this week.\n\nData: WhoScored (Opta) · FotMob · SofaScore\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #FC27Tactics #LUFC",
+ "alt": "Aston Villa vs Leeds tactics: Villa's 15-second counter-attack goal, the Leeds own goal, and the EA FC27 setup",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "Match analysis · Premier League",
+   "title": "<span class=\"y\">15 seconds.</span><br>One long pass. 1-0.",
+   "sub": "Villa opened Leeds up <span class=\"v\">the moment they pushed high</span>.",
+   "tiles": [
+    {
+     "l": "Final",
+     "n": "<span class=\"v\">2</span> – <span class=\"p\">0</span>",
+     "d": "Jackson 16′ · own goal 28′"
+    },
+    {
+     "l": "xG, first half",
+     "n": "<span class=\"v\">1.03</span> : <span class=\"p\">0.04</span>",
+     "d": "Leeds had one shot"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">the goal · the own goal · the wobble · how to build it in FC27</span>"
+  },
+  {
+   "type": "facts",
+   "kicker": "At a glance",
+   "title": "Won in the first half,<br>tested in the second",
+   "tiles": [
+    {
+     "l": "Possession",
+     "n": "<span class=\"v\">58</span> : <span class=\"p\">42</span>"
+    },
+    {
+     "l": "xG",
+     "n": "<span class=\"v\">1.66</span> : <span class=\"p\">0.76</span>",
+     "d": "Leeds 60–76′ <b class=\"r\">0.59</b>"
+    }
+   ],
+   "items": [
+    {
+     "min": "16′",
+     "cls": "g",
+     "t": "Jackson, first touch",
+     "s": "Barkley wins it → Kamara diagonal → Manzambi assist"
+    },
+    {
+     "min": "28′",
+     "cls": "g",
+     "t": "Gruev own goal",
+     "s": "A back-pass from about 31 metres, keeper out of position"
+    },
+    {
+     "min": "72′ · 76′",
+     "cls": "r",
+     "t": "Leeds miss two big chances",
+     "s": "Okafor and Nmecha, both off the bench"
+    }
+   ]
+  },
+  {
+   "type": "events",
+   "kicker": "Goal scored · 16′",
+   "title": "Box to box in<br><span class=\"y\">15 seconds</span>",
+   "arrows": [
+    {
+     "pts": [
+      [
+       59.2,
+       10.4
+      ],
+      [
+       76,
+       11.3
+      ],
+      [
+       73.3,
+       11.7
+      ]
+     ],
+     "color": "#95bfe5",
+     "dash": true,
+     "tag": "14:57",
+     "tagAt": [
+      60,
+      20
+     ]
+    },
+    {
+     "pts": [
+      [
+       73.3,
+       11.7
+      ],
+      [
+       5.2,
+       66.4
+      ],
+      [
+       12.6,
+       80.1
+      ],
+      [
+       46.2,
+       92.3
+      ],
+      [
+       50,
+       99
+      ]
+     ],
+     "color": "#5fd38a",
+     "tag": "15:12",
+     "tagAt": [
+      30,
+      78
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "pill": "14:57",
+     "color": "#95bfe5",
+     "head": "Barkley wins it back",
+     "body": "Leeds had just crossed from the byline — bodies forward"
+    },
+    {
+     "pill": "15:03",
+     "color": "#ffd166",
+     "head": "Kamara goes long, corner to corner",
+     "body": "One diagonal from his own box to Manzambi on the left"
+    },
+    {
+     "pill": "15:12",
+     "color": "#5fd38a",
+     "head": "Manzambi inside, Jackson finishes",
+     "body": "First touch, left foot · xG 0.63"
+    }
+   ],
+   "note": "Scene diagram · Leeds' goal at the top",
+   "src": "Data: WhoScored (Opta) events · SofaScore xG"
+  },
+  {
+   "type": "events",
+   "kicker": "Goal scored · 28′",
+   "title": "Leeds do it<br><span class=\"y\">to themselves</span>",
+   "arrows": [
+    {
+     "pts": [
+      [
+       10.5,
+       34
+      ],
+      [
+       55.9,
+       74.5
+      ]
+     ],
+     "color": "#95bfe5",
+     "dash": true,
+     "tag": "26:52",
+     "tagAt": [
+      24,
+      58
+     ]
+    },
+    {
+     "pts": [
+      [
+       55.2,
+       88.1
+      ],
+      [
+       78.5,
+       74.4
+      ],
+      [
+       70.3,
+       75.7
+      ],
+      [
+       51.6,
+       66.8
+      ],
+      [
+       57.3,
+       72.8
+      ],
+      [
+       50,
+       99
+      ]
+     ],
+     "color": "#f0a35e",
+     "tag": "27:06",
+     "tagAt": [
+      70,
+      66
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "pill": "26:52",
+     "color": "#95bfe5",
+     "head": "Mings' long ball misses",
+     "body": "Leeds head it back to their keeper"
+    },
+    {
+     "pill": "26:59",
+     "color": "#ffd166",
+     "head": "Trafford restarts short",
+     "body": "Rolls it out to Muharemović, who feeds Gruev"
+    },
+    {
+     "pill": "27:06",
+     "color": "#f0a35e",
+     "head": "Gruev plays it back — into the net",
+     "body": "About 31 metres out, keeper off to the side"
+    }
+   ],
+   "note": "Scene diagram · Leeds' goal at the top",
+   "src": "Data: WhoScored (Opta) events"
+  },
+  {
+   "type": "momentum_auto",
+   "kicker": "The flow",
+   "title": "One wobble,<br>around the <span class=\"y\">75th</span> minute"
+  },
+  {
+   "type": "shape",
+   "kicker": "The plan on the ball",
+   "title": "Wide players <span class=\"v\">inside</span>,<br>full-backs wide",
+   "t": 0,
+   "cards": [
+    {
+     "who": "Barkley",
+     "cls": "v",
+     "head": "88 of 91 passes",
+     "body": "In for the suspended João Gomes · 24 line-breaking passes, team high"
+    },
+    {
+     "who": "Buendía",
+     "cls": "v",
+     "head": "5 key passes",
+     "body": "Central, with McGinn and Manzambi tucked in beside him"
+    },
+    {
+     "who": "Leeds",
+     "cls": "p",
+     "head": "0 touches in Villa's box before half-time",
+     "body": "3-4-2-1, then 4-4-2 after 75′"
+    }
+   ],
+   "note": "Shape diagram (phase shape, not tracked positions)"
+  },
+  {
+   "type": "rows",
+   "kicker": "FC27 team setup — what and why",
+   "title": "Balanced, balanced,<br><span class=\"y\">line 55</span>",
+   "rows": [
+    {
+     "k": "Formation",
+     "v": "4-2-3-1 Wide",
+     "why": "4-2-3-1 on the ball, 4-4-2 without it — Buendía next to Jackson."
+    },
+    {
+     "k": "Build-up",
+     "v": "Balanced",
+     "why": "58% possession, only 10% long passes — short until the one long ball is on."
+    },
+    {
+     "k": "Defensive approach",
+     "v": "Balanced",
+     "why": "Waited in the first half, pressed harder in the second."
+    },
+    {
+     "k": "Line height",
+     "v": "55",
+     "why": "Average defending height 42 — ten higher than at Chelsea. How the slider moves the block in FC27 is not EA-confirmed (grade D)."
+    }
+   ],
+   "src": "Grade D = community wisdom / our own mapping · not EA official"
+  },
+  {
+   "type": "roles_auto",
+   "pitch_only": true,
+   "kicker": "FC27 player roles",
+   "title": "How to set up<br>each player"
+  }
+ ]
+}
