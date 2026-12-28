@@ -1090,8 +1090,11 @@ def export_all(db_path=None, window="2026-summer"):
             # 경기 해설 캐러셀(2026-12-08 · scripts/social_cards.py) — 파일은 미러의 site/social/<리포트 파일명>/에 복사된다(scripts/export.py · serve.py)
             sd = ROOT / "reports/match-watch/social" / Path(report["report_path"] or "").stem
             n_slides = len(list(sd.glob("slide-*.png"))) if sd.is_dir() else 0
-            report["social"] = ({"dir": f"social/{sd.name}/", "n": n_slides, "reel": (sd / "reel-4x5.mp4").is_file(),
-                                 "anims": [(p.with_suffix(".mp4") if p.with_suffix(".mp4").exists() else p).name for p in sorted(sd.glob("anim-*.gif"))],   # MP4 우선(크게 보기 자동 재생)
+            # ⭐ 영상 유무는 mp4 파일이 아니라 **gallery.html**(렌더 때 mp4 이름이 적힌다 · git에 실린다)로 판정한다 —
+            #    mp4는 .gitignore라 워크트리·새 클론엔 없어 export가 「릴스 없음」으로 되돌려 썼다(2026-12-28).
+            gal = (sd / "gallery.html").read_text(encoding="utf-8") if (sd / "gallery.html").is_file() else ""
+            report["social"] = ({"dir": f"social/{sd.name}/", "n": n_slides, "reel": '"reel-4x5.mp4"' in gal,
+                                 "anims": [f"{p.stem}.mp4" if f'"{p.stem}.mp4"' in gal else p.name for p in sorted(sd.glob("anim-*.gif"))],   # MP4 우선(크게 보기 자동 재생)
                                  "caption": (json.loads((sd / "content.json").read_text()).get("caption")
                                              if (sd / "content.json").is_file() else None)} if n_slides else None)
             report["report_markdown"] = (
