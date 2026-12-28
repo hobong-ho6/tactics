@@ -32,6 +32,8 @@
 <!-- evo-ledger:start -->
 **진화 원장 (자동 · 최근 14일 + 진행 중 · 정본 DB `fut_evolution_log` · `ship.py`가 갱신)**
 
+- 2026-12-28 · Leon Goretzka ← Intercept+ 1단계 · OVR 86→86 · 완료 2026-12-28
+- 2026-12-27 · Nicolas Jackson ← Sub-Zero Strike 1단계 · OVR 85→85 · 완료 2026-12-27
 - 2026-12-27 · 알리송 ← Winter Wind 4단계 · OVR 82→87 · 완료 2026-12-27
 - 2026-12-27 · 완비사카 ← RB Roles++ 1단계 · OVR 87→87 · 완료 2026-12-27
 - 2026-12-27 · 밍스 ← Frozen Backline III 3단계 · OVR 86→88 · 완료 2026-12-27
