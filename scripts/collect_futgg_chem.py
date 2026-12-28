@@ -87,13 +87,24 @@ JS = """() => {
 }"""
 
 
+class Blocked(Exception):
+    """fut.gg가 Cloudflare 차단 페이지를 냈다 — 카드 탓이 아니므로 회차를 멈춘다(우회하지 않는다)."""
+
+
+MAX_FAILS = 3   # 연속 실패 상한 — 차단이 아니어도(경로·구조 변경) 30장 × 대기 시간을 다 쓰지 않는다
+
+
 def load(pg, url):
     """페이지를 열고 격자·투표가 **다 그려진 뒤** JS 결과를 돌려준다.
     ⭐ 종전엔 고정 2.2초를 기다렸다(카드당 3.4초의 대부분). 격자는 즉시 그려지지만 투표는 별도 응답
        `/api/fut/players/27/<id>/chemistry-style/`(top3ChemistryStyles)을 받은 뒤 그려진다(2026-10-20 실측) —
-       그 응답이 말하는 투표 수만큼 화면에 뜰 때까지만 기다린다. 투표 0건 카드는 응답만 받으면 끝이다."""
-    with pg.expect_response(lambda r: "/chemistry-style/" in r.url, timeout=30_000) as ri:
-        pg.goto(url, wait_until="domcontentloaded", timeout=60_000)
+       그 응답이 말하는 투표 수만큼 화면에 뜰 때까지만 기다린다. 투표 0건 카드는 응답만 받으면 끝이다.
+    ⛔ 페이지 자체가 차단(403)이면 그 응답은 영영 오지 않는다 — 기다리기 전에 문서 상태부터 본다(2026-12-28 실측:
+       12-24부터 회차마다 30장 × 30초 = 15분을 기다리고 0행)."""
+    with pg.expect_response(lambda r: "/chemistry-style/" in r.url, timeout=15_000) as ri:
+        doc = pg.goto(url, wait_until="domcontentloaded", timeout=60_000)
+        if doc and doc.status in (403, 429, 503) and "cloudflare" in pg.content().lower():
+            raise Blocked(f"HTTP {doc.status} 「{pg.title()}」")
     want = len((ri.value.json().get("data") or {}).get("top3ChemistryStyles") or [])
     t0 = time.time()
     while True:
@@ -147,6 +158,7 @@ def main():
             "⚠️ vote_pct는 **커뮤니티 투표 비율**이고 fut.gg 편집부 추천이 아니다 — 인기이지 정답이 아니다.")
 
     stat = {"extend": 0, "insert": 0, "same-day": 0}
+    fails, stop = 0, None       # 연속 실패 수 · 중단 사유
     with sync_playwright() as p:
         br = p.chromium.launch()
         pg = br.new_page()
@@ -155,8 +167,16 @@ def main():
             url = urljoin("https://www.fut.gg/", r["futgg_url"])
             try:
                 data = load(pg, url)
+                fails = 0
+            except Blocked as e:
+                stop = f"fut.gg가 봇 차단(Cloudflare)을 걸었다 — {e}. 우회하지 않는다 · 다음 회차에 다시 본다"
+                break
             except Exception as e:  # 한 장이 실패해도 나머지를 계속 받는다
                 skipped.append((r["name"], str(e).splitlines()[0][:160]))
+                fails += 1
+                if fails >= MAX_FAILS:
+                    stop = f"{fails}장 연속 실패 — 차단 페이지는 아니다. API 경로·페이지 구조가 바뀌었는지 볼 것"
+                    break
                 # ⚠️ 실패한 탭은 chrome-error로 넘어가는 중이라 다음 goto가 「interrupted by another navigation」으로
                 #    줄줄이 죽는다(2026-10-20 페리시치·헤이닐두·호프만) — 탭을 새로 연다.
                 pg.close()
@@ -183,6 +203,8 @@ def main():
         br.close()
     print(f"\n관측 {ins}행(새 행 {stat['insert']} · 변화 없음 연장 {stat['extend']} · 같은 날 재관측 {stat['same-day']}) "
           f"· 투표 0건 카드 {novote}장 · 실패 {len(skipped)}장")
+    if stop:
+        print(f"  ⛔ {n}/{len(todo)}장째({r['name']})에서 멈췄다: {stop}. 화면은 카드별 마지막 관측을 그대로 쓴다.")
     for nm, why in skipped:
         print(f"  ⚠️ {nm}: {why}")
     if unknown:
