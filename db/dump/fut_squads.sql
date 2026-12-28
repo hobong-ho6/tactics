@@ -1,1 +1,1 @@
-INSERT INTO fut_squads VALUES(1,'SERIE A','4',27,350,5,7,65,'2026-12-28','fut.gg GG Club /api/gg-club/ho6/active-squad/ (2026-12-28 club-sync 예약 실행 오전 회차 §3-3) · 활성 스쿼드 AVL→SERIE A(2568732-5) · formationId 4 유지 · 감독 국적 45→27 · 리그 13→350 · 빌드업 5 · 수비접근 6→7 · 라인 53→65');
+INSERT INTO fut_squads VALUES(1,'AVL','4',45,13,5,6,53,'2026-12-28','fut.gg GG Club /api/gg-club/ho6/active-squad/ (2026-12-28 club-sync 예약 실행 저녁 회차 §3-3) · 활성 스쿼드 SERIE A→AVL(2568732-0) · formationId 4 유지 · 감독 국적 27→45 · 리그 350→13 · 빌드업 5 · 수비접근 7→6 · 라인 65→53');
