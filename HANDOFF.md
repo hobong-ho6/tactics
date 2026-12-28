@@ -25,7 +25,7 @@
 | FUT 구단 | 12-16 저녁 싱크 [전체](`03c891a` · 보유 552장) · 활성 스쿼드 **포르투 「FORTO」 4-2-3-1(2)**(감독 포르투갈 · 사용자가 팔리냐·이나시우 구매 — 다음 싱크 반영) · **감독 케미 +1 없음**(#136 등급 C · `986b0cf`) · 진화 내역은 아래 원장 블록 | `fut_*` · [club-sync](.claude/skills/club-sync/SKILL.md) |
 | 소셜(인스타) | 게시는 **사용자가 직접**(자동 게시 직후 정지) · 일정·예비 릴스는 `social/README` · 성장 스냅샷 하루 2~3회 | 메모리 `instagram-user-posts-directly` |
 | 게임 시스템 | TU v1.3.1(12-10 · 게임플레이 변경 없음 #135) · `fc27-patch-watch` 매일(iMac) · EA 풀백 위치 「몇 주 안」 수정 예고(#133) | `game.html` 시스템 분석 |
-| 선수 평가 | **12-28 증분 갱신** — AVL 21명(만잠비 A · 밍스 B+ 상향) · CHE 15명(등급 변경 0 · 11~12월 중순 경기 미수집) · LIV·ATM 보류 · 상향 1순위 후보 알리송 · 하향 후보 헤밍스 · 고메스 규율 경고 | `player_evaluations` · `gaps.py eval` |
+| 선수 평가 | **12-28 증분 갱신** — AVL 21명(만잠비 A · 밍스 B+ · 알리송 B+(사용자 결정) 상향) · CHE 15명(등급 변경 0 · 11~12월 중순 경기 미수집) · LIV·ATM 보류 · 하향 후보 헤밍스 · 고메스 규율 경고 | `player_evaluations` · `gaps.py eval` |
 | 이적 감시 | 11-26 AVL만 · 가르나초 1월 이탈 MEDIUM-HIGH(#81 · `2027-winter` 행 화면 미노출) | `reports/transfer-watch/2026-11-26.md` |
 | 열린 결손 | 시세 fut.gg Cloudflare 차단(FUTWIZ 대체) · `sbc_solve.py --buy`도 fut.gg Challenge에 막혀 엉뚱한 47 카드 제안 · 6대 스탯 구성식 29일 낡음 · 모레이라 옛 듀티 「inside forward」(UNIQUE 제약으로 미정정) | `gaps.py links` |
 
