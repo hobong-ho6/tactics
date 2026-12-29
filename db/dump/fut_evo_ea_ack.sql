@@ -11,3 +11,5 @@ INSERT INTO fut_evo_ea_ack VALUES(10,683,NULL,2843,'코스메틱 EA id — fc_ev
 INSERT INTO fut_evo_ea_ack VALUES(11,14,NULL,2818,'코스메틱 EA id(Ultimate Scream Retro 20 [SP 27]) — fc_evolutions 매핑 없음(코스메틱 전용이라 카탈로그 적재 제외)','2026-11-20','사용자 확인 2026-11-20 「맞아 확인 처리해줘」');
 INSERT INTO fut_evo_ea_ack VALUES(12,25,NULL,2821,'코스메틱 EA id(Season Ladder Excellence [SP 27]) — fc_evolutions 매핑 없음(코스메틱 전용이라 카탈로그 적재 제외)','2026-11-20','사용자 확인 2026-11-20 「맞아 확인 처리해줘」');
 INSERT INTO fut_evo_ea_ack VALUES(13,1046,NULL,2816,'코스메틱 EA id(Season 2 Badge [SP 27]) — fc_evolutions 매핑 없음(코스메틱 전용이라 카탈로그 적재 제외)','2026-11-20','사용자 확인 2026-11-20 「맞아 확인 처리해줘」');
+INSERT INTO fut_evo_ea_ack VALUES(14,4,2515,NULL,'CDM Roles++ 1단계 — EA 이력에 없지만 실제로 적용한 진화다(원장이 맞다)','2026-12-29','사용자 확인 2026-12-29 「둘 다 적용했어요」');
+INSERT INTO fut_evo_ea_ack VALUES(15,48,2490,NULL,'Intro to Training Camp EVOs 1단계 — EA 이력에 없지만 실제로 적용한 진화다(원장이 맞다)','2026-12-29','사용자 확인 2026-12-29 「둘 다 적용했어요」');
