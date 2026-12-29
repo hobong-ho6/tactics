@@ -1,0 +1,160 @@
+{
+ "brand": "@astonvillainfc27",
+ "ws_json": "reports/match-watch/data/2026-12-26-avl-ws-1983722.json",
+ "source": "Data: WhoScored (Opta) · FotMob · SofaScore",
+ "_how": "FC27 세팅 캐러셀 — python3 scripts/social_cards.py --report 79 --part setup · 코드 = 사용자 인게임 기본 전술(fut_tactics 2026-12-28 저녁 · AVL · 4-2-3-1 (2) · Balanced/Balanced/53) · 리즈전 전용 코드는 없다(사용자 저장 대기) → 기본 코드 + 변경 카드 · 비보유 형태는 D+2 정정(4-4-1-1)을 따른다",
+ "tactic_code": "iX6kp&NaeCXi",
+ "cards": [
+  {
+   "type": "cover",
+   "kicker": "EA FC27 · Aston Villa vs Leeds (2-0)",
+   "title": "How to beat a<br><span class=\"y\">man-to-man</span> press<br>in FC27",
+   "sub": "Leeds marked every outfield player. So Villa played through the keeper.",
+   "tiles": [
+    {
+     "l": "Suzuki's touches",
+     "n": "<span class=\"y\">70</span>",
+     "d": "33 passes to him from his two centre-backs"
+    },
+    {
+     "l": "Line height",
+     "n": "<span class=\"y\">55</span>",
+     "d": "our base code: 53"
+    }
+   ],
+   "next": "Swipe → <span class=\"y\">team settings · every role · how to bait the press</span>"
+  },
+  {
+   "type": "rows",
+   "kicker": "Team settings · vs Leeds",
+   "title": "Balanced, balanced,<br><span class=\"y\">line 55</span>",
+   "rows": [
+    {
+     "k": "Formation",
+     "v": "4-2-3-1 Wide",
+     "why": "4-2-3-1 on the ball. When Villa pressed it looked like 4-4-1-1, Buendía behind Jackson."
+    },
+    {
+     "k": "Build-up",
+     "v": "Balanced",
+     "why": "58% possession and only 10% long passes — short until the long one is on."
+    },
+    {
+     "k": "Defence",
+     "v": "Balanced · line 55",
+     "why": "Waited before the break, pressed harder after it. Leeds had one shot in the first half."
+    }
+   ],
+   "src": "WhoScored · SofaScore · slider values = our reading of the real data (grade D)"
+  },
+  {
+   "type": "roles_auto",
+   "pitch_only": true,
+   "kicker": "vs Leeds · every role",
+   "title": "Emery's XI vs Leeds<br>in FC27 roles",
+   "roles": "match"
+  },
+  {
+   "type": "rows",
+   "kicker": "The roles that made it work",
+   "title": "Four players who<br>broke the <span class=\"y\">press</span>",
+   "rows": [
+    {
+     "k": "Barkley · LDM",
+     "v": "Deep-Lying Playmaker (Roaming)",
+     "why": "88 of 91 passes, 24 of them line-breaking — in for the suspended João Gomes."
+    },
+    {
+     "k": "Mings · LCB",
+     "v": "Ball-Playing Defender (Build-Up)",
+     "why": "21 line-breaking passes and Villa's top rating, 7.7."
+    },
+    {
+     "k": "Manzambi · LM",
+     "v": "Inside Forward (Balanced)",
+     "why": "Comes inside and drags his marker with him. Set up the opener."
+    },
+    {
+     "k": "Jackson · ST",
+     "v": "Advanced Forward (Support)",
+     "why": "Runs into the space the others leave. One shot, one goal."
+    }
+   ],
+   "src": "Roles = our match analysis (real heatmaps + stats → FC27 roles · grade D)"
+  },
+  {
+   "type": "rows",
+   "kicker": "How to play it",
+   "title": "Bait the press,<br>then go <span class=\"y\">past it</span>",
+   "rows": [
+    {
+     "k": "1 · Back to the keeper",
+     "v": "Wait on the ball",
+     "why": "If everyone is marked, the keeper is your spare man. Make someone leave their player."
+    },
+    {
+     "k": "2 · Someone jumps",
+     "v": "Pass into the gap",
+     "why": "After the break Tanaka went to press Suzuki, and Barkley was free behind him."
+    },
+    {
+     "k": "3 · They're all high",
+     "v": "One long diagonal",
+     "why": "Kamara to Manzambi to Jackson: 15 seconds from winning the ball to 1-0."
+    },
+    {
+     "k": "Careful",
+     "v": "Don't force it long",
+     "why": "Only 7 of Suzuki's 21 long passes found a teammate."
+    }
+   ],
+   "src": "WhoScored · Tanaka scene: Football Channel · tips = grade D"
+  },
+  {
+   "type": "rows",
+   "kicker": "Start from our code",
+   "title": "Load <span class=\"y\">iX6kp&NaeCXi</span>,<br>change these",
+   "rows": [
+    {
+     "k": "Line height",
+     "v": "53 → 55",
+     "tag": "D",
+     "why": "A small step up. Villa defended ten points higher than at Chelsea."
+    },
+    {
+     "k": "Right side",
+     "v": "RM → Wide Midfielder (Build-Up)",
+     "tag": "D",
+     "why": "McGinn tucks in and links. Let the right-back give you the width."
+    },
+    {
+     "k": "Right-back",
+     "v": "RB → Attacking Wingback (Support)",
+     "tag": "D",
+     "why": "Cash had the right touchline to himself."
+    },
+    {
+     "k": "Keeper",
+     "v": "Keep Sweeper Keeper (Build-Up)",
+     "tag": "D",
+     "why": "The data couldn't split the two keeper roles, so stay with the one that builds up."
+    },
+    {
+     "k": "2-0 up? Stay awake",
+     "v": "60–76′ was the danger",
+     "why": "0.59 of Leeds' 0.76 xG came then, two chances from passes lost in midfield."
+    }
+   ],
+   "src": "D = our match analysis · one match, so our season plan stays the same"
+  }
+ ],
+ "reels": {
+  "a": [
+   1,
+   5,
+   2
+  ]
+ },
+ "alt": "Aston Villa 2-0 Leeds tactics: EA FC27 setup to beat a man-to-man press, 4-2-3-1, Balanced build-up, line 55 and every player's role, starting from tactic code iX6kp&NaeCXi",
+ "caption": "Aston Villa beat Leeds' man-to-man press 2-0. Here's the EA FC27 setup, and the code to start from: iX6kp&NaeCXi 📋\n\nLeeds marked every outfield player, so Villa used the one man who was free: the keeper. Suzuki had 70 touches, and his two centre-backs passed to him 33 times.\nLoad our base code, push the line to 55, set your right midfielder to build up and let the right-back go wide.\n\nTactic code: iX6kp&NaeCXi\nData: WhoScored (Opta) · SofaScore · roles = our match analysis\nUnofficial fan account — not affiliated with Aston Villa FC or EA SPORTS.\n\n#AstonVilla #AVFC #EAFC27 #FC27Tactics #LUFC"
+}
