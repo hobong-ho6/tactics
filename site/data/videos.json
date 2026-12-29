@@ -1,8 +1,140 @@
 {
  "all": [
   {
+   "channel": "1874 : The Aston Villa Channel",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
+   "id": 697,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "pivot_spacing",
+     "field_kr": "중원 간격",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 50,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "대체 피벗 짝: 바클리·보가르드",
+      "trigger": "2026-10-21 이후 바클리 LDM,RDM,CDM 선발 2경기 (1/2)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "「Barkley was really good at sticking close to Kamar」(바클리는 카마라 가까이에 머무는 것을 정말 잘했다 · 13:02)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "Barkley sticks close to Kamara",
+     "value_kr": "바클리가 카마라 가까이에 머문다",
+     "verdict": "HELD",
+     "verdict_note": "The Villans와 같은 관찰이다. 카마라의 PSG·리즈전이 시즌 최고라는 주장은 평점(6.8·6.7)과 맞지 않는다. 바클리 피벗 선발 2경기에서 재판정."
+    },
+    {
+     "axis": "instruction",
+     "field": "rb_choice",
+     "field_kr": "오른쪽 풀백",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 57,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "우측 풀백 로테이션: 완비사카 기준",
+      "trigger": "2026-10-21 이후 완비사카 RB 선발 3경기 (1/3)"
+     },
+     "player": "완비사카",
+     "player_id": 90,
+     "points_kr": null,
+     "quote": "「I think he's played himself out of contention」(스스로 경쟁에서 밀려났다고 본다 · 08:56)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "Cash over Wan-Bissaka",
+     "value_kr": "완비사카보다 캐시",
+     "verdict": "HELD",
+     "verdict_note": "24분 표본에서 경합 0승 2패, 71:43 큰 기회가 그쪽에서 나왔다. 정본 RB는 이미 캐시 기준이라 바꿀 것이 없다. 완비사카 RB 선발 3경기에서 재판정."
+    }
+   ],
+   "key_points": [
+    "완비사카 투입: 「I think he's miles off it」(그는 한참 못 미친다고 본다 · 08:56) — 실측 경합 0승 2패와 방향이 같다",
+    "바클리와 카마라의 간격이 좁았다는 평가",
+    "알리송이 못 나오면 음바예가 부엔디아 자리로 들어오고 오른쪽에 윙어를 둘 것이라는 예상"
+   ],
+   "kind": "경기반응",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-29",
+   "published_approx": 0,
+   "report_id": null,
+   "summary": "1874의 리버풀전 프리뷰(22분 · 12-29 · 자동 자막). 리즈의 압박 방식이 이라올라의 본머스와 비슷했다고 보고, 빌라가 압박을 통과하거나 넘기는 데 능하다고 평가한다. 마트센의 「더 앞에서 막는다」는 설명을 소개하고, 60분 이후 리즈 기회는 캐시가 나가고 완비사카가 들어온 뒤 나왔다고 지적한다. 카마라는 고메스가 없을 때 더 좋았다고 본다.",
+   "team_code": "AVL",
+   "title": "Aston Villa v Liverpool – Same Again Please, Villa!",
+   "transcript_path": "reports/transcripts/oBAHpLViqVk.en.md",
+   "url": "https://www.youtube.com/watch?v=oBAHpLViqVk",
+   "video_id": "oBAHpLViqVk"
+  },
+  {
+   "channel": "The Villans",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
+   "id": 696,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "pivot_pair",
+     "field_kr": "중원 짝",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 50,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "대체 피벗 짝: 바클리·보가르드",
+      "trigger": "2026-10-21 이후 바클리 LDM,RDM,CDM 선발 2경기 (1/2)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "「Ross Barkley protected Kamar so well」(로스 바클리가 카마라를 아주 잘 보호했다 · 07:13)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "Barkley stays closer to Kamara than Gomes",
+     "value_kr": "바클리가 고메스보다 카마라 곁을 잘 지킨다",
+     "verdict": "HELD",
+     "verdict_note": "필수 채널 두 곳(The Villans·1874)이 같은 말을 하지만 카마라 평점은 뒷받침하지 않는다 — 26/27 PL·챔스에서 고메스가 45분 이상 뛴 11경기 평균 7.04, 그 밖 10경기 6.84. 바클리 피벗 선발 2경기에서 재판정."
+    }
+   ],
+   "key_points": [
+    "「Ross Barkley protected Kamar so well」(로스 바클리가 카마라를 아주 잘 보호했다 · 07:13 · 자막의 Kamar = 카마라)",
+    "고메스는 움직임이 들쭉날쭉해 카마라가 메워야 하고 간격이 벌어진다는 해석",
+    "밍스가 공을 다룬 경기 중 최고였다는 평가"
+   ],
+   "kind": "경기반응",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-29",
+   "published_approx": 0,
+   "report_id": null,
+   "summary": "The Villans의 리버풀전 프리뷰(26분 · 12-29 · 자동 자막). 리즈전에서 바클리가 카마라 옆을 지켜 주어 고메스와 뛸 때보다 짝이 좋았다고 평가한다. 밍스와 하우드-벨리스를 유지하자는 의견이 많고, 부엔디아 자리는 알리송으로 바꾸고 맥긴을 CAM에 두자고 한다.",
+   "team_code": "AVL",
+   "title": "Why Aston Villa Will Finish Above Liverpool, Squad Rotation & Iraola Can't Beat Emery",
+   "transcript_path": "reports/transcripts/kRz1gvYcxTU.en.md",
+   "url": "https://www.youtube.com/watch?v=kRz1gvYcxTU",
+   "video_id": "kRz1gvYcxTU"
+  },
+  {
    "channel": "Talk Football EN",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-28] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 687,
    "impl_claims": [
     {
@@ -139,8 +271,112 @@
    "video_id": "lT_uu8Bth28"
   },
   {
+   "channel": "The Villans",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
+   "id": 692,
+   "impl_claims": [
+    {
+     "axis": "role",
+     "field": null,
+     "field_kr": null,
+     "focus": "Build-Up",
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 22,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "밍스 선발 시 CB 역할: 빌드업 BPD vs 덜 관여하는 역할",
+      "trigger": "2026-12-14 이후 밍스 선발 3경기 (1/3)"
+     },
+     "player": "밍스",
+     "player_id": 17,
+     "points_kr": null,
+     "quote": "「It wasn't just his distribution with the ball. He made yards」(배급만이 아니라 직접 거리를 벌어 줬다 · 10:21)",
+     "role_id": "cb_bpd",
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "HELD",
+     "verdict_note": "LCB 합산 1위 cb_bpd/Build-Up(Δ0.066 — 실측 결정)과 같고 정본과도 같다. 이미 반영된 상태라 바꿀 것이 없다. 밍스 선발 3경기에서 재판정."
+    }
+   ],
+   "key_points": [
+    "최우수 후보: 카마라 · 바클리 · 만잠비 · 밍스 · 하우드-벨리스 — 잭슨은 평범한 기준의 좋은 경기로 평가",
+    "밍스: 「He was dragging us forward by himself」(그가 혼자서 우리를 앞으로 끌고 갔다 · 10:21)",
+    "잭슨: 주변 선수를 좋아 보이게 하는 유형이지만 이날은 해당하지 않았다"
+   ],
+   "kind": "경기반응",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-28",
+   "published_approx": 0,
+   "report_id": 79,
+   "summary": "The Villans의 최우수 선수 기준 토론(14분 · 12-28 · 자동 자막). 리즈전 팬 투표 최우수 선수가 잭슨이었던 데 이의를 제기하고 카마라·바클리·만잠비·밍스를 더 높게 평가한다. 밍스의 배급은 지금까지 본 것 중 최고였고 공을 몰고 전진했다고 본다.",
+   "team_code": "AVL",
+   "title": "What Is The Correct Criteria For Picking Man Of The Match?",
+   "transcript_path": "reports/transcripts/HeQ6jbzgvq8.en.md",
+   "url": "https://www.youtube.com/watch?v=HeQ6jbzgvq8",
+   "video_id": "HeQ6jbzgvq8"
+  },
+  {
+   "channel": "UTV | Aston Villa Fan Channel",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
+   "id": 691,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "lcb_choice_vs_press",
+     "field_kr": "센터백 선택",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 22,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "밍스 선발 시 CB 역할: 빌드업 BPD vs 덜 관여하는 역할",
+      "trigger": "2026-12-14 이후 밍스 선발 3경기 (1/3)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "「Pow's a lot calmer under the under the press」(파우가 압박 속에서 훨씬 침착하다 · 30:12 · 자막의 Pow = 파우 토레스)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "Pau Torres over Mings against a pressing side",
+     "value_kr": "압박이 강한 상대에는 밍스보다 파우 토레스",
+     "verdict": "HELD",
+     "verdict_note": "선발 예상이다. 리즈의 대인 압박에서 밍스 패스는 66/77이었다. 리버풀전 실제 선발과 패스 성공률로 확인하고 밍스 선발 3경기에서 재판정."
+    }
+   ],
+   "key_points": [
+    "예상: 스즈키 · 캐시 · 하우드-벨리스 · 파우 토레스 · 카마라 · 바클리 · 만잠비 · 맥긴 · 잭슨, 왼쪽 풀백은 마트센과 루헤리로 갈림",
+    "밍스: 「Ming ain't the best under pressure」(밍스는 압박받을 때 최고는 아니다 · 30:04)",
+    "공략 지점: 리버풀 풀백"
+   ],
+   "kind": "경기반응",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-28",
+   "published_approx": 0,
+   "report_id": null,
+   "summary": "UTV의 리버풀전 프리뷰(32분 · 12-28 · 자동 자막). 이라올라가 에메리를 8경기에서 한 번도 이기지 못했고, 압박이 제각각인 상대라 빌라에 맞는다고 본다. 선발 예상은 카마라·바클리 유지, 맥긴 CAM, 알리송 복귀 시 RM이다. 압박이 강한 상대라 밍스 대신 파우 토레스를 고른다.",
+   "team_code": "AVL",
+   "title": "ASTON VILLA v LIVERPOOL | MATCH PREVIEW",
+   "transcript_path": "reports/transcripts/BSYAuFIHOHI.en.md",
+   "url": "https://www.youtube.com/watch?v=BSYAuFIHOHI",
+   "video_id": "BSYAuFIHOHI"
+  },
+  {
    "channel": "1874 : The Aston Villa Channel",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-28] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 679,
    "impl_claims": [
     {
@@ -192,7 +428,7 @@
   },
   {
    "channel": "All Leeds TV",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-28] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 684,
    "impl_claims": [
     {
@@ -244,8 +480,91 @@
    "video_id": "YZm6Bs-TIJE"
   },
   {
+   "channel": "Aston Villa Football Club",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-29] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 698,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "「We knew what to expect with them. We prepped well」(무엇이 나올지 알고 있었고 준비를 잘했다 · 00:30)",
+    "초반 열세를 인정 — 0–16′ 실측과 일치"
+   ],
+   "kind": "경기반응",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-27",
+   "published_approx": 0,
+   "report_id": 79,
+   "summary": "로스 바클리의 구단 공식 경기 후 인터뷰(1분 · 12-27 · 자동 자막). 리즈가 초반에 좋았지만 빌라가 경기 안으로 들어가 점유를 지배했고, 상대를 예상하고 준비한 계획이 통했다고 말했다.",
+   "team_code": "AVL",
+   "title": "\"It's a good moment for us right now\" | Ross Barkley post Leeds United thoughts 🗣️",
+   "transcript_path": "reports/transcripts/PrcuxxS_syI.en.md",
+   "url": "https://www.youtube.com/watch?v=PrcuxxS_syI",
+   "video_id": "PrcuxxS_syI"
+  },
+  {
+   "channel": "Football Stories with Jack Sterling",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
+   "id": 693,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "「Leeds United had been second best in midfield for an hour」(리즈는 한 시간 동안 중원에서 밀렸다 · 01:44)",
+    "전반 그루에프 태클 0 · 가로채기 0이라는 팬 지적을 인용",
+    "파르케는 매우 불운했다고 감쌌다"
+   ],
+   "kind": "상대팀",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-27",
+   "published_approx": 0,
+   "report_id": 79,
+   "summary": "리즈 팬 시각의 그루에프 평가(11분 · 12-27 · 자동 자막). 그루에프는 이 경기 전까지 리그 11분만 뛰었고, 자책골보다 62분 동안 중원이 밀린 것이 더 큰 문제였다고 본다. 암파두가 없으면 같은 방식으로 뛸 수 없다는 결론이다.",
+   "team_code": "AVL",
+   "title": "Leeds Fans Are Right About Ilia Gruev",
+   "transcript_path": "reports/transcripts/MfsjgSUjnJQ.en.md",
+   "url": "https://www.youtube.com/watch?v=MfsjgSUjnJQ",
+   "video_id": "MfsjgSUjnJQ"
+  },
+  {
    "channel": "Football tactical illustration",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-28] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 677,
    "impl_claims": [
     {
@@ -298,7 +617,7 @@
   },
   {
    "channel": "TOTAL FOOTBALL",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-28] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 686,
    "impl_claims": [
     {
@@ -426,7 +745,7 @@
   },
   {
    "channel": "The Terrace View An Aston Villa Podcast",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-28] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 681,
    "impl_claims": [
     {
@@ -504,6 +823,48 @@
    "transcript_path": "reports/transcripts/UDTYUNGmq-4.en.md",
    "url": "https://www.youtube.com/watch?v=UDTYUNGmq-4",
    "video_id": "UDTYUNGmq-4"
+  },
+  {
+   "channel": "さもまるの海外サッカー翻訳学習",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
+   "id": 690,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "첫 골 순서(바클리 쪽 회수 → 카마라 롱패스 → 만잠비 → 잭슨)는 실측과 일치",
+    "리즈는 이어서 전진하고 빌라는 한 번에 건너갔다는 대비",
+    "다나카는 카마라가 받는 순간을 노려 앞으로 붙었다"
+   ],
+   "kind": "전술분석",
+   "lang": "ja",
+   "obs_points": [],
+   "published": "2026-12-27",
+   "published_approx": 0,
+   "report_id": 79,
+   "summary": "일본 채널의 장면 복기(7분 · 12-27 · 일본어 자동 자막). 스즈키가 앞뒤가 모두 열린 상황에서 카마라에게 찔러 준 패스, 공이 닿기 전에 다나카가 카마라에게 먼저 달려드는 움직임, 14분대 윌슨 침투 뒤 카마라의 롱패스로 이어지는 첫 골 순서를 천천히 따라간다. 다나카 중심이고 전술 결론은 적다.",
+   "team_code": "AVL",
+   "title": "【戦術解説】なぜ目の前の田中を飛ばした？ 右手の先にあった44番へのパス｜アストン・ヴィラ対リーズ【3D戦術解説】",
+   "transcript_path": "reports/transcripts/ANyglbuVsr8.ja.md",
+   "url": "https://www.youtube.com/watch?v=ANyglbuVsr8",
+   "video_id": "ANyglbuVsr8"
   },
   {
    "channel": "1874 : The Aston Villa Channel",
@@ -1217,7 +1578,7 @@
   },
   {
    "channel": "Chisberg Intelligence",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-28] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 683,
    "impl_claims": [
     {
@@ -1258,7 +1619,7 @@
   },
   {
    "channel": "Justin Talks Villa",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-28] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 688,
    "impl_claims": [
     {
@@ -1309,6 +1670,116 @@
    "video_id": "t66DKDghXHk"
   },
   {
+   "channel": "Jリーグの中の人",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
+   "id": 695,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "oop_scheme",
+     "field_kr": "비보유 원칙",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 15,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "비보유 기본 형태: 4-4-2 vs 4-4-1-1",
+      "trigger": "2026-12-31 이후"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "「ゾーンディフェンスの形を取ってるアストンビラ」(지역 수비 형태를 취하는 애스턴 빌라 · 13:12)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "zonal, front line reshapes to Leeds build-up",
+     "value_kr": "지역 수비 — 상대 후방에 맞춰 앞줄 변형",
+     "verdict": "HELD",
+     "verdict_note": "D+2에서 고친 「부엔디아 = 다나카 담당」은 고정 담당이 아니라 리즈의 모양에 따라 바뀌는 자리일 수 있다. 부엔디아 수비 이벤트가 3건이라 실측으로 가를 수 없다. #15 날짜 조건(12-31)에서 함께 재판정."
+    },
+    {
+     "axis": "instruction",
+     "field": "goal_kick_pattern",
+     "field_kr": "골킥 전개",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 52,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "중앙 트랩·짧은 골킥 빌드업 턴오버",
+      "trigger": "2026-12-27 이후 리그 5경기 (0/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "「ゴールキックがもう戦術になっちゃってますね」(골킥이 이미 전술이 됐다 · 15:27)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "midfield drops, Jackson drifts into space for long kick",
+     "value_kr": "중원이 내려와 끌고 잭슨이 옆으로 흘러 받는다",
+     "verdict": "HELD",
+     "verdict_note": "의도는 46:17 장면에서 확인되지만 성공률은 뒷받침하지 않는다 — 스즈키 긴 패스 7/21. FC27에 골킥 루틴 설정이 없어 구현 대상도 아니다. #52에서 짧은 골킥 턴오버와 함께 재판정."
+    },
+    {
+     "axis": "role",
+     "field": null,
+     "field_kr": null,
+     "focus": "Build-Up",
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 8,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "맥긴 RM: 터치라인 윙어 vs 안쪽형",
+      "trigger": "2026-11-30 이후 맥긴 RM,RAM,RW 선발 3경기 (2/3)"
+     },
+     "player": "맥긴",
+     "player_id": 10,
+     "points_kr": null,
+     "quote": "「内側に入ってきてジャクソンとの意思疎通」(안쪽으로 들어와 잭슨과 호흡을 맞춘다 · 08:31)",
+     "role_id": "wm_widemid",
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "HELD",
+     "verdict_note": "이 경기 합산 1위 wm_widemid/Build-Up과 방향이 같다(2위 wm_winger/Attack과 Δ0.004 — 실측 무결정). 한 경기라 정본을 바꾸지 않는다. 맥긴 RM 선발 3경기에서 재판정."
+    }
+   ],
+   "key_points": [
+    "비보유: 「ゾーンディフェンスの形を取ってるアストンビラ」(지역 수비 형태를 취하는 애스턴 빌라 · 13:12) — 리즈가 뒤에서 넷처럼 서면 부엔디아·잭슨과 측면 둘이 앞줄에 서는 4-2-4 모양",
+    "28′: 맥긴이 무하레모비치에게 나가고 부엔디아가 그루에프에게 붙었다는 설명 — Talk Football EN·TOTAL FOOTBALL은 부엔디아가 다나카를 맡았다고 본다",
+    "맥긴: 바깥에서 등지고 버티다가 안으로 들어와 잭슨에게 원터치로 연결, 빈 측면은 캐시가 달린다",
+    "골킥: 만잠비와 맥긴이 내려와 수비를 끌어내고 잭슨이 그 뒤로 흘러 롱볼을 받는다",
+    "리즈 비판: 저스틴이 공격 때 높이 올라가 첫 골의 공간이 났다"
+   ],
+   "kind": "전술분석",
+   "lang": "ja",
+   "obs_points": [],
+   "published": "2026-12-26",
+   "published_approx": 0,
+   "report_id": 79,
+   "summary": "일본 전술 채널의 전·후반 복기(24분 · 12-26 · 일본어 자동 자막). 리즈는 압박할 때 3-1-4-2에 가까운 대인 배치였고, 빌라는 오른쪽 맥긴의 버티는 힘과 스즈키의 롱볼로 풀었다고 본다. 비보유 때 빌라는 사람을 정하지 않는 지역 수비였고, 리즈의 후방 모양에 따라 앞줄 모양을 바꿨다고 설명한다. 28′ 장면에서는 부엔디아가 다나카가 아니라 그루에프를 맡았다고 봐 다른 영상과 갈린다. 후반에는 골킥 때 가운데 셋이 함께 내려와 뒤를 3대3으로 만들고 잭슨이 옆으로 흘러 받는 형태를 핵심으로 꼽았다.",
+   "team_code": "AVL",
+   "title": "【徹底解説】戦術ザイオンが炸裂！リーズはなぜ苦戦したのか？",
+   "transcript_path": "reports/transcripts/V_FLTmVGcPg.ja.md",
+   "url": "https://www.youtube.com/watch?v=V_FLTmVGcPg",
+   "video_id": "V_FLTmVGcPg"
+  },
+  {
    "channel": "Leeds United Official",
    "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 673,
@@ -1354,8 +1825,49 @@
    "video_id": "ldZQjvxfV8I"
   },
   {
+   "channel": "Leeds United Official",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
+   "id": 694,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "「we started really really aggressive and on the front foot」(우리는 아주 공격적으로, 앞에서 시작했다 · 00:36) — 리즈의 초반 수비 높이와 일치",
+    "전반에 스스로 무너진 면이 있다고 인정"
+   ],
+   "kind": "상대팀",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-26",
+   "published_approx": 0,
+   "report_id": 79,
+   "summary": "제임스 저스틴의 리즈 공식 경기 후 인터뷰(2분 · 12-26 · 자동 자막). 공격적으로 시작했지만 곧 무너졌고 이유는 아직 모르겠다고 했다. 후반 기회를 놓친 데 대해서는 크로스·세트피스·슈팅이 모두 부정확했다고 인정했다.",
+   "team_code": "AVL",
+   "title": "“It got away from us first half” | James Justin | Aston Villa 2-0 Leeds United",
+   "transcript_path": "reports/transcripts/STHFjOzlsgg.en.md",
+   "url": "https://www.youtube.com/watch?v=STHFjOzlsgg",
+   "video_id": "STHFjOzlsgg"
+  },
+  {
    "channel": "Ollie Ward",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-28] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 689,
    "impl_claims": [
     {
@@ -1398,7 +1910,7 @@
   },
   {
    "channel": "One Leeds",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-28] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 676,
    "impl_claims": [
     {
@@ -1442,7 +1954,7 @@
   },
   {
    "channel": "Tactics On Board",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-28] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 685,
    "impl_claims": [
     {
@@ -1482,7 +1994,7 @@
   },
   {
    "channel": "The Claret & Blue Podcast",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-28] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 682,
    "impl_claims": [
     {
@@ -1619,7 +2131,7 @@
   },
   {
    "channel": "The Villa Park Podcast",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-28] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 678,
    "impl_claims": [
     {
@@ -2249,7 +2761,7 @@
   },
   {
    "channel": "The Villans",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-28] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 680,
    "impl_claims": [
     {
@@ -50448,11 +50960,15 @@
   ],
   "79": [
    687,
+   692,
    679,
    684,
+   698,
+   693,
    677,
    686,
    681,
+   690,
    666,
    669,
    668,
@@ -50460,7 +50976,9 @@
    665,
    683,
    688,
+   695,
    673,
+   694,
    689,
    676,
    685,
