@@ -1568,7 +1568,7 @@ CREATE TABLE "match_hypotheses" (
 CREATE TABLE "fut_hidden_items" (
   id INTEGER PRIMARY KEY,
   game_version TEXT NOT NULL REFERENCES game_versions(code),
-  kind TEXT NOT NULL CHECK (kind IN ('evo', 'sbc_set', 'evo_player')),
+  kind TEXT NOT NULL CHECK (kind IN ('evo', 'sbc_set')),
   item_id INTEGER NOT NULL,
   reason TEXT,
   hidden_at TEXT NOT NULL,

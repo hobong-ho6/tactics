@@ -278,10 +278,6 @@ def export_all(db_path=None, window="2026-summer"):
                 _covered.add((int(pid), i))
     for r in elig_rows:
         r["has_path"] = (r["player_id"], r["evo_id"]) in _covered
-    # ⭐ 사용자가 진화 대상에서 뺀 선수(migration 153) — 여기서 빼면 추천을 그리는 모든 화면에서 함께 빠진다.
-    evo_off = {r[0] for r in con.execute("SELECT item_id FROM fut_hidden_items WHERE game_version='FC27' AND kind='evo_player'")}
-    evos = {pid: rows for pid, rows in evos.items() if int(pid) not in evo_off}
-    elig_rows = [r for r in elig_rows if r["player_id"] not in evo_off]
     # ⭐ PlayStyle **숫자 id → 이름** (2026-09-22) — 진화 분기(upgradeOptions)가 PS를 **id로만** 주기 때문에
     #    이게 없으면 화면이 「옵션1: play_style 5」처럼 못 읽는 값을 띄운다.
     #    ⛔ 표를 손으로 적지 않는다 — `player_evolutions`의 **id 배열 ↔ 이름 배열**을 교차시켜 역산한다
@@ -638,7 +634,7 @@ def export_all(db_path=None, window="2026-summer"):
                            # ⭐ 사용자가 숨긴 진화·SBC 세트(migration 108) — 판정 집합은 evorules.js·renderSbc가 만든다.
                            "hidden": {k: [r["item_id"] for r in con.execute(
                                           "SELECT item_id FROM fut_hidden_items WHERE game_version='FC27' AND kind=? ORDER BY item_id", (k,))]
-                                      for k in ("evo", "sbc_set", "evo_player")},
+                                      for k in ("evo", "sbc_set")},
                            "club": {"accounts": accounts, "players": club, "log": log,
                                      # ⭐ 화면이 「현재」를 각자 고르지 않게 하는 정본(위 주석)
                                      "state": state,

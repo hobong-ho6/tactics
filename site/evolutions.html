@@ -2682,12 +2682,6 @@ function renderPaths(team, focusPid){
     b.addEventListener('click', onClick);
     bar.appendChild(b);
   };
-  /* ⭐ 진화 대상에서 뺀 선수(migration 153) — 조용히 없애지 않고 이름을 적는다. */
-  const evoOff = (EVO.hidden?.evo_player || []).map(id => (EVO.club?.players || []).find(x => x.player_id === id)?.name || `#${id}`);
-  if (evoOff.length){
-    bar.hidden = false;
-    bar.insertAdjacentHTML('beforeend', `<small class="dim">🚫 진화 대상 제외: ${evoOff.map(esc).join(' · ')}</small>`);
-  }
   if (nPremP || SHOW_PREM)
     addFilter(SHOW_PREM, `프리미엄 SP 경로${SHOW_PREM ? '' : ` ${nPremP}건`}`,
       '프리미엄 시즌패스를 사야 열리는 진화가 낀 경로 — 구매 전에는 영영 열리지 않는다', () => {
