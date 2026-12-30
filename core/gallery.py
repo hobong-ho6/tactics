@@ -24,6 +24,7 @@
 """
 import collections
 import json
+import re
 
 GRADES = ["D", "C", "B", "A", "S"]
 RANK = {g: i for i, g in enumerate(GRADES)}
@@ -46,7 +47,9 @@ def item_score(ovr):
 
 # 리그 세트 → EA 리그 id. ⛔ 세트 정의에 리그 id가 없어(이름뿐) **fut.gg가 그 세트에 대해 풀어 둔 조합 카드**의
 #   리그 id로 정했다(2026-10-02 — 9세트 모두 조합 20장이 한 리그였다). 이름 문자열로 잇지 않는다(불변규칙 6).
-LEAGUE_SET = {108: 13, 100: 2216, 103: 31, 109: 53, 111: 16, 115: 2218, 120: 2215, 121: 2222, 122: 19}
+LEAGUE_SET = {108: 13, 100: 2216, 103: 31, 109: 53, 111: 16, 115: 2218, 120: 2215, 121: 2222, 122: 19,
+              # 2026-12-30 인게임 추가 확인(사용자): 사우디 · MLS · NWSL · 포르투갈 · 멕시코 · 튀르키예
+              155: 350, 173: 39, 193: 2221, 217: 308, 229: 341, 251: 68}
 # 희귀도 세트 판정. 대상 규칙을 못 정한 세트는 **판정하지 않는다**(supported=0) — 지어내지 않는다.
 RARITY_RULE = {
     99: lambda c: c["rarity_ea_id"] == 3,                         # TOTW (fut.gg 조합 20장 전부 rarityEaId 3)
@@ -54,6 +57,20 @@ RARITY_RULE = {
     114: lambda c: (c["rarity_name"] or "") == "Squad Foundations",
     116: lambda c: not c["is_special"],                           # Starter Set — 「Bronze, Silver or Gold players」
 }
+
+
+# 여자 리그 EA id — fut.gg 카드 성별과 5,056장 전부 일치(2026-12-30 · 한 리그에 남녀가 섞인 경우 0).
+WOMEN_LEAGUES = {2215, 2216, 2218, 2221, 2222, 2228, 2229, 2231, 2233, 2236, 2272, 2273}
+
+
+def side_of(s):
+    """클럽 세트가 받는 쪽 — 'men' · 'women' · None(둘 다). 세트 정의 문구가 정본이다(「Requires 15 West Ham Women's players …」).
+    ⛔ fut.gg는 남녀 팀에 같은 클럽 id를 준다 — 문구를 안 읽으면 웨스트햄 여자 세트에 남자 카드가 들어간다(2026-12-30 사용자 지적)."""
+    d = s["description"] or ""
+    if "Men or Women" in d:
+        return None
+    m = re.search(r"\b(Women|Men)(?:['’]?s)? players", d)
+    return m[1].lower() if m else None
 
 
 def card_score(c):
@@ -65,7 +82,8 @@ def card_score(c):
 def eligible(card, s):
     """카드가 세트에 들어가는가. 판정 규칙이 없으면 None."""
     if s["club_ea_id"]:
-        return s["club_ea_id"] in (card["club_ea_id"], card["sibling_club_ea_id"])
+        return (s["club_ea_id"] in (card["club_ea_id"], card["sibling_club_ea_id"])
+                and side_of(s) in (None, "women" if card["league_ea_id"] in WOMEN_LEAGUES else "men"))
     if s["set_id"] in LEAGUE_SET:
         return card["league_ea_id"] == LEAGUE_SET[s["set_id"]]
     rule = RARITY_RULE.get(s["set_id"])
