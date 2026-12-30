@@ -841,7 +841,7 @@ CREATE TABLE fc_sbc_challenges(
   requirements_text TEXT,                     -- ⭐ fut.gg 원문 배열(JSON) — 판정의 원료
   awards_text TEXT,
   cheapest_price INTEGER,                     -- fut.gg가 계산한 최저 해법 가격(참고용 · 우리 계산 아님)
-  source TEXT, confidence TEXT,
+  source TEXT, confidence TEXT, score_requirement INTEGER,
   PRIMARY KEY(game_version, challenge_ea_id, pulled)
 );
 CREATE TABLE fut_sbc_log(
@@ -1019,7 +1019,7 @@ CREATE TABLE fut_sbc_storage(
   added_at     TEXT NOT NULL,
   used_challenge_ea_id INTEGER, used_at TEXT,
   source TEXT, notes TEXT
-);
+, gg_player_id TEXT, synced_at TEXT);
 CREATE TABLE fut_gallery_placed(
   id            INTEGER PRIMARY KEY,
   game_version  TEXT NOT NULL,

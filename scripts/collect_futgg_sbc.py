@@ -61,6 +61,16 @@ def awards_of(obj):
     return out
 
 
+def requirements_of(c):
+    """조건 원문. ⚠️ fut.gg가 1인 OVR **상한**(`player_overall_rating_max`)도 「Rating: Min. N」으로 찍는다
+    (2026-12-30 — Gold Re-Roll 83 등 4건) ⇒ 그 문장만 조건 코드를 따라 Max.로 바로잡는다."""
+    text, reqs = c.get("requirementsText") or [], c.get("requirements") or []
+    if len(text) != len(reqs):
+        return text
+    return [t.replace("Rating: Min.", "Rating: Max.") if q.get("code") == "player_overall_rating_max" else t
+            for t, q in zip(text, reqs)]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--game", default="FC27")
@@ -101,9 +111,9 @@ def main():
         for c in chs:
             ch_rows.append((a.game, s["eaId"], c["eaId"], a.pulled, c.get("name"), c.get("description"),
                             c.get("challengeType"), c.get("eligibilityOperation"),
-                            json.dumps(c.get("requirementsText") or [], ensure_ascii=False),
+                            json.dumps(requirements_of(c), ensure_ascii=False),
                             json.dumps(awards_of(c), ensure_ascii=False),
-                            c.get("cheapestSolutionPrice") or None, src,
+                            c.get("cheapestSolutionPrice") or None, c.get("scoreRequirement"), src,
                             "HIGH — 조건은 fut.gg 원문 그대로. ⚠️ 최저가는 fut.gg 계산이지 우리 판정이 아니다."))
         time.sleep(0.15)
 
@@ -127,11 +137,11 @@ def main():
                          is_expired=excluded.is_expired, awards_text=excluded.awards_text,
                          challenges_count=excluded.challenges_count, source=excluded.source""", set_rows)
     con.executemany("""INSERT INTO fc_sbc_challenges(game_version,set_ea_id,challenge_ea_id,pulled,name,description,
-                         challenge_type,eligibility_op,requirements_text,awards_text,cheapest_price,source,confidence)
-                       VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)
+                         challenge_type,eligibility_op,requirements_text,awards_text,cheapest_price,score_requirement,source,confidence)
+                       VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)
                        ON CONFLICT(game_version,challenge_ea_id,pulled) DO UPDATE SET
                          requirements_text=excluded.requirements_text, awards_text=excluded.awards_text,
-                         cheapest_price=excluded.cheapest_price""", ch_rows)
+                         cheapest_price=excluded.cheapest_price, score_requirement=excluded.score_requirement""", ch_rows)
     con.commit()
     print(f"\n적재: 세트 {len(set_rows)} · 챌린지 {len(ch_rows)}")
     print("다음: .venv/bin/python scripts/sbc_solve.py")

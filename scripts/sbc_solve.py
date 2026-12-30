@@ -242,10 +242,7 @@ PATS = [
     (r"^Quality: Min\. (Bronze|Silver|Gold)$",                lambda m: ("qual_min", TIER[m[1]])),
     (r"^Quality: (Bronze|Silver|Gold) only$",                 lambda m: ("qual_exact", TIER[m[1]])),
     (r"^Quality: Min\. (\d+) (Bronze|Silver|Gold) players?$", lambda m: ("min_tier", (int(m[1]), TIER[m[2]]))),
-    # ⚠️⚠️ `Rating: Min. N`은 1인 OVR 조건인데 **방향이 모호하다**(2026-09-30 대조): 09-29 「Player OVR: Max.」였던
-    #    원클릭 4건(19·23·24·33)이 전부 「Rating: Min.」으로 바뀌었고, 「Min.」이었던 3건(47·55·56)은 그대로였다 —
-    #    fut.gg가 최대값도 「Min.」으로 찍는 것으로 보인다(등급 C). 지금은 **원클릭에만** 나와 풀지 않으므로 판정 영향이 없고,
-    #    원문 그대로 읽는다(지어내 뒤집지 않는다). ⛔ 스쿼드형 챌린지에 이 문장이 나오면 인게임 조건과 대조할 것.
+    # ⚠️ fut.gg는 상한도 「Rating: Min. N」으로 찍는다 — 수집기(collect_futgg_sbc.requirements_of)가 조건 코드로 바로잡아 적재한다(2026-12-30).
     (r"^Rating: Min\. (\d+)$",                                lambda m: ("ovr_min", int(m[1]))),
     (r"^Rating: Max\. (\d+)$",                                lambda m: ("ovr_max", int(m[1]))),
     (r"^Rating: (\d+) to (\d+)$",                             lambda m: ("ovr_range", (int(m[1]), int(m[2])))),
@@ -584,6 +581,31 @@ def spend_key(p):
        ⚠️ 등급 구간은 통설(등급 D · tier_of 주석). 시세는 보지 않는다 — 보유 카드 시세는 대부분 비어 있다."""
     # ⭐ 스토리지 카드가 맨 앞이다(2026-10-02) — SBC 말고는 쓸 데가 없는 카드라 가장 덜 아깝다.
     return (int(not p.get("storage")), int(bool(p["is_special"])), tier_of(p), int(not p["is_untradeable"]), p["ovr"] or 0)
+
+
+ONECLICK_MAX = 20      # 한 번에 낼 장수 상한 — EA 제한은 미확인 · fut.gg 해법기가 내는 가장 긴 조합이 20장이다(2026-12-30)
+
+
+def oneclick_note(need, cards):
+    """원클릭 SBC — **스토리지 카드만으로** 필요 점수를 채운다(2026-12-30 사용자 지시 「보관함도 … 해법에 쓰게」).
+    점수 합이 필요치를 가장 적게 넘는 조합(같으면 장수가 적은 쪽). 클럽 카드는 섞지 않는다 — 무엇을 아낄지는 사용자 판단이다."""
+    if not need:
+        return "필요 점수 미상"
+    cards = [p for p in cards if p.get("storage") and p.get("score")]
+    best = {0: ()}                                         # 점수 합 → 가장 적은 장수의 조합
+    for p in cards:
+        for s, c in list(best.items()):
+            t = s + p["score"]
+            if s < need and len(c) < ONECLICK_MAX and (t not in best or len(best[t]) > len(c) + 1):
+                best[t] = c + (p,)
+    hit = min((s for s in best if s >= need), default=None)
+    if hit is None:
+        return f"필요 {need:,}점 — 스토리지 {ONECLICK_MAX}장 이내로는 부족(최대 {max(best):,}점)"
+    by = {}
+    for p in best[hit]:
+        by[p["ovr"]] = by.get(p["ovr"], 0) + 1
+    return (f"필요 {need:,}점 — 📦 스토리지 {len(best[hit])}장으로 {hit:,}점: "
+            + " · ".join(f"{o} {n}장" for o, n in sorted(by.items(), reverse=True)))
 
 
 def cheapen(xi, cands, conds, n_fixed):
@@ -1092,7 +1114,7 @@ def main():
         SELECT -s.id id, COALESCE(i.name_kr, s.name) name, i.ovr, i.nation, i.league, i.club, i.positions, i.best_pos,
                i.card_image_url, i.chem_extra, COALESCE(i.is_icon,0) is_icon, COALESCE(i.is_hero,0) is_hero,
                """ + full_chem_sql(None, "i") + """ full_chem,
-               COALESCE(i.is_special,0) is_special, 1 is_untradeable, s.ea_item_id, 1 storage, i.base_ea_id who, i.rarity_name rarity
+               COALESCE(i.is_special,0) is_special, 1 is_untradeable, s.ea_item_id, 1 storage, i.grading_score score, i.base_ea_id who, i.rarity_name rarity
           FROM fut_sbc_storage s JOIN player_card_items i ON i.ea_item_id=s.ea_item_id AND i.game_version=s.game_version
          WHERE s.status='stored' AND s.game_version=? AND i.ovr IS NOT NULL""", (a.game,))]
     if stor:
@@ -1103,7 +1125,7 @@ def main():
                                         f"{', '.join(miss[:5])}{' …' if len(miss) > 5 else ''}" if miss else ""))
 
     q = """SELECT s.name set_name, s.set_ea_id, s.category, s.end_time, s.is_repeatable,
-                  ch.challenge_ea_id, ch.name, ch.requirements_text, ch.awards_text, ch.challenge_type
+                  ch.challenge_ea_id, ch.name, ch.requirements_text, ch.awards_text, ch.challenge_type, ch.score_requirement
              FROM fc_sbc_challenges ch JOIN fc_sbc_sets s
                ON s.set_ea_id=ch.set_ea_id AND s.pulled=ch.pulled AND s.game_version=ch.game_version
             WHERE ch.game_version=? AND ch.pulled=(SELECT MAX(pulled) FROM fc_sbc_challenges)
@@ -1234,9 +1256,9 @@ def main():
         what = "막힌 칸 미기록" if why else "포메이션 미기록"
         print(f"  📐 {head(r)} — {what}이라 풀지 않았다(조건 통과 {len(cs)}장). 화면에서 입력하면 재계산된다")
     if oneclick:
-        print("\n── 원클릭 제출(인원 수를 fut.gg가 주지 않는다 — 조건 통과 카드 수만 센다) ──")
+        print("\n── 원클릭 제출(점수제 — SBC마다 따로 계산해 스토리지 카드가 겹칠 수 있다) ──")
         for r, conds, cs in oneclick:
-            print(f"  {'✅' if cs else '❌'} {head(r)} — 조건 통과 {len(cs)}장 · {' / '.join(t for _c, t in conds)}")
+            print(f"  {'✅' if cs else '❌'} {head(r)} — 조건 통과 {len(cs)}장 · {oneclick_note(r['score_requirement'], cs)}")
     for r, xi, size, _c, _cd, _b in ok:
         aw = ", ".join(x["name"] for x in json.loads(r["awards_text"] or "[]")) or "—"
         known = FORM_OF.get(r["challenge_ea_id"])
@@ -1442,7 +1464,7 @@ def main():
                       else "남은 위반: " + " / ".join(best[0]) if best else "해를 못 찾았다"), src, conf))
     for r, conds, cs in oneclick:
         rows.append((a.game, r["challenge_ea_id"], today, aid, "oneclick", None, None, None, len(cs),
-                     "원클릭 제출 — fut.gg가 제출 인원을 주지 않아 인원 판정을 하지 않는다", src, conf))
+                     "원클릭 제출 — " + oneclick_note(r["score_requirement"], cs), src, conf))
     for r, cs, *why in noform:
         rows.append((a.game, r["challenge_ea_id"], today, aid, "need_form", None, None, None, len(cs),
                      ("막힌 칸 미기록 — 인원이 11명보다 적고 케미 조건이 있어, 인게임에서 막힌 칸을 입력하기 전에는 풀지 않는다"

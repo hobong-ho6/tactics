@@ -158,7 +158,9 @@ def print_items(head):
 
 # 사람이 해야 하는 단계 — 스크립트가 대신하지 않고 **무엇이 남았는지 찍는다**.
 MANUAL = {
-    "선수": ["fut.gg 값은 마지막 「Sync Club」 시점 기준이다 — 인게임 변경 뒤에는 사용자가 fut.gg에서 Sync Club을 먼저 누른다(클릭 대행 금지)"],
+    "선수": ["fut.gg 값은 마지막 「Sync Club」 시점 기준이다 — 인게임 변경 뒤에는 사용자가 fut.gg에서 Sync Club을 먼저 누른다(클릭 대행 금지)",
+             "SBC 스토리지는 로그인된 화면에만 있다 — `collect_sbc_storage.py --snippet` → www.fut.gg/gg-club/my/sbc-storage/ 탭 → `--file` "
+             "(이 실행기보다 **먼저** 한다 — 해법이 그 카드를 쓴다)"],
     "sbc": ["포메이션 결손이 있으면 ⭐ 1차: 앱 안 브라우저 www.futwiz.com 탭에서 `collect_futbin_sbc_formations.py --futwiz-snippet` → "
             "`--futwiz-file`로 넣는다(해법은 자동 재계산) · 그래도 남으면 2차: Chrome의 www.futbin.com 탭에서 `--print-snippet` → `--json-file`"],
     # ⭐ fut.gg 시세가 막혀 건너뛰었을 때만(2026-11-11 · fut.gg Cloudflare 차단 3회차 연속 → 대체 경로를 스크립트에 넣었다)
@@ -243,6 +245,7 @@ def staleness():
     q = [("보유 카드", "SELECT MAX(synced_at) FROM fut_club_players"),
          ("진화 카탈로그", "SELECT MAX(pulled) FROM fc_evolutions"),
          ("SBC", "SELECT MAX(pulled) FROM fc_sbc_sets"),
+         ("SBC 스토리지", "SELECT MAX(synced_at) FROM fut_sbc_storage"),
          # ⭐ 출처별로 따로 센다(2026-11-11) — FUTWIZ 대체 행이 fut.gg 차단을 「갱신됨」으로 가리지 않게.
          ("시세(fut.gg)", "SELECT MAX(pulled) FROM player_card_prices WHERE platform NOT LIKE 'futwiz%'"),
          ("시세(FUTWIZ 대체)", "SELECT MAX(pulled) FROM player_card_prices WHERE platform LIKE 'futwiz%'"),

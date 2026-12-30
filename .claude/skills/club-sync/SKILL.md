@@ -267,6 +267,18 @@ FUTWIZ·FUTBIN으로 대체 조회)이다 — 그 일이 실행기와 겹치면 
    `--apply-squad`면 `fut_squad_slots`까지 갱신한다(FIELD→XI · SUBSTITUTE→BENCH).
    슬롯 순서(f4231a): `0 GK · 1 RB · 2 CB · 3 CB · 4 LB · 5 CDM · 6 CDM · 7 RM · 8 LM · 9 CAM · 10 ST` (우→좌).
 
+6. ⭐⭐ **SBC 스토리지를 읽는다**(2026-12-30 사용자 지시 「자동으로 읽어줘」 · migration 152) — 【선수】·【sbc】·【전체】 회차마다, **실행기보다 먼저**(해법이 이 카드를 가장 먼저 쓴다).
+   ```
+   .venv/bin/python scripts/collect_sbc_storage.py --snippet    # JS가 나온다 → https://www.fut.gg/gg-club/my/sbc-storage/ 탭에서 실행
+   .venv/bin/python scripts/collect_sbc_storage.py --file /tmp/sbc-storage-YYYYMMDD.json
+   ```
+   - ⛔ 공개 클럽 경로에는 없다(필터는 404 · 전량 응답에도 0장) — 로그인된 화면의 **카드 링크만** 읽는다. 토큰은 쓰지 않는다.
+   - 화면의 장수와 읽은 장수가 다르면 스크립트가 멈춘다. 로그인이 풀렸으면 건너뛰고 종료 보고에 적는다(기존 행은 그대로 둔다).
+   - ⭐ 원클릭 SBC는 **점수제**다: 필요 점수 = `fc_sbc_challenges.score_requirement` · 카드 점수 = `player_card_items.grading_score`(화면 점수와 70장 합계 일치).
+     `sbc_solve.py`가 스토리지만으로 채우는 조합을 로그와 `fc_sbc_solutions.note`에 적는다. SBC마다 따로 계산해 카드가 겹칠 수 있다.
+     한 번에 낼 수 있는 장수는 미확인이라 20장으로 막아 뒀다(`ONECLICK_MAX`).
+   - 종료 보고에 「스토리지 N장 · N점」과 **새 원클릭 SBC 중 스토리지로 되는 것**을 적는다.
+
 ## ⛔⛔ 싱크 전에 **fut.gg가 최신인지** 먼저 본다 (2026-09-21 실증)
 
 `fut_club_sync.py`는 `current_ovr`·`current_six`를 **무조건 덮는다**(충돌은 보고만 한다).

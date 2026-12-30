@@ -3774,14 +3774,14 @@ const compHTML = (sq, c) => {
     <div>🌍 국가 ${tally('nation').length}개 — ${chips('nation')}</div></div>`;
 };
 /* ⭐⭐ **SBC 스토리지 등록**(2026-10-02 사용자 지시 「sbc 해법 찾을 때 내 sbc 스토리지 선수도」 → 「화면 등록으로」 · migration 095).
-   ⛔ fut.gg가 스토리지를 주지 않는다(GG Club API에 경로 없음 · 2026-10-02 실측) — 여기서 사람이 등록한다.
+   ⭐ 2026-12-30부터 클럽 싱크가 fut.gg 스토리지 화면에서 읽는다(scripts/collect_sbc_storage.py) — 손 등록은 보조다.
    ⭐ 등록한 카드는 해법이 **가장 먼저** 쓴다(SBC에만 쓸 수 있는 카드). 등록·삭제하면 서버가 해법을 다시 푼다. */
 function renderStorage(){
   const box = document.getElementById('sbcstore'); if (!box) return;
   const st = (SBC.storage || []), kept = st.filter(x => x.status === 'stored'), used = st.filter(x => x.status === 'used');
   box.innerHTML = `<details class="sbc-store"${kept.length ? '' : ' open'}><summary><b>📦 SBC 스토리지</b>
       <small class="dim">— 보관 ${kept.length}장${used.length ? ` · SBC에 쓴 ${used.length}장` : ''} · 해법이 가장 먼저 쓴다 ·
-        fut.gg가 주지 않아 여기서 등록한다</small></summary>
+        클럽 싱크가 fut.gg에서 읽는다 · 빠진 카드는 여기서 더한다</small></summary>
     <div class="kv" style="margin:6px 0"><input id="stq" placeholder="선수 이름(영문) — 예: Saibari" style="min-width:220px">
       <button class="act" id="stgo">카드 찾기</button><span class="msg-slot" id="stmsg"></span></div>
     <div id="stres"></div>
