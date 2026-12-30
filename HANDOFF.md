@@ -59,9 +59,6 @@
 - 2026-12-18 · Mbaye ← Galvanic Wing 5단계 · OVR 80→87 · 완료 2026-12-18
 - 2026-12-17 · Mbaye ← Forked Lightning 4단계 · OVR 76→80 · 완료 2026-12-17
 - 2026-12-17 · Fredrik Aursnes ← Flank Festivities 4단계 · OVR 81→85 · 완료 2026-12-25
-- 2026-12-15 · Pedro Gonçalves ← Tight-Space Terror 4단계 · OVR 82→85 · 완료 2026-12-15
-- 2026-12-15 · João Gomes ← CDM Roles++ 1단계 · OVR 81→81 · 완료 2026-12-15
-- 2026-12-15 · Samu ← Heavyweight Finisher [SP 7] 5단계 · OVR 80→84 · 완료 2026-12-15
 <!-- evo-ledger:end -->
 
 **분량**: 이 문서 약 16KB(목표 10~15 · 상한 20 · 목표 초과 1회째) — 12-28 갱신(선수 평가 · 리버풀전 확인 항목 추가).
