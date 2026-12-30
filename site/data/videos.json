@@ -133,6 +133,235 @@
    "video_id": "kRz1gvYcxTU"
   },
   {
+   "channel": "UP THE VILLA",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-30] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 701,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "rm_profile_changes_structure",
+     "field_kr": "오른쪽 측면 인선",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 6,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "RM 인선: 침투형 윙어 vs 맥긴 체제",
+      "trigger": "2026-12-09 이후 음바예 RM,RAM,RW 선발 3경기 (1/3)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "[03:31] 「is different when we can play with one winger like Alison like we play with Bailey before or we are playing with John McGin」(예전 베일리나 알리송 같은 윙어와 뛸 때와 맥긴과 뛸 때는 다르다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "winger (Alysson/Bailey) vs McGinn on the right slightly changes the structure",
+     "value_kr": "알리송형 윙어냐 맥긴이냐에 따라 구조가 조금 달라진다",
+     "verdict": "HELD",
+     "verdict_note": "감독 1차 발언. 오른쪽 미드 인선에 따라 역할을 나눠 두는 현재 방식과 같은 방향이다. 감독이 전체 구조는 비슷하다고 했으므로 팀 설정은 바꾸지 않는다. #6에서 음바예 RM 선발 3경기에 재판정."
+    }
+   ],
+   "key_points": [
+    "구조: 「is different when we can play with one winger like Alison」(알리송 같은 윙어 한 명과 뛸 때는 다르다 · 03:31) — 전체는 비슷하다고 덧붙였다",
+    "만잠비–잭슨: 「we are in this process」(우리는 그 과정에 있다 · 07:13) · 「I expect even more」(더 기대한다 · 07:29)",
+    "하우드-벨리스: 전술 이해가 빠르고 공수 세트피스에 강하다",
+    "알리송·린델뢰프: 둘 다 경기 당일 확인"
+   ],
+   "kind": "감독회견",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-29",
+   "published_approx": 0,
+   "report_id": null,
+   "summary": "에메리의 리버풀전 사전 회견(7분 39초 · 12-29 · 자동 자막). 선수가 바뀌어도 구조는 거의 그대로 두고, 오른쪽이 알리송이냐 맥긴이냐에 따라 조금 달라진다고 했다. 리즈전 첫 골을 만든 만잠비–잭슨 호흡은 경험과 연습에서 나왔고 아직 과정이라고 봤다. 하우드-벨리스의 전술 이해와 세트피스를 칭찬했고, 알리송·린델뢰프는 둘 다 미정이다.",
+   "team_code": "AVL",
+   "title": "Aston Villa vs Liverpool  | Unai Emery | Pre Match Press",
+   "transcript_path": "reports/transcripts/bbqH35-j1jM.en.md",
+   "url": "https://www.youtube.com/watch?v=bbqH35-j1jM",
+   "video_id": "bbqH35-j1jM"
+  },
+  {
+   "channel": "UTV | Aston Villa Fan Channel",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-30] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 700,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "gk_spare_man_vs_man_to_man",
+     "field_kr": "대인 압박 상대 빌드업",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 2,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "상대 유형별 경기 프리셋 후보(백3·투톱·대인압박·고라인)",
+      "trigger": "2026-12-07 이후 공식전 5경기 (4/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "[32:05] 「we will use Zion Suzuki as the spare man」(스즈키를 남는 한 명으로 쓸 것이다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "use Suzuki as the spare man when the opponent goes man for man",
+     "value_kr": "스즈키를 남는 한 명으로 써서 압박을 끌어낸다",
+     "verdict": "HELD",
+     "verdict_note": "리즈전 실측과 같은 해법이다(스즈키 터치 70 · 센터백 둘의 패스 33회). 리버풀전 예측이라 실제 경기로 확인해야 한다. #2에서 공식전 누적으로 재판정."
+    },
+    {
+     "axis": "instruction",
+     "field": "st_long_ball_channels",
+     "field_kr": "잭슨을 향한 롱볼",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 5,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "잭슨 ST 포커스·변형: 왓킨스 대비 측면·박스·홀드업",
+      "trigger": "2026-12-27 이후 잭슨 선발 3경기 (0/3)"
+     },
+     "player": "잭슨",
+     "player_id": 76,
+     "points_kr": null,
+     "quote": "[30:41] 「running beyond center backs, pinning himself against fullbacks」(센터백 뒤로 뛰고 풀백에게 몸을 붙인다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "long balls behind into centre and both channels for Jackson",
+     "value_kr": "중앙과 양 측면 뒤 세 구역으로 침투",
+     "verdict": "HELD",
+     "verdict_note": "정본 어드밴스드 포워드/Support와 같은 방향이다. 예측 영상이라 정본 근거로 쓰지 않는다. #5 잭슨 선발 3경기에서 재판정."
+    }
+   ],
+   "key_points": [
+    "스즈키: 「Zion Suzuki as the spare man」(스즈키를 남는 한 명으로 · 32:05) — 리즈전 실측(터치 70)과 같은 해법",
+    "롱볼: 중앙과 양 측면 뒤, 세 구역을 노린다",
+    "마트센: 첫 세 번의 맞대결 가운데 둘을 이겨야 한다",
+    "만잠비: 왼쪽에서 두 명이 함께 막는다"
+   ],
+   "kind": "전술분석",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-29",
+   "published_approx": 0,
+   "report_id": null,
+   "summary": "UTV의 리버풀전 사전 전술 분석(36분 · 12-29 · 자동 자막). 리버풀이 대인으로 붙으면 스즈키를 남는 한 명으로 쓰고, 압박을 못 풀면 잭슨 쪽으로 길게 넘기라고 제안한다. 왼쪽은 마트센과 만잠비가 함께 은구모하를 막아 크로스를 원천 차단해야 한다고 본다. 리즈전에서 확인한 골키퍼 활용과 센터백의 시간 여유를 그대로 이어 간 계획이다.",
+   "team_code": "AVL",
+   "title": "HOW IAN MAATSEN IS KEY TO BEATING LIVERPOOL",
+   "transcript_path": "reports/transcripts/ZSdl7n2hFds.en.md",
+   "url": "https://www.youtube.com/watch?v=ZSdl7n2hFds",
+   "video_id": "ZSdl7n2hFds"
+  },
+  {
+   "channel": "KICKLORE",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-30] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 703,
+   "impl_claims": [
+    {
+     "axis": "role",
+     "field": null,
+     "field_kr": null,
+     "focus": "Balanced",
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 49,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "만잠비 비CAM 배치(피벗·측면) 역할",
+      "trigger": "2026-12-14 이후 공식전 3경기 (2/3)"
+     },
+     "player": "만잠비",
+     "player_id": 55,
+     "points_kr": null,
+     "quote": "[06:50] 「He doesn't wait on the touchline. He drifts inside, links the play」(터치라인에서 기다리지 않는다. 안으로 흘러들어 플레이를 잇는다)",
+     "role_id": "wm_insidefwd",
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "HELD",
+     "verdict_note": "왼쪽 미드 1·2위 역할이 Δ0.035 무결정이고 이 증언은 시즌 정본과 같은 안쪽형을 지지한다. #49에서 공식전 누적으로 재판정."
+    }
+   ],
+   "key_points": [
+    "도움 8 · 기대 도움 약 2.45(영상 인용값) — 결과가 기회 질보다 앞서 있다",
+    "위치: 「He drifts inside, links the play」(안으로 흘러들어 플레이를 잇는다 · 06:50)",
+    "리즈전 첫 골: 영상은 12초로 센다. WhoScored는 바클리 회수부터 15초다",
+    "맥긴 비교: 생산은 만잠비가 앞서지만 가장 중요한 선수는 아직 맥긴"
+   ],
+   "kind": "선수스카우팅",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-28",
+   "published_approx": 0,
+   "report_id": null,
+   "summary": "KICKLORE의 만잠비 도움 분석(12분 · 12-28 · 자동 자막). 도움 8개에 기대 도움은 약 2.45라 지금 속도는 이어지기 어렵다고 본다. 다만 기대 도움은 패스 전의 드리블을 세지 않는다고 짚는다. 위치는 왼쪽에서 시작해 안으로 들어와 잇는 선수로 설명한다.",
+   "team_code": "AVL",
+   "title": "How Is Johan Manzambi Leading the Premier League in Assists at 21?",
+   "transcript_path": "reports/transcripts/i-_ZMiWIT8A.en.md",
+   "url": "https://www.youtube.com/watch?v=i-_ZMiWIT8A",
+   "video_id": "i-_ZMiWIT8A"
+  },
+  {
+   "channel": "Leeds United Official",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-30] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 699,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "결정력: 「not that we miss chances like today in the in the second half」(오늘 후반처럼 기회를 놓치지 않는 것 · 04:21)",
+    "크로스: 「I hope also that our crossing quality is better than today」(크로스 질이 오늘보다 좋기를 바란다 · 04:27) — 실측 20회 중 1회 성공",
+    "역습: 공을 뺏은 뒤 더 많은 것을 만들어야 한다"
+   ],
+   "kind": "상대팀",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-28",
+   "published_approx": 0,
+   "report_id": 79,
+   "summary": "파르케의 헐전 사전 회견(6분 24초 · 게시 12-28 · 자동 자막). 리즈전 당일에 녹화돼 빌라전 진단이 담겼다. 후반 기회를 놓친 결정력, 크로스 질, 세트피스 위협, 공을 뺏은 뒤의 역습을 고칠 점으로 꼽았다. 전술 지시나 형태 설명은 없다.",
+   "team_code": "AVL",
+   "title": "Daniel Farke pre-match press conference | Hull City v Leeds United | Premier League",
+   "transcript_path": "reports/transcripts/XqQFIuOPRlw.en.md",
+   "url": "https://www.youtube.com/watch?v=XqQFIuOPRlw",
+   "video_id": "XqQFIuOPRlw"
+  },
+  {
    "channel": "Talk Football EN",
    "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 687,
@@ -481,7 +710,7 @@
   },
   {
    "channel": "Aston Villa Football Club",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-29] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 698,
    "impl_claims": [
     {
@@ -1185,6 +1414,87 @@
    "transcript_path": "reports/transcripts/LclgsZpNsnM.en.md",
    "url": "https://www.youtube.com/watch?v=LclgsZpNsnM",
    "video_id": "LclgsZpNsnM"
+  },
+  {
+   "channel": "Aston Villa’s Mullet & Tash",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2026-12-30] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 702,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "two_goal_lead_keeps_pressing",
+     "field_kr": "두 골 앞선 뒤의 태도",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 59,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "수비 블록 높이·후반 붕괴",
+      "trigger": "2026-12-27 이후 리그 5경기 (0/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "[04:05] 「We get the second goal and it looks like we're just pressing and going for the third」(두 번째 골 뒤에도 압박하며 세 번째를 노리는 것 같았다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "keeps pressing after going two up instead of sitting off",
+     "value_kr": "물러서지 않고 계속 압박",
+     "verdict": "HELD",
+     "verdict_note": "60분까지는 맞다 — 수비 액션 평균 높이가 30–45분 46.2, 45–60분 52.3이었다. 60–76분에는 리즈에 xG 0.59를 내줬다. #59에서 리그 누적으로 재판정."
+    },
+    {
+     "axis": "instruction",
+     "field": "mings_vs_aerial_striker",
+     "field_kr": "공중볼 공격수 상대 센터백",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 22,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "밍스 선발 시 CB 역할: 빌드업 BPD vs 덜 관여하는 역할",
+      "trigger": "2026-12-14 이후 밍스 선발 3경기 (1/3)"
+     },
+     "player": "밍스",
+     "player_id": 17,
+     "points_kr": null,
+     "quote": "[06:40] 요약 — 칼버트-르윈의 체격과 공중볼 때문에 밍스를 골랐고 옳은 선택이었다",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "pick Mings over Pau Torres against an aerial striker",
+     "value_kr": "파우 토레스 대신 밍스",
+     "verdict": "HELD",
+     "verdict_note": "밍스 공중볼 3승 1패, 칼버트-르윈 1승 4패로 결과는 맞는다. 선발 이유에 대한 에메리 발언은 없다. #22 밍스 선발 3경기에서 재판정."
+    }
+   ],
+   "key_points": [
+    "2-0 뒤: 「We get the second goal and it looks like we're just pressing and going for the third」(두 번째 골 뒤에도 압박하며 세 번째를 노리는 것 같았다 · 04:05)",
+    "밍스: 칼버트-르윈을 겨냥한 공중볼 대비",
+    "실측과 다른 곳: 리즈의 후반 기회를 절반짜리로 봤지만 큰 기회가 2회였다",
+    "실측과 다른 곳: 리즈의 우세를 후반 첫 15분이라 했지만 60–76분이었다"
+   ],
+   "kind": "경기반응",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-26",
+   "published_approx": 0,
+   "report_id": 79,
+   "summary": "빌라 팬 채널 Mullet & Tash의 경기 후 반응(14분 · 12-26 · 자동 자막). 이번 시즌 최고의 전반이라고 평가했다. 밍스 선발은 칼버트-르윈의 공중볼을 막기 위한 선택이었고 맞았다고 본다. 두 골을 앞선 뒤에도 물러서지 않은 점을 이전 경기와 다른 변화로 꼽았다. 최우수 선수는 바클리다.",
+   "team_code": "AVL",
+   "title": "ASTON VILLA 2-0 LEEDS! OUR BEST PERFORMANCE OF THE SEASON?! 🤩 | Match Reaction",
+   "transcript_path": "reports/transcripts/g-3tiyPANv0.en.md",
+   "url": "https://www.youtube.com/watch?v=g-3tiyPANv0",
+   "video_id": "g-3tiyPANv0"
   },
   {
    "channel": "Bains Analysis",
@@ -50959,6 +51269,7 @@
    648
   ],
   "79": [
+   699,
    687,
    692,
    679,
@@ -50972,6 +51283,7 @@
    666,
    669,
    668,
+   702,
    671,
    665,
    683,
