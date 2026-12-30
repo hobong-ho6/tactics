@@ -1299,16 +1299,6 @@ CREATE TABLE fut_evo_ea_ack (
   CHECK ((evo_id IS NULL) <> (ea_evo_id IS NULL)),
   UNIQUE (club_player_id, evo_id, ea_evo_id)
 );
-CREATE TABLE fut_hidden_items (
-  id INTEGER PRIMARY KEY,
-  game_version TEXT NOT NULL REFERENCES game_versions(code),
-  kind TEXT NOT NULL CHECK (kind IN ('evo', 'sbc_set')),
-  item_id INTEGER NOT NULL,
-  reason TEXT,
-  hidden_at TEXT NOT NULL,
-  source TEXT NOT NULL,
-  UNIQUE (game_version, kind, item_id)
-);
 CREATE TABLE match_phase_metrics (
   id INTEGER PRIMARY KEY,
   report_id INTEGER NOT NULL REFERENCES match_reports(id),
@@ -1574,4 +1564,14 @@ CREATE TABLE "match_hypotheses" (
   confidence TEXT NOT NULL,
   created_at TEXT NOT NULL,
   UNIQUE (report_id, seq, round)
+);
+CREATE TABLE "fut_hidden_items" (
+  id INTEGER PRIMARY KEY,
+  game_version TEXT NOT NULL REFERENCES game_versions(code),
+  kind TEXT NOT NULL CHECK (kind IN ('evo', 'sbc_set', 'evo_player')),
+  item_id INTEGER NOT NULL,
+  reason TEXT,
+  hidden_at TEXT NOT NULL,
+  source TEXT NOT NULL,
+  UNIQUE (game_version, kind, item_id)
 );

@@ -29,3 +29,5 @@ INSERT INTO fut_hidden_items VALUES(28,'FC27','sbc_set',269,'사용자가 수행
 INSERT INTO fut_hidden_items VALUES(29,'FC27','sbc_set',274,'사용자가 수행하지 않기로 함','2026-12-21','사용자가 화면에서 숨김');
 INSERT INTO fut_hidden_items VALUES(30,'FC27','sbc_set',321,'사용자가 수행하지 않기로 함','2026-12-22','사용자가 화면에서 숨김');
 INSERT INTO fut_hidden_items VALUES(31,'FC27','evo',2723,'시즌 패스 15레벨에서 로봇 진화 대신 크라우치를 받음(사용자 보고 2026-12-27)','2026-12-27','사용자가 화면에서 숨김');
+INSERT INTO fut_hidden_items VALUES(32,'FC27','evo_player',11,'사용자 「보가르드랑 가르나초는 진화 대상에서 제외야」(2026-12-30)','2026-12-30','사용자 대화 지시 2026-12-30');
+INSERT INTO fut_hidden_items VALUES(33,'FC27','evo_player',58,'사용자 「보가르드랑 가르나초는 진화 대상에서 제외야」(2026-12-30)','2026-12-30','사용자 대화 지시 2026-12-30');

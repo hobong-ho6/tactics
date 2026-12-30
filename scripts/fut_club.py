@@ -821,13 +821,15 @@ def cmd_hide(con, a):
     """⭐ **안 할 진화·SBC 세트를 화면에서 숨긴다**(2026-10-20 사용자 지시 「수행 안 할 진화나 sbc는 숨기고 싶어」 · migration 108).
 
     ⛔ 수집 행(fc_evolutions·fc_sbc_sets)을 지우거나 고치지 않는다 — 숨김은 **사용자 판단**이라 별도 표에 적는다(불변규칙 2).
-    `kind`: 'evo'(진화 — 카탈로그·선수별 패스·「지금 걸 수 있는 진화」에서 함께 빠진다) | 'sbc_set'(SBC 세트).
+    `kind`: 'evo'(진화 — 카탈로그·선수별 패스·「지금 걸 수 있는 진화」에서 함께 빠진다) | 'sbc_set'(SBC 세트) |
+    'evo_player'(진화 대상에서 뺀 선수 · players.id · migration 153).
     `--undo`면 숨김을 푼다."""
     kind, item = a.kind, int(a.item)
     q = {"evo": ("SELECT name FROM fc_evolutions WHERE game_version=? AND evo_id=? ORDER BY pulled DESC LIMIT 1"),
-         "sbc_set": ("SELECT name FROM fc_sbc_sets WHERE game_version=? AND set_ea_id=? ORDER BY pulled DESC LIMIT 1")}
+         "sbc_set": ("SELECT name FROM fc_sbc_sets WHERE game_version=? AND set_ea_id=? ORDER BY pulled DESC LIMIT 1"),
+         "evo_player": ("SELECT COALESCE(name_kr, name) name FROM players WHERE ? IS NOT NULL AND id=?")}
     if kind not in q:
-        raise SystemExit(f"⛔ 모르는 숨김 종류 {kind!r} — evo | sbc_set")
+        raise SystemExit(f"⛔ 모르는 숨김 종류 {kind!r} — evo | sbc_set | evo_player")
     row = con.execute(q[kind], (a.game, item)).fetchone()
     if not row:
         raise SystemExit(f"⛔ {kind} {item}을(를) 수집 표에서 찾지 못했다")
