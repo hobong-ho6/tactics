@@ -39,6 +39,7 @@
 - 2026-12-27 · 밍스 ← Frozen Backline III 3단계 · OVR 86→88 · 완료 2026-12-27
 - 2026-12-27 · 완비사카 ← Inside the Storm 5단계 · OVR 78→87 · 완료 2026-12-27
 - 2026-12-25 · Mbaye ← Relentless [SP 11] 1단계 · OVR 87→87 · 완료 2026-12-25
+- 2026-12-25 · Fredrik Aursnes ← Flank Festivities 4단계 · OVR 85→85 · 완료 2026-12-25
 - 2026-12-25 · Madjo ← Frozen Fury 5단계 · OVR 81→86 · 완료 2026-12-25
 - 2026-12-25 · Madjo ← Magnetic Boot 1단계 · OVR 81→81 · 완료 2026-12-25
 - 2026-12-25 · Madjo ← ST Roles++ 1단계 · OVR 81→81 · 완료 2026-12-25
@@ -57,8 +58,6 @@
 - 2026-12-18 · Mbaye ← RM Roles++ 1단계 · OVR 87→87 · 완료 2026-12-18
 - 2026-12-18 · Mbaye ← LM Roles++ 1단계 · OVR 87→87 · 완료 2026-12-18
 - 2026-12-18 · Mbaye ← Galvanic Wing 5단계 · OVR 80→87 · 완료 2026-12-18
-- 2026-12-17 · Mbaye ← Forked Lightning 4단계 · OVR 76→80 · 완료 2026-12-17
-- 2026-12-17 · Fredrik Aursnes ← Flank Festivities 4단계 · OVR 81→85 · 완료 2026-12-25
 <!-- evo-ledger:end -->
 
 **분량**: 이 문서 약 16KB(목표 10~15 · 상한 20 · 목표 초과 1회째) — 12-28 갱신(선수 평가 · 리버풀전 확인 항목 추가).

@@ -444,3 +444,4 @@ INSERT INTO tactic_change_log VALUES(443,1,'starter','RM','알리송: wm_winger/
 INSERT INTO tactic_change_log VALUES(444,1,'starter','RB','하우드-벨리스: fb_wingback/Balanced','캐시: fb_wingback/Balanced','2026-12-23','자동 산출 core.opt_starters — 최근 클럽 공식전 5경기 슬롯 선발 최다(장기 부상 제외)','core.opt_starters');
 INSERT INTO tactic_change_log VALUES(445,1,'starter','RM','음바예: wm_winger/Attack','알리송: wm_winger/Attack','2026-12-23','자동 산출 core.opt_starters — 최근 클럽 공식전 5경기 슬롯 선발 최다(장기 부상 제외)','core.opt_starters');
 INSERT INTO tactic_change_log VALUES(446,1,'starter','RM','알리송: wm_winger/Attack','맥긴: wm_winger/Attack','2026-12-27','자동 산출 core.opt_starters — 최근 클럽 공식전 5경기 슬롯 선발 최다(장기 부상 제외)','core.opt_starters');
+INSERT INTO tactic_change_log VALUES(447,2,'starter','RCB','웨슬리 포파나: cb_bpd/Aggressive','라크루아: cb_bpd/Aggressive','2027-01-01','자동 산출 core.opt_starters — 최근 클럽 공식전 5경기 슬롯 선발 최다(장기 부상 제외)','core.opt_starters');
