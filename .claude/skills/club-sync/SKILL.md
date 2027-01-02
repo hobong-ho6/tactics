@@ -154,6 +154,7 @@ FUTWIZ·FUTBIN으로 대체 조회)이다 — 그 일이 실행기와 겹치면 
   ⭐ FUTWIZ 실측(2026-10-22): **in-app 브라우저 패널에서 봇 검사 없이 열린다**(같은 날 FUTBIN은 Cloudflare에 막힘).
   SBC 세트 페이지 `futwiz.com/sbcs/<slug>/<번호>`의 **번호 = EA `set_ea_id`**이고 본문에 `FORMATION 433`·`TOTAL PLAYERS`가 있다.
   ⚠️ 챌린지 링크 번호(`/sbcs/squads/<slug>/114`)는 FUTWIZ 자체 id다 — **세트당 챌린지가 1개일 때만** challenge_ea_id로 잇는다.
+  ⭐⭐ 2027-01-02부터 **futmind가 0차**다 — `--missing`(【sbc】 줄에서 자동 실행)이 결손 세트를 직접 받아 EA `challengeId`로 넣는다(브라우저 불필요 · 기존 기록 19/19 일치). 아래 FUTWIZ·FUTBIN 절차는 **그래도 남은 결손**에만 쓴다.
   ⭐ 2026-11-06부터 FUTWIZ 포메이션은 `collect_futbin_sbc_formations.py --futwiz-snippet` → `--futwiz-file`로 넣는다(source=FUTWIZ · 행 직접 입력 불필요).
      세트 안 챌린지가 여럿이면 **최소 케미 수치**로 잇고, 그걸로 못 가르면 적재하지 않고 보고한다(FUTWIZ 챌린지 id는 쓰지 않는다).
   ⛔ 봇 검사·CAPTCHA를 우회하거나 대신 풀지 않는다 — 막히면 사용자에게 Chrome에서 통과해 달라고 한다.

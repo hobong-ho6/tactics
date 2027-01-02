@@ -25,12 +25,16 @@
      세트 안에서 하나로만 맞을 때 잇는다. 갈리면 적재하지 않고 보고한다(이름 매칭 금지 · 불변규칙 6).
    FUTBIN은 2차다 — FUTWIZ에 없는 챌린지만 Chrome에서 돌린다.
 
+⭐⭐⭐ **그 둘보다 먼저 futmind를 스크립트가 직접 읽는다**(2027-01-02 · 사용자 「포메이션 자동으로 못 받아온거야?」).
+   브라우저 없이 열리고(봇 검사 없음 · robots 허용) 페이지에 EA `challengeId`와 `formation`이 그대로 있다 — 이름·케미로 이을 필요가 없다.
+   검증(2027-01-02): 진행 중 세트의 기존 기록 19건과 19/19 일치. `--missing`이 결손 세트만 받아 넣고, 그래도 남은 것만 브라우저로 간다.
+
 사용:
     python3 scripts/collect_futbin_sbc_formations.py --futwiz-snippet    # ⭐ 1차 — 앱 안 브라우저 futwiz.com 탭에서 돌릴 JS
     python3 scripts/collect_futbin_sbc_formations.py --futwiz-file /tmp/futwiz-forms-YYYYMMDD.json
     python3 scripts/collect_futbin_sbc_formations.py --print-snippet     # 2차 — Chrome(FUTBIN)에서 돌릴 JS
     python3 scripts/collect_futbin_sbc_formations.py --json-file /tmp/futbin-forms-YYYYMMDD.json
-    python3 scripts/collect_futbin_sbc_formations.py --missing           # 포메이션이 빈 챌린지 수만
+    python3 scripts/collect_futbin_sbc_formations.py --missing           # 결손을 futmind에서 자동으로 채우고, 남은 것만 알린다
 """
 import argparse
 import datetime as dt
@@ -78,6 +82,9 @@ READ = "JSON.stringify(window.__fbForms)   // done:1 이 보이면 끝 — 이 �
 
 FW_SRC = "FUTWIZ 세트 페이지 FORMATION (https://www.futwiz.com/sbcs/x/{set} · URL 번호 = EA set_ea_id · {how})"
 FW_CONF = ("MEDIUM(FUTWIZ 표기) — 등급 B(3자 사이트). 「442」식 표기를 변형 번호 없는 포메이션으로 읽었다. "
+           "⚠️ 사용자 인게임 기록과 갈리면 사용자 기록이 우선이다.")
+FM_URL = "https://futmind.com/squad-building-challenges/{set}/x"
+FM_CONF = ("HIGH(futmind 표기) — 등급 B(3자 사이트 · EA challengeId로 연결). 2027-01-02 기존 기록 19건과 19/19 일치로 검증. "
            "⚠️ 사용자 인게임 기록과 갈리면 사용자 기록이 우선이다.")
 # ⭐ 앱 안 브라우저 futwiz.com 탭에서 실행한다(봇 검사 없음). 세트마다 HTML을 받아 챌린지 카드(article)를 읽는다.
 #    DOMParser 문서에는 레이아웃이 없어 innerText가 줄을 안 나눈다 — 화면 밖 상자에 잠깐 붙여 읽는다.
@@ -132,6 +139,24 @@ def missing(con):
         "SELECT 1 FROM fc_sbc_formations WHERE game_version=? AND challenge_ea_id=?", (GAME, i)).fetchone()]
 
 
+def fetch_futmind(con, ids):
+    """결손 챌린지의 세트 페이지를 직접 받아 {challenge_ea_id: 표기}. 못 받은 것은 빼고 이유를 찍는다(브라우저 단계로 넘어간다)."""
+    sets = {}
+    for cid in ids:
+        sets.setdefault(con.execute("SELECT set_ea_id FROM fc_sbc_challenges WHERE game_version=? AND challenge_ea_id=? LIMIT 1",
+                                    (GAME, cid)).fetchone()[0], []).append(cid)
+    data = {}
+    for sid, cids in sets.items():
+        r = subprocess.run(["curl", "-sfL", "-m", "20", "-A", "Mozilla/5.0", FM_URL.format(set=sid)], capture_output=True, text=True)
+        got = dict(re.findall(r'"challengeId":(\d+),"squad":\{"id":\d+,"formation":"f(\d+)"', r.stdout.replace('\\"', '"')))
+        for cid in cids:
+            if str(cid) in got:
+                data[str(cid)] = got[str(cid)]
+            else:
+                print(f"   ⏭️ futmind {cid}: {'응답 실패 curl ' + str(r.returncode) if r.returncode else '포메이션 없음'}")
+    return data
+
+
 def apply(con, data, src_of=lambda cid: SRC, conf=CONF, site="FUTBIN"):
     forms = {r[0] for r in con.execute("SELECT name FROM fc_formations WHERE game_version=?", (GAME,))}
     have = {r[0]: (r[1], r[2] or "") for r in con.execute(
@@ -158,7 +183,7 @@ def apply(con, data, src_of=lambda cid: SRC, conf=CONF, site="FUTBIN"):
             cur, src = have[cid]
             if cur == f:
                 same.append(cid); continue
-            if not src.startswith(("FUTBIN", "FUTWIZ")):    # 사용자 인게임 기록 — 덮지 않는다
+            if not src.startswith(("FUTBIN", "FUTWIZ", "futmind")):    # 사용자 인게임 기록 — 덮지 않는다
                 conflict.append((cid, cur, f)); continue
             con.execute("""UPDATE fc_sbc_formations SET formation=?, source=?, confidence=?, updated=?
                            WHERE game_version=? AND challenge_ea_id=?""", (f, src_of(cid), conf, TODAY, GAME, cid))
@@ -300,6 +325,11 @@ def main():
             subprocess.run([str(py if py.exists() else sys.executable), str(ROOT / "scripts" / "sbc_solve.py"), "--save"])
         return
     left = missing(con)
+    if left:
+        sid_of = {r[0]: r[1] for r in con.execute("SELECT challenge_ea_id, set_ea_id FROM fc_sbc_challenges WHERE game_version=?", (GAME,))}
+        apply(con, fetch_futmind(con, left), src_of=lambda cid: f"futmind {FM_URL.format(set=sid_of[cid])} (EA challengeId) · {TODAY}",
+              conf=FM_CONF, site="futmind")
+        left = missing(con)
     print(f"포메이션 미기록 스쿼드형 챌린지 {len(left)}개{': ' + str(left) if left else ''}")
     if left:
         print("⇒ ⭐ 1차: 앱 안 브라우저 futwiz.com 탭에서 `--futwiz-snippet` 스니펫 → `--futwiz-file`로 넣는다"

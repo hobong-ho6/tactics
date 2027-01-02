@@ -70,9 +70,9 @@ STEPS = {
     ],
     "sbc": [
         ("SBC 세트·챌린지 수집", [PY, S("collect_futgg_sbc.py")], False),
-        # ⭐ 포메이션은 FUTWIZ(1차 · 2026-11-06) → FUTBIN(2차)에서 온다 — 받는 건 브라우저 단계라 여기선 **결손만 센다**.
+        # ⭐ 포메이션은 FUTWIZ(1차 · 2026-11-06) → FUTBIN(2차)에서 온다 — 받는 건 브라우저 단계라 여기선 **futmind로 자동으로 채우고**(2027-01-02) 남은 결손만 센다.
         #    받아 넣으면(`--json-file`) 그 스크립트가 해법을 바로 다시 푼다. 없는 챌린지는 `need_form`으로 남는다.
-        ("SBC 포메이션 결손(FUTBIN)", [sys.executable, S("collect_futbin_sbc_formations.py"), "--missing"], False),
+        ("SBC 포메이션 결손 채움(futmind)", [sys.executable, S("collect_futbin_sbc_formations.py"), "--missing"], False),
         ("해법 재계산", [PY, S("sbc_solve.py"), "--save"], False),
     ],
     "시세": [
@@ -121,7 +121,7 @@ AFTER = {
 LANE = {
     ("선수", "갤러리 세트 정의"): "갤러리", ("선수", "갤러리 평가(달성 가능·NEW)"): "갤러리",
     **{("진화", lb): "진화" for lb, _, _ in STEPS["진화"]},
-    ("sbc", "SBC 세트·챌린지 수집"): "sbc 수집", ("sbc", "SBC 포메이션 결손(FUTBIN)"): "sbc 수집",
+    ("sbc", "SBC 세트·챌린지 수집"): "sbc 수집", ("sbc", "SBC 포메이션 결손 채움(futmind)"): "sbc 수집",
     **{("참조", lb): "참조" for lb, _, _ in STEPS["참조"]},
 }
 POST = {("sbc", "해법 재계산"), *(("시세", lb) for lb, _, _ in STEPS["시세"])}
