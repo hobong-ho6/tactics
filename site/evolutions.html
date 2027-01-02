@@ -40,7 +40,7 @@ details.path summary{cursor:pointer;list-style:none} details.path summary::-webk
 #dupduel .opts{display:flex;flex-wrap:wrap;gap:8px 14px;margin:0 0 10px;font-size:12px} #dupduel .opts label{display:flex;align-items:center;gap:6px}
 #dupduel .opts select{max-width:210px}
 #dupduel .two{display:grid;grid-template-columns:1fr 1fr;gap:10px} #dupduel .side{border-top:3px solid var(--l);background:var(--card);border-radius:8px;padding:10px;font-size:12px;min-width:0}
-#dupduel .side.r{border-color:var(--r)} #dupduel .side select{width:100%;margin-bottom:6px} #dupduel .side .big{font-size:24px;font-weight:700;line-height:1.2}
+#dupduel .side.r{border-color:var(--r)} #dupduel .side select{width:100%;margin-bottom:6px} #dupduel .side .fc-gcell{width:min(190px,100%);margin:0 auto 8px;pointer-events:none} #dupduel .side .big{font-size:24px;font-weight:700;line-height:1.2}
 #dupduel .sum{display:grid;gap:6px;margin:12px 0} #dupduel .sum>div{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;background:var(--card);border-radius:8px;padding:8px 12px}
 #dupduel .sum b{font-size:19px;font-variant-numeric:tabular-nums} #dupduel .sum>div>:last-child{text-align:right} #dupduel .sum .mid{text-align:center;font-size:12px}
 #dupduel .rw{display:grid;grid-template-columns:38px minmax(0,1fr) 104px minmax(0,1fr) 38px;gap:6px;align-items:center;font-size:13px;line-height:1.75;font-variant-numeric:tabular-nums}
@@ -3497,6 +3497,8 @@ function renderDuel(cards, at, posOf, rarity){
   const win = f => keys.filter(k => L.a[k] != null && R.a[k] != null && f(L.a[k] - R.a[k])).length;
   const poss = posOf(L.p).filter(x => posOf(R.p).includes(x)), po = (s, x) => { const v = posOvrRaw(s.a, x, EVO.ovr_model); return v == null ? null : Math.round(v * 10) / 10; };
   const side = (s, c, i) => `<div class="side ${c}"><select data-side="${i}" aria-label="${i ? '오른쪽' : '왼쪽'} 카드">${cards.map(p => `<option value="${p.id}"${p.id === s.p.id ? ' selected' : ''}>${esc(name(p))}</option>`).join('')}</select>
+    <div class="fc-gcell">${cardArt({ ...s.p, current_ovr: s.ovr, current_playstyles: s.ps.join(', '), current_six: s.use ? JSON.stringify(faceFromAttrs(s.pj.at, EVO.face_stats || [], false)) : s.p.current_six })
+      || (s.p.card_image_url ? `<img src="${esc(s.p.card_image_url)}" alt="${esc(s.p.name)} 카드" style="width:100%">` : '')}</div>
     <div><span class="big">${s.ovr ?? '—'}</span> <span class="dim">표기 OVR</span>${s.use ? ' <span class="chip">진화 완료 예상</span>' : s.pj ? ' <span class="chip">진화 진행 중</span>' : ''}</div>
     <div>개인기 ${s.sm ?? '—'}★ · 약발 ${s.wf ?? '—'}★</div>
     <div><b>${s.ps.filter(x => x.endsWith('+')).map(esc).join(' · ') || 'PlayStyle+ 없음'}</b></div><div class="dim">${s.ps.filter(x => !x.endsWith('+')).map(esc).join(' · ') || 'PlayStyle 없음'}</div></div>`;
