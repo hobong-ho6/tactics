@@ -1,0 +1,32 @@
+# 전사(자동 생성 자막) — 8p28gXf8bdE (en)
+
+> 원본: https://www.youtube.com/watch?v=8p28gXf8bdE · 수집: scripts/yt_transcript.py
+> ⚠️ 유튜브 자동 생성 자막 — 오인식 가능. 인용 시 confidence에 auto-caption 명기.
+
+**[00:00]** Aston Villa were two nil up and cruising. They were making Liverpool look completely second best. 10 men and 50 minutes later, they walked off on the wrong end of a 5-2 defeat. How does a game swing that violently in a single afternoon? It wasn't luck. It was one reckless decision and two massive goalkeeper saves combined with a ruthless tactical squeeze in the half spaces. Let's break down how Liverpool pulled off an unforgettable comeback.
+
+**[00:30]** [cheering] Welcome back to the tactical board for Premier League week 18. Aston Villa and Liverpool matched up on paper in 4-2-3-1 shapes, yet they played with completely different rhythms in the opening half hour. Unai Emery named Zion Suzuki in goal behind Howard Bellis, Pau Torres, Tyrone Mings, and Matson. Kamara and John McGinn anchored midfield behind Cash, Johann Manzambi, Embe, and Nicolas Jackson. Liverpool counted with Alisson
+
+**[01:00]** Becker behind Frimpong, Ronald Araujo, Jaque, and Tsimikas. Young Trey Nyoni partnered Alexis Mac Allister in the double pivot behind Szoboszlai, Florian Wirtz, Barcola, and Alexander Isak leading the line. On paper, it looked tight and tactical. On the grass, it exploded into chaos. From the opening whistle, Aston Villa played with far sharper intensity. They hunted Liverpool's back line high up the pitch and won their midfield duels. In
+
+**[01:32]** the 21st minute, that pressure paid off from a corner kick. Liverpool failed to clear the danger zone inside the six yard box. Pau Torres arrived at the back post and swept a clean left-footed finish past Alisson for one nil. Just five minutes later, Liverpool pressed the self-destruct button. Trying to play out from the back, they coughed up possession cheaply. Embe burst through only for Alisson to deny him with a sharp save before Manzambi onto the loose ball and drew a foul from Mac
+
+**[02:03]** Allister. Captain John McGinn buried the penalty into the bottom left corner for two nil. Villa could easily have had three or four before the break. Mané ran the show between the lines, slicing Liverpool open for Nicolas Jackson. One run was flagged offside and another forced a huge stop from Alisson on 31 minutes. Liverpool didn't register a single shot on target until the 45th minute. So why did everything flip completely on
+
+**[02:33]** its head? Look closely at the 40th minute. Ahead two nil and dictating every phase of play, Tyrone Mings lunged into a dangerous challenge on Alexis Mac Allister. Referee Andy Madley checked the pitchside monitor and produced a straight red card. Suddenly, Aston Villa's entire tactical blueprint evaporated. Up to that moment, Emery's midblock was choking Liverpool's central progression. Mac Allister and Nyoni were isolated
+
+**[03:03]** while Mané exploited the space behind them. Down to 10 men, Villa had to drop into a narrow 4-4-1 low block. Playing 50 minutes without their left-sided defensive anchor changed the pitch geometry. With no third center back and tired legs in midfield, Liverpool pushed Florian Wirtz, Dominik Szoboszlai, and Trey Nyoni into the half spaces. Every time Villa shifted across to shut down the wing, the inside channel opened up. Liverpool pinned Villa's fullbacks deep
+
+**[03:35]** and overloaded the edges of the box, turning a physical contest into a relentless 50-minute siege. Four decisive moments turned this match completely upside down. First, eight minutes into first half stoppage time, Wirtz slipped a pass to Trey Nyoni. The youngster drove straight at the heart of Villa's reshaped defense, shifted onto his right foot, and drilled a low finish past Suzuki for two one. That goal changed the mood in both dressing rooms
+
+**[04:05]** at halftime. Second, look at minute 59. Even with 10 men, Villa launched a lightning counter. Ibrahim Mbe broke clean through one on one. A goal makes it three one. Instead, Alisson stood tall and produced a season defining stop. Just three minutes later, Liverpool made Villa pay. Szoboszlai whipped an inviting cross from the right. Alexis Mac Allister ghosted between the center backs to steer home the equalizer. VAR checked Isak for offside, found no conclusive touch, and
+
+**[04:36]** the goal stood. On 71 minutes, Szoboszlai's corner deflected off Kamara into the box. Substitute Federico Chiesa reacted fastest, smashing off the inside of the post for three two. In the closing minutes, exhausted 10 man Villa finally folded. Wirtz squared for Luis Kumas on 87 minutes, then buried the fifth himself on 89. >> [cheering] >> When you evaluate individual performances, three Liverpool players stand above the rest. Alongside one
+
+**[05:08]** unforgettable first half display from Villa's number 28, Alisson Becker deserves enormous credit for keeping Liverpool alive. Without his stops on Jackson at two nil and Mbe at two one, there is no comeback. In midfield, Alexis Mac Allister showed genuine leadership. He shook off conceding the penalty, won the red card foul, and scored the equalizer. Florian Wirtz was devastating once space opened up, finishing with a goal and two assists, while young Trey Nyoni provided the
+
+**[05:40]** vital spark just before the interval. For a stunned Villa, Johan Manzambi was electric before the red card, pulling every string. And Liverpool substitutes Federico Chiesa and Lewis Koumas delivered clinical punch. Ultimately, Tyrone Mings' moment of madness proved the single costliest error, turning Villa's 18 shot display into a painful 21 shot defeat. So what is the final verdict from Villa Park? Aston Villa were genuinely
+
+**[06:10]** brilliant for the opening 40 minutes, more aggressive, sharper in transitions and fully deserving of their two-goal cushion. Had it stayed 11 versus 11, Liverpool's sloppy buildup could have cost them. But football punishes a loss of discipline. Once Tyrone Mings saw red, Liverpool were patient, clinical and utterly ruthless. For Unai Emery, the lesson is clear. Protect central zones and keep 11 men on the pitch. For Liverpool, the mentality and bench depth
+
+**[06:41]** were championship caliber, even if the opening half hour sent a loud warning about defensive transitions. Now over to you. If Mings stays on the pitch, do Liverpool still find a way back? Or was that red card the only reason this ended 5-2? Drop your thoughts below. >> [cheering]

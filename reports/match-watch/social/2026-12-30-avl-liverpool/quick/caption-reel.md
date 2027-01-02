@@ -2,7 +2,7 @@
 
 Aston Villa vs Liverpool tactics: 40 minutes of control, one red card, five goals. 🟥
 
-With 11 men Villa won the xG 1.88 to 0.23. Cash played high on the right, Harwood-Bellis tucked in as a third centre-back and Manzambi ran the space behind Jackson.
+With 11 men Villa won the xG 1.86 to 0.24. Cash played high on the right, Harwood-Bellis tucked in as a third centre-back and Manzambi ran the space behind Jackson.
 Then Mings was sent off. Villa went 4-4-1, Ngumoha dragged two defenders wide and Szoboszlai was left free again and again.
 
 Our EA FC27 setup for this match drops later this week.

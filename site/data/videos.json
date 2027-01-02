@@ -1,8 +1,172 @@
 {
  "all": [
   {
-   "channel": "OrangeTactics",
+   "channel": "Overload TV",
    "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 724,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "st_drop_and_release",
+     "field_kr": "잭슨의 하강 연결",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 4,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
+      "trigger": "2026-12-27 이후 리그 5경기 (1/5)"
+     },
+     "player": "잭슨",
+     "player_id": 76,
+     "points_kr": null,
+     "quote": "[02:32] 「Jackson played it first time round the corner to a runner going past」(잭슨이 지나가는 동료에게 한 번에 돌려 줬다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "drop in front of the centre-backs and release a runner first time",
+     "value_kr": "센터백 앞으로 내려와 침투하는 동료에게 한 번에 내준다",
+     "verdict": "HELD",
+     "verdict_note": "11명 구간 실측과 맞는다(잭슨 키패스 3). 경기 실측 1위는 타깃맨/와이드지만 2위 폴스9/빌드업과 Δ0.007 무결정이라 정본(어드밴스드/서포트)을 바꾸지 않는다. #4 리그 누적으로 재판정."
+    },
+    {
+     "axis": "instruction",
+     "field": "ten_men_free_fullback",
+     "field_kr": "10명 수비 · 상대 풀백",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 16,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "리드·수세 시 하강 형태: 편중 백5 vs 백6",
+      "trigger": "2026-12-27 이후 리그 5경기 (1/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "[05:05] 「he was the one nobody picked up」(아무도 맡지 않은 선수가 그였다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "do not leave the best passing full-back free",
+     "value_kr": "패스가 좋은 반대쪽 풀백을 비우지 않는다",
+     "verdict": "HELD",
+     "verdict_note": "62분 장면과 소보슬라이 도움 2 · xA 0.73이 지지한다. 다만 10명이면 누구를 비워도 한 명은 남으므로 처방이 아니라 우선순위 문제다. #16 리그 누적으로 재판정."
+    }
+   ],
+   "key_points": [
+    "[02:02] 11명 구간: 리버풀 풀백은 높고 니오니·맥 알리스터는 가운데에서 벗어나 센터백 앞이 비었다 — 잭슨이 거기로 내려왔다",
+    "[05:05] 10명 구간: 빌라 오른쪽 미드가 치미카스를 맡아 백5가 되고 중원은 3명만 남았다",
+    "[05:36] 드리블 성공 리버풀 19 · 빌라 4라고 말한다(FotMob 기준 20 · 5)",
+    "[06:08] 만잠비가 마트센을 도우러 간 자리에서 소보슬라이가 크로스를 올렸다",
+    "⚠️ 첫 골을 하우드-벨리스의 플릭으로 설명한다 — 이벤트에는 이사크의 걷어내기만 있어 실측을 따른다"
+   ],
+   "kind": "전술분석",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2027-01-02",
+   "published_approx": 0,
+   "report_id": 80,
+   "summary": "리버풀 역전을 오른쪽 풀백 소보슬라이로 설명한 영상이다. 11명일 때는 잭슨이 내려와 센터백을 끌어내고 돌아 들어가는 동료에게 한 번에 내주는 움직임이 통했다고 본다. 퇴장 뒤에는 치미카스가 높이 올라가 빌라 오른쪽 미드를 수비 라인으로 끌어내리고, 양쪽 드리블러가 나머지 미드를 당겨 소보슬라이가 비었다고 설명한다. 62분 동점골은 만잠비가 마트센을 도우러 간 사이 그가 비운 자리에서 나왔다.",
+   "team_code": "AVL",
+   "title": "Liverpool Were Two Goals Down at Villa Park and Won by Three",
+   "transcript_path": "reports/transcripts/-e4lCol61S8.en.md",
+   "url": "https://www.youtube.com/watch?v=-e4lCol61S8",
+   "video_id": "-e4lCol61S8"
+  },
+  {
+   "channel": "Motion Football",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 732,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "ten_men_zone14",
+     "field_kr": "10명 수비 · 박스 앞 공간",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 53,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "실점 장면 수비 귀속: 침투 추적·박스 앞",
+      "trigger": "2026-12-31 이후 리그 5경기 (0/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "[08:47] 「Twice a Liverpool central midfielder went right through it」(리버풀 중앙 미드필더가 그 공간을 두 번이나 그대로 지나갔다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "screen the space in front of the back four first",
+     "value_kr": "수비 바로 앞 가운데로 들어오는 미드필더를 먼저 막는다",
+     "verdict": "HELD",
+     "verdict_note": "실측이 지지한다 — 퇴장 뒤 첫 31분, 박스 앞 가운데(WhoScored x 66.7–83.5 · y 30–70) 상대 터치가 첼시 3, 리버풀 32(니오니 11). 단 10명 경기 2개뿐이고 이 공간만 막는 팀 지시 축이 없다. #53 리그 누적으로 재판정."
+    },
+    {
+     "axis": "instruction",
+     "field": "ten_men_back_five",
+     "field_kr": "10명 수비 · 수비수 추가",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 16,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "리드·수세 시 하강 형태: 편중 백5 vs 백6",
+      "trigger": "2026-12-27 이후 리그 5경기 (1/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "[09:19] 「the change Emory made that day, a fifth defender, was Ming」(그날 에메리가 넣은 다섯 번째 수비수가 밍스였다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "add a fifth defender",
+     "value_kr": "센터백을 넣어 백5로 바꾼다",
+     "verdict": "HELD",
+     "verdict_note": "첼시전 사실은 맞다. 다만 영상도 백5로 바꾼 뒤 첼시의 슈팅 9개가 나왔다고 인정한다 — 백5가 막았다는 근거는 아니다. #16에서 리그 누적으로 재판정."
+    }
+   ],
+   "key_points": [
+    "[01:05] 퇴장 뒤 빌라의 10명은 두 경기가 거의 같다 — 다른 자리는 오른쪽(첼시전 알리송 · 이번 음바예) 하나이고 61분부터는 완전히 같다",
+    "[02:37] 니오니 골: 하우드-벨리스는 이사크, 파우 토레스는 맥 알리스터, 캐시는 바르콜라에게 묶여 앞으로 나올 수비수가 없었다",
+    "[04:09] 첼시는 같은 공간의 카이세도에게 주지 않고 바깥으로 보냈다",
+    "[07:46] 퇴장 뒤 31분 동안 박스 앞 가운데 터치: 리버풀 28 · 첼시 3(영상 집계). 우리 WhoScored 집계도 32 · 3으로 같은 방향",
+    "[09:19] 첼시전에서는 밍스를 넣어 백5로 바꿨지만 이번에는 그 밍스가 퇴장당했다"
+   ],
+   "kind": "전술분석",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2027-01-01",
+   "published_approx": 0,
+   "report_id": 80,
+   "summary": "첼시전(12-21)과 리버풀전을 나란히 놓고 10명 빌라가 왜 한 번은 버티고 한 번은 무너졌는지 비교한 영상이다. 두 경기의 10명은 거의 같은 선수였고 4-4-1 낮은 블록도 같았다고 본다. 달랐던 것은 상대가 공을 둔 곳이다. 첼시는 바깥으로 돌려 크로스를 올렸고, 리버풀은 중앙 미드필더 두 명이 수비 바로 앞 공간으로 들어가 두 골을 넣었다. 첼시전에서 77분에 들어가 백5를 만든 밍스가 이번에는 퇴장당한 당사자였다는 점도 짚는다.",
+   "team_code": "AVL",
+   "title": "Ten-Man Villa Held Chelsea. Why Not Liverpool?",
+   "transcript_path": "reports/transcripts/niVy3DR1bCM.en.md",
+   "url": "https://www.youtube.com/watch?v=niVy3DR1bCM",
+   "video_id": "niVy3DR1bCM"
+  },
+  {
+   "channel": "OrangeTactics",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 715,
    "impl_claims": [
     {
@@ -121,8 +285,50 @@
    "video_id": "cQCO_7SkYN0"
   },
   {
-   "channel": "1874 : The Aston Villa Channel",
+   "channel": "스포츠설계도",
    "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 734,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "[02:35] 60분 음바예의 슈팅은 알리송 베커의 무릎에 막혔다 — 들어갔다면 3-1",
+    "[04:37] 측면에서 보낸 공 세 번: 받을 선수 없음 → 파우 토레스가 걷어냄 → 맥 알리스터",
+    "[05:42] 키에사는 투입 직전 윙어도 먼 쪽 골대까지 오라는 지시를 들었다 — 이라올라 회견과 같다"
+   ],
+   "kind": "전술분석",
+   "lang": "ko",
+   "obs_points": [],
+   "published": "2027-01-01",
+   "published_approx": 0,
+   "report_id": 80,
+   "summary": "빌라의 세 번째 골과 리버풀의 세 번째 골을 대비해 경기를 풀어낸 한국어 영상이다. 60분 음바예의 1대1을 알리송 베커가 무릎으로 막은 장면을 분기점으로 잡는다. 리버풀의 측면 공격 세 번을 나란히 놓고 앞에서 잘리던 공이 62분에는 뒤에서 들어온 맥 알리스터에게 닿았다고 설명한다. 키에사가 먼 쪽 골대에 있었던 것은 이라올라의 지시였다고 전한다.",
+   "team_code": "AVL",
+   "title": "10명한테 지던 리버풀, 어떻게 5대2로 뒤집었나?",
+   "transcript_path": "reports/transcripts/ovngiD7Tnms.ko.md",
+   "url": "https://www.youtube.com/watch?v=ovngiD7Tnms",
+   "video_id": "ovngiD7Tnms"
+  },
+  {
+   "channel": "1874 : The Aston Villa Channel",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 716,
    "impl_claims": [
     {
@@ -195,7 +401,7 @@
   },
   {
    "channel": "Bains Analysis",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 722,
    "impl_claims": [
     {
@@ -325,7 +531,7 @@
   },
   {
    "channel": "Chalk & Pitch",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 707,
    "impl_claims": [
     {
@@ -436,8 +642,143 @@
    "video_id": "9S6xpIj9ZdA"
   },
   {
-   "channel": "Football Now Understood",
+   "channel": "Floodlit Ledger",
    "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 735,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "ten_men_sub_timing",
+     "field_kr": "10명일 때 교체 시점",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 59,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "수비 블록 높이·후반 붕괴",
+      "trigger": "2026-12-27 이후 리그 5경기 (1/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "[09:12] 「fresh legs in midfield to go and stand on warts」(비르츠 앞에 설 지치지 않은 미드필더)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "fresh midfield legs right after the equaliser",
+     "value_kr": "동점 직후 중원에 새 선수를 넣는다",
+     "verdict": "HELD",
+     "verdict_note": "61–70분이 가장 나쁜 구간(빌라 패스 10 · 상대 PPDA 2.0)이었다는 실측과 방향이 같다. 교체를 당겼을 때의 결과는 알 수 없고 에메리가 이유를 밝힌 기록도 없다. #59 후반 붕괴를 리그 누적으로 재판정."
+    },
+    {
+     "axis": "instruction",
+     "field": "st_link_runners",
+     "field_kr": "잭슨과 배후 침투",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 4,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "잭슨 ST 역할: 어드밴스드 vs 폴스9(배후 러너)",
+      "trigger": "2026-12-27 이후 리그 5경기 (1/5)"
+     },
+     "player": "잭슨",
+     "player_id": 76,
+     "points_kr": null,
+     "quote": "[02:34] 「Nicholas Jackson comes short and holds the ball」(잭슨이 짧게 내려와 공을 지킨다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "Jackson holds it, Manzambi and Mbaye run past",
+     "value_kr": "잭슨이 지키고 만잠비·음바예가 앞질러 뛴다",
+     "verdict": "HELD",
+     "verdict_note": "Overload TV와 같은 해석이고 11명 구간 장면과 맞는다. 역할 실측은 Δ0.007 무결정. #4 리그 누적으로 재판정."
+    }
+   ],
+   "key_points": [
+    "[02:34] 첫 골부터 퇴장까지 19분 동안 슈팅 빌라 9 · 리버풀 2",
+    "[03:34] 퇴장 전 13 대 5, 뒤 5 대 17",
+    "[06:05] 은구모하는 드리블 10번 중 9번 성공 — 두 번째 수비수를 끌어냈다",
+    "[08:41] 2-2 직후 비르츠를 막을 새 중원 자원이 필요했다는 비판",
+    "⚠️ 87분 실점의 실수를 바클리로 말하지만 이벤트 기록은 부엔디아(86:35)다"
+   ],
+   "kind": "전술분석",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-31",
+   "published_approx": 0,
+   "report_id": 80,
+   "summary": "퇴장과 이라올라 중 누가 경기를 뒤집었는지 저울질하고 퇴장 60, 이라올라 40으로 결론 낸 리버풀 쪽 영상이다. 퇴장 전 슈팅 13 대 5, 퇴장 뒤 5 대 17을 근거로 든다. 첼시도 같은 상황이었지만 뚫지 못했다는 점에서 니오니의 돌파, 은구모하 투입, 소보슬라이의 자유를 리버풀의 몫으로 본다. 에메리가 2-2 직후 중원에 새 선수를 넣지 않고 81분에 네 명을 한꺼번에 바꾼 것을 비판한다.",
+   "team_code": "AVL",
+   "title": "Liverpool Were Losing Badly. Then Iraola Did This",
+   "transcript_path": "reports/transcripts/sGrStY3GliU.en.md",
+   "url": "https://www.youtube.com/watch?v=sGrStY3GliU",
+   "video_id": "sGrStY3GliU"
+  },
+  {
+   "channel": "Football Decoded",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 725,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "ten_men_inside_channel",
+     "field_kr": "10명 수비 · 안쪽 통로",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 53,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "실점 장면 수비 귀속: 침투 추적·박스 앞",
+      "trigger": "2026-12-31 이후 리그 5경기 (0/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "[03:03] 「Every time Villa shifted across to shut down the wing, the inside channel opened up」(측면을 막으러 옮길 때마다 안쪽 통로가 열렸다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "protect the inside channel when shifting wide",
+     "value_kr": "측면으로 옮겨도 안쪽 통로를 먼저 지킨다",
+     "verdict": "HELD",
+     "verdict_note": "퇴장 뒤 박스 앞 가운데 터치 32회와 62분 장면이 지지한다. 단일 경기 10명 구간. #53 리그 누적으로 재판정."
+    }
+   ],
+   "key_points": [
+    "[03:03] 퇴장 뒤 좁은 4-4-1 — 측면으로 옮길 때마다 안쪽 통로가 열렸다",
+    "[06:10] 에메리의 교훈: 가운데를 지킨다",
+    "⚠️ 초반 빌라가 높은 곳에서 강하게 압박했다고 하지만 11명 구간 PPDA는 19.0으로 약했다",
+    "⚠️ 71분을 카마라 굴절로 말하지만 이벤트 기록은 알리송이다"
+   ],
+   "kind": "전술분석",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-31",
+   "published_approx": 0,
+   "report_id": 80,
+   "summary": "퇴장 전후의 공간 변화를 다룬 중립 전술 영상이다. 11명일 때는 만잠비가 상대 미드 뒤 공간을 지배했고, 10명이 된 뒤에는 좁은 4-4-1로 내려서 안쪽 통로가 열렸다고 본다. 빌라가 측면을 막으러 옮길 때마다 비르츠·소보슬라이·니오니가 안쪽으로 들어갔다는 설명이다. 결론은 가운데를 지키고 11명을 유지하라는 것이다.",
+   "team_code": "AVL",
+   "title": "Aston Villa vs Liverpool 2-5 | Premier League Tactical Analysis Highlight",
+   "transcript_path": "reports/transcripts/8p28gXf8bdE.en.md",
+   "url": "https://www.youtube.com/watch?v=8p28gXf8bdE",
+   "video_id": "8p28gXf8bdE"
+  },
+  {
+   "channel": "Football Now Understood",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 721,
    "impl_claims": [
     {
@@ -567,7 +908,7 @@
   },
   {
    "channel": "Line Breakers",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 704,
    "impl_claims": [
     {
@@ -668,8 +1009,103 @@
    "video_id": "0fekFZngaQQ"
   },
   {
-   "channel": "The Tactical Frame",
+   "channel": "The Football Connect",
    "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 733,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "[09:21] 비르츠와 은구모하가 리버풀 왼쪽에 몰려 71·87분 골이 그쪽에서 나왔다",
+    "[10:22] 소보슬라이는 오른쪽 풀백이 가장 잘 맞는다는 의견",
+    "⚠️ 비르츠의 도움을 3개라고 말하지만 실제는 2개다"
+   ],
+   "kind": "경기반응",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-31",
+   "published_approx": 0,
+   "report_id": 80,
+   "summary": "리버풀 팬의 경기 반응 영상이다. 전술 분석이라는 제목과 달리 대부분 감상이고, 후반 리버풀의 왼쪽 과부하와 소보슬라이의 오른쪽 풀백 기용을 승인으로 꼽는다. 밍스의 태클은 명백한 퇴장이었다고 본다. 이 경기에서 배울 것을 일반화하기는 어렵다고 스스로 덧붙인다.",
+   "team_code": "AVL",
+   "title": "HOW 10-MAN VILLA COLLAPSED! Aston Villa 2-5 Liverpool Tactical Analysis",
+   "transcript_path": "reports/transcripts/oMW-TVetIyA.en.md",
+   "url": "https://www.youtube.com/watch?v=oMW-TVetIyA",
+   "video_id": "oMW-TVetIyA"
+  },
+  {
+   "channel": "The Holy Trinity Show | Aston Villa",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 730,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "winger_end_product",
+     "field_kr": "음바예의 역습 마무리",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 48,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "음바예 우측 윙어 기능: 폭·배후 침투·수비",
+      "trigger": "2026-12-09 이후 음바예 RM,RAM,RW 선발 2경기 (1/2)"
+     },
+     "player": "음바예",
+     "player_id": 86,
+     "points_kr": null,
+     "quote": "[04:40] 「the weight and the timing of a pass」(패스의 세기와 시점)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "improve final pass and finishing on the counter",
+     "value_kr": "역습에서 마지막 패스와 마무리를 다듬어야 한다",
+     "verdict": "HELD",
+     "verdict_note": "22분 큰 기회와 60분 1대1(xG 0.14)이 모두 막힌 실측과 맞는다. 선수 기량 평가라 역할·포커스를 바꿀 근거는 아니다. #48 우측 선발 누적으로 재판정."
+    }
+   ],
+   "key_points": [
+    "[02:07] 퇴장 전 빌라는 상대를 박스 밖에 묶고 위험한 프리킥도 내주지 않았다",
+    "[04:40] 음바예: 마무리와 함께 역습 패스의 세기·시점이 과제",
+    "[06:10] 니오니가 너무 쉽게 수비를 지나갔고 가까운 포스트를 내줬다",
+    "[02:39] 상대의 주전 공백이 많았던 날이라 더 아쉽다는 평가"
+   ],
+   "kind": "경기반응",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-31",
+   "published_approx": 0,
+   "report_id": 80,
+   "summary": "빌라 팬 채널의 돌아보기 영상이다. 밍스 한 명의 탓으로 돌리는 것은 지나치게 단순하고, 퇴장 전에 서너 골로 끝내지 못한 것을 두 번째 문제로 본다. 음바예는 마무리뿐 아니라 역습에서 패스의 세기와 시점에도 아쉬움이 있었다고 짚는다. 첼시보다 경험 많은 상대였다는 점, 니오니의 만회골이 분위기를 바꿨다는 점을 이유로 들고, 첫 37분을 다시 보라고 권한다.",
+   "team_code": "AVL",
+   "title": "Aston Villa 2 Liverpool 5 | English Premier League Football Review | The Holy Trinity Show",
+   "transcript_path": "reports/transcripts/UGJzAf-xumg.en.md",
+   "url": "https://www.youtube.com/watch?v=UGJzAf-xumg",
+   "video_id": "UGJzAf-xumg"
+  },
+  {
+   "channel": "The Tactical Frame",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 708,
    "impl_claims": [
     {
@@ -799,7 +1235,7 @@
   },
   {
    "channel": "The Villans",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 711,
    "impl_claims": [
     {
@@ -900,8 +1336,89 @@
    "video_id": "OvrykOHa8FY"
   },
   {
-   "channel": "UTV | Aston Villa Fan Channel",
+   "channel": "Third Man Run",
    "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 728,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "build_up_back_three",
+     "field_kr": "빌드업 형태",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 13,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "풀백 비대칭: 한쪽 전진·반대쪽 백3",
+      "trigger": "2026-12-07 이후 캐시 RB 선발 5경기 (2/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "[01:01] 「when Liverpool press, Villa usually have a spare player」(리버풀이 압박하면 빌라에는 보통 한 명이 남는다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "three centre-backs behind the first press",
+     "value_kr": "센터백 셋 + 홀딩으로 전방 압박에서 한 명을 남긴다",
+     "verdict": "HELD",
+     "verdict_note": "11명 구간 실측의 보유 3-2-5와 맞는다(하우드-벨리스가 뒤에 남음). 오른쪽 풀백이 남는 구성은 1경기뿐이다. #13 누적으로 재판정."
+    },
+    {
+     "axis": "instruction",
+     "field": "late_runner_marking",
+     "field_kr": "크로스 수비",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 53,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "실점 장면 수비 귀속: 침투 추적·박스 앞",
+      "trigger": "2026-12-31 이후 리그 5경기 (0/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "[03:35] 「The danger is the one who isn't there yet」(위험한 선수는 아직 도착하지 않은 선수다)",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "track midfielders arriving late at crosses",
+     "value_kr": "박스에 늦게 들어오는 미드필더를 따라간다",
+     "verdict": "HELD",
+     "verdict_note": "62분 실점과 맞는다. 10명 구간 1장면이고 놓친 선수를 영상마다 다르게 지목한다. #53 리그 누적으로 재판정."
+    }
+   ],
+   "key_points": [
+    "[01:01] 빌라는 백3 + 홀딩 미드로 압박에서 한 명을 남겼다",
+    "[00:31] 빌라의 두 골은 모두 오픈플레이가 아니다 — 오픈플레이 xG 0.58 대 2.67(우리 수집값과 같다)",
+    "[03:35] 수비수는 박스 안의 선수를 보고, 위험은 아직 도착하지 않은 선수다",
+    "[04:06] 소보슬라이의 크로스가 맥 알리스터의 최근 리그 세 골을 모두 만들었다(Opta)"
+   ],
+   "kind": "전술분석",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-31",
+   "published_approx": 0,
+   "report_id": 80,
+   "summary": "리버풀 관점에서 경기를 세 개로 나눠 설명한 영상이다. 빌라는 센터백 셋을 뒤에 두고 리버풀의 전방 압박에서 남는 선수를 만들었지만, 정작 두 골은 코너와 페널티에서 나왔다고 짚는다. 오픈플레이 기대득점은 빌라 0.58, 리버풀 2.67로 본다. 퇴장 뒤의 핵심으로는 박스에 늦게 도착하는 맥 알리스터를 꼽는다.",
+   "team_code": "AVL",
+   "title": "Aston Villa 2-5 Liverpool Explained: Three Games in One Night",
+   "transcript_path": "reports/transcripts/T4BNkJYvpls.en.md",
+   "url": "https://www.youtube.com/watch?v=T4BNkJYvpls",
+   "video_id": "T4BNkJYvpls"
+  },
+  {
+   "channel": "UTV | Aston Villa Fan Channel",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 712,
    "impl_claims": [
     {
@@ -986,7 +1503,7 @@
      "value": "keep attacking at home instead of only defending",
      "value_kr": "홈에서는 내려앉지 않고 계속 공격한다",
      "verdict": "HELD",
-     "verdict_note": "에메리의 역습 의도 발언과 같은 방향이다. 결과는 10명 구간 xG 0.38 대 3.05로 나빴다. 첼시전 내려앉기와 대조해 #16 리그 누적으로 재판정."
+     "verdict_note": "에메리의 역습 의도 발언과 같은 방향이다. 결과는 10명 구간 xG 0.39 대 3.04로 나빴다. 첼시전 내려앉기와 대조해 #16 리그 누적으로 재판정."
     },
     {
      "axis": "role",
@@ -1048,8 +1565,51 @@
    "video_id": "Vy8bgyuUq8U"
   },
   {
-   "channel": "1874 : The Aston Villa Channel",
+   "channel": "海外サッカー分析 トラキック",
    "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 726,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "[04:08] 골키퍼가 막고 싶었을 골은 니오니와 키에사의 두 골까지라는 판단",
+    "[04:38] 평점 4(빌라 뉴스) · 5(풋볼 인사이더) · 6.4(데이터 사이트) — 우리 수집 평점 5.9",
+    "[05:09] 빌라 팬은 젊은 골키퍼를 감싸고 중립 팬은 과대평가라고 본다",
+    "⚠️ 키에사의 골을 가까운 포스트 실점으로 분류하지만 실제로는 굴절된 공이 먼 쪽으로 흐른 장면이다"
+   ],
+   "kind": "전술분석",
+   "lang": "ja",
+   "obs_points": [],
+   "published": "2026-12-31",
+   "published_approx": 0,
+   "report_id": 80,
+   "summary": "5실점에서 스즈키의 책임을 골마다 따진 일본어 영상이다. 가까운 포스트를 내준 니오니와 키에사의 골 정도가 골키퍼 몫이고 나머지 셋은 수비가 먼저 무너졌다고 판단한다. 매체 평점이 4에서 6.4까지 갈렸고 빌라 팬은 옹호, 중립 팬은 비판이 많았다고 정리한다. 붕괴의 출발점은 골키퍼가 아니라 퇴장이라고 결론 낸다.",
+   "team_code": "AVL",
+   "title": "「2対0で勝っていたのに、5失点しました」アストン・ヴィラ 2-5 リヴァプール｜鈴木彩艶の責任はどれだけあったのか",
+   "transcript_path": "reports/transcripts/CVP5mR1wn00.ja.md",
+   "url": "https://www.youtube.com/watch?v=CVP5mR1wn00",
+   "video_id": "CVP5mR1wn00"
+  },
+  {
+   "channel": "1874 : The Aston Villa Channel",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 720,
    "impl_claims": [
     {
@@ -1189,7 +1749,7 @@
   },
   {
    "channel": "Aston Villa Football Club",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 713,
    "impl_claims": [
     {
@@ -1218,7 +1778,7 @@
      "value": "stay resilient and threaten in transition",
      "value_kr": "버티면서 역습으로 기회를 만든다",
      "verdict": "HELD",
-     "verdict_note": "감독 본인 발언이라 의도는 확인된다. 결과는 10명 구간 xG 0.38 대 3.05로 첼시전(무실점)과 갈렸다. 단일 경기로 게임플랜을 확정하지 않는다. #16 리드·수세 하강 형태를 리그 누적으로 재판정."
+     "verdict_note": "감독 본인 발언이라 의도는 확인된다. 결과는 10명 구간 xG 0.39 대 3.04로 첼시전(무실점)과 갈렸다. 단일 경기로 게임플랜을 확정하지 않는다. #16 리드·수세 하강 형태를 리그 누적으로 재판정."
     },
     {
      "axis": "instruction",
@@ -1271,7 +1831,7 @@
   },
   {
    "channel": "Football tactical illustration",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 718,
    "impl_claims": [
     {
@@ -1383,7 +1943,7 @@
   },
   {
    "channel": "Liverpool FC",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 719,
    "impl_claims": [
     {
@@ -1427,8 +1987,93 @@
    "video_id": "vQ2pa3m16Dk"
   },
   {
-   "channel": "The Anfield Wrap",
+   "channel": "Redmen TV 2",
    "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 727,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "[00:07] 세 경기가 한 경기에 들어 있었다: 1-0까지 · 퇴장까지 · 그 뒤",
+    "[01:08] 키에사 투입 이유: 측면 기회가 많아 반대쪽 골대에 올 선수가 필요했다",
+    "[03:42] 실점 직후 당황한 것이 헐전에 이어 두 번째",
+    "[04:50] 고메스가 지치지 않은 알리송을 잘 막았다 — 61분 뒤 빌라의 역습 출구가 닫힌 실측과 맞는다"
+   ],
+   "kind": "감독회견",
+   "lang": "en",
+   "obs_points": [],
+   "published": "2026-12-30",
+   "published_approx": 0,
+   "report_id": 80,
+   "summary": "이라올라의 경기 후 기자회견 전체 전사다. 1-0까지는 팽팽했고 실점 뒤 당황했으며 퇴장 뒤는 또 다른 경기였다고 셋으로 나눈다. 측면에서 기회가 계속 나와 반대쪽 골대에 도착할 선수가 필요했고, 9번 경험이 있는 키에사를 그 자리에 넣었다고 설명한다. 고메스는 막 들어온 알리송을 막는 과제를 받아들였다고 칭찬한다. 실점 직후 흔들리는 문제는 헐전에 이어 두 번째라며 고쳐야 한다고 말한다.",
+   "team_code": "AVL",
+   "title": "Aston Villa 2-5 Liverpool | Andoni Iraola Premier League Post-Match Press Conference",
+   "transcript_path": "reports/transcripts/MGA9r_BlCXM.en.md",
+   "url": "https://www.youtube.com/watch?v=MGA9r_BlCXM",
+   "video_id": "MGA9r_BlCXM"
+  },
+  {
+   "channel": "Steve Meccsnaplója",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 731,
+   "impl_claims": [
+    {
+     "axis": "none",
+     "field": null,
+     "field_kr": null,
+     "focus": null,
+     "headline_kr": null,
+     "issue": null,
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": null,
+     "role_id": null,
+     "team_code": null,
+     "value": null,
+     "value_kr": null,
+     "verdict": "NA",
+     "verdict_note": null
+    }
+   ],
+   "key_points": [
+    "[02:34] 소보슬라이는 초반 자기 박스 앞 패스 실수 한 번을 빼면 좋았다",
+    "[03:04] 빌라는 치미카스 쪽을 노렸고 거기서 여러 번 문제가 생겼다 — 캐시 전진 배치와 맞는다",
+    "⚠️ 자막의 교체 선수 이름이 틀렸다(은구모하 · 쿠마스 · 음바예를 다른 선수로 적음) — 이름은 이벤트 기준으로 읽는다"
+   ],
+   "kind": "경기반응",
+   "lang": "hu",
+   "obs_points": [],
+   "published": "2026-12-30",
+   "published_approx": 0,
+   "report_id": 80,
+   "summary": "소보슬라이 중심의 헝가리어 경기 평가다. 오른쪽 풀백으로 2도움을 올리고 프리킥으로 골대를 맞혔다며 8점을 준다. 빌라가 초반 치미카스 쪽을 계속 노려 리버풀이 여러 번 위험했다고 본다. 퇴장이 없었다면 다른 결과였겠지만 퇴장은 정당했다는 입장이다.",
+   "team_code": "AVL",
+   "title": "Szoboszlai 2 gólpassz jobbhátvédként! | Aston Villa–Liverpool 2–5 meccsértékelés",
+   "transcript_path": "reports/transcripts/lPELvlIZrwg.hu.md",
+   "url": "https://www.youtube.com/watch?v=lPELvlIZrwg",
+   "video_id": "lPELvlIZrwg"
+  },
+  {
+   "channel": "The Anfield Wrap",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 709,
    "impl_claims": [
     {
@@ -1483,7 +2128,7 @@
   },
   {
    "channel": "The Redmen TV",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 706,
    "impl_claims": [
     {
@@ -1528,7 +2173,7 @@
   },
   {
    "channel": "The Redmen TV",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 710,
    "impl_claims": [
     {
@@ -1574,7 +2219,7 @@
   },
   {
    "channel": "The Redmen TV",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 723,
    "impl_claims": [
     {
@@ -1620,7 +2265,7 @@
   },
   {
    "channel": "UP THE VILLA",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 705,
    "impl_claims": [
     {
@@ -1675,7 +2320,7 @@
   },
   {
    "channel": "UTV | Aston Villa Fan Channel",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 714,
    "impl_claims": [
     {
@@ -1704,7 +2349,7 @@
      "value": "Cash at right midfield ahead of Harwood-Bellis",
      "value_kr": "캐시를 RM, 하우드-벨리스를 그 뒤에 둔다",
      "verdict": "HELD",
-     "verdict_note": "실측 RM과 맞고 11명 구간 xG 1.88 대 0.23으로 결과도 좋았다. 캐시 RM 합산 1위는 윙어/공격이지만 Δ0.014 무결정이다. 표본 1경기라 시즌 RM 정본은 유지. #6에서 재판정."
+     "verdict_note": "실측 RM과 맞고 11명 구간 xG 1.86 대 0.24으로 결과도 좋았다. 캐시 RM 합산 1위는 윙어/공격이지만 Δ0.014 무결정이다. 표본 1경기라 시즌 RM 정본은 유지. #6에서 재판정."
     },
     {
      "axis": "instruction",
@@ -1764,7 +2409,7 @@
     }
    ],
    "key_points": [
-    "[00:41] 11명일 때는 중원 싸움·수비·구조 모두 빌라가 앞섰다 — 실측 11명 구간 xG 1.88 대 0.23과 맞는다",
+    "[00:41] 11명일 때는 중원 싸움·수비·구조 모두 빌라가 앞섰다 — 실측 11명 구간 xG 1.86 대 0.24과 맞는다",
     "[01:13] 밍스는 실수하면 큰 실수가 된다는 평가. 2-0으로 여유가 있어 들어갈 이유가 없었다 [08:18]",
     "[03:16] 10명으로도 음바예(자막 Ibrahim and Bari)가 1대1을 만들었고 넣었어야 했다",
     "[03:47] 수비 반성: 반대쪽 포스트, 크로스, 침투 선수를 따라가지 않은 장면",
@@ -1784,6 +2429,59 @@
    "transcript_path": "reports/transcripts/bLMli78iZi8.en.md",
    "url": "https://www.youtube.com/watch?v=bLMli78iZi8",
    "video_id": "bLMli78iZi8"
+  },
+  {
+   "channel": "피치 랩 (Pitch Lab)",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "id": 729,
+   "impl_claims": [
+    {
+     "axis": "instruction",
+     "field": "ten_men_screen",
+     "field_kr": "10명 수비 · 박스 앞 공간",
+     "focus": null,
+     "headline_kr": null,
+     "issue": {
+      "closed": null,
+      "due": false,
+      "hold": false,
+      "id": 53,
+      "phase": "watch",
+      "resolution": "HELD",
+      "status": "open",
+      "title": "실점 장면 수비 귀속: 침투 추적·박스 앞",
+      "trigger": "2026-12-31 이후 리그 5경기 (0/5)"
+     },
+     "player": null,
+     "player_id": null,
+     "points_kr": null,
+     "quote": "[08:13] 「중앙 수비수 앞에 미드필더를 내려세워 드리블 경로를 먼저 막아야 합니다」",
+     "role_id": null,
+     "team_code": "AVL",
+     "value": "drop a midfielder in front of the centre-backs",
+     "value_kr": "센터백 앞에 미드필더를 내려 드리블 경로를 막는다",
+     "verdict": "HELD",
+     "verdict_note": "Motion Football과 독립적으로 같은 처방이고 실측(퇴장 뒤 31분 박스 앞 터치 32회)과 방향이 같다. 실제로 그렇게 막은 경기가 없어 효과는 확인되지 않았다. #53 리그 누적으로 재판정."
+    }
+   ],
+   "key_points": [
+    "[03:36] 후반 xG 리버풀 2.87 · 빌라 0.37, 유효 슈팅 7 · 1",
+    "[07:43] 후반 패스 317 · 156",
+    "[08:43] 골별 xG: 쿠마스 0.77 · 맥 알리스터 0.7 · 비르츠 0.49 · 키에사 0.18 · 니오니 0.1",
+    "[08:13] 제안: 퇴장자가 나오면 센터백 앞에 미드필더를 내려 드리블 경로를 먼저 막는다"
+   ],
+   "kind": "전술분석",
+   "lang": "ko",
+   "obs_points": [],
+   "published": "2026-12-30",
+   "published_approx": 0,
+   "report_id": 80,
+   "summary": "이라올라의 역전을 전·후반 수치로 풀어낸 한국어 영상이다. 후반 기대득점 2.87 대 0.37, 패스 317 대 156, 점유 67%로 리버풀이 공을 놓지 않은 것을 핵심으로 본다. 다섯 골의 기대득점을 하나씩 비교해 흐름을 바꾼 니오니(0.1)와 키에사(0.18)의 골이 오히려 가장 어려운 기회였다고 짚는다. 빌라에는 퇴장 직후 수비 앞에 미드필더를 세워 드리블 경로를 막으라고 제안한다.",
+   "team_code": "AVL",
+   "title": "이라올라 리버풀 5-2 역전승, 빌라 퇴장과 비르츠 1골 2도움으로 이긴 이유",
+   "transcript_path": "reports/transcripts/TRMSsKNP8AU.ko.md",
+   "url": "https://www.youtube.com/watch?v=TRMSsKNP8AU",
+   "video_id": "TRMSsKNP8AU"
   },
   {
    "channel": "1874 : The Aston Villa Channel",
@@ -1867,7 +2565,7 @@
   },
   {
    "channel": "Liverpool FC",
-   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다. · [요약 2027-01-03] summary/key_points는 **전사 원문을 읽고 쓴 것**이다(영상 미시청). ⚠️ auto-caption 오인식 가능 — 인물명·수치는 실측과 교차검증 필요(docs/30 대조표). 인용은 원문+한국어 번역 병기(불변규칙 11).",
+   "confidence": "MEDIUM-HIGH(메타) — 채널·제목·게시일은 전사 헤더 파싱값이다. ⚠️ 전사 본문은 **유튜브 자동 생성 자막**이라 오인식이 있다(docs/30 대조표) — 인용 시 auto-caption 명기·원문+번역 병기(불변규칙 11). 경기 귀속은 상대팀 표기+날짜 창으로 단일 특정된 건만 붙였다.",
    "id": 717,
    "impl_claims": [
     {
@@ -53134,25 +53832,37 @@
    659
   ],
   "80": [
+   724,
+   732,
    715,
+   734,
    716,
    722,
    707,
+   735,
+   725,
    721,
    704,
+   733,
+   730,
    708,
    711,
+   728,
    712,
+   726,
    720,
    713,
    718,
    719,
+   727,
+   731,
    709,
    706,
    710,
    723,
    705,
    714,
+   729,
    697,
    717,
    696,

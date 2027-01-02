@@ -1,6 +1,6 @@
 # 2026-12-30 AVL v Liverpool — 2-5
 
-> 수집일 2027-01-03 · SofaScore event `16363744` · Premier League R18 · 홈(빌라 파크 · 관중 36,888) · 포메이션 4-2-3-1 / 4-2-3-1 · FotMob `5795585` · WhoScored `1983653` · `match_reports` #80 · 상태 **draft**(D+4에 한 번에 수집 — D+1~D+4 추적을 함께 닫음 · 심층 한국어 캐러셀 미작성)
+> 수집일 2027-01-03 · SofaScore event `16363744` · Premier League R18 · 홈(빌라 파크 · 관중 36,888) · 포메이션 4-2-3-1 / 4-2-3-1 · FotMob `5795585` · WhoScored `1983653` · `match_reports` #80 · 상태 **complete**(2027-01-03 종결 — D+4에 한 번에 수집하고 같은 날 추가 수집까지 닫음)
 
 ## 0. 한눈에
 
@@ -24,8 +24,8 @@
 
 | 국면 | 빌라 | 리버풀 | 누가 이겼나 |
 |---|---|---|---|
-| 점유·빌드업 | 11명 구간 패스 188 · 보유 3-2-5. 카마라→맥긴 11회 · 맥긴→만잠비 9회 | 11명 구간 패스 166 → 경기 전체 558. 니오니→비르츠 26회 · 자케→니오니 21회 | 11명 **빌라** · 10명 **리버풀** |
-| 비점유·압박 | 11명 4-4-1-1, PPDA 19.0으로 기다리되 수비 액션 평균 높이(def_x) 42.2. 10명 4-4-1 → 박스 앞 5-3-1 | 대인 압박. PPDA 전반 10.5 → 후반 7.5 | 11명 **빌라**(허용 xG 0.23) |
+| 점유·빌드업 | 11명 구간 패스 188 · 보유 3-2-5. 카마라→맥긴 11회 · 맥긴→만잠비 9회(경기 전체) | 11명 구간 패스 166 → 경기 전체 558. 니오니→비르츠 26회 · 자케→니오니 21회 | 11명 **빌라** · 10명 **리버풀** |
+| 비점유·압박 | 11명 4-4-1-1, PPDA 19.0으로 기다리되 수비 액션 평균 높이(def_x) 42.2. 10명 4-4-1 → 박스 앞 5-3-1 | 대인 압박. PPDA 전반 10.5 → 후반 7.5 | 11명 **빌라**(허용 xG 0.24) |
 | 전환 | 14·22·30분, 60분 역습. 61분 음바예 교체 뒤 끊김 | 87·89분 빌라 실수에서 두 골 | 후반 **리버풀** |
 | 세트피스 | 코너 9 · 세트피스와 페널티 xG 1.67 · 2골(코너 세컨드볼, 페널티) | 코너 5 · 세트피스 xG 0.61 · 71분 골이 코너에서 | **빌라**, 단 71분은 실점 |
 
@@ -35,7 +35,7 @@
 | 숫자(양 팀) | 빌라 | 리버풀 |
 |---|---|---|
 | xG(오픈플레이) | 2.24 (0.58) | 3.28 (2.67) |
-| 슛맵 xG — 11명 구간 / 10명 구간 | 1.88 / 0.38 | 0.23 / 3.05 |
+| 슛맵 xG — 11명 구간 / 10명 구간 | 1.86 / 0.39 | 0.24 / 3.04 |
 | 슈팅 / 유효 / 큰 기회 | 18 / 7 / 2 | 22 / 10 / 7 |
 | 점유 · 패스 | 40% · 362 | 60% · 558 |
 | 드리블 성공/시도 | 5/16 | 20/34 (후반 13/16) |
@@ -77,7 +77,7 @@
 | 87′ 쿠마스 | 비르츠가 오른쪽 센터백 하우드-벨리스를 제치고 낮은 패스 | 부엔디아의 터치 실수(86:35)가 시작. 스즈키도 막지 못했다 | 실수 |
 | 89′ 비르츠 | 빌라 킥오프 직후 바클리의 패스를 끊음 | 앞으로 나간 뒤의 뒷공간 | 추격의 대가 |
 
-- **구조 판단**: 첼시전(12-21)은 10명으로 무실점이었다. 이번엔 버틸 시간이 더 길었고, 비워 둔 상대가 패스가 가장 좋은 소보슬라이였다. 어떤 영상도 「이렇게 하면 다 막힌다」고 하지 않는다 — 누구를 막든 다른 한 명이 빈다.
+- **구조 판단**: 첼시전(12-21)은 10명으로 무실점이었다. 이번엔 버틸 시간이 더 길었고, 비워 둔 상대가 패스가 가장 좋은 소보슬라이였다. 어떤 영상도 「이렇게 하면 다 막힌다」고 하지 않는다 — 누구를 막든 다른 한 명이 빈다. 추가 수집에서 더 분명한 차이를 찾았다: **박스 앞 가운데를 내줬느냐**다(아래 「추가 수집」).
 
 ## 6. 전술 변화 — 수와 응수
 
@@ -153,13 +153,13 @@
 | CAM 만잠비 | 플레이메이커/로밍. 라인 사이와 잭슨 뒤를 오갔다 |
 | RDM 카마라 | 배급형이 두 경기 연속 1위지만 결정 구간은 이 경기뿐 → 정본(홀딩/수비) 유지, 다음 11명 경기에서 다시 본다 |
 
-- **10명이 됐을 때**: 4-4-1로 내려앉되 **패스가 가장 좋은 상대 풀백을 비우지 않는다**. 최근 10명으로 뛴 두 경기(첼시 무실점 · 리버풀 5실점)만으로 프리셋을 확정하지 않는다.
+- **10명이 됐을 때**: 4-4-1로 내려앉되 **박스 앞 가운데를 먼저 막고**, 그다음으로 패스가 가장 좋은 상대 풀백을 비우지 않는다. 최근 10명으로 뛴 두 경기(첼시 무실점 · 리버풀 5실점)만으로 프리셋을 확정하지 않는다.
 - **다음에 다시 볼 것**: ⑴ 캐시 RM + 하우드-벨리스 RB가 반복되는가 ⑵ 카마라 배급형이 11명 경기에서도 1위인가 ⑶ 60분 이후 약화 ⑷ 골문 앞 마크 — 62·71·87분 실점은 모두 골문 7m 안에서 나왔다.
 
 ## 10. 근거·출처·한계
 
 - **실측**: SofaScore 경기 API와 히트맵(2027-01-03 수집) · FotMob 경기 페이지 내장 데이터 · WhoScored matchCentreData(scope=full · `reports/match-watch/data/2026-12-30-avl-ws-1983653.json`).
-- **DB 행**: `matches` #144 · `player_matches` 16 · `match_opp_players` 16 · `match_events` 23 · `match_shots` 40 · `match_momentum` 92 · `match_set_pieces` 22 · `match_phase_metrics` 86 · `match_game_setups` 1 · `match_player_prescriptions` 16 · `match_player_reports` 16 · `match_videos` 24.
+- **DB 행**: `matches` #144 · `player_matches` 16 · `match_opp_players` 16 · `match_events` 23 · `match_shots` 40 · `match_momentum` 92 · `match_set_pieces` 22 · `match_phase_metrics` 86 · `match_game_setups` 1 · `match_player_prescriptions` 16 · `match_player_reports` 16 · `match_videos` 36.
 - **상대 필수 채널 3곳과 이유**: The Redmen TV · The Anfield Wrap(최대 팬 채널 둘) · Line Breakers(리버풀 관점 전술). 이라올라 회견은 Liverpool FC 공식.
 - **한계**: 40분부터 10명이라 경기 전체 평균으로 시즌 경향을 말할 수 없다. 공간의 거리(m)는 영상 제작자의 화면 측정이다.
 
@@ -234,12 +234,70 @@
 - **당일 판정 정정**: 없음(첫 판정이 이번 회차).
 - **쟁점 재판정 12건**: 모두 유지. 카마라 배급형만 「11명으로 끝난 경기에서 한 번 더 1위면 변경안을 올린다」는 조건을 새로 걸었다.
 
+## 수치 정정 (2027-01-03)
+
+- 슛맵 xG 구간 합계를 슛 기록에서 다시 더했다: 11명 구간 1.88 : 0.23 → **1.86 : 0.24**, 10명 구간 0.38 : 3.05 → **0.39 : 3.04**. 본문은 고친 값이다. 결론은 같다.
+- 전체 롱볼 비율 19.3% → **15.7%**(롱볼 57 / 패스 362).
+
+## 추가 수집 (2027-01-03) — 첼시전과 무엇이 달랐나
+
+> 첫 회차 뒤 새로 올라온 자료를 다시 훑었다. 영상 12편(영어 8 · 한국어 2 · 일본어 1 · 헝가리어 1)을 전사하고, 처음에 막혔던 Opta Analyst 글을 읽었다.
+
+**결론: 10명 빌라를 무너뜨린 것은 크로스가 아니라 박스 앞 가운데였다.** Motion Football이 첼시전과 나란히 놓고 제기한 주장을 WhoScored 이벤트로 다시 셌다.
+
+| 퇴장 뒤 첫 31분 | 첼시(12-21 · 무실점) | 리버풀(12-30) |
+|---|---|---|
+| 박스 앞 가운데 터치 | **3** | **32**(니오니 11 · 비르츠 5) |
+| 패스 | 158 | 193 |
+| 크로스 | 10 | 8 |
+| 드리블 성공/시도 | 2/7 | 6/12 |
+| 슈팅 · 골 | 3 · 0 | 11 · 2 |
+
+- 첫 45분으로 늘려도 박스 앞 가운데 터치는 15 대 47이다.
+- 10명 가운데 9명이 같은 선수였고 4-4-1 블록도 같았다. 첼시는 바깥으로 돌렸고, 리버풀은 중앙 미드필더 둘이 그 공간으로 들어와 두 골을 넣었다.
+- 구역은 WhoScored 좌표 x 66.7–83.5 · y 30–70으로 우리가 정했다. 영상의 자체 집계는 28 대 3이다.
+- **게임 구현**: 10명이 됐을 때의 시험 후보를 「패스 좋은 풀백을 비우지 않는다」에서 **「박스 앞 가운데를 먼저 막고, 그다음이 반대쪽 풀백」**으로 구체화한다. 10명 경기 2개뿐이라 정본은 바꾸지 않는다.
+
+**새 영상**
+
+| 채널 | 새로 얻은 것 |
+|---|---|
+| Motion Football | 첼시전 비교. 첼시전 백5를 만든 교체 선수가 이번에 퇴장당한 밍스였다 |
+| Overload TV | 치미카스가 올라가 빌라 오른쪽 미드를 끌어내리고, 반대편의 소보슬라이가 비었다 |
+| Third Man Run · Floodlit Ledger (리버풀) | 백3 빌드업 · 늦게 들어오는 미드필더 · 2-2 직후 교체가 늦었다는 비판 |
+| 피치 랩 (한국어) | 후반 xG 2.87 대 0.37 · 센터백 앞에 미드필더를 세우라는 같은 처방 |
+| 스포츠설계도 (한국어) | 키에사의 먼 쪽 골대 위치는 이라올라의 지시였다 |
+| トラキック (일본어) | 스즈키 책임은 가까운 포스트 두 골까지라는 평가 |
+| Steve Meccsnaplója (헝가리어) | 빌라가 치미카스 쪽을 계속 노렸다 |
+| Football Decoded · The Football Connect · Holy Trinity Show | 안쪽 통로 · 왼쪽 과부하 · 음바예의 역습 마무리 과제 |
+| Redmen TV 2 | 이라올라 기자회견 전체: 「when we concede a goal, we cannot start to panic」(실점했다고 당황하기 시작하면 안 된다 · auto-caption) |
+
+**기록 (Opta Analyst)**
+
+- 프리미어리그에서 두 골 이상 뒤지다 원정에서 세 골 차로 이긴 첫 팀이 리버풀이다.
+- 빌라는 2023년 박싱데이 이후 리그에서 두 골 앞선 58경기를 지지 않고 있었다(55승 3무).
+- 만잠비는 전반에만 기회 4개를 만들었다. 비르츠의 파이널 서드 패스 41개는 경기 최다다.
+- 이라올라는 에메리를 상대로 9번째 만에 처음 이겼다.
+
+**영상과 실측이 갈린 곳 — 실측 채택**
+
+| 영상 주장 | 실측 |
+|---|---|
+| 87분 실점의 실수는 바클리 | 부엔디아(86:35) |
+| 71분 굴절은 카마라 | 알리송 |
+| 초반 빌라가 높은 곳에서 강하게 압박 | 11명 구간 PPDA 19.0 |
+| 비르츠 도움 3개 | 2개 |
+
+- 구현 주장 16건: 유지 11 · 해당 없음 5. 정본 변경 0.
+- **밍스 항소**: 1월 3일 현재 결과가 나오지 않았다. 기각되면 맨유전(01-16) 복귀다. 전 PGMOL 수장 키스 해킷은 정지가 늘어날 수 있다고 봤지만 개인 의견이다.
+- **얻지 못한 것**: Redmen TV 경기 분석 · Anfield Wrap 평점 · Post Match Pint는 회원 전용이다. 독일어 전술 분석은 이번에도 찾지 못했다.
+
 ### 미수행 · 한계
 
 - Jacob Tanswell의 X 본문과 The Athletic 글 4편은 403이라 직접 읽지 못했다. 다른 매체 인용으로만 확인했다.
-- FotMob 선수 상태 수집 403 · This Is Anfield, Opta Analyst, kicker 403.
+- FotMob 선수 상태 수집 403 · This Is Anfield, kicker 403(Opta Analyst는 추가 수집에서 읽었다).
 - 리버풀 구단 채널의 경기 후 분석 영상 1편(P2ZaL5zyjYU)은 자막이 없어 전사하지 못했다.
 
 ### 출처
 
-빌라 공식 [에메리 사전](https://www.avfc.co.uk/news/2026/december/29/prematch-emery-looks-ahead-to-liverpool/) · [사전 팀 뉴스](https://www.avfc.co.uk/news/2026/december/29/prematch-team-news-for-liverpool-encounter/) · [경기 리포트](https://www.avfc.co.uk/news/2026/december/30/report-aston-villa-liverpool-premier-league) · [맥긴](https://www.avfc.co.uk/news/2026/december/31/postmatch-interview--we-need-to-be-smarter----mcginn/) · 리버풀 공식 [이라올라 사전](https://www.liverpoolfc.com/news/andoni-iraola-press-conference-fitness-update-and-requirements-at-aston-villa) · [이라올라 사후](https://www.liverpoolfc.com/news/andoni-iraola-press-conference-aston-villa-2-5-liverpool-premier-league) · [Coaches' Voice](https://learning.coachesvoice.com/cv/villa-liverpool-tactics-december-2026) · [BBC 전재](https://sports.yahoo.com/soccer/articles/aston-villa-2-5-liverpool-080512646.html) · [Lynch](https://sports.yahoo.com/soccer/articles/aston-villa-2-5-liverpool-145000689.html) · [밍스 항소](https://ca.sports.yahoo.com/news/aston-villa-appeal-tyrone-mings-193357521.html) · [My Old Man Said](https://www.myoldmansaid.com/aston-villa-2-5-liverpool-player-ratings/) · [note(일)](https://note.com/light_borage1264/n/n5b30ce38da69) · [FOOTBALL ZONE](https://news.infoseek.co.jp/article/footballzone_693203/)
+빌라 공식 [에메리 사전](https://www.avfc.co.uk/news/2026/december/29/prematch-emery-looks-ahead-to-liverpool/) · [사전 팀 뉴스](https://www.avfc.co.uk/news/2026/december/29/prematch-team-news-for-liverpool-encounter/) · [경기 리포트](https://www.avfc.co.uk/news/2026/december/30/report-aston-villa-liverpool-premier-league) · [맥긴](https://www.avfc.co.uk/news/2026/december/31/postmatch-interview--we-need-to-be-smarter----mcginn/) · 리버풀 공식 [이라올라 사전](https://www.liverpoolfc.com/news/andoni-iraola-press-conference-fitness-update-and-requirements-at-aston-villa) · [이라올라 사후](https://www.liverpoolfc.com/news/andoni-iraola-press-conference-aston-villa-2-5-liverpool-premier-league) · [Coaches' Voice](https://learning.coachesvoice.com/cv/villa-liverpool-tactics-december-2026) · [BBC 전재](https://sports.yahoo.com/soccer/articles/aston-villa-2-5-liverpool-080512646.html) · [Lynch](https://sports.yahoo.com/soccer/articles/aston-villa-2-5-liverpool-145000689.html) · [밍스 항소](https://ca.sports.yahoo.com/news/aston-villa-appeal-tyrone-mings-193357521.html) · [My Old Man Said](https://www.myoldmansaid.com/aston-villa-2-5-liverpool-player-ratings/) · [note(일)](https://note.com/light_borage1264/n/n5b30ce38da69) · [FOOTBALL ZONE](https://news.infoseek.co.jp/article/footballzone_693203/) · [Opta Analyst](https://theanalyst.com/articles/aston-villa-vs-liverpool-stats-premier-league-12-2026) · [Irish Examiner](https://www.irishexaminer.com/sport/soccer/arid-41955829.html) · [밍스 항소 전망](https://readastonvilla.com/2027/01/02/aston-villa-tyrone-mings-red-card-appeal-warning/) · [Motion Football](https://www.youtube.com/watch?v=niVy3DR1bCM) · [Overload TV](https://www.youtube.com/watch?v=-e4lCol61S8) · [피치 랩](https://www.youtube.com/watch?v=TRMSsKNP8AU) · [トラキック](https://www.youtube.com/watch?v=CVP5mR1wn00)
