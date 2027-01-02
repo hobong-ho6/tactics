@@ -56496,6 +56496,1636 @@
   "team_kr": "아틀레티코 마드리드",
   "team_name": "Atletico Madrid"
  },
+ "repertoire": {
+  "by_slot": {
+   "LB": [
+    {
+     "confidence": "중간",
+     "delta": 0.057,
+     "label": "그리말도",
+     "player_id": 167,
+     "starts": 7,
+     "top": "fb_att_wb/Support"
+    },
+    {
+     "confidence": "낮음",
+     "delta": 0.026,
+     "label": "다니 마르티네스",
+     "player_id": 153,
+     "starts": 2,
+     "top": "fb_att_wb/Support"
+    }
+   ],
+   "LCB": [
+    {
+     "confidence": "높음",
+     "delta": 0.037,
+     "label": "한츠코",
+     "player_id": 151,
+     "starts": 9,
+     "top": "cb_bpd/Aggressive"
+    },
+    {
+     "confidence": "낮음",
+     "delta": 0.102,
+     "label": "르노르망",
+     "player_id": 150,
+     "starts": 2,
+     "top": "cb_bpd/Aggressive"
+    }
+   ],
+   "LDM": [
+    {
+     "confidence": "낮음",
+     "delta": 0.076,
+     "label": "카르도소",
+     "player_id": 168,
+     "starts": 3,
+     "top": "dm_dlp/Roaming"
+    },
+    {
+     "confidence": "낮음",
+     "delta": 0.094,
+     "label": "율만",
+     "player_id": 163,
+     "starts": 2,
+     "top": "dm_dlp/Roaming"
+    }
+   ],
+   "LM": [
+    {
+     "confidence": "중간",
+     "delta": 0.076,
+     "label": "루크만",
+     "player_id": 158,
+     "starts": 5,
+     "top": "wm_insidefwd/Attack"
+    },
+    {
+     "confidence": "낮음",
+     "delta": 0.03,
+     "label": "바에나",
+     "player_id": 160,
+     "starts": 3,
+     "top": "wm_widemid/Build-Up"
+    },
+    {
+     "confidence": "자리만 확인",
+     "delta": null,
+     "label": "아르나우 오르티스",
+     "player_id": 157,
+     "starts": 1,
+     "top": null
+    },
+    {
+     "confidence": "자리만 확인",
+     "delta": null,
+     "label": "줄리아노 시메오네",
+     "player_id": 161,
+     "starts": 1,
+     "top": null
+    },
+    {
+     "confidence": "자리만 확인",
+     "delta": null,
+     "label": "그리말도",
+     "player_id": 167,
+     "starts": 1,
+     "top": null
+    }
+   ],
+   "LST": [
+    {
+     "confidence": "자리만 확인",
+     "delta": null,
+     "label": "루크만",
+     "player_id": 158,
+     "starts": 1,
+     "top": null
+    },
+    {
+     "confidence": "자리만 확인",
+     "delta": null,
+     "label": "바에나",
+     "player_id": 160,
+     "starts": 1,
+     "top": null
+    },
+    {
+     "confidence": "자리만 확인",
+     "delta": null,
+     "label": "J. 알바레스",
+     "player_id": 172,
+     "starts": 1,
+     "top": null
+    },
+    {
+     "confidence": "자리만 확인",
+     "delta": null,
+     "label": "조나단 데이비드",
+     "player_id": 198,
+     "starts": 1,
+     "top": null
+    }
+   ],
+   "RB": [
+    {
+     "confidence": "중간",
+     "delta": 0.072,
+     "label": "마르코스 요렌테",
+     "player_id": 159,
+     "starts": 5,
+     "top": "fb_wingback/Balanced"
+    },
+    {
+     "confidence": "낮음",
+     "delta": 0.094,
+     "label": "푸빌",
+     "player_id": 166,
+     "starts": 3,
+     "top": "fb_wingback/Balanced"
+    },
+    {
+     "confidence": "자리만 확인",
+     "delta": null,
+     "label": "호르헤 도밍게스",
+     "player_id": 149,
+     "starts": 1,
+     "top": null
+    }
+   ],
+   "RCB": [
+    {
+     "confidence": "중간",
+     "delta": 0.078,
+     "label": "쿠티 로메로",
+     "player_id": 174,
+     "starts": 5,
+     "top": "cb_bpd/Aggressive"
+    },
+    {
+     "confidence": "중간",
+     "delta": 0.008,
+     "label": "푸빌",
+     "player_id": 166,
+     "starts": 4,
+     "top": "cb_bpd/Aggressive"
+    },
+    {
+     "confidence": "낮음",
+     "delta": 0.082,
+     "label": "르노르망",
+     "player_id": 150,
+     "starts": 2,
+     "top": "cb_bpd/Aggressive"
+    }
+   ],
+   "RDM": [
+    {
+     "confidence": "낮음",
+     "delta": 0.097,
+     "label": "바리오스",
+     "player_id": 155,
+     "starts": 3,
+     "top": "dm_dlp/Roaming"
+    },
+    {
+     "confidence": "낮음",
+     "delta": 0.053,
+     "label": "코케",
+     "player_id": 156,
+     "starts": 2,
+     "top": "dm_dlp/Roaming"
+    }
+   ],
+   "RM": [
+    {
+     "confidence": "높음",
+     "delta": 0.008,
+     "label": "줄리아노 시메오네",
+     "player_id": 161,
+     "starts": 8,
+     "top": "wm_winger/Balanced"
+    },
+    {
+     "confidence": "자리만 확인",
+     "delta": null,
+     "label": "카를로스 마르틴",
+     "player_id": 152,
+     "starts": 1,
+     "top": null
+    },
+    {
+     "confidence": "자리만 확인",
+     "delta": null,
+     "label": "이강인",
+     "player_id": 162,
+     "starts": 1,
+     "top": null
+    },
+    {
+     "confidence": "자리만 확인",
+     "delta": null,
+     "label": "마르코스 요렌테",
+     "player_id": 159,
+     "starts": 1,
+     "top": null
+    }
+   ],
+   "RST": [
+    {
+     "confidence": "낮음",
+     "delta": 0.121,
+     "label": "이강인",
+     "player_id": 162,
+     "starts": 3,
+     "top": "st_false9/Build-Up"
+    },
+    {
+     "confidence": "낮음",
+     "delta": 0.002,
+     "label": "조나단 데이비드",
+     "player_id": 198,
+     "starts": 2,
+     "top": "st_false9/Attack"
+    }
+   ]
+  },
+  "canon": {
+   "GK": "gk_goalkeeper/Defend",
+   "LB": "fb_att_wb/Support",
+   "LCB": "cb_bpd/Aggressive",
+   "LDM": "dm_dlp/Roaming",
+   "LM": "wm_insidefwd/Attack",
+   "LST": "st_advanced/Support",
+   "RB": "fb_att_wb/Support",
+   "RCB": "cb_bpd/Aggressive",
+   "RDM": "dm_dlp/Roaming",
+   "RM": "wm_winger/Attack",
+   "RST": "st_false9/Build-Up"
+  },
+  "combos": [
+   {
+    "rows": [
+     {
+      "d": 0,
+      "l": 1,
+      "n": 2,
+      "players": [
+       "율만",
+       "바리오스"
+      ],
+      "w": 1
+     },
+     {
+      "d": 0,
+      "l": 0,
+      "n": 2,
+      "players": [
+       "카르도소",
+       "코케"
+      ],
+      "w": 2
+     }
+    ],
+    "slots": [
+     "LDM",
+     "RDM"
+    ],
+    "title": "수비형 미드(좌·우)"
+   },
+   {
+    "rows": [],
+    "slots": [
+     "LM",
+     "CAM",
+     "RM"
+    ],
+    "title": "2선(좌·중·우)"
+   },
+   {
+    "rows": [
+     {
+      "d": 0,
+      "l": 1,
+      "n": 5,
+      "players": [
+       "그리말도",
+       "마르코스 요렌테"
+      ],
+      "w": 4
+     },
+     {
+      "d": 1,
+      "l": 0,
+      "n": 2,
+      "players": [
+       "그리말도",
+       "푸빌"
+      ],
+      "w": 1
+     }
+    ],
+    "slots": [
+     "LB",
+     "RB"
+    ],
+    "title": "풀백(좌·우)"
+   },
+   {
+    "rows": [
+     {
+      "d": 0,
+      "l": 2,
+      "n": 4,
+      "players": [
+       "한츠코",
+       "푸빌"
+      ],
+      "w": 2
+     },
+     {
+      "d": 0,
+      "l": 0,
+      "n": 3,
+      "players": [
+       "한츠코",
+       "쿠티 로메로"
+      ],
+      "w": 3
+     },
+     {
+      "d": 1,
+      "l": 0,
+      "n": 2,
+      "players": [
+       "한츠코",
+       "르노르망"
+      ],
+      "w": 1
+     },
+     {
+      "d": 0,
+      "l": 0,
+      "n": 2,
+      "players": [
+       "르노르망",
+       "쿠티 로메로"
+      ],
+      "w": 2
+     }
+    ],
+    "slots": [
+     "LCB",
+     "RCB"
+    ],
+    "title": "센터백(좌·우)"
+   }
+  ],
+  "decided": 0.05,
+  "game_version": "FC27",
+  "low_poss": 45.0,
+  "n_matches": 11,
+  "players": [
+   {
+    "emergency": 0,
+    "label": "한츠코",
+    "n_pos": 1,
+    "player_id": 151,
+    "pos_type": "한자리형",
+    "slots": [
+     {
+      "alts": [],
+      "canon": "cb_bpd/Aggressive",
+      "canon_gap": 0.0,
+      "confidence": "높음",
+      "decided": [
+       [
+        "cb_bpd/Aggressive",
+        3
+       ],
+       [
+        "cb_wideback/Support",
+        1
+       ],
+       [
+        "cb_bpd/Build-Up",
+        1
+       ]
+      ],
+      "delta": 0.037,
+      "label": "한츠코",
+      "map25": "0100012100362005X20034210",
+      "minutes": 810,
+      "n": 9,
+      "player_id": 151,
+      "pos": "LCB",
+      "rating": 7.25,
+      "role_mix": [
+       [
+        "cb_bpd",
+        8
+       ],
+       [
+        "cb_wideback",
+        1
+       ]
+      ],
+      "score": 0.791,
+      "second": "cb_bpd/Build-Up",
+      "starts": 9,
+      "top": "cb_bpd/Aggressive"
+     }
+    ],
+    "starts": 9
+   },
+   {
+    "emergency": 1,
+    "label": "줄리아노 시메오네",
+    "n_pos": 2,
+    "player_id": 161,
+    "pos_type": "한자리형",
+    "slots": [
+     {
+      "alts": [],
+      "canon": "wm_winger/Attack",
+      "canon_gap": 0.195,
+      "confidence": "높음",
+      "decided": [
+       [
+        "wm_widemid/Defend",
+        1
+       ]
+      ],
+      "delta": 0.008,
+      "label": "줄리아노 시메오네",
+      "map25": "001341015X001260003600024",
+      "minutes": 670,
+      "n": 8,
+      "player_id": 161,
+      "pos": "RM",
+      "rating": 6.99,
+      "role_mix": [
+       [
+        "wm_widemid",
+        6
+       ],
+       [
+        "wm_winger",
+        2
+       ]
+      ],
+      "score": 0.792,
+      "second": "wm_widemid/Build-Up",
+      "starts": 8,
+      "top": "wm_winger/Balanced"
+     },
+     {
+      "canon": "wm_insidefwd/Attack",
+      "confidence": "자리만 확인",
+      "label": "줄리아노 시메오네",
+      "minutes": 90,
+      "n": 1,
+      "player_id": 161,
+      "pos": "LM",
+      "rating": 6.2,
+      "starts": 1,
+      "top": null
+     }
+    ],
+    "starts": 9
+   },
+   {
+    "emergency": 0,
+    "label": "이강인",
+    "n_pos": 5,
+    "player_id": 162,
+    "pos_type": "다자리형",
+    "slots": [
+     {
+      "alts": [],
+      "canon": "st_false9/Build-Up",
+      "canon_gap": 0.0,
+      "confidence": "낮음",
+      "decided": [
+       [
+        "st_false9/Build-Up",
+        3
+       ]
+      ],
+      "delta": 0.121,
+      "label": "이강인",
+      "map25": "010221138X011230013300001",
+      "minutes": 209,
+      "n": 3,
+      "player_id": 162,
+      "pos": "RST",
+      "rating": 6.63,
+      "role_mix": [
+       [
+        "st_false9",
+        3
+       ]
+      ],
+      "score": 0.77,
+      "second": "st_false9/Attack",
+      "starts": 3,
+      "top": "st_false9/Build-Up"
+     },
+     {
+      "canon": null,
+      "confidence": "낮음",
+      "label": "이강인",
+      "minutes": 181,
+      "n": 3,
+      "player_id": 162,
+      "pos": "RAM",
+      "rating": 6.7,
+      "starts": 3,
+      "top": null
+     },
+     {
+      "canon": null,
+      "confidence": "자리만 확인",
+      "label": "이강인",
+      "minutes": 66,
+      "n": 1,
+      "player_id": 162,
+      "pos": "ST",
+      "rating": 6.9,
+      "starts": 1,
+      "top": null
+     },
+     {
+      "canon": null,
+      "confidence": "자리만 확인",
+      "label": "이강인",
+      "minutes": 72,
+      "n": 1,
+      "player_id": 162,
+      "pos": "RCM",
+      "rating": 7.1,
+      "starts": 1,
+      "top": null
+     },
+     {
+      "canon": "wm_winger/Attack",
+      "confidence": "자리만 확인",
+      "label": "이강인",
+      "minutes": 90,
+      "n": 1,
+      "player_id": 162,
+      "pos": "RM",
+      "rating": 9.1,
+      "starts": 1,
+      "top": null
+     }
+    ],
+    "starts": 9
+   },
+   {
+    "emergency": 0,
+    "label": "루크만",
+    "n_pos": 3,
+    "player_id": 158,
+    "pos_type": "다자리형",
+    "slots": [
+     {
+      "alts": [],
+      "canon": "wm_insidefwd/Attack",
+      "canon_gap": 0.0,
+      "confidence": "중간",
+      "decided": [
+       [
+        "wm_insidefwd/Attack",
+        2
+       ]
+      ],
+      "delta": 0.076,
+      "label": "루크만",
+      "map25": "58210X7100321006211001000",
+      "minutes": 293,
+      "n": 5,
+      "player_id": 158,
+      "pos": "LM",
+      "rating": 6.66,
+      "role_mix": [
+       [
+        "wm_wideplm",
+        2
+       ],
+       [
+        "wm_insidefwd",
+        2
+       ],
+       [
+        "wm_widemid",
+        1
+       ]
+      ],
+      "score": 0.702,
+      "second": "wm_widemid/Build-Up",
+      "starts": 5,
+      "top": "wm_insidefwd/Attack"
+     },
+     {
+      "canon": null,
+      "confidence": "낮음",
+      "label": "루크만",
+      "minutes": 166,
+      "n": 2,
+      "player_id": 158,
+      "pos": "ST",
+      "rating": 6.48,
+      "starts": 2,
+      "top": null
+     },
+     {
+      "canon": "st_advanced/Support",
+      "confidence": "자리만 확인",
+      "label": "루크만",
+      "minutes": 68,
+      "n": 1,
+      "player_id": 158,
+      "pos": "LST",
+      "rating": 6.7,
+      "starts": 1,
+      "top": null
+     }
+    ],
+    "starts": 8
+   },
+   {
+    "emergency": 1,
+    "label": "그리말도",
+    "n_pos": 2,
+    "player_id": 167,
+    "pos_type": "한자리형",
+    "slots": [
+     {
+      "alts": [],
+      "canon": "fb_att_wb/Support",
+      "canon_gap": 0.0,
+      "confidence": "중간",
+      "decided": [
+       [
+        "fb_wingback/Support",
+        1
+       ],
+       [
+        "fb_att_wb/Support",
+        1
+       ]
+      ],
+      "delta": 0.057,
+      "label": "그리말도",
+      "map25": "42102X6210731009300041100",
+      "minutes": 625,
+      "n": 7,
+      "player_id": 167,
+      "pos": "LB",
+      "rating": 7.14,
+      "role_mix": [
+       [
+        "fb_att_wb",
+        5
+       ],
+       [
+        "fb_wingback",
+        2
+       ]
+      ],
+      "score": 0.806,
+      "second": "fb_wingback/Balanced",
+      "starts": 7,
+      "top": "fb_att_wb/Support"
+     },
+     {
+      "canon": "wm_insidefwd/Attack",
+      "confidence": "자리만 확인",
+      "label": "그리말도",
+      "minutes": 90,
+      "n": 1,
+      "player_id": 167,
+      "pos": "LM",
+      "rating": 7.3,
+      "starts": 1,
+      "top": null
+     }
+    ],
+    "starts": 8
+   },
+   {
+    "emergency": 0,
+    "label": "마르코스 요렌테",
+    "n_pos": 3,
+    "player_id": 159,
+    "pos_type": "다자리형",
+    "slots": [
+     {
+      "alts": [],
+      "canon": "fb_att_wb/Support",
+      "canon_gap": 0.111,
+      "confidence": "중간",
+      "decided": [
+       [
+        "fb_wingback/Balanced",
+        3
+       ]
+      ],
+      "delta": 0.072,
+      "label": "마르코스 요렌테",
+      "map25": "0002200029001390013X00214",
+      "minutes": 426,
+      "n": 5,
+      "player_id": 159,
+      "pos": "RB",
+      "rating": 7.36,
+      "role_mix": [
+       [
+        "fb_wingback",
+        5
+       ]
+      ],
+      "score": 0.868,
+      "second": "fb_wingback/Support",
+      "starts": 5,
+      "top": "fb_wingback/Balanced"
+     },
+     {
+      "canon": null,
+      "confidence": "낮음",
+      "label": "마르코스 요렌테",
+      "minutes": 150,
+      "n": 2,
+      "player_id": 159,
+      "pos": "RCM",
+      "rating": 6.75,
+      "starts": 2,
+      "top": null
+     },
+     {
+      "canon": "wm_winger/Attack",
+      "confidence": "자리만 확인",
+      "label": "마르코스 요렌테",
+      "minutes": 90,
+      "n": 1,
+      "player_id": 159,
+      "pos": "RM",
+      "rating": 8.0,
+      "starts": 1,
+      "top": null
+     }
+    ],
+    "starts": 8
+   },
+   {
+    "emergency": 4,
+    "label": "바리오스",
+    "n_pos": 5,
+    "player_id": 155,
+    "pos_type": "한자리형",
+    "slots": [
+     {
+      "alts": [],
+      "canon": "dm_dlp/Roaming",
+      "canon_gap": 0.0,
+      "confidence": "낮음",
+      "decided": [
+       [
+        "dm_dlp/Roaming",
+        3
+       ]
+      ],
+      "delta": 0.097,
+      "label": "바리오스",
+      "map25": "0102143596125X60124400011",
+      "minutes": 205,
+      "n": 3,
+      "player_id": 155,
+      "pos": "RDM",
+      "rating": 7.63,
+      "role_mix": [
+       [
+        "dm_dlp",
+        3
+       ]
+      ],
+      "score": 0.762,
+      "second": "dm_boxcrasher/Balanced",
+      "starts": 3,
+      "top": "dm_dlp/Roaming"
+     },
+     {
+      "canon": null,
+      "confidence": "자리만 확인",
+      "label": "바리오스",
+      "minutes": 90,
+      "n": 1,
+      "player_id": 155,
+      "pos": "LCM",
+      "rating": 7.96,
+      "starts": 1,
+      "top": null
+     },
+     {
+      "canon": null,
+      "confidence": "자리만 확인",
+      "label": "바리오스",
+      "minutes": 90,
+      "n": 1,
+      "player_id": 155,
+      "pos": "CDM",
+      "rating": 7.6,
+      "starts": 1,
+      "top": null
+     },
+     {
+      "canon": null,
+      "confidence": "자리만 확인",
+      "label": "바리오스",
+      "minutes": 77,
+      "n": 1,
+      "player_id": 155,
+      "pos": "RCM",
+      "rating": 7.1,
+      "starts": 1,
+      "top": null
+     },
+     {
+      "canon": null,
+      "confidence": "자리만 확인",
+      "label": "바리오스",
+      "minutes": 57,
+      "n": 1,
+      "player_id": 155,
+      "pos": "RAM",
+      "rating": 6.6,
+      "starts": 1,
+      "top": null
+     }
+    ],
+    "starts": 7
+   },
+   {
+    "emergency": 0,
+    "label": "푸빌",
+    "n_pos": 2,
+    "player_id": 166,
+    "pos_type": "다자리형",
+    "slots": [
+     {
+      "alts": [
+       "cb_wideback/Aggressive"
+      ],
+      "canon": "cb_bpd/Aggressive",
+      "canon_gap": 0.0,
+      "confidence": "중간",
+      "decided": [
+       [
+        "cb_wideback/Aggressive",
+        2
+       ]
+      ],
+      "delta": 0.008,
+      "label": "푸빌",
+      "map25": "000020101400246016X801276",
+      "minutes": 360,
+      "n": 4,
+      "player_id": 166,
+      "pos": "RCB",
+      "rating": 6.55,
+      "role_mix": [
+       [
+        "cb_bpd",
+        2
+       ],
+       [
+        "cb_wideback",
+        2
+       ]
+      ],
+      "score": 0.773,
+      "second": "cb_wideback/Aggressive",
+      "starts": 4,
+      "top": "cb_bpd/Aggressive"
+     },
+     {
+      "alts": [],
+      "canon": "fb_att_wb/Support",
+      "canon_gap": 0.094,
+      "confidence": "낮음",
+      "decided": [
+       [
+        "fb_wingback/Balanced",
+        2
+       ],
+       [
+        "fb_falseback/Balanced",
+        1
+       ]
+      ],
+      "delta": 0.094,
+      "label": "푸빌",
+      "map25": "00013000480026X0015900235",
+      "minutes": 201,
+      "n": 3,
+      "player_id": 166,
+      "pos": "RB",
+      "rating": 7.47,
+      "role_mix": [
+       [
+        "fb_wingback",
+        2
+       ],
+       [
+        "fb_falseback",
+        1
+       ]
+      ],
+      "score": 0.805,
+      "second": "fb_att_wb/Support",
+      "starts": 3,
+      "top": "fb_wingback/Balanced"
+     }
+    ],
+    "starts": 7
+   },
+   {
+    "emergency": 0,
+    "label": "바에나",
+    "n_pos": 4,
+    "player_id": 160,
+    "pos_type": "다자리형",
+    "slots": [
+     {
+      "alts": [],
+      "canon": "wm_insidefwd/Attack",
+      "canon_gap": 0.207,
+      "confidence": "낮음",
+      "decided": [
+       [
+        "wm_insidefwd/Balanced",
+        1
+       ]
+      ],
+      "delta": 0.03,
+      "label": "바에나",
+      "map25": "55244X7693851523720002000",
+      "minutes": 228,
+      "n": 3,
+      "player_id": 160,
+      "pos": "LM",
+      "rating": 7.57,
+      "role_mix": [
+       [
+        "wm_insidefwd",
+        1
+       ],
+       [
+        "wm_widemid",
+        1
+       ],
+       [
+        "wm_winger",
+        1
+       ]
+      ],
+      "score": 0.766,
+      "second": "wm_winger/Balanced",
+      "starts": 3,
+      "top": "wm_widemid/Build-Up"
+     },
+     {
+      "canon": null,
+      "confidence": "낮음",
+      "label": "바에나",
+      "minutes": 132,
+      "n": 2,
+      "player_id": 160,
+      "pos": "LAM",
+      "rating": 6.5,
+      "starts": 2,
+      "top": null
+     },
+     {
+      "canon": null,
+      "confidence": "자리만 확인",
+      "label": "바에나",
+      "minutes": 85,
+      "n": 1,
+      "player_id": 160,
+      "pos": "ST",
+      "rating": 9.2,
+      "starts": 1,
+      "top": null
+     },
+     {
+      "canon": "st_advanced/Support",
+      "confidence": "자리만 확인",
+      "label": "바에나",
+      "minutes": 76,
+      "n": 1,
+      "player_id": 160,
+      "pos": "LST",
+      "rating": 6.7,
+      "starts": 1,
+      "top": null
+     }
+    ],
+    "starts": 7
+   },
+   {
+    "emergency": 0,
+    "label": "쿠티 로메로",
+    "n_pos": 2,
+    "player_id": 174,
+    "pos_type": "다자리형",
+    "slots": [
+     {
+      "alts": [],
+      "canon": "cb_bpd/Aggressive",
+      "canon_gap": 0.0,
+      "confidence": "중간",
+      "decided": [
+       [
+        "cb_bpd/Aggressive",
+        3
+       ],
+       [
+        "cb_bpd/Build-Up",
+        1
+       ]
+      ],
+      "delta": 0.078,
+      "label": "쿠티 로메로",
+      "map25": "001000002002491037X200231",
+      "minutes": 404,
+      "n": 5,
+      "player_id": 174,
+      "pos": "RCB",
+      "rating": 7.64,
+      "role_mix": [
+       [
+        "cb_bpd",
+        5
+       ]
+      ],
+      "score": 0.841,
+      "second": "cb_stopper/Aggressive",
+      "starts": 5,
+      "top": "cb_bpd/Aggressive"
+     },
+     {
+      "canon": null,
+      "confidence": "낮음",
+      "label": "쿠티 로메로",
+      "minutes": 167,
+      "n": 2,
+      "player_id": 174,
+      "pos": "CCB",
+      "rating": 7.65,
+      "starts": 2,
+      "top": null
+     }
+    ],
+    "starts": 7
+   },
+   {
+    "emergency": 3,
+    "label": "코케",
+    "n_pos": 4,
+    "player_id": 156,
+    "pos_type": "한자리형",
+    "slots": [
+     {
+      "alts": [],
+      "canon": "dm_dlp/Roaming",
+      "canon_gap": 0.0,
+      "confidence": "낮음",
+      "decided": [
+       [
+        "dm_widehalf/Build-Up",
+        1
+       ],
+       [
+        "dm_dlp/Roaming",
+        1
+       ]
+      ],
+      "delta": 0.053,
+      "label": "코케",
+      "map25": "010121749926688134X600001",
+      "minutes": 180,
+      "n": 2,
+      "player_id": 156,
+      "pos": "RDM",
+      "rating": 7.6,
+      "role_mix": [
+       [
+        "dm_widehalf",
+        1
+       ],
+       [
+        "dm_dlp",
+        1
+       ]
+      ],
+      "score": 0.722,
+      "second": "dm_widehalf/Build-Up",
+      "starts": 2,
+      "top": "dm_dlp/Roaming"
+     },
+     {
+      "canon": null,
+      "confidence": "자리만 확인",
+      "label": "코케",
+      "minutes": 78,
+      "n": 1,
+      "player_id": 156,
+      "pos": "CDM",
+      "rating": 7.35,
+      "starts": 1,
+      "top": null
+     },
+     {
+      "canon": null,
+      "confidence": "자리만 확인",
+      "label": "코케",
+      "minutes": 66,
+      "n": 1,
+      "player_id": 156,
+      "pos": "RCM",
+      "rating": 7.6,
+      "starts": 1,
+      "top": null
+     },
+     {
+      "canon": null,
+      "confidence": "자리만 확인",
+      "label": "코케",
+      "minutes": 59,
+      "n": 1,
+      "player_id": 156,
+      "pos": "LCM",
+      "rating": 6.6,
+      "starts": 1,
+      "top": null
+     }
+    ],
+    "starts": 5
+   },
+   {
+    "emergency": 0,
+    "label": "율만",
+    "n_pos": 3,
+    "player_id": 163,
+    "pos_type": "다자리형",
+    "slots": [
+     {
+      "canon": null,
+      "confidence": "낮음",
+      "label": "율만",
+      "minutes": 175,
+      "n": 2,
+      "player_id": 163,
+      "pos": "LCM",
+      "rating": 7.3,
+      "starts": 2,
+      "top": null
+     },
+     {
+      "alts": [],
+      "canon": "dm_dlp/Roaming",
+      "canon_gap": 0.0,
+      "confidence": "낮음",
+      "decided": [
+       [
+        "dm_dlp/Roaming",
+        1
+       ]
+      ],
+      "delta": 0.094,
+      "label": "율만",
+      "map25": "000203X882289613797112310",
+      "minutes": 149,
+      "n": 2,
+      "player_id": 163,
+      "pos": "LDM",
+      "rating": 7.1,
+      "role_mix": [
+       [
+        "dm_dlp",
+        2
+       ]
+      ],
+      "score": 0.802,
+      "second": "dm_holding/Roaming",
+      "starts": 2,
+      "top": "dm_dlp/Roaming"
+     },
+     {
+      "canon": null,
+      "confidence": "자리만 확인",
+      "label": "율만",
+      "minutes": 90,
+      "n": 1,
+      "player_id": 163,
+      "pos": "CDM",
+      "rating": 7.0,
+      "starts": 1,
+      "top": null
+     }
+    ],
+    "starts": 5
+   },
+   {
+    "emergency": 0,
+    "label": "르노르망",
+    "n_pos": 2,
+    "player_id": 150,
+    "pos_type": "다자리형",
+    "slots": [
+     {
+      "alts": [],
+      "canon": "cb_bpd/Aggressive",
+      "canon_gap": 0.0,
+      "confidence": "낮음",
+      "decided": [
+       [
+        "cb_bpd/Aggressive",
+        1
+       ]
+      ],
+      "delta": 0.082,
+      "label": "르노르망",
+      "map25": "000000011011350015X201313",
+      "minutes": 166,
+      "n": 2,
+      "player_id": 150,
+      "pos": "RCB",
+      "rating": 6.58,
+      "role_mix": [
+       [
+        "cb_bpd",
+        2
+       ]
+      ],
+      "score": 0.809,
+      "second": "cb_bpd/Build-Up",
+      "starts": 2,
+      "top": "cb_bpd/Aggressive"
+     },
+     {
+      "alts": [],
+      "canon": "cb_bpd/Aggressive",
+      "canon_gap": 0.0,
+      "confidence": "낮음",
+      "decided": [
+       [
+        "cb_bpd/Aggressive",
+        2
+       ]
+      ],
+      "delta": 0.102,
+      "label": "르노르망",
+      "map25": "0000011000372103X32022200",
+      "minutes": 152,
+      "n": 2,
+      "player_id": 150,
+      "pos": "LCB",
+      "rating": 7.0,
+      "role_mix": [
+       [
+        "cb_bpd",
+        2
+       ]
+      ],
+      "score": 0.814,
+      "second": "cb_stopper/Aggressive",
+      "starts": 2,
+      "top": "cb_bpd/Aggressive"
+     }
+    ],
+    "starts": 4
+   },
+   {
+    "emergency": 1,
+    "label": "카르도소",
+    "n_pos": 2,
+    "player_id": 168,
+    "pos_type": "한자리형",
+    "slots": [
+     {
+      "alts": [],
+      "canon": "dm_dlp/Roaming",
+      "canon_gap": 0.0,
+      "confidence": "낮음",
+      "decided": [
+       [
+        "dm_dlp/Roaming",
+        1
+       ]
+      ],
+      "delta": 0.076,
+      "label": "카르도소",
+      "map25": "000004X471486314765221101",
+      "minutes": 265,
+      "n": 3,
+      "player_id": 168,
+      "pos": "LDM",
+      "rating": 7.4,
+      "role_mix": [
+       [
+        "dm_dlp",
+        2
+       ],
+       [
+        "dm_boxcrasher",
+        1
+       ]
+      ],
+      "score": 0.754,
+      "second": "dm_boxcrasher/Balanced",
+      "starts": 3,
+      "top": "dm_dlp/Roaming"
+     },
+     {
+      "canon": null,
+      "confidence": "자리만 확인",
+      "label": "카르도소",
+      "minutes": 90,
+      "n": 1,
+      "player_id": 168,
+      "pos": "LCM",
+      "rating": 6.4,
+      "starts": 1,
+      "top": null
+     }
+    ],
+    "starts": 4
+   },
+   {
+    "emergency": 2,
+    "label": "조나단 데이비드",
+    "n_pos": 3,
+    "player_id": 198,
+    "pos_type": "한자리형",
+    "slots": [
+     {
+      "alts": [],
+      "canon": "st_false9/Build-Up",
+      "canon_gap": 0.115,
+      "confidence": "낮음",
+      "decided": [
+       [
+        "st_false9/Attack",
+        1
+       ]
+      ],
+      "delta": 0.002,
+      "label": "조나단 데이비드",
+      "map25": "21893235X7103310022300200",
+      "minutes": 158,
+      "n": 2,
+      "player_id": 198,
+      "pos": "RST",
+      "rating": 7.15,
+      "role_mix": [
+       [
+        "st_advanced",
+        1
+       ],
+       [
+        "st_false9",
+        1
+       ]
+      ],
+      "score": 0.794,
+      "second": "st_advanced/Attack",
+      "starts": 2,
+      "top": "st_false9/Attack"
+     },
+     {
+      "canon": "st_advanced/Support",
+      "confidence": "자리만 확인",
+      "label": "조나단 데이비드",
+      "minutes": 62,
+      "n": 1,
+      "player_id": 198,
+      "pos": "LST",
+      "rating": 7.3,
+      "starts": 1,
+      "top": null
+     },
+     {
+      "canon": null,
+      "confidence": "자리만 확인",
+      "label": "조나단 데이비드",
+      "minutes": 45,
+      "n": 1,
+      "player_id": 198,
+      "pos": "ST",
+      "rating": 6.9,
+      "starts": 1,
+      "top": null
+     }
+    ],
+    "starts": 4
+   },
+   {
+    "emergency": 0,
+    "label": "다니 마르티네스",
+    "n_pos": 1,
+    "player_id": 153,
+    "pos_type": "한자리형",
+    "slots": [
+     {
+      "alts": [],
+      "canon": "fb_att_wb/Support",
+      "canon_gap": 0.0,
+      "confidence": "낮음",
+      "decided": [
+       [
+        "fb_att_wb/Support",
+        1
+       ]
+      ],
+      "delta": 0.026,
+      "label": "다니 마르티네스",
+      "map25": "30100X2000920106000030000",
+      "minutes": 135,
+      "n": 2,
+      "player_id": 153,
+      "pos": "LB",
+      "rating": 7.25,
+      "role_mix": [
+       [
+        "fb_att_wb",
+        1
+       ],
+       [
+        "fb_wingback",
+        1
+       ]
+      ],
+      "score": 0.834,
+      "second": "fb_wingback/Balanced",
+      "starts": 2,
+      "top": "fb_att_wb/Support"
+     }
+    ],
+    "starts": 2
+   },
+   {
+    "emergency": 2,
+    "label": "멘도사",
+    "n_pos": 2,
+    "player_id": 154,
+    "pos_type": "한자리형",
+    "slots": [
+     {
+      "canon": null,
+      "confidence": "자리만 확인",
+      "label": "멘도사",
+      "minutes": 57,
+      "n": 1,
+      "player_id": 154,
+      "pos": "RCM",
+      "rating": 7.08,
+      "starts": 1,
+      "top": null
+     },
+     {
+      "canon": null,
+      "confidence": "자리만 확인",
+      "label": "멘도사",
+      "minutes": 45,
+      "n": 1,
+      "player_id": 154,
+      "pos": "LCM",
+      "rating": 6.6,
+      "starts": 1,
+      "top": null
+     }
+    ],
+    "starts": 2
+   },
+   {
+    "emergency": 2,
+    "label": "J. 알바레스",
+    "n_pos": 2,
+    "player_id": 172,
+    "pos_type": "한자리형",
+    "slots": [
+     {
+      "canon": null,
+      "confidence": "자리만 확인",
+      "label": "J. 알바레스",
+      "minutes": 90,
+      "n": 1,
+      "player_id": 172,
+      "pos": "ST",
+      "rating": 7.0,
+      "starts": 1,
+      "top": null
+     },
+     {
+      "canon": "st_advanced/Support",
+      "confidence": "자리만 확인",
+      "label": "J. 알바레스",
+      "minutes": 71,
+      "n": 1,
+      "player_id": 172,
+      "pos": "LST",
+      "rating": 6.2,
+      "starts": 1,
+      "top": null
+     }
+    ],
+    "starts": 2
+   },
+   {
+    "emergency": 1,
+    "label": "호르헤 도밍게스",
+    "n_pos": 1,
+    "player_id": 149,
+    "pos_type": "한자리형",
+    "slots": [
+     {
+      "canon": "fb_att_wb/Support",
+      "confidence": "자리만 확인",
+      "label": "호르헤 도밍게스",
+      "minutes": 45,
+      "n": 1,
+      "player_id": 149,
+      "pos": "RB",
+      "rating": 6.05,
+      "starts": 1,
+      "top": null
+     }
+    ],
+    "starts": 1
+   },
+   {
+    "emergency": 1,
+    "label": "카를로스 마르틴",
+    "n_pos": 1,
+    "player_id": 152,
+    "pos_type": "한자리형",
+    "slots": [
+     {
+      "canon": "wm_winger/Attack",
+      "confidence": "자리만 확인",
+      "label": "카를로스 마르틴",
+      "minutes": 57,
+      "n": 1,
+      "player_id": 152,
+      "pos": "RM",
+      "rating": 6.13,
+      "starts": 1,
+      "top": null
+     }
+    ],
+    "starts": 1
+   },
+   {
+    "emergency": 1,
+    "label": "아르나우 오르티스",
+    "n_pos": 1,
+    "player_id": 157,
+    "pos_type": "한자리형",
+    "slots": [
+     {
+      "canon": "wm_insidefwd/Attack",
+      "confidence": "자리만 확인",
+      "label": "아르나우 오르티스",
+      "minutes": 57,
+      "n": 1,
+      "player_id": 157,
+      "pos": "LM",
+      "rating": 6.58,
+      "starts": 1,
+      "top": null
+     }
+    ],
+    "starts": 1
+   }
+  ],
+  "season": "2026-27",
+  "slots": [
+   "LB",
+   "LCB",
+   "RCB",
+   "RB",
+   "LDM",
+   "RDM",
+   "LM",
+   "RM",
+   "LST",
+   "RST"
+  ]
+ },
  "season_stats": {
   "J. 알바레스": [
    {

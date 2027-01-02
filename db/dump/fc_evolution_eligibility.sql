@@ -33290,3 +33290,9 @@ INSERT INTO fc_evolution_eligibility VALUES('FC27',2792,57,77524,1,'2027-01-03',
 INSERT INTO fc_evolution_eligibility VALUES('FC27',2792,17,212419,1,'2027-01-03','fut.gg /evolutions/v2/27/v2/players/?evolutions_combinations=2792&club_id=[2] (2027-01-03 수집 · 범위: 클럽 EA id [2] 카드(조건 선확인))');
 INSERT INTO fc_evolution_eligibility VALUES('FC27',2792,30,82350,1,'2027-01-03','fut.gg /evolutions/v2/27/v2/players/?evolutions_combinations=2792&club_id=[2] (2027-01-03 수집 · 범위: 클럽 EA id [2] 카드(조건 선확인))');
 INSERT INTO fc_evolution_eligibility VALUES('FC27',2792,7,221660,1,'2027-01-03','fut.gg /evolutions/v2/27/v2/players/?evolutions_combinations=2792&club_id=[2] (2027-01-03 수집 · 범위: 클럽 EA id [2] 카드(조건 선확인))');
+INSERT INTO fc_evolution_eligibility VALUES('FC27',2793,7,50553308,0,'2027-01-03','fut.gg /evolutions/v2/27/v2/players/?evolutions_combinations=2793&club_id=[2] (2027-01-03 수집 · 범위: 클럽 EA id [2] 카드(조건 선확인))');
+INSERT INTO fc_evolution_eligibility VALUES('FC27',2793,178,50584441,0,'2027-01-03','fut.gg /evolutions/v2/27/v2/players/?evolutions_combinations=2793&club_id=[2] (2027-01-03 수집 · 범위: 클럽 EA id [2] 카드(조건 선확인))');
+INSERT INTO fc_evolution_eligibility VALUES('FC27',2793,4,241464,1,'2027-01-03','fut.gg /evolutions/v2/27/v2/players/?evolutions_combinations=2793&club_id=[2] (2027-01-03 수집 · 범위: 클럽 EA id [2] 카드(조건 선확인))');
+INSERT INTO fc_evolution_eligibility VALUES('FC27',2793,57,77524,1,'2027-01-03','fut.gg /evolutions/v2/27/v2/players/?evolutions_combinations=2793&club_id=[2] (2027-01-03 수집 · 범위: 클럽 EA id [2] 카드(조건 선확인))');
+INSERT INTO fc_evolution_eligibility VALUES('FC27',2793,17,212419,1,'2027-01-03','fut.gg /evolutions/v2/27/v2/players/?evolutions_combinations=2793&club_id=[2] (2027-01-03 수집 · 범위: 클럽 EA id [2] 카드(조건 선확인))');
+INSERT INTO fc_evolution_eligibility VALUES('FC27',2793,7,221660,1,'2027-01-03','fut.gg /evolutions/v2/27/v2/players/?evolutions_combinations=2793&club_id=[2] (2027-01-03 수집 · 범위: 클럽 EA id [2] 카드(조건 선확인))');
