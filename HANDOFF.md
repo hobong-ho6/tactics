@@ -18,8 +18,8 @@
 
 | 영역 | 상태 | 정본 |
 |---|---|---|
-| 게이트 | 전항 통과(12-28 주간 회차) | `gates.py` |
-| 경기 수집 | **12-26 PL 리즈 홈 2-0** 수집(matches #143 · 리포트 #79 draft · D+1 절 · 빠른판 8장+릴스 9:16 · 게시 대기) — 15초 역습 골 + 자책골 · 60–76분 고비 · 경기 전용 Balanced/Balanced/55 · 정본 유지 · 쟁점 11건 재판정(전부 유지, #82 종결) · 12-28 채널 스윕 보강(UTV 2편 · 리포트 끝 절 · obs#1248) · D+2 완료(12-28 · 영상 14편 · 부엔디아 비보유 위치 정정 obs#1249~1251 · 정본 유지) · D+3 완료(12-29 · 영상 9편 · 스즈키 빌드업 중심 확인 obs#1252~1253 · 세팅 캐러셀 6장 게시 대기 · 리즈전 전술 코드 요청) · **후속 예약** mw-avl-leeds-d4(12-30 14시) · 주앙 고메스 징계는 12-30 리버풀전까지 · 직전 12-21 첼시전은 D+4 종결 | `reports/match-watch/` |
+| 게이트 | 전항 통과(01-03 리버풀전 회차) | `gates.py` |
+| 경기 수집 | **12-30 PL 리버풀 홈 2-5** 수집(01-03 · matches #144 · 리포트 #80 draft · D+1~D+4 일괄 · 영상 20편 · 빠른판 7장+릴스 게시 대기 · 심층 한국어 캐러셀 미작성) — 40분 밍스 퇴장 전후가 다른 경기(슛맵 xG 1.88:0.23 → 0.38:3.05) · 정본 유지 · 쟁점 12건 재판정(전부 유지) · 직전 12-26 리즈전 #79는 D+4 종결 · ⭐ **다음: 01-02 본머스 원정**(주간 예약 01-04 10:06) — 관전 메모 `notes/2027-01-02-avl-bournemouth-user-live.md`의 **맥긴 CAM 하프윙어 vs 플레이메이커**를 반드시 닫는다 | `reports/match-watch/` |
 | 전술 정본 | AVL optimal #46(4-2-3-1 Wide · Balanced/Balanced/52) 유지 · [12-09 시즌 재판정](reports/research/2026-12-09-avl-season-tactic-review.md): **변경 제안 1건(CAM 맥긴 고정 시 하프 윙어/균형) 사용자 판단 대기** · 보류 3(라인 55 · ST 폴스 나인 · 리드 프리셋) | `team_tactic_setups` · `slot_canon_roles` |
 | 상대·벤치마크 팀 | 12-10 **NAP 나폴리(콘테) 24/25 벤치마크**(`41e774c` · regime 8 · `measured:benchmark` 10행) · 12-11 **ROM 로마(가스페리니 · 3-4-2-1 · High 70)** · **MIL 밀란 정본 3-4-2-1 갱신** · **COM 코모(파브레가스 · 4-2-3-1 · Short/High/65)** = migration 149·150(`005d020`) | [로마·밀란](reports/research/2026-12-11-opponent-roma-milan.md) · [코모](reports/research/2026-12-11-opponent-como.md) |
 | FUT 구단 | 12-16 저녁 싱크 [전체](`03c891a` · 보유 552장) · 활성 스쿼드 **포르투 「FORTO」 4-2-3-1(2)**(감독 포르투갈 · 사용자가 팔리냐·이나시우 구매 — 다음 싱크 반영) · **감독 케미 +1 없음**(#136 등급 C · `986b0cf`) · 진화 내역은 아래 원장 블록 | `fut_*` · [club-sync](.claude/skills/club-sync/SKILL.md) |
@@ -33,7 +33,7 @@
 **진화 원장 (자동 · 최근 14일 + 진행 중 · 정본 DB `fut_evolution_log` · `ship.py`가 갱신)**
 
 - 2027-01-02 · John McGinn ← Hot Streak 5단계 · OVR 84→87 · 완료 2027-01-02
-- 2027-01-01 · Gianluca Prestianni ← Cold Start 1단계 · OVR 75→83 · 진행 중
+- 2027-01-01 · Gianluca Prestianni ← Cold Start 2단계 · OVR 75→83 · 완료 2027-01-03
 - 2027-01-01 · Victor Froholdt ← Frostbite Anchor 4단계 · OVR 82→85 · 완료 2027-01-01
 - 2026-12-28 · Leon Goretzka ← Intercept+ 1단계 · OVR 86→86 · 완료 2026-12-28
 - 2026-12-27 · Nicolas Jackson ← Sub-Zero Strike 1단계 · OVR 85→85 · 완료 2026-12-27
@@ -55,8 +55,6 @@
 - 2026-12-21 · Alberto Costa ← Overlap Express 3단계 · OVR 78→84 · 완료 2026-12-22
 - 2026-12-21 · 부엔디아 ← Winter Retreat 4단계 · OVR 80→86 · 완료 2026-12-21
 - 2026-12-20 · Demba Thiam ← Clean Sheet Lab 2단계 · OVR 72→82 · 완료 2026-12-21
-- 2026-12-19 · Hemmings ← Full Overload 5단계 · OVR 83→85 · 완료 2026-12-19
-- 2026-12-19 · Hemmings ← High Voltage 3단계 · OVR 82→83 · 완료 2026-12-19
 <!-- evo-ledger:end -->
 
 **분량**: 이 문서 약 16KB(목표 10~15 · 상한 20 · 목표 초과 1회째) — 12-28 갱신(선수 평가 · 리버풀전 확인 항목 추가).
