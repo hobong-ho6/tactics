@@ -35,6 +35,21 @@ details.path summary{cursor:pointer;list-style:none} details.path summary::-webk
 .timeline li{margin:4px 0;font-size:13px}
 #duptbl th{position:static;vertical-align:bottom} #duptbl td:first-child{width:150px;color:var(--dim)}
 #duptbl tbody th{padding-top:14px;color:var(--txt);font-weight:700} #dupsel .on small{color:inherit}
+/* 줄다리기 비교 — 가운데 항목명에서 이긴 카드 쪽으로 막대가 자란다 */
+#dupduel{--l:#e0902a;--r:#3b8ef0;max-width:820px;margin:0 0 22px}
+#dupduel .opts{display:flex;flex-wrap:wrap;gap:8px 14px;margin:0 0 10px;font-size:12px} #dupduel .opts label{display:flex;align-items:center;gap:6px}
+#dupduel .opts select{max-width:210px}
+#dupduel .two{display:grid;grid-template-columns:1fr 1fr;gap:10px} #dupduel .side{border-top:3px solid var(--l);background:var(--card);border-radius:8px;padding:10px;font-size:12px;min-width:0}
+#dupduel .side.r{border-color:var(--r)} #dupduel .side select{width:100%;margin-bottom:6px} #dupduel .side .big{font-size:24px;font-weight:700;line-height:1.2}
+#dupduel .sum{display:grid;gap:6px;margin:12px 0} #dupduel .sum>div{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;background:var(--card);border-radius:8px;padding:8px 12px}
+#dupduel .sum b{font-size:19px;font-variant-numeric:tabular-nums} #dupduel .sum>div>:last-child{text-align:right} #dupduel .sum .mid{text-align:center;font-size:12px}
+#dupduel .rw{display:grid;grid-template-columns:38px minmax(0,1fr) 104px minmax(0,1fr) 38px;gap:6px;align-items:center;font-size:13px;line-height:1.75;font-variant-numeric:tabular-nums}
+#dupduel .rw>:nth-child(3){text-align:center} #dupduel .rw>:last-child{text-align:right} #dupduel .rw.g{margin-top:12px;border-bottom:1px solid var(--line);font-weight:700}
+#dupduel .bar{display:flex;align-items:center;gap:5px;font-size:12px;font-weight:700} #dupduel .bar.l{flex-direction:row-reverse}
+#dupduel .bar i{display:block;height:10px;border-radius:3px;background:var(--r);flex:0 1 auto} #dupduel .bar.l i{background:var(--l)}
+#dupduel .lo{color:var(--dim)} #dupduel .dl{color:var(--l)} #dupduel .dr{color:var(--r)}
+html[data-theme="light"] #dupduel{--l:#a85f00;--r:#1c66c4}
+@media(max-width:560px){#dupduel .rw{grid-template-columns:34px minmax(0,1fr) 88px minmax(0,1fr) 34px;gap:3px;font-size:12px}#dupduel .sum>div{padding:8px;gap:6px}}
 </style></head><body>
 <div id="hdr"></div>
 <h1>얼티밋팀 <small class="dim" id="asof"></small></h1>
@@ -88,7 +103,7 @@ details.path summary{cursor:pointer;list-style:none} details.path summary::-webk
 
 <section data-tab="dup" style="display:none">
   <div class="panel"><h2>같은 선수 비교 <small class="dim">— 아스톤 빌라 · 진화했거나 특수 카드로 2장 이상 보유한 선수</small></h2>
-    <p class="dim" style="font-size:12px;margin:0 0 8px">지금 보유한 카드의 <b>EA 싱크 실측값</b>이다(케미 스타일 미반영) — 클럽 싱크나 진화 기록 뒤 자동으로 바뀐다.
+    <p class="dim" style="font-size:12px;margin:0 0 8px">표는 지금 보유한 카드의 <b>EA 싱크 실측값</b>이다(케미 스타일 미반영) — 클럽 싱크나 진화 기록 뒤 자동으로 바뀐다.
       <b class="up">초록</b> = 그 선수 카드 중 최고. 「산정 OVR」은 세부 스탯으로 계산한 포지션별 점수다(등급 C — 절대값보다 카드끼리의 <b>차이</b>로 본다).</p>
     <div class="menubar" id="dupsel"></div>
     <div id="dup"></div></div>
@@ -3426,6 +3441,85 @@ const DUP_ATTRS = { '속도': ['가속', '질주 속도'],
   '드리블': ['민첩성', '균형 감각', '반응력', '볼컨트롤', '드리블', '침착'],
   '수비': ['차단력', '헤딩 정확도', '수비 위치 선정', '스탠딩 태클', '슬라이딩 태클'],
   '피지컬': ['점프', '체력', '힘', '공격성'] };
+/* 진행 중인 진화를 끝까지 마친 예상값 — 기록된 완료 단계 다음부터 얹는다. 갈림길은 picks(진화:단계 → 순번)를 따른다. */
+function dupProject(p, at0, picks){
+  const open = (EVO.club?.log || []).filter(l => l.club_player_id === p.id && activeLog(l) && !l.completed_at);
+  if (!open.length) return null;
+  const at = { ...at0 }, out = { at, ovr: p.current_ovr, skill_moves: p.skill_moves, weak_foot: p.weak_foot, branches: [],
+    ps: String(p.current_playstyles || '').split(',').map(x => x.trim()).filter(Boolean) };
+  for (const l of open){
+    const ev = CATBYID[l.evo_id]; if (!ev) continue;
+    for (const lv of (J(ev.levels, []) || []).filter(x => x.idx >= l.level)){
+      const opts = lv.upgradeOptions || [], key = `${l.evo_id}:${lv.idx}`;
+      let ups = lv.upgrades || [];
+      if (opts.length > 1){
+        const k = opts[picks[key]] ? +picks[key] : 0; ups = opts[k].upgrades || [];
+        out.branches.push({ key, k, labels: opts.map(o => (o.upgrades || []).filter(u => /^play_style/.test(u.upgrade))
+          .map(u => (PS_NAME[u.value] || u.value) + (u.upgrade === 'play_style_plus' ? '+' : '')).join('·') || `선택지 ${o.idx}`) });
+      }
+      applyEvoLevel(at, { upgrades: ups, upgradeOptions: [] }, EVO.face_stats, false);
+      for (const u of ups){
+        const f = u.upgrade === 'overall' ? 'ovr' : u.upgrade;
+        if (['ovr', 'skill_moves', 'weak_foot'].includes(f)) out[f] = Math.max(out[f] ?? 0, Math.min((out[f] ?? 0) + u.value, u.maxValue ?? 99));
+        const plus = u.upgrade === 'play_style_plus';
+        if (!plus && u.upgrade !== 'play_style') continue;
+        const nm = PS_NAME[u.value]; if (!nm || out.ps.includes(nm + '+') || (!plus && out.ps.includes(nm))) continue;
+        if (u.maxValue != null && out.ps.filter(x => x.endsWith('+') === plus).length >= u.maxValue) continue;
+        if (plus) out.ps = out.ps.filter(x => x !== nm);
+        out.ps.push(nm + (plus ? '+' : ''));
+      }
+    }
+  }
+  return out;
+}
+/* ⭐ 두 장 줄다리기 비교(2027-01-02 사용자 지시 「한눈에 들어오게 시각화」 · 「숫자로 차이도 보여주고 인게임 스탯과 총 스탯의 합의 차이도」).
+   인게임 스탯 합 = 세부 29종 합 · 총 스탯 합 = PAC~PHY 6종 합. 케미는 3점 기준으로 두 장에 똑같이 얹는다(99 상한). */
+const DUP_UI = { pair: {}, style: '', done: true, picks: {} };
+try { DUP_UI.picks = JSON.parse(localStorage.getItem('dup_picks')) || {}; } catch { /* 저장값 없음 */ }
+function renderDuel(cards, at, posOf, rarity){
+  const box = document.getElementById('dupduel'), pid = cards[0].player_id, ids = cards.map(c => c.id);
+  let pair = DUP_UI.pair[pid]; if (!pair || pair.some(i => !ids.includes(i))) pair = DUP_UI.pair[pid] = ids.slice(0, 2);
+  const style = CHEM_STYLES.find(x => String(x.style_id) === DUP_UI.style), boosts = style ? J(style.boosts, {}) || {} : {};
+  const keys = Object.values(DUP_ATTRS).flat(), total = (o, ks) => ks.some(k => o[k] == null) ? null : ks.reduce((t, k) => t + o[k], 0);
+  const S = pair.map(id => {
+    const i = ids.indexOf(id), p = cards[i], pj = dupProject(p, at[i], DUP_UI.picks), use = DUP_UI.done && pj;
+    const a = afterStyle(use ? pj.at : at[i], boosts), six = faceFromAttrs(a, EVO.face_stats || [], false);
+    return { p, pj, use, a, six, ovr: use ? pj.ovr : p.current_ovr, sm: use ? pj.skill_moves : p.skill_moves, wf: use ? pj.weak_foot : p.weak_foot,
+      ps: use ? pj.ps : String(p.current_playstyles || '').split(',').map(x => x.trim()).filter(Boolean), igs: total(a, keys), face: total(six, SIX_KEYS) };
+  });
+  const [L, R] = S, name = p => `${p.current_ovr} ${rarity(p) || '카드'}${p.evo_count ? ' · 진화' : ''} · ${posOf(p)[0] || ''}`;
+  const gap = (l, r) => l == null || r == null ? '<span class="dim">결손</span>' : l === r ? '<span class="dim">같음</span>'
+    : l > r ? `<span class="dl">◀ +${Math.round((l - r) * 10) / 10}</span>` : `<span class="dr">+${Math.round((r - l) * 10) / 10} ▶</span>`;
+  const line = (label, l, r, cls = '', scale = 5) => {
+    const d = l == null || r == null ? 0 : l - r, w = Math.min(75, Math.abs(d) * scale);
+    return `<div class="rw ${cls}"><span class="${d < 0 ? 'lo' : ''}">${l ?? '—'}</span><span class="bar l">${d > 0 ? `<i style="width:${w}%"></i><span class="dl">+${d}</span>` : ''}</span>
+      <span>${esc(label)}</span><span class="bar">${d < 0 ? `<i style="width:${w}%"></i><span class="dr">+${-d}</span>` : ''}</span><span class="${d > 0 ? 'lo' : ''}">${r ?? '—'}</span></div>`; };
+  const win = f => keys.filter(k => L.a[k] != null && R.a[k] != null && f(L.a[k] - R.a[k])).length;
+  const poss = posOf(L.p).filter(x => posOf(R.p).includes(x)), po = (s, x) => { const v = posOvrRaw(s.a, x, EVO.ovr_model); return v == null ? null : Math.round(v * 10) / 10; };
+  const side = (s, c, i) => `<div class="side ${c}"><select data-side="${i}" aria-label="${i ? '오른쪽' : '왼쪽'} 카드">${cards.map(p => `<option value="${p.id}"${p.id === s.p.id ? ' selected' : ''}>${esc(name(p))}</option>`).join('')}</select>
+    <div><span class="big">${s.ovr ?? '—'}</span> <span class="dim">표기 OVR</span>${s.use ? ' <span class="chip">진화 완료 예상</span>' : s.pj ? ' <span class="chip">진화 진행 중</span>' : ''}</div>
+    <div>개인기 ${s.sm ?? '—'}★ · 약발 ${s.wf ?? '—'}★</div>
+    <div><b>${s.ps.filter(x => x.endsWith('+')).map(esc).join(' · ') || 'PlayStyle+ 없음'}</b></div><div class="dim">${s.ps.filter(x => !x.endsWith('+')).map(esc).join(' · ') || 'PlayStyle 없음'}</div></div>`;
+  const sum = (label, l, r, sub) => `<div><b class="${l < r ? 'lo' : ''}">${l ?? '—'}</b><span class="mid">${label} <span class="dim">${sub}</span><br><b>${gap(l, r)}</b></span><b class="${r < l ? 'lo' : ''}">${r ?? '—'}</b></div>`;
+  const br = S.filter(s => s.use).flatMap(s => s.pj.branches);
+  box.innerHTML = `<div class="opts"><label>케미 스타일 <select data-style><option value="">없음(카드 그대로)</option>${CHEM_STYLES.filter(x => !x.is_gk).map(x => `<option value="${x.style_id}"${x === style ? ' selected' : ''}>${esc(x.name)}</option>`).join('')}</select></label>
+      ${S.some(s => s.pj) ? `<label><input type="checkbox" data-done${DUP_UI.done ? ' checked' : ''}> 진행 중 진화는 완료 후 예상으로</label>` : ''}
+      ${br.map(b => `<label>갈림길 <select data-pick="${b.key}">${b.labels.map((t, k) => `<option value="${k}"${k === b.k ? ' selected' : ''}>${esc(t)}</option>`).join('')}</select></label>`).join('')}</div>
+    <div class="two">${side(L, '', 0)}${side(R, 'r', 1)}</div>
+    <div class="sum">${sum('인게임 스탯 합', L.igs, R.igs, '세부 29종')}${sum('총 스탯 합', L.face, R.face, 'PAC~PHY 6종')}</div>
+    <p style="font-size:12px;margin:0 0 4px">세부 29종 중 왼쪽 우세 <b class="dl">${win(d => d > 0)}</b> · 같음 ${win(d => d === 0)} · 오른쪽 우세 <b class="dr">${win(d => d < 0)}</b>${style ? ` · <span class="dim">${esc(style.name)} 3점을 두 장에 똑같이 얹음(99 상한)</span>` : ''}</p>
+    <div class="rw g"><span></span><span></span><span>6대 스탯</span><span></span><span></span></div>${SIX_KEYS.map(k => line(k, L.six[k], R.six[k])).join('')}
+    ${Object.entries(DUP_ATTRS).map(([g, ks]) => { const l = total(L.a, ks), r = total(R.a, ks);
+      return `<div class="rw g"><span>${l ?? '—'}</span><span style="text-align:right">${l > r ? gap(l, r) : ''}</span><span>${g} 합</span><span>${r > l ? gap(l, r) : ''}</span><span>${r ?? '—'}</span></div>` + ks.map(k => line(k, L.a[k] ?? null, R.a[k] ?? null)).join(''); }).join('')}
+    ${poss.length ? `<div class="rw g"><span></span><span></span><span>산정 OVR</span><span></span><span></span></div>${poss.map(x => { const l = po(L, x), r = po(R, x); return `<div class="rw"><span class="${l < r ? 'lo' : ''}">${l ?? '—'}</span><span style="text-align:right">${l > r ? gap(l, r) : ''}</span><span>${x}</span><span>${r > l ? gap(l, r) : ''}</span><span class="${r < l ? 'lo' : ''}">${r ?? '—'}</span></div>`; }).join('')}` : ''}`;
+  const again = () => renderDuel(cards, at, posOf, rarity);
+  box.querySelectorAll('[data-side]').forEach(e => e.addEventListener('change', () => { const i = +e.dataset.side, v = +e.value;
+    if (pair[1 - i] === v) pair[1 - i] = pair[i]; pair[i] = v; again(); }));          // 같은 카드를 고르면 자리를 바꾼다
+  box.querySelector('[data-style]').addEventListener('change', e => { DUP_UI.style = e.target.value; again(); });
+  box.querySelector('[data-done]')?.addEventListener('change', e => { DUP_UI.done = e.target.checked; again(); });
+  box.querySelectorAll('[data-pick]').forEach(e => e.addEventListener('change', () => { DUP_UI.picks[e.dataset.pick] = +e.value;
+    localStorage.setItem('dup_picks', JSON.stringify(DUP_UI.picks)); again(); }));
+}
 function renderDup(all){
   const parse = j => { try { return JSON.parse(j || 'null'); } catch { return null; } };
   const rarity = p => parse(p.card_art)?.rarity || '';
@@ -3460,15 +3554,18 @@ function renderDup(all){
   const ppos = p => [...new Set((parse(p.current_roles_plus_plus) || []).map(i => BYID[`plusplus:${i}`]?.position_name).filter(Boolean))].join(' · ') || '<span class="dim">없음</span>';
   const ovr = poss.map(pos => [pos, cards.map((p, i) => { const v = posOf(p).includes(pos) ? posOvrRaw(at[i], pos, EVO.ovr_model) : null;
     return v == null ? null : Math.round(v * 10) / 10; })]);
-  box.innerHTML = `<div style="overflow-x:auto"><table class="tbl" id="duptbl"><thead><tr><th>${esc(cards[0].name)}</th>${cards.map(p =>
+  const sums = ks => o => ks.some(k => o?.[k] == null) ? null : ks.reduce((t, k) => t + o[k], 0);
+  box.innerHTML = `<div id="dupduel"></div><h3>전체 표 <small class="dim">— 지금 카드 값</small></h3><div style="overflow-x:auto"><table class="tbl" id="duptbl"><thead><tr><th>${esc(cards[0].name)}</th>${cards.map(p =>
       `<th style="min-width:150px">${p.card_image_url ? `<div class="fc-gcell" style="width:96px;pointer-events:none">${cardArt(p)}</div>` : ''}${esc(rarity(p) || '—')}${p.evo_count ? ' <span class="chip">진화</span>' : ''}</th>`).join('')}</tr></thead><tbody>
     ${row('표기 OVR', cards.map(p => p.current_ovr))}
+    ${row('인게임 스탯 합(29종)', at.map(sums(Object.values(DUP_ATTRS).flat())))}${row('총 스탯 합(6종)', cards.map(p => sums(SIX_KEYS)(parse(p.current_six))))}
     ${head('포지션별 산정 OVR')}${ovr.map(([pos, v]) => row(pos, v, x => x.toFixed(1))).join('')}
     ${head('프로필')}${text('키 / 몸무게', p => `${p.height_cm ?? '—'}cm / ${p.weight_kg ?? '—'}kg`)}
     ${row('개인기', cards.map(p => p.skill_moves))}${row('약발', cards.map(p => p.weak_foot))}
     ${text('역할++ 포지션', ppos)}${text('PlayStyle+', p => ps(p, true))}${text('PlayStyle', p => ps(p, false))}
     ${Object.entries(DUP_ATTRS).map(([g, ks]) => head(g) + ks.map(k => row(k, at.map(a => a[k] ?? null))).join('')).join('')}
   </tbody></table></div>`;
+  renderDuel(cards, at, posOf, rarity);
   paintEvoCards(box);
 }
 function renderClub(){
