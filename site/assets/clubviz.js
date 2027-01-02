@@ -8,6 +8,7 @@
 import { PLAYSTYLES, psLookup, psCanon } from './playstyle-icons.js';
 export { PLAYSTYLES, psLookup, psCanon };   // 화면들이 같은 사전을 쓰도록 재수출(설명·아이콘 중복 방지) · 조회는 psLookup 한 곳(2026-10-22)
 import { repaintEvoCard, replateCard, rarityLevel } from './evocard.js?v=20261029-ovrband';
+import { duelRow, duelTile } from './duel.js?v=20270102-duel';
 import { activeLog } from './evorules.js?v=20261024';   // 「지금 카드에 걸린 진화」 정본(제거·무효 제외 · migration 123)
 
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -594,25 +595,24 @@ export function compareCards(a, b, ctx = {}) {
       ${physLine(c) ? `<span class="dim">${physLine(c)}</span>` : ''}</div>`;
   /* ⭐ 차이를 **크고 색으로** 드러낸다(2026-09-22 사용자 지시).
      좌우 색은 경기 분석과 같은 규약을 쓴다 — 왼쪽 --viz-us(주황) · 오른쪽 --viz-them(파랑).
-     차이가 클수록 배지를 키운다(5 이상 mid · 10 이상 big) — 눈으로 훑을 때 큰 격차가 먼저 걸린다. */
-  const row = (k, va, vb, big) => {
-    if (va == null && vb == null) return '';
-    const d = (va ?? 0) - (vb ?? 0), mag = Math.abs(d);
-    const step = mag >= 10 ? ' big' : mag >= 5 ? ' mid' : '';
-    return `<tr${big ? ' class="big"' : ''}><td class="cmp-a ${d > 0 ? 'win' : d < 0 ? 'lose' : ''}">${va ?? '—'}</td>
-      <td class="cmp-k">${esc(k)}${d ? `<b class="cmp-d ${d > 0 ? 'dA' : 'dB'}${step}">${d > 0 ? '◀' : '▶'}${mag}</b>` : ''}</td>
-      <td class="cmp-b ${d < 0 ? 'win' : d > 0 ? 'lose' : ''}">${vb ?? '—'}</td></tr>`;
-  };
+     막대는 차이 20에서 꽉 찬다(2027-01-02 줄다리기 막대 · duel.js). */
+  const row = (k, va, vb, big) => duelRow(esc(k), va, vb, { scale: 20, cls: big ? 'big' : '' });
   const sixRows = SIX.filter(k => sixA[k] != null || sixB[k] != null)
     .map(k => row(k, sixA[k], sixB[k], true)).join('');
   const keys = Object.keys(A).filter(k => B[k] != null);
   /* 위 6대 스탯 표와 **같은 기준**(fc_face_stats)으로 묶는다 — 어느 칸이 어느 face를 움직이는지
      한눈에 잇기 위해서다. 그룹 머리에 그 face의 실제 값도 같이 걸어 둔다. */
   const isGk = String(a.positions || '').includes('GK');
-  const attrRows = groupByFace(keys, ctx.face_stats, isGk).map(gp => {
-    const va = sixA[gp.abbr], vb = sixB[gp.abbr];
-    return `<tr class="cmp-grp"><td class="cmp-a">${va ?? ''}</td>
-        <td class="cmp-k">${esc(gp.abbr)}${SIX_KR[gp.abbr] ? ` <small>${SIX_KR[gp.abbr]}</small>` : ''}</td><td class="cmp-b">${vb ?? ''}</td></tr>`
+  const sum = (o, ks) => (ks.length && ks.every(k => o[k] != null) ? ks.reduce((t, k) => t + Number(o[k]), 0) : null);
+  const groups = groupByFace(keys, ctx.face_stats, isGk);
+  /* 합계는 카드에 찍히는 스탯에 들어가는 속성만 센다(필드 29종) — 필드 선수의 GK 속성 5개는 뺀다.
+     ⛔ GK와 필드 선수는 속성 구성이 달라 합을 비교하지 않는다. */
+  const sameKind = isGk === String(b.positions || '').includes('GK');
+  const faceKeys = (ctx.face_stats || []).filter(r => !!r.is_gk === isGk).map(r => r.attr).filter((k, i, l) => l.indexOf(k) === i);
+  const sixKeys = isGk ? ['DIV', 'HAN', 'KIC', 'REF', 'SPD', 'POS'] : SIX;
+  const attrRows = groups.map(gp => {
+    return (gp.abbr === '기타' ? '<tr class="cmp-grp"><td></td><td class="cmp-k">기타</td><td></td></tr>'
+      : duelRow(`${esc(gp.abbr)}${SIX_KR[gp.abbr] ? ` <small>${SIX_KR[gp.abbr]}</small>` : ''} 합`, sum(A, gp.keys), sum(B, gp.keys), { scale: 60, cls: 'cmp-grp' }))
       + gp.keys.map(k => row(k, A[k], B[k])).join('');
   }).join('');
   /* PlayStyle — 상세 패널과 같은 아이콘을 쓴다. 상대에게 없는 것만 초록으로 띄운다. */
@@ -640,13 +640,16 @@ export function compareCards(a, b, ctx = {}) {
       return `<span class="chip">${r ? esc(r.position_name + ' ' + r.name) : '#' + id}</span>`;
     }).join(' ');
   };
-  const winA = keys.filter(k => A[k] > B[k]).length, winB = keys.filter(k => B[k] > A[k]).length;
+  const winKeys = sameKind && faceKeys.length ? faceKeys : keys;      // 필드 29종 · GK 8종 — 합계와 같은 범위로 센다
+  const winA = winKeys.filter(k => A[k] > B[k]).length, winB = winKeys.filter(k => B[k] > A[k]).length;
   const star = (c, k, max) => num(c[k]) == null ? '—'
     : `<span class="fc-star">${'★'.repeat(num(c[k]))}</span><span class="fc-star off">${'★'.repeat(Math.max(0, max - num(c[k])))}</span>`;
   return `<div class="fc-cmp">
     <div class="cmp-head">${head(a, 'sA')}<span class="cmp-vs">vs</span>${head(b, 'sB')}</div>
-    <p class="dim" style="font-size:11.5px;margin:8px 0">29속성 기준 <b>${esc(a.name)} ${winA}개</b> ·
+    <p class="dim" style="font-size:11.5px;margin:8px 0">세부 ${winKeys.length}종 기준 <b>${esc(a.name)} ${winA}개</b> ·
       <b>${esc(b.name)} ${winB}개</b> 우위. ⛔ <b>케미는 빼고 진화만 반영한</b> 카드 자체 값이다.</p>
+    ${sameKind ? duelTile('인게임 스탯 합', `세부 ${faceKeys.length}종`, sum(A, faceKeys), sum(B, faceKeys))
+      + duelTile('총 스탯 합', `${sixKeys[0]}~${sixKeys[5]} 6종`, sum(sixA, sixKeys), sum(sixB, sixKeys)) : ''}
     <table class="tbl cmp-tbl"><tbody>${sixRows}</tbody></table>
 
     <h4>PlayStyle</h4>

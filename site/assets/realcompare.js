@@ -13,6 +13,8 @@
    ⚠️ 신체 정보는 `cards.json`(fut.gg 카드)에서 온다 — 게임 데이터지만 **키·몸무게·생일·주발은
       실제 사람의 값**이라 여기 쓴다. 출처를 화면에 밝힌다. */
 
+import { duelRow, duelTile } from './duel.js?v=20270102-duel';
+
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const num = v => (v == null || v === '' || Number.isNaN(Number(v)) ? null : Number(v));
 
@@ -95,31 +97,16 @@ const pctPick = (rows, season) => {
 
 /* ── 조각 ─────────────────────────────────────────────────────────────────── */
 const row = (k, va, vb, opt = {}) => {
-  if (va == null && vb == null) return '';
-  const fmt = opt.fmt || (v => (v == null ? '—' : v));
-  const hi = opt.lowerIsBetter ? -1 : 1;
-  const d = ((va ?? 0) - (vb ?? 0)) * hi;
-  const mag = Math.abs((va ?? 0) - (vb ?? 0));
-  const show = opt.dfmt ? opt.dfmt(mag) : mag;
-  const step = opt.big ? ' big' : opt.mid ? ' mid' : '';
-  return `<tr${opt.grp ? ' class="big"' : ''}>
-    <td class="cmp-a ${d > 0 ? 'win' : d < 0 ? 'lose' : ''}">${fmt(va)}</td>
-    <td class="cmp-k">${esc(k)}${opt.sub ? `<i>${esc(opt.sub)}</i>` : ''}${
-      d ? `<b class="cmp-d ${d > 0 ? 'dA' : 'dB'}${step}">${d > 0 ? '◀' : '▶'}${show}</b>` : ''}</td>
-    <td class="cmp-b ${d < 0 ? 'win' : d > 0 ? 'lose' : ''}">${fmt(vb)}</td></tr>`;
+  return duelRow(`${esc(k)}${opt.sub ? `<i>${esc(opt.sub)}</i>` : ''}`, va, vb, { fmt: opt.fmt, dfmt: opt.dfmt, lower: opt.lowerIsBetter,
+    scale: opt.scale, full: opt.full, cls: opt.grp ? 'big' : '' });
 };
 
 /* 백분위 막대 — 0~100이라 길이가 곧 뜻이다. 좌우 색은 경기 분석 규약(왼쪽 주황 · 오른쪽 파랑). */
 const pctRow = (kr, ra, rb) => {
   const pa = num(ra?.percentile_per90), pb = num(rb?.percentile_per90);
   if (pa == null && pb == null) return '';
-  const d = (pa ?? 0) - (pb ?? 0);
-  const bar = (p, side) => `<span class="rc-bar ${side}"><i style="width:${Math.max(0, Math.min(100, p ?? 0))}%"></i>
-    <em>${p == null ? '—' : p}</em></span>`;
-  const v = r => (num(r?.per90) == null ? '' : `<small class="dim">${Number(r.per90).toFixed(2)}</small>`);
-  return `<tr><td class="cmp-a ${d > 0 ? 'win' : d < 0 ? 'lose' : ''}">${bar(pa, 'a')} ${v(ra)}</td>
-    <td class="cmp-k">${esc(kr)}${d ? `<b class="cmp-d ${d > 0 ? 'dA' : 'dB'}${Math.abs(d) >= 30 ? ' big' : Math.abs(d) >= 15 ? ' mid' : ''}">${d > 0 ? '◀' : '▶'}${Math.abs(d)}</b>` : ''}</td>
-    <td class="cmp-b ${d < 0 ? 'win' : d > 0 ? 'lose' : ''}">${bar(pb, 'b')} ${v(rb)}</td></tr>`;
+  const v = r => (num(r?.per90) == null ? '—' : Number(r.per90).toFixed(2));
+  return duelRow(`${esc(kr)}<i>90분당 ${v(ra)} ↔ ${v(rb)}</i>`, pa, pb, { full: [(pa ?? 0) / 100, (pb ?? 0) / 100] });
 };
 
 /* 최근 폼 스파크라인 — 경기당 평점. ⚠️ 축을 5.5~8.5로 고정한다(자동 축이면 두 선수 눈금이 달라진다). */
@@ -319,7 +306,7 @@ function interpret(a, b, ctx) {
     ${radar(both, a, b)}
     <table class="tbl cmp-tbl"><tbody>
       ${gs.map(g => g.a && g.b
-        ? row(g.key, Math.round(g.a.v), Math.round(g.b.v), { sub: `${g.a.n}/${g.b.n}개 지표`, mid: Math.abs(g.a.v - g.b.v) >= GAP })
+        ? row(g.key, Math.round(g.a.v), Math.round(g.b.v), { sub: `${g.a.n}/${g.b.n}개 지표`, full: [g.a.v / 100, g.b.v / 100] })
         : `<tr><td class="cmp-a dim">${g.a ? Math.round(g.a.v) : '—'}</td>
              <td class="cmp-k">${esc(g.key)}<i>${!Object.keys(A.pct).length || !Object.keys(B.pct).length
                ? '한쪽에 리그 백분위 수집분이 없다' : '공통 지표 2개 미만'}</i></td>
@@ -357,7 +344,7 @@ export function compareReal(a, b, ctx) {
   const aggRows = sa || sb ? [
     row('경기', s2(sa?.n), s2(sb?.n)),
     row('출전 시간', s2(sa?.minutes), s2(sb?.minutes), { sub: '분' }),
-    row('평균 평점', s2(sa?.avg_rating), s2(sb?.avg_rating), { grp: true, fmt: v => (v == null ? '—' : v.toFixed(2)), dfmt: m => m.toFixed(2) }),
+    row('평균 평점', s2(sa?.avg_rating), s2(sb?.avg_rating), { scale: 1, grp: true, fmt: v => (v == null ? '—' : v.toFixed(2)), dfmt: m => m.toFixed(2) }),
     row('xG', s2(sa?.xg_pg), s2(sb?.xg_pg), { sub: '경기당', fmt: v => (v == null ? '—' : v.toFixed(3)), dfmt: m => m.toFixed(3) }),
     row('xA', s2(sa?.xa_pg), s2(sb?.xa_pg), { sub: '경기당', fmt: v => (v == null ? '—' : v.toFixed(3)), dfmt: m => m.toFixed(3) }),
     row('키패스', s2(sa?.kp_pg), s2(sb?.kp_pg), { sub: '경기당', fmt: v => (v == null ? '—' : v.toFixed(2)), dfmt: m => m.toFixed(2) }),
@@ -371,7 +358,7 @@ export function compareReal(a, b, ctx) {
     row('경기', ss?.n, sz?.n), row('선발', ss?.starts, sz?.starts),
     row('출전 시간', ss?.minutes, sz?.minutes, { sub: '분' }),
     row('골', ss?.goals, sz?.goals, { grp: true }), row('도움', ss?.assists, sz?.assists, { grp: true }),
-    row('평균 평점', ss?.avg_rating, sz?.avg_rating, { fmt: v => (v == null ? '—' : v.toFixed(2)), dfmt: m => m.toFixed(2), sub: '분 가중' }),
+    row('평균 평점', ss?.avg_rating, sz?.avg_rating, { scale: 1, fmt: v => (v == null ? '—' : v.toFixed(2)), dfmt: m => m.toFixed(2), sub: '분 가중' }),
   ].join('') : '';
 
   /* 백분위 — 공통 지표를 **차이 큰 순**으로 세운다. 다 보여주면 눈이 흐려지므로 12개 + 펼치기. */
@@ -379,6 +366,7 @@ export function compareReal(a, b, ctx) {
     .map(k => ({ k, kr: A.pct[k].metric_kr || A.pct[k].metric,
                  d: Math.abs((num(A.pct[k].percentile_per90) ?? 0) - (num(B.pct[k].percentile_per90) ?? 0)) }))
     .sort((x, y) => y.d - x.d);
+  const lead = m => (num(A.pct[m.k].percentile_per90) ?? NaN) - (num(B.pct[m.k].percentile_per90) ?? NaN);
   const pctTop = com.slice(0, 12).map(m => pctRow(m.kr, A.pct[m.k], B.pct[m.k])).join('');
   const pctRest = com.slice(12).map(m => pctRow(m.kr, A.pct[m.k], B.pct[m.k])).join('');
   const pctSeason = season || A.pct[com[0]?.k]?.season;
@@ -390,6 +378,8 @@ export function compareReal(a, b, ctx) {
     <p class="dim" style="font-size:11.5px;margin:8px 0">⛔ 여기 숫자는 전부 <b>실축 실측</b>이다 — 게임 카드 스탯이 아니다.
       신체 정보만 fut.gg 카드에서 왔다(키·몸무게·생일·주발은 실제 값).</p>
 
+    ${duelTile('평균 평점', '실측', s2(sa?.avg_rating), s2(sb?.avg_rating), { fmt: v => (v == null ? '—' : v.toFixed(2)), dfmt: v => v.toFixed(2) })}
+    ${com.length ? duelTile('리그 백분위 앞선 지표', `공통 ${com.length}개`, com.filter(m => lead(m) > 0).length, com.filter(m => lead(m) < 0).length) : ''}
     ${interpret(a, b, C)}
 
     <h4>${ctx.groupMode ? `${esc(ctx.groupLabel)}군 적합` : `${esc(ctx.slot.pos)} 슬롯 적합`}
@@ -400,7 +390,7 @@ export function compareReal(a, b, ctx) {
       ${ctx.groupMode ? `<tr><td class="cmp-a"><b>${esc(ctx.slotA?.pos || '')}</b> <small class="dim">x=${ctx.slotA?.x}</small></td>
         <td class="cmp-k">기준 자리<i>묶음 안 최적</i></td>
         <td class="cmp-b"><b>${esc(ctx.slotB?.pos || '')}</b> <small class="dim">x=${ctx.slotB?.x}</small></td></tr>` : ''}
-      ${row('적합 sim', a.sim, b.sim, { grp: true, fmt: v => (v == null ? '—' : v.toFixed(3)), dfmt: m => m.toFixed(3) })}
+      ${row('적합 sim', a.sim, b.sim, { grp: true, scale: .3, fmt: v => (v == null ? '—' : v.toFixed(3)), dfmt: m => m.toFixed(3) })}
       <tr><td class="cmp-a">${esc(ctx.roleName(a.role))}/${esc(a.focus)}</td><td class="cmp-k">적합 역할·포커스</td>
           <td class="cmp-b">${esc(ctx.roleName(b.role))}/${esc(b.focus)}</td></tr>
       <tr><td class="cmp-a">${posCell(A)}</td><td class="cmp-k">평균 위치<i>실측 좌표</i></td><td class="cmp-b">${posCell(B)}</td></tr>
@@ -422,7 +412,7 @@ export function compareReal(a, b, ctx) {
       ${seasonWarn ? `<p class="dim" style="font-size:12px;margin:2px 0 6px">⛔ <b>공통 시즌이 없다</b> —
         ${esc(A.praw[0]?.season || '')} ↔ ${esc(B.praw[0]?.season || '')}로 각자 최신 시즌을 썼다.
         백분위는 <b>그 시즌 그 리그 안의 상대값</b>이라 시즌이 다르면 <b>직접 비교가 성립하지 않는다</b> — 경향으로만 읽을 것.</p>` : ''}
-      <p class="dim" style="font-size:11.5px;margin:2px 0 6px">막대 길이 = <b>백분위</b>(100이 리그 최상위) · 막대 옆 작은 수 = 90분당 원값.
+      <p class="dim" style="font-size:11.5px;margin:2px 0 6px">막대 길이 = <b>백분위</b>(100이 리그 최상위) · 막대 끝 +숫자 = 백분위 차이 · 항목명 아래 작은 수 = 90분당 원값.
         ⭐ <b>포지션 대비 값</b>이라 역할이 다른 둘을 견주기에 이 축이 가장 공정하다. 차이 큰 순으로 세웠다.</p>
       <table class="tbl cmp-tbl"><tbody>${pctTop}</tbody></table>
       ${pctRest ? `<details style="margin-top:6px"><summary class="dim" style="font-size:12px;cursor:pointer">나머지 ${com.length - 12}개 지표 펼치기</summary>
