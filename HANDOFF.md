@@ -56,10 +56,6 @@
 - 2026-12-20 · Demba Thiam ← Clean Sheet Lab 2단계 · OVR 72→82 · 완료 2026-12-21
 - 2026-12-19 · Hemmings ← Full Overload 5단계 · OVR 83→85 · 완료 2026-12-19
 - 2026-12-19 · Hemmings ← High Voltage 3단계 · OVR 82→83 · 완료 2026-12-19
-- 2026-12-18 · Hemmings ← Static Charge 4단계 · OVR 81→82 · 완료 2026-12-18
-- 2026-12-18 · Mbaye ← RM Roles++ 1단계 · OVR 87→87 · 완료 2026-12-18
-- 2026-12-18 · Mbaye ← LM Roles++ 1단계 · OVR 87→87 · 완료 2026-12-18
-- 2026-12-18 · Mbaye ← Galvanic Wing 5단계 · OVR 80→87 · 완료 2026-12-18
 <!-- evo-ledger:end -->
 
 **분량**: 이 문서 약 16KB(목표 10~15 · 상한 20 · 목표 초과 1회째) — 12-28 갱신(선수 평가 · 리버풀전 확인 항목 추가).

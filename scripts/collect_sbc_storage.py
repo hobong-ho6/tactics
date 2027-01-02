@@ -34,7 +34,8 @@ SNIPPET = r"""(async () => {
     if (g) { cards.push([ea, g[1]]); ea = null; }
   }
   const total = +(document.body.innerText.match(/Cards\s+(\d+)\s+Item Score/) || [])[1];
-  return JSON.stringify({total, cards});
+  const empty = document.body.innerText.includes('Nothing is in your SBC Storage');
+  return JSON.stringify({total, cards, empty});
 })()"""
 
 
@@ -56,7 +57,8 @@ def main():
     d = json.loads(Path(a.file).read_text(encoding="utf-8"))
     cards = {gg: ea for ea, gg in d["cards"]}
     # ⛔ 덜 읽은 목록을 넣으면 나머지가 「뺐다」로 적힌다 — 화면의 장수와 정확히 같을 때만 쓴다.
-    if not cards or None in cards.values() or not (len(cards) == len(d["cards"]) == d["total"]):
+    # 0장은 화면이 「비었다」고 직접 적었을 때만 받는다(2027-01-02 — 44장 전부 클럽으로 옮긴 회차).
+    if (not cards and not d.get("empty")) or None in cards.values() or not (len(cards) == len(d["cards"]) == d["total"]):
         sys.exit(f"⛔ 화면은 {d['total']}장인데 {len(cards)}장을 읽었다 — 쓰지 않는다(스토리지 탭이 다 열린 뒤 다시 실행)")
 
     from scripts.collect_ggclub import API, get
@@ -97,7 +99,7 @@ def main():
     n, score, noscore = con.execute(
         "SELECT COUNT(*), SUM(i.grading_score), SUM(i.grading_score IS NULL) FROM fut_sbc_storage s LEFT JOIN player_card_items i "
         "ON i.ea_item_id=s.ea_item_id AND i.game_version=s.game_version WHERE s.status='stored' AND s.game_version=?", (GAME,)).fetchone()
-    print(f"📦 SBC 스토리지 {n}장 · {score:,}점 (EA 싱크 {synced}) — 신규 {new} · 복원 {back} · 빠짐 {len(gone)}"
+    print(f"📦 SBC 스토리지 {n}장 · {score or 0:,}점 (EA 싱크 {synced}) — 신규 {new} · 복원 {back} · 빠짐 {len(gone)}"
           + (f" · ⚠️ 점수 미상 {noscore}장" if noscore else ""))
     print("다음: .venv/bin/python scripts/sbc_solve.py --save")
 
