@@ -277262,6 +277262,97 @@
     }
    ],
    "title": "ATM 세컨팀"
+  },
+  {
+   "build_up_style": "Balanced",
+   "created": "2027-01-03",
+   "defensive_approach": "Balanced",
+   "formation": "4-2-3-1 (2)",
+   "id": 2,
+   "key": "avl-emery-intent-2027-01-03",
+   "line_height": 52,
+   "notes": "에메리 발언 기준 테스트 설정 · 정본과 다른 곳: 잭슨 어드밴스드 포워드 Attack(정본 Support) · 만잠비 인사이드 포워드 Attack(정본 Balanced) · 맥긴은 플레이메이커/Roaming · 선수는 이번 시즌 자리별 최다 선발 · ⚠ 만잠비 카드는 LM 자리 이탈 · 볼 것: 잭슨 박스 점유 · 만잠비↔잭슨 겹침 · 마트센 전진 · 수비 전환",
+   "setup_kind": "fut:emery-intent-2027-01-03",
+   "slots": [
+    {
+     "club_player_id": 18,
+     "focus": "Build-Up",
+     "idx": 0,
+     "pos": "GK",
+     "role_id": "gk_ballplaying"
+    },
+    {
+     "club_player_id": 8,
+     "focus": "Balanced",
+     "idx": 1,
+     "pos": "RB",
+     "role_id": "fb_wingback"
+    },
+    {
+     "club_player_id": 79,
+     "focus": "Aggressive",
+     "idx": 2,
+     "pos": "RCB",
+     "role_id": "cb_bpd"
+    },
+    {
+     "club_player_id": 9,
+     "focus": "Build-Up",
+     "idx": 3,
+     "pos": "LCB",
+     "role_id": "cb_bpd"
+    },
+    {
+     "club_player_id": 12,
+     "focus": "Support",
+     "idx": 4,
+     "pos": "LB",
+     "role_id": "fb_att_wb"
+    },
+    {
+     "club_player_id": 1,
+     "focus": "Defend",
+     "idx": 5,
+     "pos": "RDM",
+     "role_id": "dm_holding"
+    },
+    {
+     "club_player_id": 14,
+     "focus": "Roaming",
+     "idx": 6,
+     "pos": "LDM",
+     "role_id": "dm_dlp"
+    },
+    {
+     "club_player_id": 2127,
+     "focus": "Attack",
+     "idx": 7,
+     "pos": "RM",
+     "role_id": "wm_winger"
+    },
+    {
+     "club_player_id": 683,
+     "focus": "Attack",
+     "idx": 8,
+     "pos": "LM",
+     "role_id": "wm_insidefwd"
+    },
+    {
+     "club_player_id": 1069,
+     "focus": "Roaming",
+     "idx": 9,
+     "pos": "CAM",
+     "role_id": "cam_playmaker"
+    },
+    {
+     "club_player_id": 1047,
+     "focus": "Attack",
+     "idx": 10,
+     "pos": "ST",
+     "role_id": "st_advanced"
+    }
+   ],
+   "title": "에메리 의도 기준"
   }
  ],
  "pos_names": {

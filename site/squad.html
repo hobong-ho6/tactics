@@ -22,6 +22,9 @@
   <div id="sviz" class="mviz"></div>
   <p class="dim" style="font-size:12px;margin:6px 0 0">1순위는 <b>커널 적합 최상위</b>(GK는 평점)이고, 게임 처방 선발이 있으면 그 선수를 1순위로 둔다 —
   두 기준이 갈리면 ◎(처방 선발)와 채운 점이 어긋나 보인다. Δ가 <b>0.05 이하</b>면 커널이 판정하지 못하는 구간이라 「경합」으로 적는다.</p></div>
+<!-- 2027-01-03 — 선수별 소화 가능 역할표. 계산은 core/repertoire.py(export) · 여기는 그리기만(assets/repertoire.js). -->
+<div class="panel"><h2>소화 가능 역할표 <small class="dim">— 이번 시즌 선발 기록으로 본, 선수마다 맡을 수 있는 자리와 역할</small></h2>
+  <div id="rep"></div></div>
 <!-- 2026-11-04(불변규칙 14) — 3,200px 표라 기본은 접는다. 위 「슬롯」 선택으로 한 자리만 보면 자동으로 편다. -->
 <div class="panel"><details id="tblWrap"><summary style="cursor:pointer;color:var(--acc)">슬롯별 후보 표 펼치기 — 자리마다 적합·평점·실측 그림</summary><table id="tbl"></table></details></div>
 <p class="dim">적합(sim)은 커널 라이브 산출값. DB 저장값과 어긋나면 익스포트가 낡은 것 —
@@ -32,6 +35,7 @@ import { annotate, mountGlossaryTips } from './assets/glossary.js';
 import { Kernel } from './assets/kernel.js?v=20260825-decodemap-null';
 import { miniGrid } from './assets/pitch.js?v=20261029-grid-pct';
 import { pitchXI, depthStrip, mountTips } from './assets/squadviz.js?v=20261005c';
+import { repertoirePanel } from './assets/repertoire.js?v=20270103';
 
 const { team } = await mountHeader('squad.html');
 const [td, kd, GS] = await Promise.all([loadTeam(team), loadCurrentKernels(), loadGameStats('FC26')]);
@@ -91,6 +95,7 @@ for (const s of slots){
 document.getElementById('tbl').innerHTML =
   `<tr><th>슬롯</th><th>선수</th><th>커널 적합(라이브)</th><th>평점</th><th>실측 그리드</th><th>DB 저장값</th></tr>`
   + rows.join('');
+document.getElementById('rep').innerHTML = repertoirePanel(td.repertoire, K, { miniGrid, pos: posSel.value });
 drawViz();
 }
 

@@ -455,7 +455,15 @@ def g8_prescription_checks(con):
                             AND c.game_version=p.game_version AND c.formation=cf.formation)
               AND NOT EXISTS (SELECT 1 FROM slot_canon_roles c WHERE c.regime_id=p.regime_id AND c.pos=p.pos_label
                             AND c.game_version=p.game_version AND c.formation=cf.formation
-                            AND c.role_id=p.role_id AND c.focus=p.focus)""",
+                            AND c.role_id=p.role_id AND c.focus=p.focus
+                            -- 2027-01-03(migration 153): 그 선수·자리에 등록된 변형이 있으면 **그 변형이 요구값**이다(정본 대신).
+                            --   예외를 넓히지 않는다 — 변형 행이 있는 선수는 변형과, 없는 선수는 정본과 정확히 같아야 한다.
+                            AND NOT EXISTS (SELECT 1 FROM player_slot_role_variants v WHERE v.regime_id=p.regime_id
+                                  AND v.formation=cf.formation AND v.pos=p.pos_label AND v.game_version=p.game_version
+                                  AND v.player_id=p.player_id))
+              AND NOT EXISTS (SELECT 1 FROM player_slot_role_variants v WHERE v.regime_id=p.regime_id
+                            AND v.formation=cf.formation AND v.pos=p.pos_label AND v.game_version=p.game_version
+                            AND v.player_id=p.player_id AND v.role_id=p.role_id AND v.focus=p.focus)""",
             (gv_now,)).fetchall()
         # 장기 부상 판정은 core.opt_starters.long_term_injured 하나다 — 선발 자동 산출(export)과 같은 기준(obs#1148)
         from core.opt_starters import long_term_injured as _ltj

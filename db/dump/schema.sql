@@ -135,7 +135,8 @@ CREATE TABLE player_duties(         -- v1 그대로 (team → regime_id)
   position TEXT NOT NULL,
   duties TEXT NOT NULL, execution TEXT, adherence TEXT,
   game_role_implication TEXT,
-  source TEXT, confidence TEXT, observed_from TEXT, observed_to TEXT, sample_scope TEXT, sample_note TEXT, applied_status TEXT, applied_note TEXT,
+  source TEXT, confidence TEXT, observed_from TEXT, observed_to TEXT, sample_scope TEXT, sample_note TEXT, applied_status TEXT, applied_note TEXT, intent_evidence TEXT
+  CHECK(intent_evidence IN ('manager','manager_partial','none_found')), intent_note TEXT,
   UNIQUE(season, player_id, position)
 );
 CREATE TABLE game_roles(
@@ -1574,4 +1575,21 @@ CREATE TABLE "fut_hidden_items" (
   hidden_at TEXT NOT NULL,
   source TEXT NOT NULL,
   UNIQUE (game_version, kind, item_id)
+);
+CREATE TABLE player_slot_role_variants(
+  regime_id    INTEGER NOT NULL REFERENCES regimes(id),
+  formation    TEXT NOT NULL,
+  pos          TEXT NOT NULL,
+  game_version TEXT NOT NULL REFERENCES game_versions(code),
+  player_id    INTEGER NOT NULL REFERENCES players(id),
+  role_id      TEXT NOT NULL,
+  focus        TEXT NOT NULL,
+  rationale    TEXT NOT NULL,       -- 왜 이 선수만 다른가(실측 수치 · 의도 근거 유무)
+  source       TEXT NOT NULL,
+  confidence   TEXT NOT NULL,
+  created      TEXT NOT NULL,
+  PRIMARY KEY(regime_id, formation, pos, game_version, player_id),
+  FOREIGN KEY(regime_id, formation, pos, game_version)
+    REFERENCES slot_canon_roles(regime_id, formation, pos, game_version),
+  FOREIGN KEY(game_version, role_id, focus) REFERENCES game_role_focus(game_version, role_id, focus)
 );

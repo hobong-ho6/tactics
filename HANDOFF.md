@@ -7,7 +7,7 @@
 - 실축 감독 전술(**AVL/에메리(주) · CHE/알론소 · LIV/이라올라 · ATM/시메오네**)을 실측으로 분해해 FC26·FC27 전술로 재현. 규약 정본 `CLAUDE.md`(불변규칙 1~14) · `docs/00-overview.md`.
 
 > ⛔ **먼저 알 것**
-> 1. **명시 스테이징만**(`git add -A` 금지) · DB 변경은 `python3 scripts/ship.py -m "…"` 한 줄 · **하위 세션은 커밋 안 함 — 부모가 `ship.py --collect <id>` 등록 후 모아서 ship · 끝나면 `--collect-end`** · migration 번호는 부모가 배정(최신 **150** — `ls db/migrations`가 정본)
+> 1. **명시 스테이징만**(`git add -A` 금지) · DB 변경은 `python3 scripts/ship.py -m "…"` 한 줄 · **하위 세션은 커밋 안 함 — 부모가 `ship.py --collect <id>` 등록 후 모아서 ship · 끝나면 `--collect-end`** · migration 번호는 부모가 배정(최신 **154** — `ls db/migrations`가 정본)
 > 2. git엔 `.db`가 없다 — pull 뒤 `scripts/db_restore.sh` · 반복 사고 규칙 정본 [docs/70-lessons.md](docs/70-lessons.md) · **정기 수집은 AVL만**(CHE 1회성 · LIV·ATM 보류 — 메모리 `che-atm-liv-collection-hold`)
 > 3. 예약은 **PC마다 따로**(`list_scheduled_tasks`로 확인 · 스케줄 세션 중엔 커밋 보류) · 불변규칙 14(결론 먼저·표/목록·인용 번역/원문 분리) · ⭐ **로컬 사이트는 8125(`site-nocache` · POST `/api/fut/*` 지원)** — 8123은 정적 서버라 SBC 해법·제외 버튼이 **HTTP 501**(12-11 실증)
 > 4. 유튜브 자막은 브라우저 XHR 훅 → `yt_transcript_json3.py`(항상 뮤트) · 숨긴 패널 회차는 큰 반환값 → tool-results 파일 · SofaScore는 headless 403·연속 호출 403(레이트 리밋) → 앱 브라우저 fetch
@@ -20,7 +20,7 @@
 |---|---|---|
 | 게이트 | 전항 통과(01-03 리버풀전 회차) | `gates.py` |
 | 경기 수집 | **12-30 PL 리버풀 홈 2-5** 수집(01-03 · matches #144 · 리포트 #80 **종결** · D+1~D+4 일괄 + 추가 수집 영상 12편(경기 귀속 36행) · 영문 빠른판 7장+릴스 **사용자 게시 대기**(01-03 xG 정정 재렌더) · 한국어 캐러셀 31장) — 40분 밍스 퇴장 전후가 다른 경기(슛맵 xG 1.86:0.24 → 0.39:3.04) · 퇴장 뒤 31분 박스 앞 가운데 터치 첼시 3 ↔ 리버풀 32 · 밍스 항소 결과 미확인 · 정본 유지 · 쟁점 12건 재판정(전부 유지) · 직전 12-26 리즈전 #79는 D+4 종결 · ⭐ **다음: 01-02 본머스 원정**(주간 예약 01-04 10:06) — 관전 메모 `notes/2027-01-02-avl-bournemouth-user-live.md`의 **맥긴 CAM 하프윙어 vs 플레이메이커**를 반드시 닫는다 | `reports/match-watch/` |
-| 전술 정본 | AVL optimal #46(4-2-3-1 Wide · Balanced/Balanced/52) 유지 · [12-09 시즌 재판정](reports/research/2026-12-09-avl-season-tactic-review.md): **변경 제안 1건(CAM 맥긴 고정 시 하프 윙어/균형) 사용자 판단 대기** · 보류 3(라인 55 · ST 폴스 나인 · 리드 프리셋) | `team_tactic_setups` · `slot_canon_roles` |
+| 전술 정본 | AVL optimal #46(4-2-3-1 Wide · Balanced/Balanced/52) 유지 · [12-09 시즌 재판정](reports/research/2026-12-09-avl-season-tactic-review.md): CAM 맥긴 = 하프 윙어/균형은 01-03 **선수별 변형**으로 반영(`player_slot_role_variants` · 칸 기본은 플레이메이커/로밍 유지) · 보류 3(라인 55 · ST 폴스 나인 · 리드 프리셋) | `team_tactic_setups` · `slot_canon_roles` |
 | 상대·벤치마크 팀 | 12-10 **NAP 나폴리(콘테) 24/25 벤치마크**(`41e774c` · regime 8 · `measured:benchmark` 10행) · 12-11 **ROM 로마(가스페리니 · 3-4-2-1 · High 70)** · **MIL 밀란 정본 3-4-2-1 갱신** · **COM 코모(파브레가스 · 4-2-3-1 · Short/High/65)** = migration 149·150(`005d020`) | [로마·밀란](reports/research/2026-12-11-opponent-roma-milan.md) · [코모](reports/research/2026-12-11-opponent-como.md) |
 | FUT 구단 | 12-16 저녁 싱크 [전체](`03c891a` · 보유 552장) · 활성 스쿼드 **포르투 「FORTO」 4-2-3-1(2)**(감독 포르투갈 · 사용자가 팔리냐·이나시우 구매 — 다음 싱크 반영) · **감독 케미 +1 없음**(#136 등급 C · `986b0cf`) · 진화 내역은 아래 원장 블록 | `fut_*` · [club-sync](.claude/skills/club-sync/SKILL.md) |
 | 소셜(인스타) | 게시는 **사용자가 직접**(자동 게시 직후 정지) · 일정·예비 릴스는 `social/README` · 성장 스냅샷 하루 2~3회 | 메모리 `instagram-user-posts-directly` |
@@ -73,8 +73,8 @@
 - [ ] **아우르스네스 측면 축제** 4단계 B안(Tiki Taka+) 권장 · **페드루 케미 3** = 히메네스(피오렌티나) RB + 포르투갈 5명 유지 · #136 가르기: 포르투갈 4명에서 감독 국적만 바꿔 페드루 케미 관찰
 - [ ] **세리에 A 스쿼드 코모 4-2-3-1 시험** — 대화 처방: 로보트카 RDM 딥라잉/빌드업 · 라비오 LDM 와이드 하프 · LC CAM 클래식10 · 맥토미니 RAM 하프 윙어/균형 · 풀리식 LAM · 하무스 타깃 · 무너지면 라인 65→58 → 싱크 후 실제 전술 읽어 검토
 - [ ] **SBC 남은 3개(12-17 마감 · 제출 여부 미확인)** — 맨시티-첼시(스터리지·보언·엔소·셰르키 제외 상태 해) · 라치오-로마 · 브레멘-레버쿠젠 · 제출 보고 시 `fut_club.py sbc-submit`(다른 조합이면 카드 손 기록)
-- [ ] **AVL 정본 변경 제안(CAM 하프 윙어/균형)·보류 3건** 사용자 판단 · 판정 쟁점 HELD 4건(#2·#13·#21·#55) · 11-30 후보 4건(#29·#51·#53·#20)
-- [ ] **역할 판정 방식 검토(01-03) 결정 6건** 사용자 대기 — 집계를 선발 자리로 묶기 · CAM/RM 맥긴 변형 · 잭슨 ST · 의도 근거 칸 · 역할표 화면화 → [리포트](reports/research/2027-01-03-emery-intent-vs-role-method.md)
+- [ ] **AVL 정본 보류 3건** 사용자 판단 · 판정 쟁점 HELD 4건(#2·#13·#21·#55) · 11-30 후보 4건(#29·#51·#53·#20)
+- [ ] **역할 판정 방식 검토(01-03) 보류** — 시즌 집계를 선발 자리로 묶기(01-03 사용자 보류 · 재개 시 팀 범위와 표본 0이 되는 5행의 주 자리 결정) · RM 맥긴 변형(넣지 않음 · 격차 0.016 경합) · 반영 끝: 맥긴 CAM 변형 · 임무 의도 근거 열 12/47 · 역할표 화면 · 잭슨 간극 obs#1258 → [리포트](reports/research/2027-01-03-emery-intent-vs-role-method.md)
 - [ ] **리버풀전(12-30) 뒤 확인** — CAM 맥긴(플레이메이커 vs 하프 윙어) · RM 알리송(윙어 vs 인사이드 포워드 · B+는 커널 미동반 사용자 결정) · LDM 바클리 강한 압박 시험
 - [ ] **가르나초 감시** — 1월 합의 해지·사우디 구단명 보도 시 HIGH
 - [ ] **★ FC27 라인 슬라이더 상하한 실측**(30분) → `core/team_settings.py` · **★ FC27 첫 인게임 캡처(T6·T7)** · 세트피스 「인원 추가·제거」 실측

@@ -7087,6 +7087,28 @@
    "recorded": "2026-12-21",
    "source": "사용자 인게임 관찰(2026-12-21 대화) + fut.gg 진화 카탈로그 2769 upgrades(play_style maxValue=4)",
    "title": "진화 PS 상한 (^N)은 PS+를 세지 않는다"
+  },
+  {
+   "area": "positioning",
+   "change": "4-2-3-1 Wide에서 CAM 맥긴을 플레이메이커/Roaming에서 하프 윙어/Balanced로 바꿨을 때, 맥긴 본인의 움직임은 큰 차이가 없고 왼쪽 미드(인사이드 포워드/Balanced)의 움직임이 달라지는 느낌이었다(사용자 인게임 관찰). EA 역할 히트맵으로 계산하면 방향이 맞는다: 플레이메이커는 가운데 3열을 쓰고 하프 윙어는 양쪽 바깥 열을 쓴다. 그래서 CAM이 하프 윙어가 되면 왼쪽 미드·스트라이커가 쓰는 가운데·하프스페이스가 비고, 대신 오른쪽 미드(윙어)·왼쪽 풀백(공격형 윙백)의 바깥 길과 겹친다.",
+   "confidence": "관찰 = D(사용자 1인 · 통제 없음) · 구역 겹침 = B(EA 역할 히트맵에서 계산 — 히트맵은 보유 국면 위치이고 실제 AI 동작은 아니다) · 동료 간 영향의 존재 = A(gsc#129) · 측면 혼잡 회피는 FC26 사실의 전용",
+   "evidence": "역할 구역 겹침(EA 역할 히트맵 5×5 · 코사인 · 자리 x 기준): 왼쪽 미드 인사이드 포워드/Balanced와 플레이메이커 0.650 → 하프 윙어 0.481 · 스트라이커 어드밴스드 포워드/Support와 0.658 → 0.345 · 오른쪽 미드 윙어/Attack과 0.000 → 0.605 · 왼쪽 풀백 공격형 윙백/Support와 0.000 → 0.543 · 오른쪽 풀백 윙백/Balanced와 0.000 → 0.264 · 왼쪽 수비형 미드 딥라잉 플레이메이커/Roaming과 0.500 → 0.125. 동료끼리 영향을 준다는 EA 1차 근거: gsc#129(FC27 · 공격수 침투는 다른 공격수의 역할·위치에 영향받는다) · gsc#9(FC26 사실을 전용 — 측면 혼잡 회피, 윙백 전진은 앞이 비었을 때만).",
+   "id": 138,
+   "impact": "⑴ 역할은 그 선수만 바꾸는 설정이 아니다 — 2선 한 자리의 역할을 바꿀 때는 옆 자리와의 구역 겹침을 같이 본다. ⑵ 맥긴 하프 윙어 변형(migration 153)은 왼쪽(만잠비 인사이드 포워드)에는 공간을 열어 주지만 오른쪽 윙어·왼쪽 풀백과는 바깥 길이 겹친다 — 오른쪽 미드가 윙어/Attack일 때와 안쪽형일 때를 나눠 확인할 것. ⑶ 맥긴 본인이 달라 보이지 않는 이유는 미확인(후보: 가운데 자리에서는 두 역할 모두 2·3줄에 머문다 · 공 가까운 선수는 사용자가 직접 조종한다 · 카드의 역할 숙련도). ⑷ 통제 실측 전까지 관찰은 D로 둔다 — 같은 상대·같은 11명으로 CAM 역할만 바꿔 왼쪽 미드의 평균 위치·박스 진입을 비교하면 C로 올릴 수 있다.",
+   "recorded": "2027-01-03",
+   "source": "사용자 인게임 관찰(2027-01-03 대화) · game_role_variants(FC27 · fut.gg 역할 히트맵) 자체 계산 · game_system_changes #9 · #129 · fut.gg 4-2-3-1 Wide 사용률(CAM 하프 윙어는 상위 목록에 없음 · 2027-01-03 검색)",
+   "title": "CAM 역할을 바꾸면 본인보다 옆 선수(왼쪽 미드)의 움직임이 달라진다 — 사용자 관찰 + 역할 구역 겹침 계산"
+  },
+  {
+   "area": "roles",
+   "change": "사용자 관찰: 맥긴을 하프 윙어로 두면 맥긴이 오른쪽으로 빠질 때 오른쪽 미드가 가운데로 들어오는 자리 바꿈이 잘 나오지 않고, 오히려 플레이메이커/Roaming일 때 자리 바꿈이 더 잘 일어난다. EA 포커스 설명으로 보면 역할에는 「동료와 자리를 바꾼다」는 규칙이 없다. 하프 윙어/Balanced는 공수를 고르게 오가는 설정이고 특성은 측면 지원이다 — 옆 선수가 어디 있든 바깥으로 나가므로 바꿈이 아니라 겹침이 된다. 빈 공간을 찾아 움직이는 것은 플레이메이커/Roaming이고, 공격 쪽을 플레이 도중에 바꾸는 것은 하프 윙어의 Roaming 포커스뿐이다. 오른쪽 미드가 안으로 들어오는지는 그 자리의 역할(인사이드 포워드 = 안쪽 컷인 · 윙어 = 바깥)이 정한다.",
+   "confidence": "관찰 = D(사용자 1인 · 통제 없음) · 포커스 설명 = A(EA 문구) · 「설명이 관찰을 설명한다」는 연결 = 추론",
+   "evidence": "EA 포커스 설명(fut.gg 역할 API): 하프 윙어/Balanced 「the Half Winger will alternate equally between attacking and defending in a measured way」(하프 윙어는 공격과 수비를 절제된 방식으로 고르게 오간다) · 하프 윙어/Roaming 「will freely alternate the side on which they attack, even during plays」(플레이 도중에도 공격하는 쪽을 자유롭게 바꾼다) · 플레이메이커/Roaming 「will have freedom to explore the pitch to find the best spaces to support attacks」(공격을 지원할 가장 좋은 공간을 찾아 피치를 자유롭게 돌아다닌다) · 윙어/Attack 「prefers to make runs behind the defence instead of receiving the ball to feet」(발밑으로 받기보다 수비 뒤로 뛰는 것을 선호한다) · 인사이드 포워드/Attack 「will focus on cutting inside and making attacking runs」(안쪽으로 파고들고 공격 침투에 집중한다).",
+   "id": 139,
+   "impact": "자리 바꿈을 원하면 ⑴ 오른쪽 미드를 안쪽형(인사이드 포워드)으로 두고 ⑵ CAM은 빈 곳을 찾는 플레이메이커/Roaming, 또는 하프 윙어를 쓰려면 Balanced가 아니라 Roaming으로 시험한다. 맥긴 CAM 변형(하프 윙어/Balanced · migration 153)은 실측 위치(결과)에는 맞지만 자리 바꿈이라는 목적에는 맞지 않을 수 있다 — 변형 유지 여부는 사용자 결정.",
+   "recorded": "2027-01-03",
+   "source": "사용자 인게임 관찰(2027-01-03 대화) · game_role_focus(FC27 · fut.gg 역할 API 2026-10-22 수집) · 관련 gsc#138",
+   "title": "CAM↔오른쪽 미드 자리 바꿈 — 하프 윙어/Balanced보다 플레이메이커/Roaming에서 더 잘 나온다(사용자 관찰) · EA 포커스 설명과 방향 일치"
   }
  ],
  "tactic_params": [

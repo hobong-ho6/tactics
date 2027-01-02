@@ -21,6 +21,8 @@ from . import position_ovr as POVR
 from . import gallery as GAL
 from .game_version import current as current_gv
 from .kernel import Kernel as _KernelCls
+from .repertoire import build as _repertoire
+from .role_stats import Reference as _RoleRef
 _KEXP = _KernelCls.EXPECTED
 from .whoscored import PHASE_METRICS, PHASE_GROUPS, phase_verdicts
 from core.db import connect as connect_db
@@ -705,6 +707,7 @@ def export_all(db_path=None, window="2026-summer"):
                                                        "issues": sorted(issues.values(), key=lambda i: i["id"])}))
 
     # ── teams/{CODE}.json ────────────────────────────────────────────
+    _rep_kernel, _rep_ref = _KernelCls(current_gv(con)), _RoleRef(con)
     for rg in regimes:
         rid, code = rg["id"], rg["team_code"]
         # ⭐⭐ `is_canon`을 함께 싣는다(migration 063) — 화면이 포메이션을 **배열 순서로 고르던** 것을 끝낸다.
@@ -1102,9 +1105,14 @@ def export_all(db_path=None, window="2026-summer"):
         departed = [r["label"] for r in _rows(con, """SELECT COALESCE(p.name_kr,p.name) label
             FROM transfer_outgoing o JOIN players p ON p.id=o.player_id
             WHERE o.team_code=? AND o.likelihood='CONFIRMED'""", (code,))]
+        # 선수별 소화 가능 역할표(2027-01-03) — 감독이 세운 선발 자리 기준 · 저장하지 않고 매번 계산(core/repertoire).
+        _rep_season = con.execute("SELECT MAX(season) FROM match_reports WHERE regime_id=? AND team_code=?",
+                                  (rid, code)).fetchone()[0]
+        repertoire = (_repertoire(con, rid, code, _rep_season, current_gv(con), _rep_kernel, _rep_ref)
+                      if _rep_season else None)
         written.append(_write(SITE_DATA / "teams" / f"{code}.json", {
             "regime": rg, "slots": slots, "slot_canon": canon,
-            "slot_candidates": slot_candidates,
+            "slot_candidates": slot_candidates, "repertoire": repertoire,
             "squad": squad, "prescriptions": prescriptions,
             "duties": duties, "player_stats": pstats, "departed": departed, "form": form, "understat": understat,
             "avg_positions": avg_positions,

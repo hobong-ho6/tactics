@@ -164670,8 +164670,8 @@
   },
   {
    "avg_rating": 7.3,
-   "fit_sim": 0.536,
-   "focus": "Roaming",
+   "fit_sim": 0.638,
+   "focus": "Balanced",
    "game_version": "FC27",
    "grid_club": null,
    "kind": "opt:CAM",
@@ -164679,13 +164679,13 @@
    "map25": "41329344X7247881266501212",
    "player_id": 10,
    "pos_label": "CAM",
-   "rationale": "v1 SQUAD_SLOTS opt(게임 처방) 이관 2026-08-11 — 판단근거 원문은 archive/v1 주석 ‖ 2026-10-22 FC27 승계(FC26 행 복사 · 역할표 전항 일치 확인 뒤 · kind fc26:opt:→opt:) ‖ [2026-11-01 자동 산출 core.opt_starters — 최근 클럽 공식전 5경기 슬롯 선발 최다(장기 부상 제외)] 최근 5경기 중 2회 선발 · 마지막 2026-10-31 ‖ [2026-11-25 자동 산출 core.opt_starters — 최근 클럽 공식전 5경기 슬롯 선발 최다(장기 부상 제외)] 최근 5경기 중 3회 선발 · 마지막 2026-11-24",
-   "role_id": "cam_playmaker",
+   "rationale": "v1 SQUAD_SLOTS opt(게임 처방) 이관 2026-08-11 — 판단근거 원문은 archive/v1 주석 ‖ 2026-10-22 FC27 승계(FC26 행 복사 · 역할표 전항 일치 확인 뒤 · kind fc26:opt:→opt:) ‖ [2026-11-01 자동 산출 core.opt_starters — 최근 클럽 공식전 5경기 슬롯 선발 최다(장기 부상 제외)] 최근 5경기 중 2회 선발 · 마지막 2026-10-31 ‖ [2026-11-25 자동 산출 core.opt_starters — 최근 클럽 공식전 5경기 슬롯 선발 최다(장기 부상 제외)] 최근 5경기 중 3회 선발 · 마지막 2026-11-24 ‖ [2027-01-03 자동 산출 core.opt_starters — 최근 클럽 공식전 5경기 슬롯 선발 최다(장기 부상 제외)] 최근 5경기 중 3회 선발 · 마지막 2026-12-21 · 옛 역할 cam_playmaker/Roaming(fit 0.536) → 정본(선수별 변형 포함) cam_halfwinger/Balanced",
+   "role_id": "cam_halfwinger",
    "sample_n": 10,
    "season": "2026-27",
    "starter": 1,
-   "x": null,
-   "y": null
+   "x": 50,
+   "y": 66
   },
   {
    "avg_rating": null,
@@ -174497,6 +174497,18 @@
    "tactic_code": null
   },
   {
+   "build_up_style": "Balanced",
+   "confidence": "낮음~중간 — 의도 근거는 에메리 1차 발언(일부 auto-caption) · 역할 대응은 자체 채점(D) · 인게임 테스트 전(사용자 테스트 예정 2027-01-03)",
+   "defensive_approach": "Balanced",
+   "formation": "4-2-3-1 Wide",
+   "game_version": "FC27",
+   "kind": "fut:emery-intent-2027-01-03",
+   "line_height": 52,
+   "rationale": "⭐ 감독 의도 기준 구현안(2027-01-03 사용자 지시 「의도 기준으로 스쿼드의 전술을 설정해줘 … 테스트해볼께」 · 「감독 의도 기준의 스쿼드와 전술도 db에 기록하고 웹에서 볼수 있도록」). 시즌 정본(kind='optimal' · slot_canon_roles)은 그대로이고, 이 행은 인게임 테스트용 보조 설정이다 — 팀 설정 3축(빌드업 Balanced · 수비 Balanced · 라인 52)은 정본과 같다.\n[정본과 다른 2칸] ⑴ ST 어드밴스드 포워드 Support → Attack ⑵ LM 인사이드 포워드 Balanced → Attack. CAM은 자리 정본(플레이메이커/Roaming)을 쓴다 — 맥긴 선수별 변형(하프 윙어/Balanced · migration 153)은 이 설정에 적용하지 않는다.\n[근거 — 에메리 발언] ST: 「We need him always to be in the box when we're attacking」(공격할 때 그는 늘 박스 안에 있어야 한다.) · LM: 「George is running, he's running in behind」(조지가 뛴다, 그가 배후로 뛴다.) — 조지 = 헤밍스 · RM: 알리송을 「one winger」(윙어 한 명)로 분류 — auto-caption.\n[시뮬레이션] 공격 6자리 역할·포커스 1,078,110조합을 의도 9항목(감독 발언 항목 2배 · 분석가·실측 항목 1배)으로 채점: 정본 0.700(38,491위) → 이 설정 0.799(640위 · 상위 0.1%). 한 칸 이득은 ST +0.071 · LM +0.047 · CAM·풀백은 +0.01 이하. 의도 단독 1위는 ST 포처/Attack · LM 인사이드 포워드/Attack · CAM 플레이메이커/Build-Up · RM 윙어/Attack · LB 공격형 윙백/Attack · RB 풀백/Balanced(0.833)인데, 자리 정본 역할을 지키려고 포커스만 바꾼 안을 골랐다(상위권 안의 순위 차이는 의미가 작다).\n[카드 스탯 반영] 보유 카드의 역할 핵심 스탯 적합은 역할 간 차이가 0.01 안팎이라 순위를 거의 바꾸지 않는다(잭슨: 타깃 0.873 · 포처 0.871 · 어드밴스드 0.864 · 넷 다 Role++). ⚠️ 만잠비 카드는 보유 포지션이 CM·CDM·CAM이라 LM에서는 자리 이탈이다(인사이드 포워드 스탯 적합 0.860 · 숙련도 없음). 자리 이탈 없는 배치는 맥긴 LM · 만잠비 CAM · 알리송 RM 하나뿐이다 — 에메리의 실제 기용(만잠비 LM 11선발)을 따라 만잠비 LM으로 두되 테스트에서 확인할 것.\n[한계] 채점 항목·가중은 세션 판단(D) · 역할 히트맵은 EA 자료(B)이나 보유 국면 위치일 뿐 실제 AI 동작이 아니다 · 인게임 검증 전. 잭슨 ST는 「결과를 따라 Support 유지 · 간극 기록」(obs#1258) 결정과 갈린다 — 이 행은 의도 쪽을 시험하는 설정이다.",
+   "season": "2026-27",
+   "tactic_code": null
+  },
+  {
    "build_up_style": "Short Passing",
    "confidence": "MEDIUM — 역할 가중은 판단값(MEDIUM)이고 적합 차이가 1 이하인 칸은 유지로 처리했다. 포커스는 속성으로 검증되지 않는다",
    "defensive_approach": "Balanced",
@@ -177841,6 +177853,24 @@
   }
  ],
  "tactic_changes": [
+  {
+   "after": "4-2-3-1 Wide · 빌드업 Balanced · 수비 Balanced · 라인 52",
+   "before": null,
+   "changed_at": "2027-01-03",
+   "key": "2026-27|fut:emery-intent-2027-01-03",
+   "layer": "team_setup",
+   "reason": "감독 의도 기준 테스트 설정 신설(사용자 지시 2027-01-03 「감독 의도 기준의 스쿼드와 전술도 db에 기록하고 웹에서 볼수 있도록」) — 시즌 정본은 변경 없음 · ST Attack · LM Attack 2칸만 다름",
+   "source": "tactic_changes.py 2027-01-03"
+  },
+  {
+   "after": "맥긴: cam_halfwinger/Balanced",
+   "before": "맥긴: cam_playmaker/Roaming",
+   "changed_at": "2027-01-03",
+   "key": "CAM",
+   "layer": "starter",
+   "reason": "자동 산출 core.opt_starters — 최근 클럽 공식전 5경기 슬롯 선발 최다(장기 부상 제외)",
+   "source": "core.opt_starters"
+  },
   {
    "after": "음바예: wm_winger/Attack",
    "before": "맥긴: wm_winger/Attack",

@@ -25,7 +25,7 @@ from core.aggregate import aggregate_rows, NON_OFFICIAL_COMP
 from core.game_version import current, OPT_PREFIX
 from core.kernel import Kernel
 
-__all__ = ["long_term_injured", "derive", "apply", "canon_formation", "TEAMS", "RECENT_N"]
+__all__ = ["long_term_injured", "derive", "apply", "canon_formation", "slot_role", "TEAMS", "RECENT_N"]
 
 TEAMS = ("AVL", "CHE")
 RECENT_N = 5
@@ -72,6 +72,15 @@ def canon_formation(con, rid, gv):
     fs = [f for (f,) in con.execute("SELECT DISTINCT formation FROM slot_canon_roles WHERE regime_id=? AND game_version=?",
                                     (rid, gv))]
     return fs[0] if len(fs) == 1 else None
+
+
+def slot_role(con, rid, gv, form, pos, player_id):
+    """그 선수가 그 자리에 설 때의 (role_id, focus) — 선수별 변형(player_slot_role_variants · migration 153)이 있으면 그것,
+    없으면 자리 정본(slot_canon_roles). 선발 산출과 G8+가 같이 쓴다(2027-01-03)."""
+    return (con.execute("SELECT role_id, focus FROM player_slot_role_variants WHERE regime_id=? AND game_version=? "
+                        "AND formation=? AND pos=? AND player_id=?", (rid, gv, form, pos, player_id)).fetchone()
+            or con.execute("SELECT role_id, focus FROM slot_canon_roles WHERE regime_id=? AND game_version=? "
+                           "AND formation=? AND pos=?", (rid, gv, form, pos)).fetchone())
 
 
 def _official(col="m.competition"):
@@ -154,8 +163,7 @@ def apply(con, dry_run=False):
         kernel = kernels.setdefault(gv, Kernel(gv))
         kind = OPT_PREFIX + pos
         form = canon_formation(con, rid, gv)
-        role, focus = con.execute("SELECT role_id, focus FROM slot_canon_roles WHERE regime_id=? AND game_version=? "
-                                  "AND formation=? AND pos=?", (rid, gv, form, pos)).fetchone()
+        role, focus = slot_role(con, rid, gv, form, pos, pid)
         x, y = con.execute("SELECT x, y FROM slots WHERE regime_id=? AND formation=? AND pos=?", (rid, form, pos)).fetchone()
         team = con.execute("SELECT team_code FROM regimes WHERE id=?", (rid,)).fetchone()[0]
         cur = con.execute("SELECT player_id FROM prescriptions WHERE regime_id=? AND season=? AND game_version=? "
@@ -167,7 +175,7 @@ def apply(con, dry_run=False):
         role_changed = bool(row) and (row[1], row[2]) != (role, focus)
         note = f" ‖ [{today} {REASON}] {why}"
         if role_changed:
-            note += f" · 옛 역할 {row[1]}/{row[2]}(fit {row[3]}) → 정본 {role}/{focus}"
+            note += f" · 옛 역할 {row[1]}/{row[2]}(fit {row[3]}) → 정본(선수별 변형 포함) {role}/{focus}"
         if dry_run:
             if is_new_starter or role_changed:
                 changes.append((pos, [r[0] for r in cur], pid, why))

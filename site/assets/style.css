@@ -761,3 +761,20 @@ b.cv-sw.cv-est{width:9px;height:9px;border:2px solid var(--txt);border-radius:50
 .evalprev{margin:8px 0 4px;font-size:13px}
 .evalprev>summary{cursor:pointer;color:var(--acc);font-size:12.5px}
 .evalprev-d{font-size:11.5px;font-weight:700;color:var(--dim);margin:10px 0 2px}
+/* 소화 가능 역할표(squad.html · assets/repertoire.js · 2027-01-03) */
+.rp-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:4px 0 14px}
+.rp-tile{border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.rp-tile b{font-size:22px;line-height:1.2} .rp-tile span{font-size:12.5px} .rp-tile small{font-size:11px;line-height:1.4}
+.rp-h{font-size:14px;margin:16px 0 6px} .rp-acc{color:var(--acc)}
+.rp-scroll{overflow-x:auto}
+.rp-mx{width:auto;font-size:12.5px} .rp-mx th,.rp-mx td{padding:4px 9px;text-align:center;white-space:nowrap}
+.rp-mx td:first-child,.rp-mx th:first-child{text-align:left} .rp-mx th.on{color:var(--acc)}
+.rp-mx td[style]{font-weight:700;border-radius:4px;min-width:34px}
+.rp-tbl{font-size:12.5px} .rp-tbl th{font-size:11px;color:var(--dim);font-weight:400;text-align:left;padding:4px 8px;white-space:nowrap}
+.rp-tbl td{vertical-align:top;padding:6px 8px;border-top:1px solid var(--line);line-height:1.45}
+.rp-tbl tr.rp-first td{border-top:1px solid var(--ink-25)}
+.rp-cand{display:inline-block;border:1px solid var(--line);border-radius:6px;padding:1px 7px;margin:2px 2px 2px 0;font-size:12px}
+.rp-cand.thin{color:var(--dim);border-style:dashed} .rp-cand i{font-style:normal;color:var(--dim)}
+.rp-det{margin-top:12px} .rp-det>summary{color:var(--acc)}
+.rp-combos{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px} .rp-combo h4{margin:10px 0 4px;font-size:13px}
+.rp-scroll th{position:static !important}   /* 가로 스크롤 상자 안에서는 전역 고정 머리글이 행 위로 떠서 겹친다 */
