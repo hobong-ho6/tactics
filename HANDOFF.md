@@ -32,7 +32,7 @@
 <!-- evo-ledger:start -->
 **진화 원장 (자동 · 최근 14일 + 진행 중 · 정본 DB `fut_evolution_log` · `ship.py`가 갱신)**
 
-- 2027-01-02 · John McGinn ← Hot Streak 1단계 · OVR 84→87 · 진행 중
+- 2027-01-02 · John McGinn ← Hot Streak 5단계 · OVR 84→87 · 완료 2027-01-02
 - 2027-01-01 · Gianluca Prestianni ← Cold Start 1단계 · OVR 75→83 · 진행 중
 - 2027-01-01 · Victor Froholdt ← Frostbite Anchor 4단계 · OVR 82→85 · 완료 2027-01-01
 - 2026-12-28 · Leon Goretzka ← Intercept+ 1단계 · OVR 86→86 · 완료 2026-12-28
