@@ -134,3 +134,4 @@ INSERT INTO matches VALUES(140,16938850,'AVL','2026-27','2026-12-08','Paris Sain
 INSERT INTO matches VALUES(141,16363712,'AVL','2026-27','2026-12-13','Coventry City','Premier League','A','0-6',1,'Premier League R15 — 코번트리 빌딩 소사이어티 아레나 (result는 홈-원정 순서: 코번트리 0 · 빌라 6 · 전반 0-2)',46.0);
 INSERT INTO matches VALUES(142,16363726,'AVL','2026-27','2026-12-21','Chelsea','Premier League','A','0-2',1,'Premier League R16 — 스탬퍼드 브리지 (result는 홈-원정 순서: 첼시 0 · 빌라 2 · 전반 0-2 · 빌라 55′부터 10명 — 주앙 고메스 경고 누적 퇴장)',32.0);
 INSERT INTO matches VALUES(143,16363733,'AVL','2026-27','2026-12-26','Leeds United','Premier League','H','2-0',1,'Premier League R17 — 빌라 파크 (전반 2-0 · 잭슨 16′ · 그루에프 자책골 28′)',58.0);
+INSERT INTO matches VALUES(144,16363744,'AVL','2026-27','2026-12-30','Liverpool','Premier League','H','2-5',1,'Premier League R18 — 빌라 파크 (전반 2-1 · 파우 21′ · 맥긴 PK 26′ · 밍스 퇴장 40′)',40.0);
